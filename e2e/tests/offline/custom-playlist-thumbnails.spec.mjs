@@ -83,7 +83,7 @@ test('selects, replaces and restores a thumbnail across restarts', async ({ app,
     })
   })
   await (await openPlaylistMenuItem(page, 'Export This Playlist')).click()
-  await page.getByRole('button', { name: 'Export OpenTubeX (.db)', exact: true }).click()
+  await page.getByRole('button', { name: 'Export Malik-Tube (.db)', exact: true }).click()
   await expect.poll(() => page.evaluate(() => JSON.parse(window.__exportedPlaylist || '{}').customThumbnail)).toBe(original)
 
   ;({ page } = await app.relaunch())

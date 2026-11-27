@@ -35,8 +35,8 @@ App Menu:
 Close Confirmation:
   Background Sync Warning: En sortir, s'aturarà l'actualització de subscripcions en segon pla.
   Hide Window: Amaga la finestra
-  Title: Voleu sortir de l'OpenTubeX?
-  Message: Segur que voleu sortir de l'OpenTubeX?
+  Title: Voleu sortir de l'Malik-Tube?
+  Message: Segur que voleu sortir de l'Malik-Tube?
   Quit: Surt
   Never Ask Again: No ho tornis a preguntar
 Close Window Confirmation:
@@ -272,7 +272,7 @@ Subscriptions:
     Invalid Feed URL: Introduïu una adreça web que comenci per http:// o https://.
     Feed Already Followed: Ja seguiu aquest canal.
     Feed Could Not Be Loaded: No s'ha pogut carregar el canal. Comproveu que l'adreça apunti a un canal RSS o Atom.
-    Feed Requires Browser Check: Aquest lloc demana una verificació del navegador que OpenTubeX no pot completar. Proveu una altra adreça o una altra instància de RSSHub per a aquest canal.
+    Feed Requires Browser Check: Aquest lloc demana una verificació del navegador que Malik-Tube no pot completar. Proveu una altra adreça o una altra instància de RSSHub per a aquest canal.
     Refresh Errors: No s'ha pogut actualitzar 1 canal. | No s'han pogut actualitzar {count} canals. | No s'han pogut actualitzar {count} canals.
     Description: Afegiu un canal RSS o Atom per seguir creadors d'altres plataformes. Les instàncies de {rssHub} ofereixen canals per a molts llocs, com ara Twitch.
     Empty Items: Ara mateix els vostres canals no tenen cap element.
@@ -529,8 +529,8 @@ Settings:
   YouTube Account Settings:
     Watch Posted Comments: "Segueix les respostes als comentaris que publico"
     YouTube Account Settings: "Compte de YouTube"
-    Unofficial App Warning: "OpenTubeX no és una aplicació oficial de YouTube. En iniciar la sessió, el que facis aquí queda vinculat al teu compte de Google, i Google pot restringir o bloquejar els comptes que fan servir aplicacions no oficials. Inicia la sessió només amb un compte que et puguis permetre perdre."
-    Sign In Explanation: "OpenTubeX inicia la sessió com una aplicació de televisor: l'aproves al lloc web de Google i OpenTubeX no veu mai la teva contrasenya. La sessió es queda en aquest dispositiu i no se sincronitza ni s'inclou a les còpies de seguretat."
+    Unofficial App Warning: "Malik-Tube no és una aplicació oficial de YouTube. En iniciar la sessió, el que facis aquí queda vinculat al teu compte de Google, i Google pot restringir o bloquejar els comptes que fan servir aplicacions no oficials. Inicia la sessió només amb un compte que et puguis permetre perdre."
+    Sign In Explanation: "Malik-Tube inicia la sessió com una aplicació de televisor: l'aproves al lloc web de Google i Malik-Tube no veu mai la teva contrasenya. La sessió es queda en aquest dispositiu i no se sincronitza ni s'inclou a les còpies de seguretat."
     Sign In: "Inicia la sessió"
     Sign In Anyway: "Inicia la sessió igualment"
     Sign Out: "Tanca la sessió"
@@ -573,7 +573,7 @@ Settings:
     Sync Failed: "No s'ha pogut sincronitzar amb YouTube: {error}"
   Diagnostics:
     Diagnostics: Diagnòstic
-    Description: Mentre el registre de diagnòstic està activat, OpenTubeX conserva els missatges de registre recents a la memòria perquè els pugueu adjuntar als informes d'errors. Mai no els desa ni els envia pel seu compte, i desactivar el registre els elimina. Els informes ometen galetes, testimonis, adreces IP i paràmetres d'URL, però poden incloure identificadors dels vídeos que heu reproduït, així que reviseu l'informe abans de compartir-lo.
+    Description: Mentre el registre de diagnòstic està activat, Malik-Tube conserva els missatges de registre recents a la memòria perquè els pugueu adjuntar als informes d'errors. Mai no els desa ni els envia pel seu compte, i desactivar el registre els elimina. Els informes ometen galetes, testimonis, adreces IP i paràmetres d'URL, però poden incloure identificadors dels vídeos que heu reproduït, així que reviseu l'informe abans de compartir-lo.
     Enable Logging: Activa el registre de diagnòstic
     Copy Report: Copia l'informe
     Save Report: Desa l'informe
@@ -716,13 +716,13 @@ Settings:
       Built-in: Integrat
     Confirm Before: Confirma abans de…
     Confirmation Options:
-      Closing App: Tancar l'OpenTubeX
+      Closing App: Tancar l'Malik-Tube
       Closing Window: Tancar una finestra amb diverses pestanyes
       Closing Tabs: Tancar diverses pestanyes
       Loading Tabs: Carregar diverses pestanyes
       Unloading Tabs: Descarregar diverses pestanyes
       Refreshing All Feeds: Actualitzar moltes subscripcions
-    Open Deep Links In New Window: Obre en una finestra nova els URL passats a l'OpenTubeX
+    Open Deep Links In New Window: Obre en una finestra nova els URL passats a l'Malik-Tube
     Remember Tab Navigation History: Recorda l'historial de navegació de les pestanyes
     Auto Load Next Page:
       Label: Carrega automàticament la pàgina següent
@@ -791,7 +791,7 @@ Settings:
       Auto: Automàtic
     Preferred API Backend:
       Yattee Server: Servidor Yattee
-      Local API Extension Required: L’aplicació web només pot utilitzar l’API local amb l’extensió de navegador OpenTubeX Local API.
+      Local API Extension Required: L’aplicació web només pot utilitzar l’API local amb l’extensió de navegador Malik-Tube Local API.
       Install Local API Extension: Instal·la l’extensió
     Yattee Server:
       Server URL: URL del servidor Yattee
@@ -913,7 +913,7 @@ Settings:
       Bundled Fonts: Tipus de lletra inclosos
       System Fonts: Tipus de lletra del sistema
     Always Show Scrollbars: Mostra sempre les barres de desplaçament
-    Hide OpenTubeX Header Logo: Oculta el logotip de l'OpenTubeX de la capçalera
+    Hide Malik-Tube Header Logo: Oculta el logotip de l'Malik-Tube de la capçalera
     Base Theme:
       Material Light: "Material Clar"
       Material Dark: "Material Fosc"
@@ -977,7 +977,7 @@ Settings:
       Save and Apply: Desa i aplica
       Discard Changes: Descarta els canvis
       Reset Colors: Restableix el tema base
-      Theme File: Fitxer de tema de l'OpenTubeX
+      Theme File: Fitxer de tema de l'Malik-Tube
       Theme Saved: S'ha desat i aplicat el tema personalitzat
       Theme Imported: S'ha importat el tema a l'editor
       Theme Exported: S'ha exportat el tema
@@ -1389,7 +1389,7 @@ Settings:
     Managed Tools Update Started Template: S'ha trobat una actualització per a {tools}. S'està baixant…
     Managed Tools Update Finished Template: Ha acabat l'actualització de {tools}
     Managed Tools Update Available Template: Hi ha una actualització disponible per a {tools}.
-    Managed Tools Update Source Notice: "OpenTubeX la baixa directament de GitHub, de manera que F-Droid i les altres botigues d'aplicacions no la comproven."
+    Managed Tools Update Source Notice: "Malik-Tube la baixa directament de GitHub, de manera que F-Droid i les altres botigues d'aplicacions no la comproven."
     Update Managed Tools: Actualitza
     Managed Tools Download Error Template: 'No s''han pogut baixar les eines gestionades: {errors}'
     Download Folder: Carpeta de baixades
@@ -1435,10 +1435,10 @@ Settings:
     yt-dlp Channel: Canal de yt-dlp
     Sources:
       System: Sistema (PATH o camí personalitzat)
-      Managed: Gestionat per l'OpenTubeX
+      Managed: Gestionat per l'Malik-Tube
     Detected Version Template: 'Versió de yt-dlp detectada: {version}'
     Managed Not Downloaded: Encara no s'ha baixat yt-dlp. Feu clic al botó de sota per baixar-lo.
-    System yt-dlp Missing Warning: No s'ha trobat yt-dlp al sistema. Instal·leu-lo, definiu un camí personalitzat a sota o canvieu l'origen a "Gestionat per l'OpenTubeX".
+    System yt-dlp Missing Warning: No s'ha trobat yt-dlp al sistema. Instal·leu-lo, definiu un camí personalitzat a sota o canvieu l'origen a "Gestionat per l'Malik-Tube".
     Download yt-dlp: Baixa yt-dlp
     Update yt-dlp: Actualitza yt-dlp
     Checking yt-dlp: S'està comprovant yt-dlp…
@@ -1449,14 +1449,14 @@ Settings:
     Detected FFmpeg Version Template: 'Versió de FFmpeg detectada: {version}'
     Detected FFmpeg and FFprobe Version Template: 'Versió de FFmpeg/FFprobe detectada: {version}'
     FFmpeg Managed Not Downloaded: Encara no s'ha baixat FFmpeg. Feu clic al botó de sota per baixar-lo.
-    System FFmpeg Missing Warning: No s'ha trobat FFmpeg al sistema. És necessari per combinar vídeo i àudio i per convertir àudio. Instal·leu-lo, definiu un camí personalitzat a sota o canvieu l'origen a "Gestionat per l'OpenTubeX".
+    System FFmpeg Missing Warning: No s'ha trobat FFmpeg al sistema. És necessari per combinar vídeo i àudio i per convertir àudio. Instal·leu-lo, definiu un camí personalitzat a sota o canvieu l'origen a "Gestionat per l'Malik-Tube".
     Download FFmpeg: Baixa FFmpeg
     Update FFmpeg: Actualitza FFmpeg
     Checking FFmpeg: S'està comprovant FFmpeg…
     Downloading FFmpeg: S'està baixant FFmpeg…
     Detected FFprobe Version Template: 'Versió de FFprobe detectada: {version}'
     FFprobe Managed Not Downloaded: Encara no s'ha baixat FFprobe. Feu clic al botó de sota per baixar-lo amb FFmpeg.
-    System FFprobe Missing Warning: No s'ha trobat FFprobe al sistema. És necessari per inspeccionar els fitxers multimèdia durant el postprocessament. Instal·leu-lo al costat de FFmpeg o canvieu l'origen a "Gestionat per l'OpenTubeX".
+    System FFprobe Missing Warning: No s'ha trobat FFprobe al sistema. És necessari per inspeccionar els fitxers multimèdia durant el postprocessament. Instal·leu-lo al costat de FFmpeg o canvieu l'origen a "Gestionat per l'Malik-Tube".
     Checking FFprobe: S'està comprovant FFprobe…
     Download FFmpeg and FFprobe: Baixa FFmpeg i FFprobe
     Update FFmpeg and FFprobe: Actualitza FFmpeg i FFprobe
@@ -1496,7 +1496,7 @@ Settings:
       Playback: Reproducció
       Downloads: Baixades
       Subtitles: Subtítols
-    Restricted Playback Authentication Hint: De manera predeterminada, l'OpenTubeX només passa aquestes galetes a yt-dlp després que trieu "Prova-ho amb les galetes configurades" en un vídeo restringit per edat o només per a membres.
+    Restricted Playback Authentication Hint: De manera predeterminada, l'Malik-Tube només passa aquestes galetes a yt-dlp després que trieu "Prova-ho amb les galetes configurades" en un vídeo restringit per edat o només per a membres.
     Restricted Playback Authentication Warning: Utilitzar yt-dlp amb un compte de Google pot comportar restriccions temporals o permanents del compte.
   Privacy Settings:
     Internet Connectivity Checks: "Comprovacions de connexió a Internet"
@@ -1559,24 +1559,24 @@ Settings:
     Browser Runtime Data: Dades d'execució del navegador
     Browser Runtime Data Hint: Emmagatzematge de sessió i local, galetes, estat de privadesa i xarxa i fitxers de fallada de Chromium.
     Subscription Feed Cache: Memòria cau de subscripcions i canals
-    Subscription Feed Cache Description: Desa els vídeos, els vídeos curts, les emissions en directe i les publicacions obtinguts de les subscripcions. L'OpenTubeX la torna a crear en la propera actualització dels canals.
+    Subscription Feed Cache Description: Desa els vídeos, els vídeos curts, les emissions en directe i les publicacions obtinguts de les subscripcions. L'Malik-Tube la torna a crear en la propera actualització dels canals.
     Clear Subscription Feed Cache: Neteja la memòria cau de subscripcions i canals
     Clear Subscription Feed Cache Confirmation: Voleu netejar la memòria cau de subscripcions i canals?
     Subscription Feed Cache Effect: Els canals de subscripcions poden aparèixer buits fins que s'actualitzin. Les subscripcions i els perfils no canviaran.
     Session Search Cache: Memòria cau de cerques de la sessió
     In Memory: A la memòria
-    Session Search Cache Description: '{count} cerca està desada a la memòria cau per tornar enrere més ràpidament. Aquesta memòria cau es descarta quan es tanca l''OpenTubeX. | {count} cerques estan desades a la memòria cau per tornar enrere més ràpidament. Aquesta memòria cau es descarta quan es tanca l''OpenTubeX. | {count} cerques estan desades a la memòria cau per tornar enrere més ràpidament. Aquesta memòria cau es descarta quan es tanca l''OpenTubeX.'
+    Session Search Cache Description: '{count} cerca està desada a la memòria cau per tornar enrere més ràpidament. Aquesta memòria cau es descarta quan es tanca l''Malik-Tube. | {count} cerques estan desades a la memòria cau per tornar enrere més ràpidament. Aquesta memòria cau es descarta quan es tanca l''Malik-Tube. | {count} cerques estan desades a la memòria cau per tornar enrere més ràpidament. Aquesta memòria cau es descarta quan es tanca l''Malik-Tube.'
     Clear Session Search Cache: Neteja la memòria cau de cerques de la sessió
     Clear Session Search Cache Confirmation: Voleu netejar la memòria cau de cerques de la sessió?
     Session Search Cache Effect: Es descartaran les pàgines de resultats desades a la memòria cau. L'historial de cerques desat no canviarà.
     HTTP Cache: Memòria cau HTTP
-    HTTP Cache Description: Electron desa les respostes de xarxa al disc perquè les sol·licituds repetides es puguin carregar sense tornar a baixar les mateixes dades. L'OpenTubeX torna a crear aquesta memòria cau quan cal.
+    HTTP Cache Description: Electron desa les respostes de xarxa al disc perquè les sol·licituds repetides es puguin carregar sense tornar a baixar les mateixes dades. L'Malik-Tube torna a crear aquesta memòria cau quan cal.
     Managed By Electron: Gestionada per Electron
     Clear HTTP Cache: Neteja la memòria cau HTTP
     Clear HTTP Cache Confirmation: Voleu netejar la memòria cau HTTP d'Electron?
     HTTP Cache Effect: Les imatges i altres recursos de xarxa poden trigar més a carregar-se una vegada mentre es reconstrueix la memòria cau.
     Tab Image Cache: Miniatures de pestanya i avatars dels canals
-    Tab Image Cache Description: Desa imatges de previsualització i avatars dels canals per a les pestanyes obertes i restaurades. L'OpenTubeX els torna a crear mentre s'utilitzen les pestanyes.
+    Tab Image Cache Description: Desa imatges de previsualització i avatars dels canals per a les pestanyes obertes i restaurades. L'Malik-Tube els torna a crear mentre s'utilitzen les pestanyes.
     Clear Tab Image Cache: Neteja la memòria cau d'imatges de les pestanyes
     Clear Tab Image Cache Confirmation: Voleu netejar les miniatures de pestanya i els avatars dels canals?
     Tab Image Cache Effect: Les imatges de les pestanyes poden desaparèixer breument i es tornaran a crear a mesura que s'utilitzin.
@@ -1604,7 +1604,7 @@ Settings:
     Search History Effect: Desapareixeran els suggeriments desats de les cerques anteriors. La memòria cau de la sessió actual es conservarà.
     Other User Data: Altres dades d'usuari
     Other Profile Files: Altres fitxers de perfil
-    Other Profile Files Hint: Còpies de seguretat, fitxers temporals i entrades de perfil que l'OpenTubeX encara no reconeix.
+    Other Profile Files Hint: Còpies de seguretat, fitxers temporals i entrades de perfil que l'Malik-Tube encara no reconeix.
     Subscriptions And Profiles: Subscripcions i perfils
     Subscriptions And Profiles Description: Desa els canals subscrits, els noms dels perfils i la pertinença als perfils.
     Subscriptions And Profiles Effect: Se suprimiran permanentment totes les subscripcions i els perfils addicionals. També es netejaran les dades de la memòria cau dels canals.
@@ -1747,7 +1747,7 @@ Settings:
     Settings could not be imported: "No s'ha pogut importar la configuració"
     Some settings could not be imported: "No s'ha pogut importar tota la configuració (han fallat {failed} de {total})"
     Scheduled backups: "Còpies de seguretat programades"
-    Scheduled backup description: "Deseu còpies ZIP completes mentre OpenTubeX és obert. Les còpies pendents es fan en iniciar. El límit només s’aplica a les còpies programades d’aquesta carpeta."
+    Scheduled backup description: "Deseu còpies ZIP completes mentre Malik-Tube és obert. Les còpies pendents es fan en iniciar. El límit només s’aplica a les còpies programades d’aquesta carpeta."
     Choose backup folder: "Tria la carpeta de còpies"
     No backup folder selected: "No s’ha seleccionat cap carpeta"
     Enable scheduled backups: "Activa les còpies programades"
@@ -1807,10 +1807,10 @@ Settings:
     Setting object has insufficient data, skipping item: L'objecte de configuració no té prou dades; s'omet l'element
     Unknown setting key: 'Clau de configuració desconeguda: {key}'
     Non-transferable setting key: 'Clau de configuració no transferible: {key}'
-    Import subscriptions formats: 'Formats admesos: OpenTubeX / FreeTube (.db), YouTube Takeout (.csv, .json, .opml), NewPipe (.json), còpia de seguretat de LibreTube o exportació de FreeTube (.json)'
-    Import history formats: 'Formats admesos: OpenTubeX / FreeTube (.db), YouTube Takeout (.json), còpia de seguretat de LibreTube (.json)'
-    Import playlists formats: 'Formats admesos: OpenTubeX / FreeTube (.db), YouTube Takeout (.csv)'
-    Import search history formats: 'Formats admesos: OpenTubeX / FreeTube (.db), YouTube Takeout (.json)'
+    Import subscriptions formats: 'Formats admesos: Malik-Tube / FreeTube (.db), YouTube Takeout (.csv, .json, .opml), NewPipe (.json), còpia de seguretat de LibreTube o exportació de FreeTube (.json)'
+    Import history formats: 'Formats admesos: Malik-Tube / FreeTube (.db), YouTube Takeout (.json), còpia de seguretat de LibreTube (.json)'
+    Import playlists formats: 'Formats admesos: Malik-Tube / FreeTube (.db), YouTube Takeout (.csv)'
+    Import search history formats: 'Formats admesos: Malik-Tube / FreeTube (.db), YouTube Takeout (.json)'
     Channel playback speeds: "Velocitats de reproducció dels canals"
     Import channel playback speeds: "Importa les velocitats de reproducció dels canals"
     Channel playback speeds file: "Fitxer de velocitats de reproducció dels canals"
@@ -1900,7 +1900,7 @@ Settings:
     Privacy Policy: Política de privadesa d'aquest servidor
     Enhanced Privacy Enabled: La privadesa millorada està activada. El servidor només desa dades de sincronització xifrades.
     Enhanced Privacy Unsupported: 'Avís: aquest servidor no admet la privadesa millorada. L''operador pot veure les dades sincronitzades.'
-    Description: 'Sincronitza les subscripcions, els perfils, les llistes de reproducció, l’historial de visualitzacions i els ajusts compatibles amb un servidor de sincronització d’OpenTubeX o LibreTube. És possible que els servidors de LibreTube no admetin totes les funcions de sincronització.'
+    Description: 'Sincronitza les subscripcions, els perfils, les llistes de reproducció, l’historial de visualitzacions i els ajusts compatibles amb un servidor de sincronització d’Malik-Tube o LibreTube. És possible que els servidors de LibreTube no admetin totes les funcions de sincronització.'
     Server URL: URL del servidor de sincronització
     Checking Server: S'està comprovant el servidor de sincronització…
     Server Unavailable: No s'ha pogut connectar a aquest servidor de sincronització. Comproveu l'URL i torneu-ho a provar.
@@ -1941,7 +1941,7 @@ Settings:
     Approve Pairing: Aprova la vinculació
     Try Again: Torna-ho a provar
     Scan Again: Torna a escanejar
-    Camera Unavailable: L'OpenTubeX no ha pogut accedir a cap càmera. Comproveu el permís de la càmera o introduïu manualment el codi de vinculació.
+    Camera Unavailable: L'Malik-Tube no ha pogut accedir a cap càmera. Comproveu el permís de la càmera o introduïu manualment el codi de vinculació.
     Pairing Unsupported: Aquest servidor de sincronització no admet la vinculació segura de dispositius.
     Pairing Failed: Ha fallat la vinculació del dispositiu. Torneu-ho a provar amb un codi nou.
     Pairing Request Changed: La sol·licitud de vinculació ha canviat, ha caducat o ja s'ha utilitzat. Creeu un codi nou.
@@ -1963,7 +1963,7 @@ Settings:
     Disconnect: Desconnecta
     Delete Account: Suprimeix el compte de sincronització
     Delete Account Confirmation: Voleu suprimir el compte de sincronització?
-    Delete Account Warning: Se suprimiran permanentment el compte de sincronització i totes les dades desades en aquest servidor. Les dades locals de l'OpenTubeX no se suprimiran.
+    Delete Account Warning: Se suprimiran permanentment el compte de sincronització i totes les dades desades en aquest servidor. Les dades locals de l'Malik-Tube no se suprimiran.
     Confirm Delete Account: Suprimeix el compte
     Password Required: Cal la contrasenya
     Account Deleted: S'ha suprimit el compte de sincronització
@@ -2005,11 +2005,11 @@ Settings:
     Server Update Required: "Actualitza aquest servidor perquè admeti la sincronització en directe xifrada."
     Log In with Provider: 'Inicia la sessió amb {provider}'
     Log In with Single Sign-On: 'Inicia la sessió amb inici de sessió únic'
-    Continue in Browser: 'Continueu al navegador. OpenTubeX continuarà quan acabeu.'
+    Continue in Browser: 'Continueu al navegador. Malik-Tube continuarà quan acabeu.'
     Connected with Single Sign-On: 'Connectat amb inici de sessió únic'
     Delete Single Sign-On Account Hint: 'S''obrirà el navegador perquè pugueu confirmar la supressió amb el vostre proveïdor d''inici de sessió.'
   Proxy Settings:
-    Proxy Warning: L'OpenTubeX no té cap servidor intermediari integrat, però es pot connectar a un d'extern, com ara Tor executant-se al vostre ordinador o un servidor intermediari SOCKS5 proporcionat per algunes VPN. Si l'activeu, assegureu-vos que el servidor intermediari o Tor estigui ben configurat; altrament, l'OpenTubeX no podrà obtenir dades.
+    Proxy Warning: L'Malik-Tube no té cap servidor intermediari integrat, però es pot connectar a un d'extern, com ara Tor executant-se al vostre ordinador o un servidor intermediari SOCKS5 proporcionat per algunes VPN. Si l'activeu, assegureu-vos que el servidor intermediari o Tor estigui ben configurat; altrament, l'Malik-Tube no podrà obtenir dades.
     Proxy Username: Nom d'usuari del servidor intermediari
     Proxy Password: Contrasenya del servidor intermediari
     IP Block Recovery Script Path: Script de recuperació del bloqueig d'IP
@@ -2107,7 +2107,7 @@ Tutorial:
   Finish: Acaba
   Done: Fet
   Welcome:
-    Title: Us donem la benvinguda a l'OpenTubeX
+    Title: Us donem la benvinguda a l'Malik-Tube
     Description: Comenceu de zero o porteu les subscripcions, l'historial i les llistes de reproducció des d'una altra aplicació o d'una còpia de seguretat.
     Start Fresh: Comença de zero
     Import Data: Importa dades
@@ -2116,7 +2116,7 @@ Tutorial:
     Description: Trieu el tema, la pàgina d'inici i la regió. Podeu canviar aquests paràmetres i molts més a la configuració en qualsevol moment.
   Playback:
     Title: Reproducció i privacitat
-    Description: Trieu com es reprodueixen els vídeos, si l'OpenTubeX recorda què mireu i quins complements de la comunitat utilitza.
+    Description: Trieu com es reprodueixen els vídeos, si l'Malik-Tube recorda què mireu i quins complements de la comunitat utilitza.
   Navigation:
     Title: La biblioteca sempre és a prop
     Description: Utilitzeu la navegació per accedir a les subscripcions, les llistes de reproducció, l'historial i altres seccions.
@@ -2144,7 +2144,7 @@ About:
   Matrix: Matrix
   Email: Correu electrònic
   Please read the {roomRulesLink}: Llegiu les {roomRulesLink}
-  OpenTubeX is made possible by {creditsPageLink}: L'OpenTubeX és possible gràcies a {creditsPageLink}
+  Malik-Tube is made possible by {creditsPageLink}: L'Malik-Tube és possible gràcies a {creditsPageLink}
   Show tutorial: Mostra el tutorial
 Profile:
   Keep Data Separate: "Mantén les dades separades"
@@ -2219,7 +2219,7 @@ Channel:
   All Results: Tot
   This channel does not exist: Aquest canal no existeix
   This channel does not allow searching: Aquest canal no permet fer cerques
-  This channel is age-restricted and currently cannot be viewed in OpenTubeX.: Aquest canal té una restricció d'edat i ara mateix no es pot veure a l'OpenTubeX.
+  This channel is age-restricted and currently cannot be viewed in Malik-Tube.: Aquest canal té una restricció d'edat i ara mateix no es pot veure a l'Malik-Tube.
   Channel Tabs: Pestanyes del canal
   View All: Mostra-ho tot
   Shorts:
@@ -2254,8 +2254,8 @@ Channel:
     Reveal Answers: Mostra les respostes
     Hide Answers: Oculta les respostes
     Original post unavailable: "La publicació original no està disponible"
-    Members-only video hidden by OpenTubeX: "Vídeo només per a membres ocult per l'OpenTubeX"
-    Video hidden by OpenTubeX because of its title: "Vídeo ocult per l'OpenTubeX perquè el títol conté text ocult"
+    Members-only video hidden by Malik-Tube: "Vídeo només per a membres ocult per l'Malik-Tube"
+    Video hidden by Malik-Tube because of its title: "Vídeo ocult per l'Malik-Tube perquè el títol conté text ocult"
     Correct: "Correcte"
     Incorrect: "Incorrecte"
   Videos:
@@ -2267,7 +2267,7 @@ Channel:
 Video:
   Play in Background: "Reprodueix en segon pla"
   Info panel source: 'Font: {source}'
-  External DRM Protected: "Els vídeos protegits amb DRM no es poden reproduir a l'OpenTubeX perquè requereixen components propietaris de codi tancat."
+  External DRM Protected: "Els vídeos protegits amb DRM no es poden reproduir a l'Malik-Tube perquè requereixen components propietaris de codi tancat."
   Invalid Media URL: "URL de contingut multimèdia no vàlida"
   Mark As Fully Watched: Marca com a vist completament
   AI-generated video summary: "Resum del vídeo generat per IA"
@@ -2328,8 +2328,8 @@ Video:
   Configure Restricted Playback Cookies Hint: "Configureu les galetes a Configuració → Avançat → Programari extern → Galetes de yt-dlp."
   Try With Configured Cookies: Prova-ho amb les galetes configurades
   Restricted Playback Authentication Failed Template: 'yt-dlp no ha pogut accedir a aquest vídeo amb les galetes configurades: {error}'
-  DRMProtected: Els vídeos protegits amb DRM no es poden reproduir a l'OpenTubeX perquè requereixen components propietaris de codi tancat. Per mirar aquest vídeo, obriu el lloc web oficial de YouTube en un navegador amb DRM activat.
-  Private: Els vídeos privats no es poden mirar a l'OpenTubeX perquè requereixen iniciar la sessió a Google i ser-ne el propietari.
+  DRMProtected: Els vídeos protegits amb DRM no es poden reproduir a l'Malik-Tube perquè requereixen components propietaris de codi tancat. Per mirar aquest vídeo, obriu el lloc web oficial de YouTube en un navegador amb DRM activat.
+  Private: Els vídeos privats no es poden mirar a l'Malik-Tube perquè requereixen iniciar la sessió a Google i ser-ne el propietari.
   More Options: Més opcions
   Unmark As Watched: Desmarca com a vist
   Video has been unmarked as watched: S'ha desmarcat el vídeo com a vist
@@ -2990,7 +2990,7 @@ Tooltips:
     Rate Videos: "Mostra els botons de m'agrada i no m'agrada als vídeos i a les publicacions. Per mostrar la teva valoració, cada vídeo que obres es consulta a YouTube amb el teu compte, de manera que YouTube sap quins vídeos obres, encara que no s'afegeixin a l'historial de visualitzacions. Les valoracions de les publicacions no es consulten, així que només es mostren les que fas aquí."
   General Settings:
     Invidious Instance Credentials: 'Només cal si la instància demana un nom d''usuari i una contrasenya. Només es desen en aquest dispositiu i només s''envien a aquesta instància.'
-    Reply Notifications: "OpenTubeX comprova si els comentaris que segueixes tenen respostes noves. També t'avisa quan un creador posa un cor a un dels teus comentaris. Un comentari es continua seguint fins que passen 30 dies sense respostes noves, cors ni que l'obris. Es poden seguir fins a 50 comentaris alhora, de manera que, si en segueixes més, deixes de seguir els que fa més temps que estan inactius. Segueix qualsevol comentari amb el botó de la campana que hi ha al costat."
+    Reply Notifications: "Malik-Tube comprova si els comentaris que segueixes tenen respostes noves. També t'avisa quan un creador posa un cor a un dels teus comentaris. Un comentari es continua seguint fins que passen 30 dies sense respostes noves, cors ni que l'obris. Es poden seguir fins a 50 comentaris alhora, de manera que, si en segueixes més, deixes de seguir els que fa més temps que estan inactius. Segueix qualsevol comentari amb el botó de la campana que hi ha al costat."
     Built-in Streams: |
       Automàtic reprodueix la majoria de vídeos amb el client visionOS de YouTube, que comença més ràpid i admet la qualitat automàtica. Les emissions en directe i els vídeos que no pot reproduir fan servir SABR.
       Només SABR sempre fa servir el client web de YouTube, que comença més lentament i no té qualitat automàtica.
@@ -3002,42 +3002,42 @@ Tooltips:
       VP9: un equilibri entre eficiència i compatibilitat, normalment disponible fins a la resolució més alta.
       H.264: el més fàcil de descodificar en gairebé qualsevol dispositiu, però fa servir més dades i normalment arriba només a 1080p.
       Els canvis s'apliquen al vídeo següent. Si el còdec preferit no està disponible, se'n fa servir un altre.
-    Always Use Backup Media Server: "Reprodueix els vídeos des del servidor de reserva que indica YouTube en lloc de l'assignat, per exemple quan la memòria cau del vostre proveïdor d'Internet sovint és lenta. Altrament, OpenTubeX només canvia quan el servidor assignat no respon."
+    Always Use Backup Media Server: "Reprodueix els vídeos des del servidor de reserva que indica YouTube en lloc de l'assignat, per exemple quan la memòria cau del vostre proveïdor d'Internet sovint és lenta. Altrament, Malik-Tube només canvia quan el servidor assignat no respon."
     Automatically switch stream extraction methods: "Prova yt-dlp si falla la reproducció integrada, o la reproducció integrada si falla yt-dlp."
     Enable Tabs: "Manté oberta la pàgina actual. Les altres pestanyes es conserven fins que es reinicia l’aplicació; torneu a activar les pestanyes per restaurar-les."
     Data Saver Thumbnails: "Utilitza miniatures de menys resolució per reduir el consum de dades."
     Use AI Translation Completions: Omple els buits de les traduccions humanes amb text generat per IA. Les traduccions humanes sempre tenen prioritat.
     Stream Extraction Method: |
-      Trieu com obté l'OpenTubeX els fluxos de vídeo. Si seleccioneu yt-dlp, ha d'estar disponible.
+      Trieu com obté l'Malik-Tube els fluxos de vídeo. Si seleccioneu yt-dlp, ha d'estar disponible.
       Els vídeos poden trigar més a començar quan s'utilitza yt-dlp.
     Avoid translation: |
       Desactiva la traducció automàtica de YouTube del títol, la descripció i els capítols dels vídeos.
       «Tota l'aplicació» també mostra els noms i les descripcions dels canals en el seu idioma original.
       Massa sol·licituds, com ara obtenir els títols dels vídeos de les llistes, poden afectar
       temporalment la fiabilitat de l'aplicació.
-    Preferred API Backend: Trieu el motor que l'OpenTubeX utilitza per obtenir dades. L'API local és un extractor integrat. L'API d'Invidious requereix un servidor d'Invidious al qual connectar-se.
-    Fallback to Non-Preferred Backend on Failure: Si l'API preferida té un problema i aquesta opció està activada, l'OpenTubeX intentarà utilitzar automàticament l'API no preferida com a alternativa.
-    Thumbnail Preference: Totes les miniatures de l'OpenTubeX se substituiran per un fotograma del vídeo, es difuminaran o s'ocultaran en lloc de mostrar la miniatura predeterminada.
+    Preferred API Backend: Trieu el motor que l'Malik-Tube utilitza per obtenir dades. L'API local és un extractor integrat. L'API d'Invidious requereix un servidor d'Invidious al qual connectar-se.
+    Fallback to Non-Preferred Backend on Failure: Si l'API preferida té un problema i aquesta opció està activada, l'Malik-Tube intentarà utilitzar automàticament l'API no preferida com a alternativa.
+    Thumbnail Preference: Totes les miniatures de l'Malik-Tube se substituiran per un fotograma del vídeo, es difuminaran o s'ocultaran en lloc de mostrar la miniatura predeterminada.
     Show Thumbnail Previews: Mostra previsualitzacions animades en passar per sobre de les miniatures dels vídeos.
     Startup Behavior: |
-      Trieu què fa l'OpenTubeX quan s'inicia.
+      Trieu què fa l'Malik-Tube quan s'inicia.
       Carrega totes les pestanyes restaura immediatament totes les pestanyes desades, però les del segon pla no reproduiran vídeos automàticament.
-      Carrega les pestanyes carregades anteriorment torna a carregar les pestanyes que estaven carregades en tancar l'OpenTubeX i manté les altres descarregades.
+      Carrega les pestanyes carregades anteriorment torna a carregar les pestanyes que estaven carregades en tancar l'Malik-Tube i manté les altres descarregades.
       Carrega la darrera pestanya activa restaura la sessió anterior amb les altres pestanyes obertes però descarregades; es carreguen quan hi feu clic.
       Inicia una sessió buida omet les pestanyes desades i obre una finestra nova.
-    Invidious Instance: La instància d'Invidious a la qual es connectarà l'OpenTubeX per fer crides a l'API. Els canvis d'aquesta opció només s'apliquen a la finestra actual, tret que definiu la instància com a predeterminada.
+    Invidious Instance: La instància d'Invidious a la qual es connectarà l'Malik-Tube per fer crides a l'API. Els canvis d'aquesta opció només s'apliquen a la finestra actual, tret que definiu la instància com a predeterminada.
     Region for Trending: La regió de tendències us permet triar de quin país voleu veure els vídeos en tendència.
     External Link Handling: |
-      Trieu el comportament predeterminat en fer clic en un enllaç que no es pot obrir a l'OpenTubeX.
-      De manera predeterminada, l'OpenTubeX obrirà l'enllaç al navegador predeterminat.
-    Open Deep Links In New Window: Els URL passats a l'OpenTubeX, per exemple mitjançant extensions de redirecció del navegador o arguments de la línia d'ordres, s'obren en una finestra nova.
-    Remember Tab Navigation History: L'historial de navegació enrere i endavant de cada pestanya es desa i es restaura en reiniciar l'OpenTubeX.
-    Yattee Server: La instància de yattee-server des de la qual l'OpenTubeX carrega vídeos, canals, llistes de reproducció i resultats de cerca. El nom d'usuari i la contrasenya només es desen en aquest dispositiu.
+      Trieu el comportament predeterminat en fer clic en un enllaç que no es pot obrir a l'Malik-Tube.
+      De manera predeterminada, l'Malik-Tube obrirà l'enllaç al navegador predeterminat.
+    Open Deep Links In New Window: Els URL passats a l'Malik-Tube, per exemple mitjançant extensions de redirecció del navegador o arguments de la línia d'ordres, s'obren en una finestra nova.
+    Remember Tab Navigation History: L'historial de navegació enrere i endavant de cada pestanya es desa i es restaura en reiniciar l'Malik-Tube.
+    Yattee Server: La instància de yattee-server des de la qual l'Malik-Tube carrega vídeos, canals, llistes de reproducció i resultats de cerca. El nom d'usuari i la contrasenya només es desen en aquest dispositiu.
     Proxy Videos Through Yattee Server: Retransmet els fluxos de vídeo i àudio a través del servidor. Deixeu-ho activat tret que el servidor comparteixi la vostra connexió a Internet, perquè YouTube només serveix els fluxos a l'adreça que els ha sol·licitat. Les miniatures sempre es carreguen directament de YouTube.
-    Notifications: Trieu com us avisa OpenTubeX dels directes, els vídeos nous i les baixades automàtiques. Amb Sistema i a l’aplicació, les notificacions apareixen dins d’OpenTubeX mentre l’utilitzeu i com a notificacions del sistema en cas contrari, i la campana les conserva. Desactivades també amaga les opcions de notificació.
+    Notifications: Trieu com us avisa Malik-Tube dels directes, els vídeos nous i les baixades automàtiques. Amb Sistema i a l’aplicació, les notificacions apareixen dins d’Malik-Tube mentre l’utilitzeu i com a notificacions del sistema en cas contrari, i la campana les conserva. Desactivades també amaga les opcions de notificació.
     Ignore System Haptics Setting: Vibra en mantenir premut i amb gestos fins i tot quan la resposta tàctil està desactivada a la configuració d’Android.
   Proxy Settings:
-    IP Block Recovery Script Path: Camí de l'script que s'executa quan es detecta un bloqueig d'IP. L'OpenTubeX espera que acabi i després torna a carregar el vídeo. Si l'alternativa està activada, només s'executa quan també falla.
+    IP Block Recovery Script Path: Camí de l'script que s'executa quan es detecta un bloqueig d'IP. L'Malik-Tube espera que acabi i després torna a carregar el vídeo. Si l'alternativa està activada, només s'executa quan també falla.
   Player Settings:
     Rewind on Resume: "Torna enrere aquest nombre de segons quan reprens un vídeo en pausa, perquè puguis tornar a veure els darrers moments. Posa-ho a 0 per desactivar-ho."
     Minimum Pause Before Rewinding: "Només rebobina quan el vídeo ha estat en pausa almenys aquest temps. Posa-ho a 0 per rebobinar després de cada pausa."
@@ -3077,7 +3077,7 @@ Tooltips:
     Double-Tap With Two Fingers to Skip Chapters: "Feu doble toc amb dos dits al costat dret del vídeo per saltar al capítol següent, o al costat esquerre per tornar a l'inici del capítol actual. Durant els primers 3 segons d'un capítol, el costat esquerre us porta en canvi al capítol anterior, de manera que, si ho repetiu, aneu retrocedint pels capítols."
   External Player Settings:
     External Player: En triar un reproductor extern, es mostrarà a la miniatura una icona per obrir-hi el vídeo o, si s'admet, la llista de reproducció. La configuració d'Invidious no afecta els reproductors externs.
-    Custom External Player Executable: De manera predeterminada, l'OpenTubeX suposa que el reproductor extern triat es pot trobar mitjançant la variable d'entorn PATH. Si cal, podeu definir aquí un camí personalitzat.
+    Custom External Player Executable: De manera predeterminada, l'Malik-Tube suposa que el reproductor extern triat es pot trobar mitjançant la variable d'entorn PATH. Si cal, podeu definir aquí un camí personalitzat.
     Ignore Warnings: Suprimeix els avisos quan el reproductor extern actual no admet l'acció actual, com ara invertir llistes de reproducció.
     Ignore Default Arguments: No envia cap argument predeterminat al reproductor extern tret de l'URL del vídeo, com ara la velocitat de reproducció o l'URL de la llista. Els arguments personalitzats se seguiran passant.
     Custom External Player Arguments: Arguments personalitzats de la línia d'ordres que voleu passar al reproductor extern.
@@ -3088,17 +3088,17 @@ Tooltips:
     Concurrent Downloads: Nombre màxim de tasques de yt-dlp que es poden executar alhora.
     Bandwidth Limit: Limita la velocitat de transferència combinada de la cua dividint aquest límit entre les tasques simultànies. Introduïu 0 per no limitar-la.
   External Software Settings:
-    yt-dlp Source: L'OpenTubeX pot utilitzar el yt-dlp instal·lat al sistema o baixar i gestionar-ne una còpia pròpia, que es desa al directori de dades de l'usuari.
-    yt-dlp Channel: Seleccioneu quin canal de versions de yt-dlp baixa i gestiona l'OpenTubeX. Es recomana Estable per a la majoria d'usuaris.
-    FFmpeg Source: L'OpenTubeX pot utilitzar FFmpeg i FFprobe instal·lats al sistema o baixar i gestionar-ne compilacions estàtiques pròpies, que es desen al directori de dades de l'usuari.
+    yt-dlp Source: L'Malik-Tube pot utilitzar el yt-dlp instal·lat al sistema o baixar i gestionar-ne una còpia pròpia, que es desa al directori de dades de l'usuari.
+    yt-dlp Channel: Seleccioneu quin canal de versions de yt-dlp baixa i gestiona l'Malik-Tube. Es recomana Estable per a la majoria d'usuaris.
+    FFmpeg Source: L'Malik-Tube pot utilitzar FFmpeg i FFprobe instal·lats al sistema o baixar i gestionar-ne compilacions estàtiques pròpies, que es desen al directori de dades de l'usuari.
     Managed Tool Updates: Trieu si les eines gestionades s'actualitzen automàticament, pregunten abans d'actualitzar o només s'actualitzen amb els botons manuals. Les eines que falten es baixen quan són necessàries.
-    yt-dlp Executable Path: De manera predeterminada, l'OpenTubeX suposa que es pot trobar yt-dlp mitjançant la variable d'entorn PATH. Si cal, podeu definir aquí un camí personalitzat.
+    yt-dlp Executable Path: De manera predeterminada, l'Malik-Tube suposa que es pot trobar yt-dlp mitjançant la variable d'entorn PATH. Si cal, podeu definir aquí un camí personalitzat.
     Cookie Source: Trieu si yt-dlp ha de llegir un fitxer de galetes de Netscape o les galetes d'un navegador instal·lat per a la reproducció autenticada.
     Cookie File: Seleccioneu un fitxer de galetes amb format de Netscape per a la reproducció autenticada.
-    Browser for Cookies: La compatibilitat amb navegadors es consulta a l'executable yt-dlp seleccionat. L'OpenTubeX demana a yt-dlp que llegeixi aquest navegador quan se sol·licita una reproducció autenticada.
+    Browser for Cookies: La compatibilitat amb navegadors es consulta a l'executable yt-dlp seleccionat. L'Malik-Tube demana a yt-dlp que llegeixi aquest navegador quan se sol·licita una reproducció autenticada.
     Browser Profile: Nom o carpeta opcional del perfil del navegador. Deixeu-ho en blanc per utilitzar el perfil al qual s'ha accedit més recentment.
     Use Cookies For: Tria per a què utilitza yt-dlp les galetes configurades. La reproducció les utilitza sempre que yt-dlp extregui fluxos, sense canviar a yt-dlp el mètode d'extracció dels fluxos. Amb yt-dlp seleccionat, poden estar disponibles formats exclusius del compte, inclosa la taxa de bits millorada de YouTube Premium quan el compte hi tingui accés. Els subtítols també inclouen les traduccions automàtiques.
-    FFmpeg Executable Path: FFmpeg és necessari per combinar fluxos de vídeo i àudio separats i per convertir àudio. De manera predeterminada, l'OpenTubeX suposa que es pot trobar FFmpeg mitjançant la variable d'entorn PATH. Si cal, podeu definir aquí un camí personalitzat.
+    FFmpeg Executable Path: FFmpeg és necessari per combinar fluxos de vídeo i àudio separats i per convertir àudio. De manera predeterminada, l'Malik-Tube suposa que es pot trobar FFmpeg mitjançant la variable d'entorn PATH. Si cal, podeu definir aquí un camí personalitzat.
   Distraction Free Settings:
     Hide Watched in Search and Recommendations: "Oculta els vídeos vistos dels resultats de la cerca, d’A continuació a la pàgina de reproducció i de les recomanacions de YouTube a l’Inici. La reproducció automàtica també se’ls salta."
     Hide Playlist Stats: Amaga el nombre de vídeos, el nombre de visualitzacions, la data de l’última actualització i la durada total a les pàgines de llistes de reproducció.
@@ -3114,25 +3114,25 @@ Tooltips:
     Blocked Items: Amaga elimina els vídeos, les llistes de reproducció i els canals que coincideixen amb les llistes de sota. Difumina els mostra difuminats fins que els revelis. Mostra ignora les llistes.
     Hide Channels: Introduïu un ID de canal per ocultar tots els seus vídeos i llistes de reproducció, així com el canal mateix, de la cerca, les tendències, els més populars i les recomanacions. L'ID introduït ha de coincidir completament i distingeix entre majúscules i minúscules.
     Hide Subscriptions Live: L'opció general "{appWideSetting}", de la secció "{subsection}" de "{settingsSection}", substitueix aquesta opció
-    Hide Videos, Playlists and Channels Containing Text: Introduïu una paraula, un fragment de paraula o una frase, sense distinció entre majúscules i minúscules, per ocultar a tot l'OpenTubeX els vídeos, les llistes de reproducció i els canals que la continguin al títol original. Només s'exclouen Historial, Les vostres llistes de reproducció i els vídeos dins de llistes.
+    Hide Videos, Playlists and Channels Containing Text: Introduïu una paraula, un fragment de paraula o una frase, sense distinció entre majúscules i minúscules, per ocultar a tot l'Malik-Tube els vídeos, les llistes de reproducció i els canals que la continguin al títol original. Només s'exclouen Historial, Les vostres llistes de reproducció i els vídeos dins de llistes.
     Hide Videos on Watch: Oculta els vídeos vistos de les pestanyes Vídeos, Vídeos curts i En directe de les pàgines de subscripcions i canals. No afecta la pestanya Inici de les pàgines dels canals
   Subscription Settings:
     Refresh These Feeds Together: "Quan actualitzes un dels canals marcats, els altres canals marcats s'actualitzen just després. Les actualitzacions automàtiques continuen seguint l'interval de cada canal."
-    Fetch Feeds from RSS: Si s'activa, l'OpenTubeX utilitza RSS en lloc del mètode predeterminat per obtenir el canal de subscripcions. RSS és més ràpid i evita els bloqueigs d'IP, però no proporciona algunes dades, com ara la durada dels vídeos, l'estat en directe o les publicacions
-    Fetch Feed on Startup: Si s'activa, l'OpenTubeX obté automàticament el canal de subscripcions en iniciar-se i en obrir una finestra nova.
+    Fetch Feeds from RSS: Si s'activa, l'Malik-Tube utilitza RSS en lloc del mètode predeterminat per obtenir el canal de subscripcions. RSS és més ràpid i evita els bloqueigs d'IP, però no proporciona algunes dades, com ara la durada dels vídeos, l'estat en directe o les publicacions
+    Fetch Feed on Startup: Si s'activa, l'Malik-Tube obté automàticament el canal de subscripcions en iniciar-se i en obrir una finestra nova.
     Show New Content Feed: Mostra una pestanya Nou amb els elements del canal de subscripcions que no hi eren en l'obtenció anterior.
     Enable RSS Feeds: Mostra una pestanya RSS a la pàgina de subscripcions amb els elements de canals RSS o Atom, perquè pugueu seguir creadors d'altres plataformes. Els seus elements s'obren amb yt-dlp.
     Show New Content Indicators: Mostra un punt petit al costat dels elements del canal de subscripcions que no hi eren en l'obtenció anterior.
     Show Scheduled Live Streams / Premieres First: Manté les properes emissions en directe i estrenes a dalt del canal de subscripcions. Si es desactiva, romanen a la posició de l'anunci fins que comencen. Després de desactivar-ho, actualitzeu el canal una vegada per obtenir les dates d'anunci de les entrades programades existents.
-    Auto Refresh Interval: "Freqüència amb què l'OpenTubeX actualitza automàticament el canal de subscripcions mentre l'aplicació està oberta. A Android, un interval diferent de zero també actualitza el canal quan l’aplicació està tancada."
-    Refresh Subscriptions While App Is Closed: "Actualitza els canals amb la configuració seleccionada. A l’escriptori, OpenTubeX es manté a la safata del sistema fins que en sortiu. Android controla quan s’executen les actualitzacions en segon pla."
-    Notify About New Uploads: Mostra notificacions del sistema en aquest dispositiu per als canals dels quals heu activat les notificacions a la seva configuració de subscripció. OpenTubeX cerca contingut nou quan s'actualitzen les subscripcions, així que trieu un interval d'actualització automàtica. Per rebre notificacions amb l'aplicació tancada, activeu també l'actualització amb l'aplicació tancada.
-    RSS Feeds Auto Refresh Interval: Amb quina freqüència OpenTubeX actualitza automàticament els vostres canals RSS mentre l'aplicació és oberta.
+    Auto Refresh Interval: "Freqüència amb què l'Malik-Tube actualitza automàticament el canal de subscripcions mentre l'aplicació està oberta. A Android, un interval diferent de zero també actualitza el canal quan l’aplicació està tancada."
+    Refresh Subscriptions While App Is Closed: "Actualitza els canals amb la configuració seleccionada. A l’escriptori, Malik-Tube es manté a la safata del sistema fins que en sortiu. Android controla quan s’executen les actualitzacions en segon pla."
+    Notify About New Uploads: Mostra notificacions del sistema en aquest dispositiu per als canals dels quals heu activat les notificacions a la seva configuració de subscripció. Malik-Tube cerca contingut nou quan s'actualitzen les subscripcions, així que trieu un interval d'actualització automàtica. Per rebre notificacions amb l'aplicació tancada, activeu també l'actualització amb l'aplicació tancada.
+    RSS Feeds Auto Refresh Interval: Amb quina freqüència Malik-Tube actualitza automàticament els vostres canals RSS mentre l'aplicació és oberta.
     Faster Subscription Refresh: "Primer comprova el canal RSS de cada canal i només carrega els vídeos, els Shorts i les emissions en directe dels canals amb pujades noves. Les actualitzacions automàtiques també ometen els canals carregats en els últims 10 minuts. Als canals sense pujades noves, el nombre de visualitzacions, els vídeos eliminats i els títols canviats només s'actualitzen cada poques hores, i les pujades noves poden aparèixer més tard quan el canal RSS va endarrerit. No disponible amb l'API d'Invidious."
     Show Collaborations From Other Channels: "També mostra els vídeos que els canals als quals esteu subscrit han fet juntament amb un altre canal que els ha penjat. YouTube només els mostra a la pestanya Inici d'un canal, de manera que una actualització de vídeos comprova com a màxim uns quants canals, i les noves poden trigar un dia o més a aparèixer. Només es troben les col·laboracions més recents que s'hi mostren, alguns canals no en mostren cap i les dates de publicació són aproximades. No disponible amb l'API d'Invidious."
-    Platforms Auto Refresh Interval: Amb quina freqüència OpenTubeX actualitza automàticament els canals que seguiu en altres plataformes mentre l'aplicació és oberta.
+    Platforms Auto Refresh Interval: Amb quina freqüència Malik-Tube actualitza automàticament els canals que seguiu en altres plataformes mentre l'aplicació és oberta.
     Enable Twitch Page: Permet obrir la pàgina de Twitch des de la navegació i la paleta d'ordres. Hi podeu explorar categories populars i canals en directe i cercar a Twitch.
-    Twitch Notify When Live: Et notifica quan un dels canals de Twitch que segueixes comença a emetre. OpenTubeX ho comprova cada pocs minuts mentre és obert, i també mentre és tancat si llavors actualitza les subscripcions.
+    Twitch Notify When Live: Et notifica quan un dels canals de Twitch que segueixes comença a emetre. Malik-Tube ho comprova cada pocs minuts mentre és obert, i també mentre és tancat si llavors actualitza les subscripcions.
   Theme Settings:
     Toggle Playback With Tab Icon: En fer clic a la icona d’una pestanya amb un vídeo en reproducció o en pausa, es posa en pausa o es reprèn sense canviar a aquesta pestanya.
     Only Show Important Notifications: Amaga les notificacions de l'aplicació que només confirmen una acció o informen d'un estat, incloses les que ofereixen Desfés. Els errors, els avisos, els recordatoris que heu configurat i les notificacions que demanen una decisió, com ara les sol·licituds d'actualització, continuen apareixent. El progrés de les operacions en segon pla, com ara l'actualització de les subscripcions, es mostra a la barra de progrés global en lloc d'una notificació. Les notificacions del sistema no es veuen afectades.
@@ -3477,12 +3477,12 @@ App Icon:
   Title: "Icona de l'aplicació"
   Error: "No s'ha pogut carregar o canviar la icona de l'aplicació"
   Running Only Hint: "S'aplica a les finestres obertes. L'acoblador, el tauler o el llançador poden continuar mostrant la icona original."
-  Windows Hint: "També canvia les dreceres d'OpenTubeX. Les icones fixades a la barra de tasques s'actualitzen després de tancar la sessió o reiniciar Windows."
+  Windows Hint: "També canvia les dreceres d'Malik-Tube. Les icones fixades a la barra de tasques s'actualitzen després de tancar la sessió o reiniciar Windows."
 
 App Lock:
   Title: "Bloqueig de l'aplicació"
   Enable: "Exigeix el bloqueig de pantalla"
-  Enable Tooltip: "Demana l'empremta digital, la cara, el PIN, el patró o la contrasenya quan torneu a OpenTubeX. A Android 13 i posteriors, les aplicacions recents tampoc no mostren una previsualització de l'aplicació."
+  Enable Tooltip: "Demana l'empremta digital, la cara, el PIN, el patró o la contrasenya quan torneu a Malik-Tube. A Android 13 i posteriors, les aplicacions recents tampoc no mostren una previsualització de l'aplicació."
   Lock After: "Bloqueja després de"
   Immediately: "Immediatament"
   1 Minute: "1 minut"
@@ -3491,9 +3491,9 @@ App Lock:
   1 Hour: "1 hora"
   Unavailable: "Configureu un bloqueig de pantalla a la configuració d'Android per utilitzar el bloqueig de l'aplicació."
   Error: "No s'ha pogut canviar el bloqueig de l'aplicació"
-  Locked: "OpenTubeX està bloquejat"
+  Locked: "Malik-Tube està bloquejat"
   Unlock: "Desbloqueja"
-  Prompt Title: "Desbloqueja OpenTubeX"
+  Prompt Title: "Desbloqueja Malik-Tube"
 
 Tray:
   Hide All Windows: "Amaga totes les finestres"
@@ -3539,11 +3539,11 @@ Form Inputs:
 Storage Startup Error:
   Title: "No s'han pogut carregar les dades de l'aplicació"
   Message: "Allibereu espai al dispositiu i torneu-ho a provar. La sincronització està en pausa fins que es carreguin les dades."
-  Web Message: "Si OpenTubeX està obert en una altra pestanya, tanqueu-la i torneu-ho a provar."
-  Insecure Web Message: "OpenTubeX només pot desar les vostres dades quan s'obre per HTTPS o a localhost. Obriu aquesta adreça amb https://."
+  Web Message: "Si Malik-Tube està obert en una altra pestanya, tanqueu-la i torneu-ho a provar."
+  Insecure Web Message: "Malik-Tube només pot desar les vostres dades quan s'obre per HTTPS o a localhost. Obriu aquesta adreça amb https://."
   Retry: "Torna-ho a provar"
-  In Use Title: "OpenTubeX està obert en una altra pestanya"
-  In Use Message: "OpenTubeX només es pot utilitzar en una pestanya alhora. Si l'utilitzeu aquí, es tancarà a l'altra pestanya."
+  In Use Title: "Malik-Tube està obert en una altra pestanya"
+  In Use Message: "Malik-Tube només es pot utilitzar en una pestanya alhora. Si l'utilitzeu aquí, es tancarà a l'altra pestanya."
   Use Here: "Utilitza aquí"
 Native Permissions:
   Local Network Denied: "S’ha denegat el permís per als dispositius propers."
@@ -3566,12 +3566,12 @@ Installer:
   Create Desktop Shortcut: Crea una drecera a l’escriptori
 Older Version Changes:
   Title: "Canvis d'una versió anterior"
-  Message: "Els canvis que vau fer en una versió anterior d'OpenTubeX s'han aplicat a la vostra biblioteca."
+  Message: "Els canvis que vau fer en una versió anterior d'Malik-Tube s'han aplicat a la vostra biblioteca."
   Detail: "Si un element s'havia canviat en totes dues versions, s'ha conservat el canvi de la versió anterior. Hi ha una còpia de seguretat de la biblioteca anterior a la carpeta del perfil."
 Library Format Changed:
   Title: "La biblioteca s'ha traslladat a un format nou"
   Message: "La vostra biblioteca ara fa servir un format d'emmagatzematge nou."
-  Detail: "Les versions anteriors d'OpenTubeX encara poden obrir la biblioteca, però la mostren tal com era abans d'aquesta actualització. Els canvis que feu en una versió anterior s'afegeixen quan torneu a aquesta versió."
+  Detail: "Les versions anteriors d'Malik-Tube encara poden obrir la biblioteca, però la mostren tal com era abans d'aquesta actualització. Els canvis que feu en una versió anterior s'afegeixen quan torneu a aquesta versió."
 Invidious Fallback Warning: "Aquesta sol·licitud omet la instància d’Invidious que heu configurat i es connecta directament a YouTube, exposant la vostra adreça IP."
 Automatically unloaded to free memory: "Descarregada automàticament per alliberar memòria"
 Home Widgets:
@@ -3617,7 +3617,7 @@ Yattee Server:
   Errors:
     Invalid credentials: El servidor Yattee ha rebutjat el nom d'usuari o la contrasenya. Comproveu-los a Configuració → Avançat.
     Rate limited: El servidor Yattee bloqueja els inicis de sessió després de massa intents fallits. Torneu-ho a provar més tard.
-    Streams not relayed: El servidor Yattee no ha retransmès els fluxos d'aquest vídeo. Mentre els vídeos passin pel servidor com a intermediari, l'OpenTubeX no es connecta directament a YouTube.
+    Streams not relayed: El servidor Yattee no ha retransmès els fluxos d'aquest vídeo. Mentre els vídeos passin pel servidor com a intermediari, l'Malik-Tube no es connecta directament a YouTube.
     Not configured: Introduïu l'URL del vostre servidor Yattee a Configuració → Avançat.
     HTTPS required: Android només pot reproduir vídeos de servidors Yattee que utilitzin HTTPS.
     Streams unavailable: No s'han pogut carregar els fluxos d'aquest vídeo des del servidor Yattee. Feu servir «Prova la connexió» a Configuració → Avançat per comprovar el servidor.

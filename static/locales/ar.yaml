@@ -1119,3 +1119,28 @@ Compact side navigation: قائمة جانبية مُختصرة
 Expand side navigation: عرض تفاصيل القائمة
 Screenshot Clipboard Success: تم حفظ لقطة الشاشة في الحافظة
 Screenshot Clipboard Error: فشلت عملية نسخ لقطة الشاشة إلى الحافظة
+Admin:
+  Admin: المشرف
+  Enter PIN: أدخل رمز المرور
+  Unlock: فتح
+  Unlocking: جارٍ الفتح…
+  Incorrect PIN: رمز المرور غير صحيح
+  Backspace: مسح
+  Not configured: صفحة المشرف غير مهيأة في هذا الإصدار.
+  Lock: قفل
+  This device: هذا الجهاز
+  Device name: اسم الجهاز
+  Device ID: معرّف الجهاز
+  Platform: المنصة
+  App version: إصدار التطبيق
+  Browser: المتصفح
+  Language: اللغة
+  Time zone: المنطقة الزمنية
+  Watch statistics: إحصائيات المشاهدة
+  Last 7 days: آخر 7 أيام
+  Videos watched: الفيديوهات المشاهدة
+  Devices: الأجهزة
+  Last active: آخر نشاط
+  Video history: سجل المشاهدة
+  Search history: بحث في السجل
+  No history entries: لا توجد عناصر في السجل

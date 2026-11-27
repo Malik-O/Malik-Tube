@@ -37,8 +37,8 @@ Maximize: ຂະຫຍາຍໃຫຍ່ສຸດ
 Restore: ຄືນຄ່າ
 Close Tab: ປິດແທັບ
 Close Confirmation:
-  Title: ປິດ OpenTubeX ບໍ່?
-  Message: ເຈົ້າມັ້ນໃຈບໍ່ວ່າຕ້ອງການປິດ OpenTubeX?
+  Title: ປິດ Malik-Tube ບໍ່?
+  Message: ເຈົ້າມັ້ນໃຈບໍ່ວ່າຕ້ອງການປິດ Malik-Tube?
   Quit: ປິດ
   Never Ask Again: ບໍ່ຕ້ອງຖາມອີກ
 Close Window Confirmation:
@@ -441,14 +441,14 @@ Settings:
     Check for Updates: ກວດສອບການອັບເດດ
     Confirm Before: ຢືນຢັນກ່ອນ…
     Confirmation Options:
-      Closing App: ປິດ OpenTubeX
+      Closing App: ປິດ Malik-Tube
       Closing Window: ປິດປ່ອງຢ້ຽມທີ່ມີຫຼາຍແທັບ
       Closing Tabs: ປິດຫຼາຍແທັບ
       Loading Tabs: ໂຫຼດຫຼາຍແທັບ
       Unloading Tabs: ຖອນການໂຫຼດຫຼາຍແທັບ
     Fallback to Non-Preferred Backend on Failure: ໃຊ້ backend ສຳຮອງຫາກເກີດຂໍ້ຜິດພາດ
     Enable Search Suggestions: ເປີດໃຊ້ຄຳແນະນຳການຄົ້ນຫາ
-    Open Deep Links In New Window: ເປີດ URL ທີ່ສົ່ງໃຫ້ OpenTubeX ໃນປ່ອງຢ້ຽມໃໝ່
+    Open Deep Links In New Window: ເປີດ URL ທີ່ສົ່ງໃຫ້ Malik-Tube ໃນປ່ອງຢ້ຽມໃໝ່
     Minimize to system tray: ຫຍໍ້ລົງໄປທີ່ຖາດລະບົບ
     Remember Tab Navigation History: ຈື່ປະຫວັດການນຳທາງຂອງແທັບ
     Auto Load Next Page:
@@ -591,7 +591,7 @@ Settings:
       Unable to Load: ບໍ່ສາມາດໂຫຼດຟອນທີ່ຕິດຕັ້ງໃນລະບົບໄດ້
     Always Show Scrollbars: ສະແດງແຖບເລື່ອນຕະຫຼອດເວລາ
     Hide Side Bar Labels: ເຊື່ອງປ້າຍຊື່ໃນແຖບດ້ານຂ້າງ
-    Hide OpenTubeX Header Logo: ເຊື່ອງໂລໂກ້ OpenTubeX ຢູ່ສ່ວນຫົວ
+    Hide Malik-Tube Header Logo: ເຊື່ອງໂລໂກ້ Malik-Tube ຢູ່ສ່ວນຫົວ
     Base Theme:
       Base Theme: ຮູບແບບພື້ນຖານ
       Black: ສີດຳ
@@ -637,7 +637,7 @@ Settings:
       Save and Apply: ບັນທຶກ ແລະ ນຳໃຊ້
       Discard Changes: ຖິ້ມການປ່ຽນແປງ
       Reset Colors: ຄືນຄ່າເປັນຮູບແບບພື້ນຖານ
-      Theme File: ໄຟລ໌ຮູບແບບ OpenTubeX
+      Theme File: ໄຟລ໌ຮູບແບບ Malik-Tube
       Theme Saved: ບັນທຶກ ແລະ ນຳໃຊ້ຮູບແບບກຳນົດເອງແລ້ວ
       Theme Imported: ນຳເຂົ້າຮູບແບບໃສ່ເຄື່ອງມືແກ້ໄຂແລ້ວ
       Theme Exported: ສົ່ງອອກຮູບແບບແລ້ວ
@@ -993,10 +993,10 @@ Settings:
     yt-dlp Channel: ຊ່ອງທາງອັບເດດ yt-dlp
     Sources:
       System: ລະບົບ (PATH ຫຼື ເສັ້ນທາງກຳນົດເອງ)
-      Managed: ຈັດການໂດຍ OpenTubeX
+      Managed: ຈັດການໂດຍ Malik-Tube
     Detected Version Template: 'ເວີຊັນ yt-dlp ທີ່ກວດພົບ: {version}'
     Managed Not Downloaded: ຍັງບໍ່ໄດ້ດາວໂຫຼດ yt-dlp ເທື່ອ. ກະລຸນາກົດປຸ່ມລຸ່ມນີ້ເພື່ອດາວໂຫຼດ.
-    System yt-dlp Missing Warning: ບໍ່ພົບ yt-dlp ໃນລະບົບຂອງທ່ານ. ກະລຸນາຕິດຕັ້ງ, ຕັ້ງເສັ້ນທາງກຳນົດເອງ ຫຼື ປ່ຽນແຫຼ່ງທີ່ມາເປັນ "ຈັດການໂດຍ OpenTubeX".
+    System yt-dlp Missing Warning: ບໍ່ພົບ yt-dlp ໃນລະບົບຂອງທ່ານ. ກະລຸນາຕິດຕັ້ງ, ຕັ້ງເສັ້ນທາງກຳນົດເອງ ຫຼື ປ່ຽນແຫຼ່ງທີ່ມາເປັນ "ຈັດການໂດຍ Malik-Tube".
     Download yt-dlp: ດາວໂຫຼດ yt-dlp
     Update yt-dlp: ອັບເດດ yt-dlp
     Checking yt-dlp: ກຳລັງກວດສອບ yt-dlp…
@@ -1006,7 +1006,7 @@ Settings:
     FFmpeg Source: ແຫຼ່ງທີ່ມາຂອງ FFmpeg
     Detected FFmpeg Version Template: 'ເວີຊັນ FFmpeg ທີ່ກວດພົບ: {version}'
     FFmpeg Managed Not Downloaded: ຍັງບໍ່ໄດ້ດາວໂຫຼດ FFmpeg ເທື່ອ. ກະລຸນາກົດປຸ່ມລຸ່ມນີ້ເພື່ອດາວໂຫຼດ.
-    System FFmpeg Missing Warning: ບໍ່ພົບ FFmpeg ໃນລະບົບຂອງທ່ານ. FFmpeg ຈຳເປັນສຳລັບການລວມວິດີໂອກັບສຽງ ແລະ ການແປງໄຟລ໌ສຽງ. ກະລຸນາຕິດຕັ້ງ, ຕັ້ງເສັ້ນທາງກຳນົດເອງ ຫຼື ປ່ຽນແຫຼ່ງທີ່ມາເປັນ "ຈັດການໂດຍ OpenTubeX".
+    System FFmpeg Missing Warning: ບໍ່ພົບ FFmpeg ໃນລະບົບຂອງທ່ານ. FFmpeg ຈຳເປັນສຳລັບການລວມວິດີໂອກັບສຽງ ແລະ ການແປງໄຟລ໌ສຽງ. ກະລຸນາຕິດຕັ້ງ, ຕັ້ງເສັ້ນທາງກຳນົດເອງ ຫຼື ປ່ຽນແຫຼ່ງທີ່ມາເປັນ "ຈັດການໂດຍ Malik-Tube".
     Download FFmpeg: ດາວໂຫຼດ FFmpeg
     Update FFmpeg: ອັບເດດ FFmpeg
     Checking FFmpeg: ກຳລັງກວດສອບ FFmpeg…
@@ -1015,7 +1015,7 @@ Settings:
     FFmpeg Download Error Template: 'ການດາວໂຫຼດ FFmpeg ລົ້ມເຫຼວ: {error}'
     Detected FFprobe Version Template: 'ກວດພົບເວີຊັນ FFprobe: {version}'
     FFprobe Managed Not Downloaded: ຍັງບໍ່ທັນໄດ້ດາວໂຫຼດ FFprobe ເທື່ອ. ກົດປຸ່ມລຸ່ມນີ້ເພື່ອດາວໂຫຼດພ້ອມກັບ FFmpeg.
-    System FFprobe Missing Warning: ບໍ່ພົບ FFprobe ໃນລະບົບຂອງທ່ານ. ມັນຈຳເປັນສຳລັບການກວດສອບສື່ໃນລະຫວ່າງການປະມວນຜົນ. ກະລຸນາຕິດຕັ້ງມັນໄວ້ໃກ້ກັບ FFmpeg ຫຼື ປ່ຽນແຫຼ່ງຂໍ້ມູນເປັນ "ຈັດການໂດຍ OpenTubeX".
+    System FFprobe Missing Warning: ບໍ່ພົບ FFprobe ໃນລະບົບຂອງທ່ານ. ມັນຈຳເປັນສຳລັບການກວດສອບສື່ໃນລະຫວ່າງການປະມວນຜົນ. ກະລຸນາຕິດຕັ້ງມັນໄວ້ໃກ້ກັບ FFmpeg ຫຼື ປ່ຽນແຫຼ່ງຂໍ້ມູນເປັນ "ຈັດການໂດຍ Malik-Tube".
     Checking FFprobe: ກຳລັງກວດສອບ FFprobe…
     Download FFmpeg and FFprobe: ດາວໂຫຼດ FFmpeg ແລະ FFprobe
     Update FFmpeg and FFprobe: ອັບເດດ FFmpeg ແລະ FFprobe
@@ -1042,7 +1042,7 @@ Settings:
     Browser Profile Placeholder: ຊື່ໂປຣໄຟລ໌ ຫຼື ເສັ້ນທາງ
     Select Browser: ເລືອກບຣາວເຊີ
     Always Use Cookies: ໃຊ້ຄຸກກີ້ສະເໝີ
-    Restricted Playback Authentication Hint: ໂດຍປົກກະຕິແລ້ວ, OpenTubeX ຈະສົ່ງຄຸກກີ້ເຫຼົ່ານີ້ໄປໃຫ້ yt-dlp ຫຼັງຈາກທີ່ທ່ານເລືອກ "ລອງໃຊ້ຄຸກກີ້ທີ່ຕັ້ງຄ່າໄວ້" ໃນວິດີໂອທີ່ຈຳກັດອາຍຸ ຫຼື ວິດີໂອສະເພາະສະມາຊິກ.
+    Restricted Playback Authentication Hint: ໂດຍປົກກະຕິແລ້ວ, Malik-Tube ຈະສົ່ງຄຸກກີ້ເຫຼົ່ານີ້ໄປໃຫ້ yt-dlp ຫຼັງຈາກທີ່ທ່ານເລືອກ "ລອງໃຊ້ຄຸກກີ້ທີ່ຕັ້ງຄ່າໄວ້" ໃນວິດີໂອທີ່ຈຳກັດອາຍຸ ຫຼື ວິດີໂອສະເພາະສະມາຊິກ.
     Restricted Playback Authentication Warning: ການໃຊ້ yt-dlp ກັບບັນຊີ Google ອາດເຮັດໃຫ້ບັນຊີຖືກຈຳກັດຊົ່ວຄາວ ຫຼື ຖາວອນ.
   Privacy Settings:
     Privacy Settings: ຄວາມເປັນສ່ວນຕົວ
@@ -1108,13 +1108,13 @@ Settings:
     Browser Runtime Data: ຂໍ້ມູນການເຮັດວຽກຂອງບຣາວເຊີ
     Browser Runtime Data Hint: ຂໍ້ມູນເຊດຊັນ ແລະ ບ່ອນຈັດເກັບຂໍ້ມູນທ້ອງຖິ່ນ, ຄຸກກີ້, ສະຖານະຄວາມເປັນສ່ວນຕົວ ແລະ ເຄືອຂ່າຍ ຂອງ Chromium.
     Subscription Feed Cache: ແຄຊ໌ການຕິດຕາມ ແລະ ຟີດ
-    Subscription Feed Cache Description: ເກັບຂໍ້ມູນວິດີໂອການຕິດຕາມ, Shorts, ໄລຟ໌ສົດ ແລະ ໂພສທີ່ດຶງມາ. OpenTubeX ຈະສ້າງມັນໃໝ່ເມື່ອມີການໂຫຼດຟີດຄັ້ງຕໍ່ໄປ.
+    Subscription Feed Cache Description: ເກັບຂໍ້ມູນວິດີໂອການຕິດຕາມ, Shorts, ໄລຟ໌ສົດ ແລະ ໂພສທີ່ດຶງມາ. Malik-Tube ຈະສ້າງມັນໃໝ່ເມື່ອມີການໂຫຼດຟີດຄັ້ງຕໍ່ໄປ.
     Clear Subscription Feed Cache: ລຶບແຄຊ໌ການຕິດຕາມ ແລະ ຟີດ
     Clear Subscription Feed Cache Confirmation: ລຶບແຄຊ໌ການຕິດຕາມ ແລະ ຟີດບໍ່?
     Subscription Feed Cache Effect: ຟີດການຕິດຕາມອາດຈະເບິ່ງຄືວ່າວ່າງເປົ່າຈົນກວ່າຈະມີການໂຫຼດໃໝ່. ການຕິດຕາມ ແລະ ໂປຣໄຟລ໌ຂອງທ່ານຈະບໍ່ມີການປ່ຽນແປງ.
     Session Search Cache: ແຄຊ໌ການຄົ້ນຫາໃນເຊດຊັນ
     In Memory: ໃນໜ່ວຍຄວາມຈຳ
-    Session Search Cache Description: ມີ {count} ການຄົ້ນຫາທີ່ຖືກເກັບໄວ້ໃນໜ່ວຍຄວາມຈຳເພື່ອໃຫ້ກັບຄືນໜ້າເກົ່າໄດ້ໄວຂຶ້ນ. ແຄຊ໌ນີ້ຈະຖືກລຶບເມື່ອປິດ OpenTubeX.
+    Session Search Cache Description: ມີ {count} ການຄົ້ນຫາທີ່ຖືກເກັບໄວ້ໃນໜ່ວຍຄວາມຈຳເພື່ອໃຫ້ກັບຄືນໜ້າເກົ່າໄດ້ໄວຂຶ້ນ. ແຄຊ໌ນີ້ຈະຖືກລຶບເມື່ອປິດ Malik-Tube.
     Clear Session Search Cache: ລຶບແຄຊ໌ການຄົ້ນຫາໃນເຊດຊັນ
     Clear Session Search Cache Confirmation: ລຶບແຄຊ໌ການຄົ້ນຫາໃນເຊດຊັນບໍ່?
     Session Search Cache Effect: ໜ້າຜົນການຄົ້ນຫາໃນແຄຊ໌ຈະຖືກລຶບອອກ. ປະຫວັດການຄົ້ນຫາທີ່ບັນທຶກໄວ້ຈະບໍ່ມີການປ່ຽນແປງ.
@@ -1125,7 +1125,7 @@ Settings:
     Clear HTTP Cache Confirmation: ລຶບແຄຊ໌ HTTP ຂອງ Electron ບໍ່?
     HTTP Cache Effect: ຮູບພາບ ແລະ ຊັບພະຍາກອນເຄືອຂ່າຍອື່ນໆ ອາດຈະໂຫຼດຊ້າລົງຊົ່ວຄາວໃນຂະນະທີ່ກຳລັງສ້າງແຄຊ໌ຄືນໃໝ່.
     Tab Image Cache: ຮູບຕົວຢ່າງແທັບ ແລະ ຮູບຕົວແທນຊ່ອງ
-    Tab Image Cache Description: ເກັບຮູບຕົວຢ່າງ ແລະ ຮູບຕົວແທນຊ່ອງສຳລັບແທັບທີ່ເປີດຢູ່. OpenTubeX ຈະສ້າງພວກມັນໃໝ່ໃນຂະນະທີ່ໃຊ້ແທັບ.
+    Tab Image Cache Description: ເກັບຮູບຕົວຢ່າງ ແລະ ຮູບຕົວແທນຊ່ອງສຳລັບແທັບທີ່ເປີດຢູ່. Malik-Tube ຈະສ້າງພວກມັນໃໝ່ໃນຂະນະທີ່ໃຊ້ແທັບ.
     Clear Tab Image Cache: ລຶບແຄຊ໌ຮູບພາບແທັບ
     Clear Tab Image Cache Confirmation: ລຶບຮູບຕົວຢ່າງແທັບ ແລະ ຮູບຕົວແທນຊ່ອງບໍ່?
     Tab Image Cache Effect: ຮູບພາບແທັບອາດຈະຫາຍໄປຊົ່ວຄາວ ແລະ ຈະຖືກສ້າງຂຶ້ນໃໝ່ເມື່ອມີການໃຊ້ແທັບນັ້ນ.
@@ -1153,7 +1153,7 @@ Settings:
     Search History Effect: ຄຳແນະນຳການຄົ້ນຫາທີ່ບັນທຶກໄວ້ຈະຫາຍໄປ. ແຄຊ໌ຂອງເຊດຊັນປັດຈຸບັນຈະຍັງຄົງຢູ່.
     Other User Data: ຂໍ້ມູນຜູ້ໃຊ້ອື່ນໆ
     Other Profile Files: ໄຟລ໌ໂປຣໄຟລ໌ອື່ນໆ
-    Other Profile Files Hint: ໄຟລ໌ສຳຮອງ, ໄຟລ໌ຊົ່ວຄາວ ແລະ ລາຍການໂປຣໄຟລ໌ທີ່ OpenTubeX ຍັງບໍ່ທັນຮູ້ຈັກ.
+    Other Profile Files Hint: ໄຟລ໌ສຳຮອງ, ໄຟລ໌ຊົ່ວຄາວ ແລະ ລາຍການໂປຣໄຟລ໌ທີ່ Malik-Tube ຍັງບໍ່ທັນຮູ້ຈັກ.
     Subscriptions And Profiles: ການຕິດຕາມ ແລະ ໂປຣໄຟລ໌
     Subscriptions And Profiles Description: ເກັບຂໍ້ມູນຊ່ອງທີ່ຕິດຕາມ, ຊື່ໂປຣໄຟລ໌ ແລະ ສະມາຊິກໂປຣໄຟລ໌.
     Subscriptions And Profiles Effect: ການຕິດຕາມ ແລະ ໂປຣໄຟລ໌ເສີມທັງໝົດຈະຖືກລຶບຖາວອນ. ຂໍ້ມູນແຄຊ໌ຟີດກໍຈະຖືກລຶບນຳ.
@@ -1251,7 +1251,7 @@ Settings:
     Search history file: ໄຟລ໌ປະຫວັດການຄົ້ນຫາ
     Settings File: ໄຟລ໌ການຕັ້ງຄ່າ
     Export Subscriptions: ສົ່ງອອກການຕິດຕາມ
-    Export OpenTubeX: ສົ່ງອອກ OpenTubeX
+    Export Malik-Tube: ສົ່ງອອກ Malik-Tube
     Export YouTube: ສົ່ງອອກ YouTube
     Export NewPipe: ສົ່ງອອກ NewPipe
     Import History: ນຳເຂົ້າປະຫວັດ
@@ -1287,10 +1287,10 @@ Settings:
     Unknown setting key: 'ບໍ່ຮູ້ຈັກຄີການຕັ້ງຄ່າ: {key}'
     Non-transferable setting key: 'ຄີການຕັ້ງຄ່າທີ່ບໍ່ສາມາດໂອນຍ້າຍໄດ້: {key}'
     How do I import my subscriptions?: ຂ້ອຍຈະນຳເຂົ້າການຕິດຕາມຂອງຂ້ອຍໄດ້ແນວໃດ?
-    Import subscriptions formats: 'ຮູບແບບທີ່ຮອງຮັບ: OpenTubeX / FreeTube (.db), YouTube Takeout (.csv, .json, .opml), NewPipe (.json), LibreTube/FreeTube (.json)'
-    Import history formats: 'ຮູບແບບທີ່ຮອງຮັບ: OpenTubeX / FreeTube (.db), YouTube Takeout (.json), LibreTube backup (.json)'
-    Import playlists formats: 'ຮູບແບບທີ່ຮອງຮັບ: OpenTubeX / FreeTube (.db)'
-    Import search history formats: 'ຮູບແບບທີ່ຮອງຮັບ: OpenTubeX / FreeTube (.db), YouTube Takeout (.json)'
+    Import subscriptions formats: 'ຮູບແບບທີ່ຮອງຮັບ: Malik-Tube / FreeTube (.db), YouTube Takeout (.csv, .json, .opml), NewPipe (.json), LibreTube/FreeTube (.json)'
+    Import history formats: 'ຮູບແບບທີ່ຮອງຮັບ: Malik-Tube / FreeTube (.db), YouTube Takeout (.json), LibreTube backup (.json)'
+    Import playlists formats: 'ຮູບແບບທີ່ຮອງຮັບ: Malik-Tube / FreeTube (.db)'
+    Import search history formats: 'ຮູບແບບທີ່ຮອງຮັບ: Malik-Tube / FreeTube (.db), YouTube Takeout (.json)'
     Manage Subscriptions: ຈັດການການຕິດຕາມ
   Sync Settings:
     Sync Settings: ຊິງຄ໌
@@ -1383,7 +1383,7 @@ Settings:
     Confirm Data Loss: ລຶບ ແລະ ດຳເນີນການຕໍ່
   Proxy Settings:
     Proxy Settings: ພຣັອກຊີ
-    Proxy Warning: 'OpenTubeX ບໍ່ມີພຣັອກຊີໃນຕົວ ແຕ່ສາມາດເຊື່ອມຕໍ່ກັບພຣັອກຊີພາຍນອກໄດ້ ເຊັ່ນ: Tor ຫຼື SOCKS5 ຈາກ VPN. ຫາກເປີດໃຊ້, ກະລຸນາແນ່ໃຈວ່າໄດ້ຕັ້ງຄ່າຢ່າງຖືກຕ້ອງ ບໍ່ດັ່ງນັ້ນຈະບໍ່ສາມາດດຶງຂໍ້ມູນໄດ້.'
+    Proxy Warning: 'Malik-Tube ບໍ່ມີພຣັອກຊີໃນຕົວ ແຕ່ສາມາດເຊື່ອມຕໍ່ກັບພຣັອກຊີພາຍນອກໄດ້ ເຊັ່ນ: Tor ຫຼື SOCKS5 ຈາກ VPN. ຫາກເປີດໃຊ້, ກະລຸນາແນ່ໃຈວ່າໄດ້ຕັ້ງຄ່າຢ່າງຖືກຕ້ອງ ບໍ່ດັ່ງນັ້ນຈະບໍ່ສາມາດດຶງຂໍ້ມູນໄດ້.'
     Enable Tor / Proxy: ເປີດໃຊ້ Tor / ພຣັອກຊີ
     Proxy Protocol: ໂປຣໂຕຄໍພຣັອກຊີ
     Proxy Host: ໂຮສພຣັອກຊີ
@@ -1462,7 +1462,7 @@ Tutorial:
   Next: ຕໍ່ໄປ
   Finish: ສຳເລັດ
   Welcome:
-    Title: ຍິນດີຕ້ອນຮັບສູ່ OpenTubeX
+    Title: ຍິນດີຕ້ອນຮັບສູ່ Malik-Tube
   Navigation:
     Title: ຄັງສະສົມຂອງທ່ານຢູ່ໃກ້ຕົວສະເໝີ
     Description: ໃຊ້ການນຳທາງເພື່ອໄປຫາການຕິດຕາມ, ເພລລິສ, ປະຫວັດ ແລະ ອື່ນໆ.
@@ -1481,7 +1481,7 @@ About:
   Downloads / Changelog: ການດາວໂຫຼດ / ບັນທຶກການປ່ຽນແປງ
   GitHub releases: ລຸ້ນທີ່ປ່ອຍໃນ GitHub
   Help: ຊ່ວຍເຫຼືອ
-  OpenTubeX Wiki: OpenTubeX Wiki
+  Malik-Tube Wiki: Malik-Tube Wiki
   FAQ: ຄຳຖາມທີ່ພົບເລື້ອຍ
   Discussions: ການສົນທະນາ
   Matrix: Matrix
@@ -1496,7 +1496,7 @@ About:
   room rules: ກົດລະບຽບຂອງຫ້ອງ
   Translate: ແປພາສາ
   Credits: ລາຍຊື່ຜູ້ມີສ່ວນຮ່ວມ
-  OpenTubeX is made possible by {creditsPageLink}: OpenTubeX ສໍາເລັດໄດ້ຍ້ອນ {creditsPageLink}
+  Malik-Tube is made possible by {creditsPageLink}: Malik-Tube ສໍາເລັດໄດ້ຍ້ອນ {creditsPageLink}
   these people and projects: ບຸກຄົນ ແລະ ໂຄງການເຫຼົ່ານີ້
   Donate: ບໍລິຈາກ
 Profile:
@@ -1564,7 +1564,7 @@ Channel:
   Your search results have returned 0 results: ບໍ່ພົບຜົນການຄົ້ນຫາ
   This channel does not exist: ບໍ່ມີຊ່ອງນີ້ຢູ່
   This channel does not allow searching: ຊ່ອງນີ້ບໍ່ອະນຸຍາດໃຫ້ຄົ້ນຫາ
-  This channel is age-restricted and currently cannot be viewed in OpenTubeX.: ຊ່ອງນີ້ມີການຈຳກັດອາຍຸ ແລະ ບໍ່ສາມາດເບິ່ງໄດ້ໃນ OpenTubeX ໃນຕອນນີ້.
+  This channel is age-restricted and currently cannot be viewed in Malik-Tube.: ຊ່ອງນີ້ມີການຈຳກັດອາຍຸ ແລະ ບໍ່ສາມາດເບິ່ງໄດ້ໃນ Malik-Tube ໃນຕອນນີ້.
   Channel Tabs: ແຖບຂອງຊ່ອງ
   View All: ເບິ່ງທັງໝົດ
   Videos:
@@ -1614,7 +1614,7 @@ Channel:
     View Full Post: ເບິ່ງໂພສເຕັມ
     Reveal Answers: ສະແດງຄຳຕອບ
     Hide Answers: ເຊື່ອງຄຳຕອບ
-    Video hidden by OpenTubeX: ວິດີໂອຖືກເຊື່ອງໂດຍ OpenTubeX
+    Video hidden by Malik-Tube: ວິດີໂອຖືກເຊື່ອງໂດຍ Malik-Tube
 Video:
   Includes paid promotion: ມີການໂຄສະນາແບບເສຍເງິນ
   Age Restricted Badge: ຈຳກັດອາຍຸ
@@ -1666,8 +1666,8 @@ Video:
   Configure Restricted Playback Cookies Hint: ຕັ້ງຄ່າຄຸກກີ້ໄດ້ທີ່ ການຕັ້ງຄ່າ → ຊອບແວພາຍນອກ → yt-dlp Playback Cookies.
   Try With Configured Cookies: ລອງໃໝ່ດ້ວຍຄຸກກີ້ທີ່ຕັ້ງຄ່າໄວ້
   Restricted Playback Authentication Failed Template: 'yt-dlp ບໍ່ສາມາດເຂົ້າເຖິງວິດີໂອນີ້ດ້ວຍຄຸກກີ້ທີ່ຕັ້ງໄວ້: {error}'
-  DRMProtected: ວິດີໂອທີ່ຖືກປ້ອງກັນດ້ວຍ DRM ບໍ່ສາມາດຫຼິ້ນໃນ OpenTubeX ໄດ້. ກະລຸນາເບິ່ງຜ່ານເວັບໄຊ YouTube ໂດຍກົງໃນບຣາວເຊີທີ່ຮອງຮັບ DRM.
-  Private: ວິດີໂອສ່ວນຕົວບໍ່ສາມາດເບິ່ງໃນ OpenTubeX ໄດ້ ເພາະຕ້ອງມີການເຂົ້າສູ່ລະບົບ Google ຂອງເຈົ້າຂອງວິດີໂອ.
+  DRMProtected: ວິດີໂອທີ່ຖືກປ້ອງກັນດ້ວຍ DRM ບໍ່ສາມາດຫຼິ້ນໃນ Malik-Tube ໄດ້. ກະລຸນາເບິ່ງຜ່ານເວັບໄຊ YouTube ໂດຍກົງໃນບຣາວເຊີທີ່ຮອງຮັບ DRM.
+  Private: ວິດີໂອສ່ວນຕົວບໍ່ສາມາດເບິ່ງໃນ Malik-Tube ໄດ້ ເພາະຕ້ອງມີການເຂົ້າສູ່ລະບົບ Google ຂອງເຈົ້າຂອງວິດີໂອ.
   More Options: ຕົວເລືອກເພີ່ມເຕີມ
   Mark As Watched: ໝາຍວ່າເບິ່ງແລ້ວ
   Unmark As Watched: ຍົກເລີກໝາຍວ່າເບິ່ງແລ້ວ
@@ -2182,32 +2182,32 @@ Tooltips:
     Use AI Translation Completions: ຕື່ມຂໍ້ມູນສ່ວນທີ່ຂາດຫາຍໃນການແປໂດຍມະນຸດດ້ວຍຂໍ້ຄວາມທີ່ສ້າງໂດຍ AI. ການແປໂດຍມະນຸດຈະມີລຳດັບຄວາມສຳຄັນສູງສຸດສະເໝີ.
     Update Relative Timestamps: ອັບເດດຕຳແໜ່ງເວລາສຳພັນທົ່ວແອັບໃນຂະນະທີ່ເປີດໜ້າໄວ້. ຖ້າປິດ, ພວກມັນຈະອັບເດດຫຼັງຈາກໂຫຼດໜ້າໃໝ່ ຫຼື ເຂົ້າໄປເບິ່ງໜ້ານັ້ນອີກຄັ້ງເທົ່ານັ້ນ.
     Stream Extraction Method: |
-      ເລືອກວິທີທີ່ OpenTubeX ໃຊ້ດຶງຂໍ້ມູນການສະຕຣີມວິດີໂອ. ຕ້ອງມີ yt-dlp ຫາກເລືອກໃຊ້ມັນ.
+      ເລືອກວິທີທີ່ Malik-Tube ໃຊ້ດຶງຂໍ້ມູນການສະຕຣີມວິດີໂອ. ຕ້ອງມີ yt-dlp ຫາກເລືອກໃຊ້ມັນ.
       ວິດີໂອອາດໃຊ້ເວລາເລີ່ມຕົ້ນດົນຂຶ້ນເມື່ອໃຊ້ yt-dlp.
       ລະບົບພາຍໃນບໍ່ຮອງຮັບການເລື່ອນເວລາສຳລັບໄລຟ໌ ແລະ ວິດີໂອພຣີເມຍ.
     Avoid translation: |
       ປິດການແປພາສາອັດຕະໂນມັດຂອງ YouTube ສຳລັບຊື່, ຄຳອະທິບາຍ ແລະ ພາກສ່ວນຕ່າງໆຂອງວິດີໂອ.
       ການຮ້ອງຂໍຫຼາຍເກີນໄປ, ເຊັ່ນ: ການດຶງຂໍ້ມູນຊື່ວິດີໂອຈາກຫຼາຍລາຍການ, ອາດຈະສົ່ງຜົນກະທົບ
       ຕໍ່ຄວາມໜ້າເຊື່ອຖືຂອງແອັບເປັນການຊົ່ວຄາວ.
-    Preferred API Backend: ເລືອກ Backend ທີ່ OpenTubeX ໃຊ້ເພື່ອດຶງຂໍ້ມູນ. Local API ແມ່ນຕົວດຶງຂໍ້ມູນພາຍໃນ. Invidious API ຕ້ອງມີການເຊື່ອມຕໍ່ກັບເຊີບເວີ Invidious.
-    Fallback to Non-Preferred Backend on Failure: ເມື່ອ API ທີ່ທ່ານເລືອກມີບັນຫາ, OpenTubeX ຈະພະຍາຍາມໃຊ້ API ອື່ນເປັນຕົວສຳຮອງໂດຍອັດຕະໂນມັດ ຫາກເປີດໃຊ້ງານນີ້ໄວ້.
-    Thumbnail Preference: ຮູບຕົວຢ່າງທັງໝົດໃນ OpenTubeX ຈະຖືກແທນທີ່ດ້ວຍເຟຣມຂອງວິດີໂອ, ເຮັດໃຫ້ມົວ ຫຼື ເຊື່ອງໄວ້ ແທນທີ່ຈະໃຊ້ຮູບຕົວຢ່າງເລີ່ມຕົ້ນ.
+    Preferred API Backend: ເລືອກ Backend ທີ່ Malik-Tube ໃຊ້ເພື່ອດຶງຂໍ້ມູນ. Local API ແມ່ນຕົວດຶງຂໍ້ມູນພາຍໃນ. Invidious API ຕ້ອງມີການເຊື່ອມຕໍ່ກັບເຊີບເວີ Invidious.
+    Fallback to Non-Preferred Backend on Failure: ເມື່ອ API ທີ່ທ່ານເລືອກມີບັນຫາ, Malik-Tube ຈະພະຍາຍາມໃຊ້ API ອື່ນເປັນຕົວສຳຮອງໂດຍອັດຕະໂນມັດ ຫາກເປີດໃຊ້ງານນີ້ໄວ້.
+    Thumbnail Preference: ຮູບຕົວຢ່າງທັງໝົດໃນ Malik-Tube ຈະຖືກແທນທີ່ດ້ວຍເຟຣມຂອງວິດີໂອ, ເຮັດໃຫ້ມົວ ຫຼື ເຊື່ອງໄວ້ ແທນທີ່ຈະໃຊ້ຮູບຕົວຢ່າງເລີ່ມຕົ້ນ.
     Show Thumbnail Previews: ສະແດງພາບຕົວຢ່າງທີ່ເຄື່ອນໄຫວໄດ້ເມື່ອວາງເມົາສ໌ເທິງຮູບຕົວຢ່າງວິດີໂອ.
     Startup Behavior: |
-      ເລືອກສິ່ງທີ່ OpenTubeX ຈະເຮັດເມື່ອເລີ່ມຕົ້ນ.
+      ເລືອກສິ່ງທີ່ Malik-Tube ຈະເຮັດເມື່ອເລີ່ມຕົ້ນ.
       ໂຫຼດແທັບທັງໝົດ: ກູ້ຄືນທຸກແທັບທັນທີ, ແຕ່ແທັບພື້ນຫຼັງຈະບໍ່ຫຼິ້ນວິດີໂອອັດຕະໂນມັດ.
       ໂຫຼດແທັບທີ່ເຄີຍໂຫຼດ: ໂຫຼດສະເພາະແທັບທີ່ເຄີຍຖືກໂຫຼດກ່ອນປິດແອັບ.
       ໂຫຼດແທັບທີ່ໃຊ້ງານລ່າສຸດ: ກູ້ຄືນເຊດຊັນກ່ອນໜ້າໂດຍເປີດແທັບອື່ນໄວ້ແຕ່ຍັງບໍ່ໂຫຼດ; ພວກມັນຈະໂຫຼດເມື່ອທ່ານຄລິກ.
       ເລີ່ມຕົ້ນເຊດຊັນຫວ່າງເປົ່າ: ຂ້າມແທັບທີ່ບັນທຶກໄວ້ ແລະ ເປີດໜ້າຕ່າງໃໝ່.
-    Invidious Instance: Invidious instance ທີ່ OpenTubeX ຈະເຊື່ອມຕໍ່ເພື່ອຮ້ອງຂໍ API. ການປ່ຽນແປງນີ້ຈະມີຜົນສະເພາະໜ້າຕ່າງປັດຈຸບັນ ເວັ້ນເສຍແຕ່ທ່ານຈະຕັ້ງຄ່າໃຫ້ມັນເປັນຄ່າເລີ່ມຕົ້ນ.
+    Invidious Instance: Invidious instance ທີ່ Malik-Tube ຈະເຊື່ອມຕໍ່ເພື່ອຮ້ອງຂໍ API. ການປ່ຽນແປງນີ້ຈະມີຜົນສະເພາະໜ້າຕ່າງປັດຈຸບັນ ເວັ້ນເສຍແຕ່ທ່ານຈະຕັ້ງຄ່າໃຫ້ມັນເປັນຄ່າເລີ່ມຕົ້ນ.
     Region for Trending: ພາກພື້ນສຳລັບມາແຮງ ຊ່ວຍໃຫ້ທ່ານເລືອກວິດີໂອມາແຮງຈາກປະເທດທີ່ຕ້ອງການສະແດງ.
     External Link Handling: |
-      ເລືອກການເຮັດວຽກເລີ່ມຕົ້ນເມື່ອຄລິກລິ້ງທີ່ບໍ່ສາມາດເປີດໃນ OpenTubeX ໄດ້.
-      ໂດຍປົກກະຕິ OpenTubeX ຈະເປີດລິ້ງນັ້ນໃນບຣາວເຊີເລີ່ມຕົ້ນຂອງທ່ານ.
-    Open Deep Links In New Window: URL ທີ່ສົ່ງມາໃຫ້ OpenTubeX (ເຊັ່ນຈາກສ່ວນເສີມບຣາວເຊີ) ຈະຖືກເປີດໃນໜ້າຕ່າງໃໝ່.
-    Remember Tab Navigation History: ປະຫວັດການເຂົ້າເບິ່ງໄປໜ້າ ແລະ ຖອຍຫຼັງຂອງແຕ່ລະແທັບຈະຖືກບັນທຶກ ແລະ ກູ້ຄືນເມື່ອ OpenTubeX ເລີ່ມໃໝ່.
+      ເລືອກການເຮັດວຽກເລີ່ມຕົ້ນເມື່ອຄລິກລິ້ງທີ່ບໍ່ສາມາດເປີດໃນ Malik-Tube ໄດ້.
+      ໂດຍປົກກະຕິ Malik-Tube ຈະເປີດລິ້ງນັ້ນໃນບຣາວເຊີເລີ່ມຕົ້ນຂອງທ່ານ.
+    Open Deep Links In New Window: URL ທີ່ສົ່ງມາໃຫ້ Malik-Tube (ເຊັ່ນຈາກສ່ວນເສີມບຣາວເຊີ) ຈະຖືກເປີດໃນໜ້າຕ່າງໃໝ່.
+    Remember Tab Navigation History: ປະຫວັດການເຂົ້າເບິ່ງໄປໜ້າ ແລະ ຖອຍຫຼັງຂອງແຕ່ລະແທັບຈະຖືກບັນທຶກ ແລະ ກູ້ຄືນເມື່ອ Malik-Tube ເລີ່ມໃໝ່.
   Proxy Settings:
-    IP Block Recovery Script Path: ທີ່ຢູ່ຂອງໄຟລ໌ສະຄຣິບທີ່ຈະໃຫ້ເຮັດວຽກເມື່ອຖືກບລັອກ IP. OpenTubeX ຈະລໍຖ້າໃຫ້ມັນສຳເລັດ ແລ້ວຈຶ່ງໂຫຼດວິດີໂອໃໝ່.
+    IP Block Recovery Script Path: ທີ່ຢູ່ຂອງໄຟລ໌ສະຄຣິບທີ່ຈະໃຫ້ເຮັດວຽກເມື່ອຖືກບລັອກ IP. Malik-Tube ຈະລໍຖ້າໃຫ້ມັນສຳເລັດ ແລ້ວຈຶ່ງໂຫຼດວິດີໂອໃໝ່.
   Player Settings:
     Proxy Videos Through Invidious: ຈະເຊື່ອມຕໍ່ຜ່ານ Invidious ເພື່ອສະແດງວິດີໂອ ແທນການເຊື່ອມຕໍ່ໂດຍກົງຫາ YouTube.
     Default Media Format: ຕັ້ງຄ່າຮູບແບບທີ່ໃຊ້ເມື່ອຫຼິ້ນວິດີໂອ. DASH ສາມາດຫຼິ້ນຄວາມລະອຽດສູງໄດ້. Legacy ຈຳກັດທີ່ 360p ແຕ່ປະຢັດແບນວິດ. Audio ແມ່ນສຽງຢ່າງດຽວ.
@@ -2232,7 +2232,7 @@ Tooltips:
       ການຖ່າຍທອດທີ່ຖືກຈຳກັດໃຫ້ມີການຮ້ອງຂໍພຽງຄັ້ງລະອັນຈະລະເລີຍການຕັ້ງຄ່ານີ້.
   External Player Settings:
     External Player: ການເລືອກຕົວຫຼິ້ນພາຍນອກຈະສະແດງໄອຄອນຢູ່ເທິງຮູບຕົວຢ່າງ.
-    Custom External Player Executable: ໂດຍປົກກະຕິ OpenTubeX ຈະຄົ້ນຫາຕົວຫຼິ້ນຈາກ PATH. ທ່ານສາມາດຕັ້ງຄ່າທີ່ຢູ່ໄຟລ໌ເອງໄດ້ທີ່ນີ້.
+    Custom External Player Executable: ໂດຍປົກກະຕິ Malik-Tube ຈະຄົ້ນຫາຕົວຫຼິ້ນຈາກ PATH. ທ່ານສາມາດຕັ້ງຄ່າທີ່ຢູ່ໄຟລ໌ເອງໄດ້ທີ່ນີ້.
     Ignore Warnings: ປິດການແຈ້ງເຕືອນເມື່ອຕົວຫຼິ້ນພາຍນອກບໍ່ຮອງຮັບບາງຄຳສັ່ງ.
     Ignore Default Arguments: ບໍ່ສົ່ງອາກິວເມັນເລີ່ມຕົ້ນໃດໆ ໃຫ້ຕົວຫຼິ້ນພາຍນອກ ນອກຈາກ URL ຂອງວິດີໂອ.
     Custom External Player Arguments: ອາກິວເມັນຄຳສັ່ງເພີ່ມເຕີມທີ່ທ່ານຕ້ອງການສົ່ງໃຫ້ຕົວຫຼິ້ນພາຍນອກ.
@@ -2243,9 +2243,9 @@ Tooltips:
     Concurrent Downloads: ຈຳນວນການດາວໂຫຼດສູງສຸດທີ່ສາມາດເຮັດວຽກພ້ອມກັນໄດ້.
     Bandwidth Limit: ຈຳກັດຄວາມໄວໃນການດາວໂຫຼດລວມ. ໃສ່ 0 ເພື່ອບໍ່ຈຳກັດ.
   External Software Settings:
-    yt-dlp Source: ເລືອກວ່າຈະໃຊ້ yt-dlp ໃນເຄື່ອງ ຫຼື ໃຫ້ OpenTubeX ຈັດການເອງ.
+    yt-dlp Source: ເລືອກວ່າຈະໃຊ້ yt-dlp ໃນເຄື່ອງ ຫຼື ໃຫ້ Malik-Tube ຈັດການເອງ.
     yt-dlp Channel: ເລືອກຊ່ອງທາງການອັບເດດຂອງ yt-dlp. ແນະນຳໃຫ້ໃຊ້ 'Stable'.
-    FFmpeg Source: ເລືອກວ່າຈະໃຊ້ FFmpeg ໃນເຄື່ອງ ຫຼື ໃຫ້ OpenTubeX ຈັດການເອງ.
+    FFmpeg Source: ເລືອກວ່າຈະໃຊ້ FFmpeg ໃນເຄື່ອງ ຫຼື ໃຫ້ Malik-Tube ຈັດການເອງ.
     Managed Tool Updates: ເລືອກວິທີການອັບເດດເຄື່ອງມືຕ່າງໆ.
     yt-dlp Executable Path: ຕັ້ງຄ່າທີ່ຢູ່ຂອງໄຟລ໌ yt-dlp ທີ່ນີ້ຫາກຕ້ອງການ.
     Cookie Source: ເລືອກແຫຼ່ງຂໍ້ມູນຄຸກກີ້ເພື່ອໃຊ້ໃນການຫຼິ້ນວິດີໂອທີ່ຕ້ອງເຂົ້າສູ່ລະບົບ.
@@ -2261,7 +2261,7 @@ Tooltips:
     Hide Videos, Playlists and Channels Containing Text: ໃສ່ຄຳສັບ ຫຼື ປະໂຫຍກເພື່ອເຊື່ອງວິດີໂອ ຫຼື ຊ່ອງທີ່ມີຄຳນັ້ນໃນຊື່.
     Hide Videos on Watch: ເຊື່ອງວິດີໂອທີ່ເບິ່ງແລ້ວຈາກແທັບ ວິດີໂອ, Shorts, ແລະ Live ໃນໜ້າການຕິດຕາມ ແລະ ໜ້າຊ່ອງ. ສິ່ງນີ້ຈະບໍ່ມີຜົນກະທົບຕໍ່ແທັບ ໜ້າຫຼັກ ໃນໜ້າຊ່ອງ
   Subscription Settings:
-    Fetch Feeds from RSS: 'ເມື່ອເປີດໃຊ້ງານ, OpenTubeX ຈະໃຊ້ RSS ແທນທີ່ວິທີການເລີ່ມຕົ້ນຂອງມັນສຳລັບການດຶງຂໍ້ມູນຟີດການຕິດຕາມຂອງທ່ານ. RSS ແມ່ນໄວຂຶ້ນ ແລະ ປ້ອງກັນການຖືກບລັອກ IP, ແຕ່ຈະບໍ່ສະໜອງຂໍ້ມູນບາງຢ່າງ ເຊັ່ນ: ຄວາມຍາວຂອງວິດີໂອ, ສະຖານະການຖ່າຍທອດສົດ ຫຼື ໂພສຕ່າງໆ'
+    Fetch Feeds from RSS: 'ເມື່ອເປີດໃຊ້ງານ, Malik-Tube ຈະໃຊ້ RSS ແທນທີ່ວິທີການເລີ່ມຕົ້ນຂອງມັນສຳລັບການດຶງຂໍ້ມູນຟີດການຕິດຕາມຂອງທ່ານ. RSS ແມ່ນໄວຂຶ້ນ ແລະ ປ້ອງກັນການຖືກບລັອກ IP, ແຕ່ຈະບໍ່ສະໜອງຂໍ້ມູນບາງຢ່າງ ເຊັ່ນ: ຄວາມຍາວຂອງວິດີໂອ, ສະຖານະການຖ່າຍທອດສົດ ຫຼື ໂພສຕ່າງໆ'
     Fetch Feed on Startup: ດຶງຂໍ້ມູນຟີດການຕິດຕາມໂດຍອັດຕະໂນມັດເມື່ອເລີ່ມຕົ້ນແອັບ.
     Show New Content Feed: ສະແດງແທັບ 'ໃໝ່' ສຳລັບເນື້ອຫາທີ່ເພີ່ມເຂົ້າມາໃໝ່.
     Show New Content Indicators: ສະແດງຈຸດນ້ອຍໆ ຂ້າງລາຍການທີ່ມີເນື້ອຫາໃໝ່.

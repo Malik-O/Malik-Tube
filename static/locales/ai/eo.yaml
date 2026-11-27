@@ -33,20 +33,20 @@ App Menu:
   Previous Tab: Antaŭa langeto
   Help: Helpo
 Close Confirmation:
-  Title: Ĉu eliri el OpenTubeX?
-  Message: Ĉu vi certas, ke vi volas eliri el OpenTubeX?
+  Title: Ĉu eliri el Malik-Tube?
+  Message: Ĉu vi certas, ke vi volas eliri el Malik-Tube?
   Background Sync Warning: Eliro haltigos la fonan aktualigadon de abonoj.
   Hide Window: Kaŝi fenestron
   Quit: Eliri
   Never Ask Again: Neniam plu demandi
 Older Version Changes:
   Title: Ŝanĝoj el pli malnova versio
-  Message: Ŝanĝoj, kiujn vi faris en pli malnova versio de OpenTubeX, estis aplikitaj al via biblioteko.
+  Message: Ŝanĝoj, kiujn vi faris en pli malnova versio de Malik-Tube, estis aplikitaj al via biblioteko.
   Detail: Se ero estis ŝanĝita en ambaŭ versioj, la ŝanĝo el la pli malnova versio estis konservita. Savkopio de via antaŭa biblioteko troviĝas en via profila dosierujo.
 Library Format Changed:
   Title: Biblioteko movita al nova formo
   Message: Via biblioteko nun uzas novan konservan formon.
-  Detail: Pli malnovaj versioj de OpenTubeX ankoraŭ povas malfermi vian bibliotekon, sed ili montras ĝin kiel ĝi estis antaŭ ĉi tiu ĝisdatigo. Ŝanĝoj, kiujn vi faras en pli malnova versio, estas realdonitaj kiam vi revenas al ĉi tiu versio.
+  Detail: Pli malnovaj versioj de Malik-Tube ankoraŭ povas malfermi vian bibliotekon, sed ili montras ĝin kiel ĝi estis antaŭ ĉi tiu ĝisdatigo. Ŝanĝoj, kiujn vi faras en pli malnova versio, estas realdonitaj kiam vi revenas al ĉi tiu versio.
 Close Window Confirmation:
   Title: Ĉu fermi fenestron?
   Message: Ĉi tiu fenestro enhavas {count} langetojn. Ĉu vi certas, ke vi volas fermi ĝin?
@@ -250,7 +250,7 @@ Subscriptions:
     Invalid Feed URL: Enigu retadreson, kiu komenciĝas per http:// aŭ https://.
     Feed Already Followed: Vi jam sekvas ĉi tiun fluon.
     Feed Could Not Be Loaded: Ne eblis ŝargi la fluon. Kontrolu, ke la adreso montras al RSS- aŭ Atom-fluo.
-    Feed Requires Browser Check: Ĉi tiu retejo postulas retumilan kontrolon, kiun OpenTubeX ne povas plenumi. Provu alian adreson aŭ alian RSSHub-servilon por ĉi tiu fluo.
+    Feed Requires Browser Check: Ĉi tiu retejo postulas retumilan kontrolon, kiun Malik-Tube ne povas plenumi. Provu alian adreson aŭ alian RSSHub-servilon por ĉi tiu fluo.
     Refresh Errors: 1 fluo ne povis esti aktualigita. | {count} fluoj ne povis esti aktualigitaj.
     Description: Aldonu RSS- aŭ Atom-fluon por sekvi kreantojn de aliaj platformoj. Serviloj de {rssHub} provizas fluojn por multaj retejoj, ekzemple Twitch.
     Empty Items: Viaj fluoj nuntempe havas neniun eron.
@@ -435,8 +435,8 @@ Settings:
   YouTube Account Settings:
     Watch Posted Comments: "Observi miajn afiŝitajn komentojn por respondoj"
     YouTube Account Settings: "YouTube-konto"
-    Unofficial App Warning: "OpenTubeX ne estas oficiala aplikaĵo de YouTube. Ensalutante vi ligas tion, kion vi faras ĉi tie, al via Google-konto, kaj Google povas limigi aŭ forbari kontojn, kiuj uzas neoficialajn aplikaĵojn. Ensalutu nur per konto, kies perdon vi povas akcepti."
-    Sign In Explanation: "OpenTubeX ensalutas kiel televida aplikaĵo: vi aprobas ĝin en la retejo de Google, kaj OpenTubeX neniam vidas vian pasvorton. La ensaluto restas en ĉi tiu aparato kaj estas nek sinkronigata nek sekurkopiata."
+    Unofficial App Warning: "Malik-Tube ne estas oficiala aplikaĵo de YouTube. Ensalutante vi ligas tion, kion vi faras ĉi tie, al via Google-konto, kaj Google povas limigi aŭ forbari kontojn, kiuj uzas neoficialajn aplikaĵojn. Ensalutu nur per konto, kies perdon vi povas akcepti."
+    Sign In Explanation: "Malik-Tube ensalutas kiel televida aplikaĵo: vi aprobas ĝin en la retejo de Google, kaj Malik-Tube neniam vidas vian pasvorton. La ensaluto restas en ĉi tiu aparato kaj estas nek sinkronigata nek sekurkopiata."
     Sign In: "Ensaluti"
     Sign In Anyway: "Tamen ensaluti"
     Sign Out: "Elsaluti"
@@ -620,7 +620,7 @@ Settings:
       Built-in: Integrita
     Confirm Before: Konfirmi antaŭ…
     Confirmation Options:
-      Closing App: Fermi OpenTubeX
+      Closing App: Fermi Malik-Tube
       Closing Window: Fermi fenestron kun pluraj langetoj
       Closing Tabs: Fermi plurajn langetojn
       Loading Tabs: Ŝargi plurajn langetojn
@@ -673,7 +673,7 @@ Settings:
       Entire App: Tuta aplikaĵo
     Preferred API Backend:
       Yattee Server: Yattee-servilo
-      Local API Extension Required: La retaplikaĵo povas uzi la lokan API-on nur kun la retumila etendaĵo OpenTubeX Local API.
+      Local API Extension Required: La retaplikaĵo povas uzi la lokan API-on nur kun la retumila etendaĵo Malik-Tube Local API.
       Install Local API Extension: Instali la etendaĵon
     Video View Type:
       Full Width: Plena larĝo
@@ -859,7 +859,7 @@ Settings:
       Save and Apply: Konservi kaj apliki
       Discard Changes: Forĵeti ŝanĝojn
       Reset Colors: Restarigi al la baza etoso
-      Theme File: Etosa dosiero de OpenTubeX
+      Theme File: Etosa dosiero de Malik-Tube
       Theme Saved: Laŭmenda etoso konservita kaj aplikita
       Theme Imported: Etoso enportita en la redaktilon
       Theme Exported: Etoso elportita
@@ -1175,7 +1175,7 @@ Settings:
     Managed Tools Update Started Template: Ĝisdatigo troviĝis por {tools}. Elŝutado…
     Managed Tools Update Finished Template: Finis ĝisdatigi {tools}
     Managed Tools Update Available Template: Ĝisdatigo disponeblas por {tools}.
-    Managed Tools Update Source Notice: OpenTubeX elŝutas ĝin rekte de GitHub, do F-Droid kaj aliaj aplikaĵvendejoj ne kontrolas ĝin.
+    Managed Tools Update Source Notice: Malik-Tube elŝutas ĝin rekte de GitHub, do F-Droid kaj aliaj aplikaĵvendejoj ne kontrolas ĝin.
     Update Managed Tools: Ĝisdatigi
     Managed Tools Download Error Template: 'Ne eblis elŝuti la administratajn ilojn: {errors}'
     Download Folder: Elŝuta dosierujo
@@ -1221,10 +1221,10 @@ Settings:
     yt-dlp Channel: Kanalo de yt-dlp
     Sources:
       System: Sistemo (PATH aŭ laŭmenda vojo)
-      Managed: Administrata de OpenTubeX
+      Managed: Administrata de Malik-Tube
     Detected Version Template: 'Detektita versio de yt-dlp: {version}'
     Managed Not Downloaded: yt-dlp ankoraŭ ne estas elŝutita. Alklaku la suban butonon por elŝuti ĝin.
-    System yt-dlp Missing Warning: yt-dlp ne troviĝis en via sistemo. Instalu ĝin, difinu laŭmendan vojon sube aŭ ŝanĝu la fonton al "Administrata de OpenTubeX".
+    System yt-dlp Missing Warning: yt-dlp ne troviĝis en via sistemo. Instalu ĝin, difinu laŭmendan vojon sube aŭ ŝanĝu la fonton al "Administrata de Malik-Tube".
     Download yt-dlp: Elŝuti yt-dlp
     Update yt-dlp: Ĝisdatigi yt-dlp
     Checking yt-dlp: Kontrolado de yt-dlp…
@@ -1235,14 +1235,14 @@ Settings:
     Detected FFmpeg Version Template: 'Detektita versio de FFmpeg: {version}'
     Detected FFmpeg and FFprobe Version Template: 'Detektita versio de FFmpeg/FFprobe: {version}'
     FFmpeg Managed Not Downloaded: FFmpeg ankoraŭ ne estas elŝutita. Alklaku la suban butonon por elŝuti ĝin.
-    System FFmpeg Missing Warning: FFmpeg ne troviĝis en via sistemo. Ĝi necesas por kunfandi videon kaj sonon kaj por sonkonvertado. Instalu ĝin, difinu laŭmendan vojon sube aŭ ŝanĝu la fonton al "Administrata de OpenTubeX".
+    System FFmpeg Missing Warning: FFmpeg ne troviĝis en via sistemo. Ĝi necesas por kunfandi videon kaj sonon kaj por sonkonvertado. Instalu ĝin, difinu laŭmendan vojon sube aŭ ŝanĝu la fonton al "Administrata de Malik-Tube".
     Download FFmpeg: Elŝuti FFmpeg
     Update FFmpeg: Ĝisdatigi FFmpeg
     Checking FFmpeg: Kontrolado de FFmpeg…
     Downloading FFmpeg: Elŝutado de FFmpeg…
     Detected FFprobe Version Template: 'Detektita versio de FFprobe: {version}'
     FFprobe Managed Not Downloaded: FFprobe ankoraŭ ne estas elŝutita. Alklaku la suban butonon por elŝuti ĝin kun FFmpeg.
-    System FFprobe Missing Warning: FFprobe ne troviĝis en via sistemo. Ĝi necesas por ekzameni aŭdvidaĵojn dum postprilaborado. Instalu ĝin apud FFmpeg aŭ ŝanĝu la fonton al "Administrata de OpenTubeX".
+    System FFprobe Missing Warning: FFprobe ne troviĝis en via sistemo. Ĝi necesas por ekzameni aŭdvidaĵojn dum postprilaborado. Instalu ĝin apud FFmpeg aŭ ŝanĝu la fonton al "Administrata de Malik-Tube".
     Checking FFprobe: Kontrolado de FFprobe…
     Download FFmpeg and FFprobe: Elŝuti FFmpeg kaj FFprobe
     Update FFmpeg and FFprobe: Ĝisdatigi FFmpeg kaj FFprobe
@@ -1282,7 +1282,7 @@ Settings:
       Playback: Ludado
       Downloads: Elŝutoj
       Subtitles: Subtekstoj
-    Restricted Playback Authentication Hint: Defaŭlte, OpenTubeX nur donas ĉi tiujn kuketojn al yt-dlp post kiam vi elektas "Provi kun agorditaj kuketoj" ĉe aĝolimigita aŭ nur-membra videaĵo.
+    Restricted Playback Authentication Hint: Defaŭlte, Malik-Tube nur donas ĉi tiujn kuketojn al yt-dlp post kiam vi elektas "Provi kun agorditaj kuketoj" ĉe aĝolimigita aŭ nur-membra videaĵo.
     Restricted Playback Authentication Warning: Uzi yt-dlp kun Google-konto povas konduki al provizoraj aŭ daŭraj kontolimigoj.
   Privacy Settings:
     Internet Connectivity Checks: Kontroloj de interreta konekteco
@@ -1331,24 +1331,24 @@ Settings:
     Browser Runtime Data: Rultempaj datumoj de la retumilo
     Browser Runtime Data Hint: Seancaj kaj lokaj konservejoj, kuketoj, privatecaj kaj retaj statoj kaj kolapsaj dosieroj de Chromium.
     Subscription Feed Cache: Kaŝmemoro de abonoj kaj fluoj
-    Subscription Feed Cache Description: Konservas venigitajn abonajn videaĵojn, videaĵetojn, tujelsendojn kaj afiŝojn. OpenTubeX rekreas ĝin je la sekva aktualigo de fluoj.
+    Subscription Feed Cache Description: Konservas venigitajn abonajn videaĵojn, videaĵetojn, tujelsendojn kaj afiŝojn. Malik-Tube rekreas ĝin je la sekva aktualigo de fluoj.
     Clear Subscription Feed Cache: Viŝi kaŝmemoron de abonoj kaj fluoj
     Clear Subscription Feed Cache Confirmation: Ĉu viŝi la kaŝmemoron de abonoj kaj fluoj?
     Subscription Feed Cache Effect: Abonfluoj eble aperos malplenaj ĝis ili aktualiĝos. Viaj abonoj kaj profiloj ne estos ŝanĝitaj.
     Session Search Cache: Seanca serĉa kaŝmemoro
     In Memory: En memoro
-    Session Search Cache Description: '{count} serĉo estas kaŝmemorita por pli rapida reena navigado. Ĉi tiu kaŝmemoro estas forĵetita kiam OpenTubeX fermiĝas. | {count} serĉoj estas kaŝmemoritaj por pli rapida reena navigado. Ĉi tiu kaŝmemoro estas forĵetita kiam OpenTubeX fermiĝas.'
+    Session Search Cache Description: '{count} serĉo estas kaŝmemorita por pli rapida reena navigado. Ĉi tiu kaŝmemoro estas forĵetita kiam Malik-Tube fermiĝas. | {count} serĉoj estas kaŝmemoritaj por pli rapida reena navigado. Ĉi tiu kaŝmemoro estas forĵetita kiam Malik-Tube fermiĝas.'
     Clear Session Search Cache: Viŝi seancan serĉan kaŝmemoron
     Clear Session Search Cache Confirmation: Ĉu viŝi la seancan serĉan kaŝmemoron?
     Session Search Cache Effect: Kaŝmemoritaj rezultpaĝoj estos forĵetitaj. La konservita serĉa historio ne estos ŝanĝita.
     HTTP Cache: HTTP-kaŝmemoro
-    HTTP Cache Description: Electron konservas retajn respondojn sur la disko, por ke ripetaj petoj povu ŝargiĝi sen reelŝuti la samajn datumojn. OpenTubeX rekreas ĉi tiun kaŝmemoron laŭbezone.
+    HTTP Cache Description: Electron konservas retajn respondojn sur la disko, por ke ripetaj petoj povu ŝargiĝi sen reelŝuti la samajn datumojn. Malik-Tube rekreas ĉi tiun kaŝmemoron laŭbezone.
     Managed By Electron: Administrata de Electron
     Clear HTTP Cache: Viŝi HTTP-kaŝmemoron
     Clear HTTP Cache Confirmation: Ĉu viŝi la HTTP-kaŝmemoron de Electron?
     HTTP Cache Effect: Bildoj kaj aliaj retaj rimedoj eble ŝargiĝos pli malrapide unufoje dum la kaŝmemoro rekonstruiĝas.
     Tab Image Cache: Langetaj bildetoj kaj kanalaj avataroj
-    Tab Image Cache Description: Konservas antaŭrigardajn bildojn kaj kanalajn avatarojn por malfermitaj kaj restarigitaj langetoj. OpenTubeX rekreas ilin dum langetoj estas uzataj.
+    Tab Image Cache Description: Konservas antaŭrigardajn bildojn kaj kanalajn avatarojn por malfermitaj kaj restarigitaj langetoj. Malik-Tube rekreas ilin dum langetoj estas uzataj.
     Clear Tab Image Cache: Viŝi langetan bildan kaŝmemoron
     Clear Tab Image Cache Confirmation: Ĉu viŝi langetajn bildetojn kaj kanalajn avatarojn?
     Tab Image Cache Effect: Langetaj bildoj eble malaperos mallonge kaj estos rekreitaj dum iliaj langetoj estas uzataj.
@@ -1376,7 +1376,7 @@ Settings:
     Search History Effect: Konservitaj serĉproponoj el viaj antaŭaj serĉoj malaperos. La aktuala seanca kaŝmemoro restos.
     Other User Data: Aliaj uzantaj datumoj
     Other Profile Files: Aliaj profilaj dosieroj
-    Other Profile Files Hint: Savkopioj, provizoraj dosieroj kaj profilaj eroj, kiujn OpenTubeX ankoraŭ ne rekonas.
+    Other Profile Files Hint: Savkopioj, provizoraj dosieroj kaj profilaj eroj, kiujn Malik-Tube ankoraŭ ne rekonas.
     Subscriptions And Profiles: Abonoj kaj profiloj
     Subscriptions And Profiles Description: Konservas abonitajn kanalojn, profilnomojn kaj profilan membrecon.
     Subscriptions And Profiles Effect: Ĉiuj abonoj kaj kromaj profiloj estos definitive forigitaj. Datumoj de la flua kaŝmemoro ankaŭ estos viŝitaj.
@@ -1480,7 +1480,7 @@ Settings:
     Settings could not be imported: "Ne eblis importi la agordojn"
     Some settings could not be imported: "Ne eblis importi ĉiujn agordojn ({failed} el {total} malsukcesis)"
     Scheduled backups: Planitaj savkopioj
-    Scheduled backup description: Konservi kompletajn ZIP-savkopiojn dum OpenTubeX estas malfermita. Maltrafitaj savkopioj ruliĝas je startigo. La limo validas nur por planitaj savkopioj en ĉi tiu dosierujo.
+    Scheduled backup description: Konservi kompletajn ZIP-savkopiojn dum Malik-Tube estas malfermita. Maltrafitaj savkopioj ruliĝas je startigo. La limo validas nur por planitaj savkopioj en ĉi tiu dosierujo.
     Choose backup folder: Elekti savkopian dosierujon
     No backup folder selected: Neniu savkopia dosierujo elektita
     Enable scheduled backups: Ŝalti planitajn savkopiojn
@@ -1522,10 +1522,10 @@ Settings:
     Profile Directory: Profila dosierujo
     Open Profile Directory: Malfermi profilan dosierujon
     Invalid JSON row, skipping item: Nevalida JSON en vico {row}, elemento estos saltita
-    Import subscriptions formats: 'Subtenataj formoj: OpenTubeX / FreeTube (.db), YouTube Takeout (.csv, .json, .opml), NewPipe (.json), savkopio de LibreTube aŭ elporto de FreeTube (.json)'
-    Import history formats: 'Subtenataj formoj: OpenTubeX / FreeTube (.db), YouTube Takeout (.json), savkopio de LibreTube (.json)'
-    Import playlists formats: 'Subtenataj formoj: OpenTubeX / FreeTube (.db), YouTube Takeout (.csv)'
-    Import search history formats: 'Subtenataj formoj: OpenTubeX / FreeTube (.db), YouTube Takeout (.json)'
+    Import subscriptions formats: 'Subtenataj formoj: Malik-Tube / FreeTube (.db), YouTube Takeout (.csv, .json, .opml), NewPipe (.json), savkopio de LibreTube aŭ elporto de FreeTube (.json)'
+    Import history formats: 'Subtenataj formoj: Malik-Tube / FreeTube (.db), YouTube Takeout (.json), savkopio de LibreTube (.json)'
+    Import playlists formats: 'Subtenataj formoj: Malik-Tube / FreeTube (.db), YouTube Takeout (.csv)'
+    Import search history formats: 'Subtenataj formoj: Malik-Tube / FreeTube (.db), YouTube Takeout (.json)'
     Channel playback speeds: Kanalaj ludrapidoj
     Import channel playback speeds: Enporti kanalajn ludrapidojn
     Channel playback speeds file: Dosiero de kanalaj ludrapidoj
@@ -1585,7 +1585,7 @@ Settings:
     Privacy Policy: Privateca politiko de ĉi tiu servilo
     Enhanced Privacy Enabled: Plibonigita privateco estas ŝaltita. La servilo konservas nur ĉifritajn sinkronigajn datumojn.
     Enhanced Privacy Unsupported: Averto — ĉi tiu servilo ne subtenas plibonigitan privatecon. Sinkronigitaj datumoj estas videblaj por ĝia operaciisto.
-    Description: Sinkronigi abonojn, profilojn, ludlistojn, spekthistorion kaj subtenatajn agordojn kun sinkroniga servilo de OpenTubeX aŭ LibreTube. Serviloj de LibreTube eble ne subtenas ĉiun sinkronigan funkcion.
+    Description: Sinkronigi abonojn, profilojn, ludlistojn, spekthistorion kaj subtenatajn agordojn kun sinkroniga servilo de Malik-Tube aŭ LibreTube. Serviloj de LibreTube eble ne subtenas ĉiun sinkronigan funkcion.
     Server URL: URL de sinkroniga servilo
     Checking Server: Kontrolado de la sinkroniga servilo…
     Server Unavailable: Ne eblas konektiĝi al ĉi tiu sinkroniga servilo. Kontrolu la URL kaj provu denove.
@@ -1626,7 +1626,7 @@ Settings:
     Approve Pairing: Aprobi parigon
     Try Again: Provi denove
     Scan Again: Skani denove
-    Camera Unavailable: OpenTubeX ne povis aliri kameraon. Kontrolu la kameraan permeson aŭ enigu la parigan kodon permane.
+    Camera Unavailable: Malik-Tube ne povis aliri kameraon. Kontrolu la kameraan permeson aŭ enigu la parigan kodon permane.
     Pairing Unsupported: Ĉi tiu sinkroniga servilo ne subtenas sekuran aparatan parigon.
     Pairing Failed: Aparata parigo malsukcesis. Provu denove kun nova kodo.
     Pairing Request Changed: La pariga peto ŝanĝiĝis, eksvalidiĝis aŭ jam estis uzita. Kreu novan kodon.
@@ -1648,7 +1648,7 @@ Settings:
     Disconnect: Malkonekti
     Delete Account: Forigi sinkronigan konton
     Delete Account Confirmation: Ĉu forigi la sinkronigan konton?
-    Delete Account Warning: Tio ĉi definitive forigas vian sinkronigan konton kaj ĉiujn datumojn konservitajn en ĉi tiu servilo. Viaj lokaj datumoj de OpenTubeX ne estos forigitaj.
+    Delete Account Warning: Tio ĉi definitive forigas vian sinkronigan konton kaj ĉiujn datumojn konservitajn en ĉi tiu servilo. Viaj lokaj datumoj de Malik-Tube ne estos forigitaj.
     Confirm Delete Account: Forigi konton
     Password Required: Pasvorto estas bezonata
     Account Deleted: Sinkroniga konto forigita
@@ -1720,7 +1720,7 @@ Settings:
     Server Update Required: Ĝisdatigu ĉi tiun servilon por subteni ĉifritan tujan sinkronigon.
     Log In with Provider: 'Ensaluti per {provider}'
     Log In with Single Sign-On: 'Ensaluti per unuopa ensaluto'
-    Continue in Browser: 'Daŭrigu en via retumilo. OpenTubeX daŭrigos kiam vi finos.'
+    Continue in Browser: 'Daŭrigu en via retumilo. Malik-Tube daŭrigos kiam vi finos.'
     Connected with Single Sign-On: 'Konektita per unuopa ensaluto'
     Delete Single Sign-On Account Hint: 'Via retumilo malfermiĝos, por ke vi konfirmu la forigon ĉe via ensaluta provizanto.'
   Proxy Settings:
@@ -1756,7 +1756,7 @@ Settings:
     Loaded Status: 'Blokitaj kanaloj: {blocked} · Markitaj kanaloj: {warned} · Ĝisdatigita: {date}'
   Diagnostics:
     Diagnostics: Diagnozo
-    Description: Dum diagnoza protokolado estas ŝaltita, OpenTubeX tenas lastatempajn protokolajn mesaĝojn en memoro, por ke vi povu aldoni ilin al cimraportoj. Ĝi neniam konservas aŭ sendas ilin per si mem, kaj malŝalti protokoladon forigas ilin. Raportoj ellasas kuketojn, ĵetonojn, IP-adresojn kaj URL-parametrojn, sed ili povas enhavi identigilojn de videaĵoj, kiujn vi ludis, do kontrolu raporton antaŭ ol kunhavigi ĝin.
+    Description: Dum diagnoza protokolado estas ŝaltita, Malik-Tube tenas lastatempajn protokolajn mesaĝojn en memoro, por ke vi povu aldoni ilin al cimraportoj. Ĝi neniam konservas aŭ sendas ilin per si mem, kaj malŝalti protokoladon forigas ilin. Raportoj ellasas kuketojn, ĵetonojn, IP-adresojn kaj URL-parametrojn, sed ili povas enhavi identigilojn de videaĵoj, kiujn vi ludis, do kontrolu raporton antaŭ ol kunhavigi ĝin.
     Enable Logging: Ŝalti diagnozan protokoladon
     Copy Report: Kopii raporton
     Save Report: Konservi raporton
@@ -1788,7 +1788,7 @@ Tutorial:
   Finish: Fini
   Done: Farite
   Welcome:
-    Title: Bonvenon al OpenTubeX
+    Title: Bonvenon al Malik-Tube
     Description: Komencu de nulo, aŭ alportu viajn abonojn, historion kaj ludlistojn el alia aplikaĵo aŭ sekurkopio.
     Start Fresh: Komenci de nulo
     Import Data: Enporti datumojn
@@ -1797,7 +1797,7 @@ Tutorial:
     Description: Elektu vian etoson, ekan paĝon kaj regionon. Vi povas ŝanĝi tiujn kaj pli en Agordoj iam ajn.
   Playback:
     Title: Ludado kaj privateco
-    Description: Elektu, kiel videaĵoj ludiĝas, ĉu OpenTubeX memoru, kion vi spektas, kaj kiujn komunumajn aldonaĵojn ĝi uzu.
+    Description: Elektu, kiel videaĵoj ludiĝas, ĉu Malik-Tube memoru, kion vi spektas, kaj kiujn komunumajn aldonaĵojn ĝi uzu.
   Navigation:
     Title: Via biblioteko ĉiam estas proksime
     Description: Uzu la navigadon por atingi abonojn, ludlistojn, historion kaj pli.
@@ -1888,8 +1888,8 @@ Channel:
   All Results: Ĉiuj
   Posts:
     Original post unavailable: Originala afiŝo ne disponeblas
-    Members-only video hidden by OpenTubeX: "Video nur por membroj kaŝita de OpenTubeX"
-    Video hidden by OpenTubeX because of its title: "Video kaŝita de OpenTubeX ĉar ĝia titolo enhavas kaŝitan tekston"
+    Members-only video hidden by Malik-Tube: "Video nur por membroj kaŝita de Malik-Tube"
+    Video hidden by Malik-Tube because of its title: "Video kaŝita de Malik-Tube ĉar ĝia titolo enhavas kaŝitan tekston"
     Correct: "Ĝuste"
     Incorrect: "Malĝuste"
   Show refresh errors: "Montri erarojn de aktualigo"
@@ -1950,7 +1950,7 @@ Video:
   Configure Restricted Playback Cookies Hint: Agordu kuketojn en Agordoj → Altnivela → Ekstera programaro → Kuketoj de yt-dlp.
   Try With Configured Cookies: Provi kun agorditaj kuketoj
   Restricted Playback Authentication Failed Template: 'yt-dlp ne povis aliri ĉi tiun videaĵon per la agorditaj kuketoj: {error}'
-  External DRM Protected: Videaĵoj protektitaj de DRM ne ludeblas en OpenTubeX, ĉar ili postulas proprietajn fermitkodajn komponaĵojn.
+  External DRM Protected: Videaĵoj protektitaj de DRM ne ludeblas en Malik-Tube, ĉar ili postulas proprietajn fermitkodajn komponaĵojn.
   Invalid Media URL: Nevalida aŭdvidaĵa URL
   External Media:
     Open Local Network Link: "Ĉu malfermi {url}? Ĉi tiu ligilo celas ĉi tiun komputilon aŭ vian lokan reton."
@@ -2504,7 +2504,7 @@ Tooltips:
     Rate Videos: "Montras butonojn por ŝati kaj malŝati videojn kaj afiŝojn. Por montri vian takson, ĉiu video, kiun vi malfermas, estas serĉata ĉe YouTube per via konto, do YouTube ekscias, kiujn videojn vi malfermas, eĉ se ili ne estas aldonitaj al via spekta historio. Taksoj de afiŝoj ne estas serĉataj, do montriĝas nur tiuj, kiujn vi faras ĉi tie."
   General Settings:
     Invidious Instance Credentials: 'Necesa nur se la nodo petas uzantnomon kaj pasvorton. Ili estas konservataj nur en ĉi tiu aparato kaj sendataj nur al ĉi tiu nodo.'
-    Reply Notifications: "OpenTubeX kontrolas la komentojn, kiujn vi observas, por novaj respondoj. Ĝi ankaŭ sciigas vin, kiam kreinto donas koron al unu el viaj komentoj. Komento restas observata ĝis pasas 30 tagoj sen novaj respondoj, koroj aŭ malfermo de vi. Ĝis 50 komentoj restas observataj, do observi pliajn ĉesigas la observadon de tiuj, kiuj estis neaktivaj plej longe. Observu ajnan komenton per la sonorila butono apud ĝi."
+    Reply Notifications: "Malik-Tube kontrolas la komentojn, kiujn vi observas, por novaj respondoj. Ĝi ankaŭ sciigas vin, kiam kreinto donas koron al unu el viaj komentoj. Komento restas observata ĝis pasas 30 tagoj sen novaj respondoj, koroj aŭ malfermo de vi. Ĝis 50 komentoj restas observataj, do observi pliajn ĉesigas la observadon de tiuj, kiuj estis neaktivaj plej longe. Observu ajnan komenton per la sonorila butono apud ĝi."
     Built-in Streams: |
       Aŭtomata ludas la plimulton de videoj per la visionOS-kliento de YouTube, kiu komenciĝas pli rapide kaj subtenas aŭtomatan kvaliton. Rektaj elsendoj kaj videoj, kiujn ĝi ne povas ludi, uzas SABR.
       Nur SABR ĉiam uzas la retan klienton de YouTube, kiu komenciĝas pli malrapide kaj ne havas aŭtomatan kvaliton.
@@ -2515,34 +2515,34 @@ Tooltips:
       VP9: ekvilibro inter efikeco kaj kongrueco, kutime disponebla ĝis la plej alta distingivo.
       H.264: la plej facile malkodebla en preskaŭ ĉiu aparato, sed ĝi uzas pli da datumoj kaj kutime ĉesas je 1080p.
       Ŝanĝoj validas por la sekva videaĵo. Se la preferata kodeko ne disponeblas, alia estas uzata.
-    Yattee Server: La yattee-server-servilo, el kiu OpenTubeX ŝargas videaĵojn, kanalojn, ludlistojn kaj serĉrezultojn. La uzantnomo kaj pasvorto estas konservataj nur en ĉi tiu aparato.
+    Yattee Server: La yattee-server-servilo, el kiu Malik-Tube ŝargas videaĵojn, kanalojn, ludlistojn kaj serĉrezultojn. La uzantnomo kaj pasvorto estas konservataj nur en ĉi tiu aparato.
     Proxy Videos Through Yattee Server: Plusendas video- kaj sonfluojn tra la servilo. Lasu ĉi tion ŝaltita krom se la servilo kunhavas vian interretan konekton, ĉar YouTube servas fluojn nur al la adreso, kiu petis ilin. Bildetoj ĉiam ŝargiĝas rekte de YouTube.
     Enable Tabs: Tenas la aktualan paĝon malfermita. Aliaj langetoj estas konservataj ĝis la aplikaĵo restartas; reŝaltu langetojn por restarigi ilin.
     Data Saver Thumbnails: Uzi bildetojn kun pli malalta distingivo por malpliigi datumuzon.
     Use AI Translation Completions: Plenigi mankojn en homaj tradukoj per teksto generita de AI. Homaj tradukoj ĉiam havas prioritaton.
     Automatically switch stream extraction methods: Provi yt-dlp se la integrita ludado malsukcesas, aŭ la integritan ludadon se yt-dlp malsukcesas.
     Stream Extraction Method: |
-      Elektu kiel OpenTubeX akiras videofluojn. yt-dlp devas esti disponebla kiam elektita.
+      Elektu kiel Malik-Tube akiras videofluojn. yt-dlp devas esti disponebla kiam elektita.
       Videaĵoj eble bezonos pli longe por komenciĝi kiam oni uzas yt-dlp.
     Avoid translation: |
       Malŝalti la aŭtomatan tradukadon de YouTube por titolo, priskribo kaj ĉapitroj de videaĵo.
       „Tuta aplikaĵo“ ankaŭ montras nomojn kaj priskribojn de kanaloj en ilia originala lingvo.
       Tro multaj petoj, ekzemple venigado de videaĵaj titoloj tra listoj, povas provizore
       malbonigi la fidindecon de la aplikaĵo.
-    Always Use Backup Media Server: Fluigas videaĵojn el la rezerva servilo, kiun YouTube nomas, anstataŭ el la asignita, ekzemple kiam la kaŝmemoro de via interreta provizanto ofte estas malrapida. Alie OpenTubeX ŝanĝas nur kiam la asignita servilo ne respondas.
+    Always Use Backup Media Server: Fluigas videaĵojn el la rezerva servilo, kiun YouTube nomas, anstataŭ el la asignita, ekzemple kiam la kaŝmemoro de via interreta provizanto ofte estas malrapida. Alie Malik-Tube ŝanĝas nur kiam la asignita servilo ne respondas.
     Show Thumbnail Previews: Montri movbildajn antaŭrigardojn kiam la kursoro estas super bildetoj de videaĵoj.
     Startup Behavior: |
-      Elektu kion OpenTubeX faras kiam ĝi startas.
+      Elektu kion Malik-Tube faras kiam ĝi startas.
       Ŝargi ĉiujn langetojn tuj restarigas ĉiun konservitan langeton, sed fonaj langetoj ne aŭtomate ludos videaĵojn.
-      Ŝargi antaŭe ŝargitajn langetojn reŝargas la langetojn, kiuj estis ŝargitaj kiam OpenTubeX fermiĝis, kaj lasas la aliajn malŝargitaj.
+      Ŝargi antaŭe ŝargitajn langetojn reŝargas la langetojn, kiuj estis ŝargitaj kiam Malik-Tube fermiĝis, kaj lasas la aliajn malŝargitaj.
       Ŝargi la lastan aktivan langeton restarigas la antaŭan seancon kun la aliaj langetoj malfermitaj sed malŝargitaj; ili ŝargiĝas kiam vi alklakas ilin.
       Komenci kun malplena seanco preterlasas la konservitajn langetojn kaj malfermas novan fenestron.
     Close Window With Last Tab: Kiam malŝaltita, fermi la lastan langeton anstataŭe malfermas novan langeton, do la fenestro restas malfermita ĝis vi fermas ĝin.
-    Remember Tab Navigation History: La reena kaj antaŭena navigada historio de ĉiu langeto estas konservata kaj restarigata kiam OpenTubeX restartas.
-    Notifications: Elektu kiel OpenTubeX sciigas vin pri rektaj elsendoj, novaj alŝutoj kaj aŭtomataj elŝutoj. Kun Sistemo kaj en la aplikaĵo, sciigoj aperas en OpenTubeX dum vi uzas ĝin kaj alie kiel sistemaj sciigoj, kaj la sonorilo konservas ilin. Malŝaltitaj ankaŭ kaŝas la sciigajn agordojn.
+    Remember Tab Navigation History: La reena kaj antaŭena navigada historio de ĉiu langeto estas konservata kaj restarigata kiam Malik-Tube restartas.
+    Notifications: Elektu kiel Malik-Tube sciigas vin pri rektaj elsendoj, novaj alŝutoj kaj aŭtomataj elŝutoj. Kun Sistemo kaj en la aplikaĵo, sciigoj aperas en Malik-Tube dum vi uzas ĝin kaj alie kiel sistemaj sciigoj, kaj la sonorilo konservas ilin. Malŝaltitaj ankaŭ kaŝas la sciigajn agordojn.
     Ignore System Haptics Setting: Vibri ĉe longaj premoj kaj gestoj, eĉ kiam tuŝa reago estas malŝaltita en la agordoj de Android.
   Proxy Settings:
-    IP Block Recovery Script Path: Vojo al skriptodosiero rulota kiam IP-bloko estas detektita. OpenTubeX atendas ĝis ĝi finiĝas, poste reŝargas la videaĵon. Se retropaŝo estas ŝaltita, ĝi ruliĝas nur kiam ankaŭ la retropaŝo malsukcesas.
+    IP Block Recovery Script Path: Vojo al skriptodosiero rulota kiam IP-bloko estas detektita. Malik-Tube atendas ĝis ĝi finiĝas, poste reŝargas la videaĵon. Se retropaŝo estas ŝaltita, ĝi ruliĝas nur kiam ankaŭ la retropaŝo malsukcesas.
   Player Settings:
     Rewind on Resume: "Saltas tiom da sekundoj malantaŭen kiam vi daŭrigas paŭzitan videon, por ke vi revidu la lastajn momentojn. Agordu al 0 por malŝalti."
     Minimum Pause Before Rewinding: "Malantaŭeniras nur kiam la video estis paŭzita almenaŭ tiom longe. Agordu al 0 por malantaŭeniri post ĉiu paŭzo."
@@ -2582,17 +2582,17 @@ Tooltips:
     Concurrent Downloads: La maksimuma nombro de yt-dlp-taskoj, kiuj povas ruliĝi samtempe.
     Bandwidth Limit: Limigas la kunigitan transigan rapidon de la vico dividante ĉi tiun limon inter samtempaj taskoj. Enigu 0 por neniu limo.
   External Software Settings:
-    yt-dlp Source: OpenTubeX povas aŭ uzi la yt-dlp instalitan en via sistemo aŭ elŝuti kaj administri sian propran kopion de yt-dlp, kiu estas konservata en la dosierujo de uzantaj datumoj.
-    yt-dlp Channel: Elektu kiun eldonkanalon de yt-dlp OpenTubeX elŝutas kaj administras. Stabila estas rekomendata por plej multaj uzantoj.
-    FFmpeg Source: OpenTubeX povas aŭ uzi FFmpeg kaj FFprobe instalitajn en via sistemo aŭ elŝuti kaj administri siajn proprajn statikajn kompilaĵojn, kiuj estas konservataj en la dosierujo de uzantaj datumoj.
+    yt-dlp Source: Malik-Tube povas aŭ uzi la yt-dlp instalitan en via sistemo aŭ elŝuti kaj administri sian propran kopion de yt-dlp, kiu estas konservata en la dosierujo de uzantaj datumoj.
+    yt-dlp Channel: Elektu kiun eldonkanalon de yt-dlp Malik-Tube elŝutas kaj administras. Stabila estas rekomendata por plej multaj uzantoj.
+    FFmpeg Source: Malik-Tube povas aŭ uzi FFmpeg kaj FFprobe instalitajn en via sistemo aŭ elŝuti kaj administri siajn proprajn statikajn kompilaĵojn, kiuj estas konservataj en la dosierujo de uzantaj datumoj.
     Managed Tool Updates: Elektu ĉu administrataj iloj ĝisdatiĝas aŭtomate, demandas antaŭ ĝisdatigo aŭ nur ĝisdatiĝas per la permanaj butonoj. Mankantaj iloj ankoraŭ estas elŝutataj kiam necesas.
-    yt-dlp Executable Path: Defaŭlte, OpenTubeX supozas, ke yt-dlp troveblas per la ĉirkaŭaĵa variablo PATH. Se necese, eblas difini laŭmendan vojon ĉi tie.
+    yt-dlp Executable Path: Defaŭlte, Malik-Tube supozas, ke yt-dlp troveblas per la ĉirkaŭaĵa variablo PATH. Se necese, eblas difini laŭmendan vojon ĉi tie.
     Cookie Source: Elektu ĉu yt-dlp legu Netscape-kuketan dosieron aŭ kuketojn el instalita retumilo por aŭtentigita ludado.
     Cookie File: Elektu kuketan dosieron en Netscape-formo por aŭtentigita ludado.
-    Browser for Cookies: Retumila subteno estas legata el la elektita plenumeblo de yt-dlp. OpenTubeX petas yt-dlp legi ĉi tiun retumilon kiam aŭtentigita ludado estas petata.
+    Browser for Cookies: Retumila subteno estas legata el la elektita plenumeblo de yt-dlp. Malik-Tube petas yt-dlp legi ĉi tiun retumilon kiam aŭtentigita ludado estas petata.
     Browser Profile: Nedeviga nomo aŭ dosierujo de retumila profilo. Lasu malplena por uzi la plej lastatempe aliritan profilon.
     Use Cookies For: Elektu, por kio yt-dlp uzas la agorditajn kuketojn. Ludado uzas ilin ĉiam kiam yt-dlp elĉerpas fluojn, sen ŝanĝi la metodon de fluelĉerpado al yt-dlp. Kun yt-dlp elektita, formoj nur por kontoj eble disponebliĝos, inkluzive de la plibonigita bitrapido de YouTube Premium kiam la konto havas aliron. Subtekstoj ankaŭ inkluzivas aŭtomatajn tradukojn.
-    FFmpeg Executable Path: FFmpeg necesas por kunfandi apartajn video- kaj sonfluojn kaj por sonkonvertado. Defaŭlte, OpenTubeX supozas, ke FFmpeg troveblas per la ĉirkaŭaĵa variablo PATH. Se necese, eblas difini laŭmendan vojon ĉi tie.
+    FFmpeg Executable Path: FFmpeg necesas por kunfandi apartajn video- kaj sonfluojn kaj por sonkonvertado. Defaŭlte, Malik-Tube supozas, ke FFmpeg troveblas per la ĉirkaŭaĵa variablo PATH. Se necese, eblas difini laŭmendan vojon ĉi tie.
   Distraction Free Settings:
     Hide Watched in Search and Recommendations: "Kaŝas spektitajn videaĵojn el serĉrezultoj, el Sekve en la spekta paĝo kaj el YouTube-rekomendoj en la Hejmo. Aŭtomata ludado ankaŭ preterlasas ilin."
     Hide Playlist Stats: Kaŝas la nombron de videoj, la nombron de spektoj, la daton de la lasta ĝisdatigo kaj la tutan daŭron en ludlistaj paĝoj.
@@ -2608,20 +2608,20 @@ Tooltips:
     Blocked Items: Kaŝi forigas videaĵojn, ludlistojn kaj kanalojn, kiuj kongruas kun la subaj listoj. Nebuligi montras ilin nebulaj ĝis vi malkaŝas ilin. Montri ignoras la listojn.
   Subscription Settings:
     Refresh These Feeds Together: "Kiam vi refreŝigas unu el la markitaj fluoj, la aliaj markitaj fluoj refreŝiĝas tuj poste. Aŭtomataj refreŝigoj ankoraŭ sekvas la propran intervalon de ĉiu fluo."
-    Fetch Feed on Startup: Kiam ŝaltita, OpenTubeX aŭtomate venigos vian abonfluon je startigo kaj kiam nova fenestro malfermiĝas.
+    Fetch Feed on Startup: Kiam ŝaltita, Malik-Tube aŭtomate venigos vian abonfluon je startigo kaj kiam nova fenestro malfermiĝas.
     Show New Content Feed: Montras langeton "Nova" kun eroj de la abonfluo, kiuj ne ĉeestis dum la antaŭa venigo.
     Enable RSS Feeds: Montras RSS-langeton sur la paĝo de abonoj kun la eroj de RSS- aŭ Atom-fluoj, por ke vi povu sekvi kreantojn en aliaj platformoj. Ĝiaj eroj malfermiĝas per yt-dlp.
     Show New Content Indicators: Montras malgrandan punkton apud eroj de la abonfluo, kiuj ne ĉeestis dum la antaŭa venigo.
     Show Scheduled Live Streams / Premieres First: Tenas venontajn tujelsendojn kaj premierojn supre de la abonfluo. Kiam malŝaltita, ili restas ĉe sia anonca pozicio ĝis ili komenciĝas. Aktualigu la abonfluon unufoje post malŝalto por akiri anoncajn datojn de ekzistantaj planitaj eroj.
-    Auto Refresh Interval: Kiom ofte OpenTubeX aŭtomate aktualigas vian abonfluon dum la aplikaĵo estas malfermita. Ĉe Android, nenula intervalo ankaŭ aktualigas ĝin dum la aplikaĵo estas fermita.
-    Refresh Subscriptions While App Is Closed: Aktualigas fluojn laŭ viaj elektitaj agordoj. Ĉe labortablo, OpenTubeX restas en la taskopleto ĝis vi eliras. Android regas kiam fonaj aktualigoj ruliĝas.
-    Notify About New Uploads: Montras sistemajn sciigojn en ĉi tiu aparato por kanaloj, kies sciigojn vi ŝaltis en iliaj abonaj agordoj. OpenTubeX kontrolas novan enhavon kiam abonoj aktualiĝas, do elektu intervalon de aŭtomata aktualigo. Por esti sciigita dum la aplikaĵo estas fermita, ankaŭ ŝaltu aktualigadon dum la aplikaĵo estas fermita.
-    RSS Feeds Auto Refresh Interval: Kiom ofte OpenTubeX aŭtomate aktualigas viajn RSS-fluojn dum la aplikaĵo estas malfermita.
+    Auto Refresh Interval: Kiom ofte Malik-Tube aŭtomate aktualigas vian abonfluon dum la aplikaĵo estas malfermita. Ĉe Android, nenula intervalo ankaŭ aktualigas ĝin dum la aplikaĵo estas fermita.
+    Refresh Subscriptions While App Is Closed: Aktualigas fluojn laŭ viaj elektitaj agordoj. Ĉe labortablo, Malik-Tube restas en la taskopleto ĝis vi eliras. Android regas kiam fonaj aktualigoj ruliĝas.
+    Notify About New Uploads: Montras sistemajn sciigojn en ĉi tiu aparato por kanaloj, kies sciigojn vi ŝaltis en iliaj abonaj agordoj. Malik-Tube kontrolas novan enhavon kiam abonoj aktualiĝas, do elektu intervalon de aŭtomata aktualigo. Por esti sciigita dum la aplikaĵo estas fermita, ankaŭ ŝaltu aktualigadon dum la aplikaĵo estas fermita.
+    RSS Feeds Auto Refresh Interval: Kiom ofte Malik-Tube aŭtomate aktualigas viajn RSS-fluojn dum la aplikaĵo estas malfermita.
     Faster Subscription Refresh: "Unue kontrolas la RSS-fluon de ĉiu kanalo kaj ŝargas videojn, Shorts kaj rektajn elsendojn nur de kanaloj kun novaj alŝutoj. Aŭtomataj aktualigoj ankaŭ preterlasas kanalojn ŝargitajn en la lastaj 10 minutoj. Por kanaloj sen novaj alŝutoj, spektokvantoj, forigitaj videoj kaj ŝanĝitaj titoloj ĝisdatiĝas nur ĉiujn kelkajn horojn, kaj novaj alŝutoj eble aperos poste, kiam la RSS-fluo malfruas. Ne disponebla kun la Invidious-API."
     Show Collaborations From Other Channels: "Ankaŭ montras videojn, kiujn kanaloj abonitaj de vi faris kune kun alia kanalo, kiu alŝutis ilin. YouTube listigas ilin nur en la langeto Hejmo de kanalo, do aktualigo de videoj kontrolas maksimume kelkajn kanalojn, kaj novaj povas aperi nur post tago aŭ pli. Troviĝas nur la plej novaj kunlaboraĵoj montritaj tie, kelkaj kanaloj montras neniun, kaj iliaj publikigaj datoj estas proksimumaj. Ne disponebla kun la API de Invidious."
-    Platforms Auto Refresh Interval: Kiom ofte OpenTubeX aŭtomate aktualigas la kanalojn, kiujn vi sekvas en aliaj platformoj, dum la aplikaĵo estas malfermita.
+    Platforms Auto Refresh Interval: Kiom ofte Malik-Tube aŭtomate aktualigas la kanalojn, kiujn vi sekvas en aliaj platformoj, dum la aplikaĵo estas malfermita.
     Enable Twitch Page: Ebligas al vi malfermi la Twitch-paĝon el la navigado kaj la komanda paletro. Tie vi povas foliumi popularajn kategoriojn kaj rektajn kanalojn kaj serĉi en Twitch.
-    Twitch Notify When Live: Sciigas vin kiam unu el viaj sekvataj Twitch-kanaloj komencas elsendi. OpenTubeX kontrolas ĉiujn kelkajn minutojn dum ĝi estas malfermita, kaj ankaŭ dum ĝi estas fermita, se ĝi tiam aktualigas abonojn.
+    Twitch Notify When Live: Sciigas vin kiam unu el viaj sekvataj Twitch-kanaloj komencas elsendi. Malik-Tube kontrolas ĉiujn kelkajn minutojn dum ĝi estas malfermita, kaj ankaŭ dum ĝi estas fermita, se ĝi tiam aktualigas abonojn.
   Theme Settings:
     Toggle Playback With Tab Icon: Alklako sur la piktogramo de langeto kun ludata aŭ paŭzigita video paŭzigas aŭ daŭrigas ĝin sen ŝanĝi al tiu langeto.
     Only Show Important Notifications: Kaŝas sciigojn en la aplikaĵo, kiuj nur konfirmas agon aŭ raportas staton, inkluzive de tiuj, kiuj proponas Malfari. Eraroj, avertoj, memorigoj, kiujn vi agordis, kaj sciigoj, kiuj petas decidon, ekzemple ĝisdatigaj invitoj, ankoraŭ aperas. Fona progreso, ekzemple aktualigo de abonoj, montriĝas en la ĝenerala progresbreto anstataŭ kiel sciigo. Sistemaj sciigoj ne estas tuŝitaj.
@@ -2644,7 +2644,7 @@ Yattee Server:
   Errors:
     Invalid credentials: La Yattee-servilo rifuzis la uzantnomon aŭ pasvorton. Kontrolu ilin en Agordoj → Altnivela.
     Rate limited: La Yattee-servilo blokas ensalutojn post tro multaj malsukcesaj provoj. Provu denove poste.
-    Streams not relayed: La Yattee-servilo ne plusendis la fluojn de ĉi tiu videaĵo. Dum videaĵoj estas prokurataj tra la servilo, OpenTubeX ne konektiĝas rekte al YouTube.
+    Streams not relayed: La Yattee-servilo ne plusendis la fluojn de ĉi tiu videaĵo. Dum videaĵoj estas prokurataj tra la servilo, Malik-Tube ne konektiĝas rekte al YouTube.
     Not configured: Enigu la URL de via Yattee-servilo en Agordoj → Altnivela.
     HTTPS required: Android povas ludi videaĵojn nur de Yattee-serviloj, kiuj uzas HTTPS.
     Streams unavailable: Ne eblis ŝargi la fluojn de ĉi tiu videaĵo el la Yattee-servilo. Uzu "Kontroli konekton" en Agordoj → Altnivela por kontroli la servilon.
@@ -2878,11 +2878,11 @@ App Icon:
   Title: Piktogramo de la aplikaĵo
   Error: Ne eblas ŝargi aŭ ŝanĝi la piktogramon de la aplikaĵo
   Running Only Hint: "Validas por malfermitaj fenestroj. Via doko, panelo aŭ lanĉilo eble daŭre montros la originalan piktogramon."
-  Windows Hint: "Ankaŭ ŝanĝas la ligilojn al OpenTubeX. Alpinglitaj piktogramoj en la taskobreto ĝisdatiĝas post kiam vi elsalutas aŭ restartigas Windows."
+  Windows Hint: "Ankaŭ ŝanĝas la ligilojn al Malik-Tube. Alpinglitaj piktogramoj en la taskobreto ĝisdatiĝas post kiam vi elsalutas aŭ restartigas Windows."
 App Lock:
   Title: "Aplika ŝloso"
   Enable: "Postuli ekranŝloson"
-  Enable Tooltip: "Petas vian fingrospuron, vizaĝon, PIN-kodon, ŝablonon aŭ pasvorton kiam vi revenas al OpenTubeX. En Android 13 kaj pli novaj, lastaj aplikaĵoj ankaŭ ne plu montras antaŭrigardon de la aplikaĵo."
+  Enable Tooltip: "Petas vian fingrospuron, vizaĝon, PIN-kodon, ŝablonon aŭ pasvorton kiam vi revenas al Malik-Tube. En Android 13 kaj pli novaj, lastaj aplikaĵoj ankaŭ ne plu montras antaŭrigardon de la aplikaĵo."
   Lock After: "Ŝlosi post"
   Immediately: "Tuj"
   1 Minute: "1 minuto"
@@ -2891,9 +2891,9 @@ App Lock:
   1 Hour: "1 horo"
   Unavailable: "Agordu ekranŝloson en la agordoj de Android por uzi aplikan ŝloson."
   Error: "Ne eblas ŝanĝi la aplikan ŝloson"
-  Locked: "OpenTubeX estas ŝlosita"
+  Locked: "Malik-Tube estas ŝlosita"
   Unlock: "Malŝlosi"
-  Prompt Title: "Malŝlosi OpenTubeX"
+  Prompt Title: "Malŝlosi Malik-Tube"
 
 Tray:
   Hide All Windows: Kaŝi ĉiujn fenestrojn
@@ -2936,11 +2936,11 @@ Form Inputs:
 Storage Startup Error:
   Title: Ne eblis ŝargi datumojn de la aplikaĵo
   Message: Liberigu konservejon de la aparato kaj provu denove. Sinkronigo estas paŭzigita ĝis viaj datumoj estos ŝargitaj.
-  Web Message: "Se OpenTubeX estas malfermita en alia langeto, fermu ĝin kaj reprovu."
-  Insecure Web Message: "OpenTubeX povas konservi viajn datumojn nur kiam ĝi estas malfermita per HTTPS aŭ ĉe localhost. Anstataŭe malfermu ĉi tiun adreson per https://."
+  Web Message: "Se Malik-Tube estas malfermita en alia langeto, fermu ĝin kaj reprovu."
+  Insecure Web Message: "Malik-Tube povas konservi viajn datumojn nur kiam ĝi estas malfermita per HTTPS aŭ ĉe localhost. Anstataŭe malfermu ĉi tiun adreson per https://."
   Retry: Reprovi
-  In Use Title: "OpenTubeX estas malfermita en alia langeto"
-  In Use Message: "OpenTubeX uzeblas nur en unu langeto samtempe. Se vi uzas ĝin ĉi tie, ĝi fermiĝos en la alia langeto."
+  In Use Title: "Malik-Tube estas malfermita en alia langeto"
+  In Use Message: "Malik-Tube uzeblas nur en unu langeto samtempe. Se vi uzas ĝin ĉi tie, ĝi fermiĝos en la alia langeto."
   Use Here: "Uzi ĉi tie"
 Native Permissions:
   Local Network Denied: La permeso por proksimaj aparatoj estis rifuzita.

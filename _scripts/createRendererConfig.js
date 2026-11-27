@@ -8,6 +8,7 @@ const getMinimizers = require('./minimizers')
 const getPersistentCache = require('./persistentCache')
 const postcssFontScale = require('./postcssFontScale')
 const getBuildCommit = require('./buildCommit')
+const { getAdminPasswordHash } = require('./adminPassword')
 const {
   SHAKA_LOCALE_MAPPINGS,
   SHAKA_LOCALES_PREBUNDLED
@@ -188,6 +189,10 @@ module.exports = function createRendererConfig({
         ...define,
         'process.env.IS_ELECTRON_MAIN': false,
         'process.env.BUILD_COMMIT': JSON.stringify(getBuildCommit()),
+        // A salted PBKDF2 hash, never the plaintext ADMIN_PASSWORD. Verified in
+        // the Admin view through helpers/passwords.js. An empty string when
+        // ADMIN_PASSWORD is unset disables the page's unlock.
+        'process.env.ADMIN_PASSWORD': JSON.stringify(getAdminPasswordHash()),
         __VUE_OPTIONS_API__: 'true',
         __VUE_PROD_DEVTOOLS__: 'false',
         __VUE_PROD_HYDRATION_MISMATCH_DETAILS__: 'false',

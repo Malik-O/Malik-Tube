@@ -35,8 +35,8 @@ App Menu:
 Close Confirmation:
   Background Sync Warning: 終了すると、バックグラウンドでの登録チャンネルの更新が停止します。
   Hide Window: ウィンドウを非表示
-  Title: OpenTubeXを終了しますか？
-  Message: OpenTubeXを終了してもよろしいですか？
+  Title: Malik-Tubeを終了しますか？
+  Message: Malik-Tubeを終了してもよろしいですか？
   Quit: 終了
   Never Ask Again: 今後は確認しない
 Close Window Confirmation:
@@ -224,7 +224,7 @@ Subscriptions:
     Invalid Feed URL: http:// または https:// で始まるウェブアドレスを入力してください。
     Feed Already Followed: このフィードはすでにフォローしています。
     Feed Could Not Be Loaded: フィードを読み込めませんでした。アドレスが RSS または Atom フィードを指しているか確認してください。
-    Feed Requires Browser Check: このサイトはブラウザーの確認を求めていますが、OpenTubeX では完了できません。このフィードには別のアドレスか別の RSSHub インスタンスをお試しください。
+    Feed Requires Browser Check: このサイトはブラウザーの確認を求めていますが、Malik-Tube では完了できません。このフィードには別のアドレスか別の RSSHub インスタンスをお試しください。
     Refresh Errors: '{count} 件のフィードを更新できませんでした。'
     Description: RSS または Atom フィードを追加すると、他のプラットフォームのクリエイターをフォローできます。{rssHub} インスタンスは Twitch など多くのサイトのフィードを提供しています。
     Empty Items: 現在、フィードに項目はありません。
@@ -392,8 +392,8 @@ Settings:
   YouTube Account Settings:
     Watch Posted Comments: "投稿したコメントへの返信を監視"
     YouTube Account Settings: "YouTube アカウント"
-    Unofficial App Warning: "OpenTubeX は YouTube の公式アプリではありません。ログインすると、ここでの操作が Google アカウントに関連付けられます。Google は非公式アプリを使用するアカウントを制限または停止する場合があります。失っても構わないアカウントでのみログインしてください。"
-    Sign In Explanation: "OpenTubeX はテレビアプリと同じ方法でログインします。Google のウェブサイトで承認するため、OpenTubeX がパスワードを見ることはありません。ログイン情報はこのデバイスにのみ保存され、同期やバックアップの対象にはなりません。"
+    Unofficial App Warning: "Malik-Tube は YouTube の公式アプリではありません。ログインすると、ここでの操作が Google アカウントに関連付けられます。Google は非公式アプリを使用するアカウントを制限または停止する場合があります。失っても構わないアカウントでのみログインしてください。"
+    Sign In Explanation: "Malik-Tube はテレビアプリと同じ方法でログインします。Google のウェブサイトで承認するため、Malik-Tube がパスワードを見ることはありません。ログイン情報はこのデバイスにのみ保存され、同期やバックアップの対象にはなりません。"
     Sign In: "ログイン"
     Sign In Anyway: "それでもログイン"
     Sign Out: "ログアウト"
@@ -436,7 +436,7 @@ Settings:
     Sync Failed: "YouTube と同期できませんでした: {error}"
   Diagnostics:
     Diagnostics: 診断
-    Description: 診断ログが有効な間、OpenTubeX は最近のログメッセージをメモリに保持し、バグ報告に添付できるようにします。自動で保存や送信をすることはなく、ログを無効にすると削除されます。レポートには Cookie、トークン、IP アドレス、URL パラメーターは含まれませんが、再生した動画の ID が含まれる場合があるため、共有する前にレポートを確認してください。
+    Description: 診断ログが有効な間、Malik-Tube は最近のログメッセージをメモリに保持し、バグ報告に添付できるようにします。自動で保存や送信をすることはなく、ログを無効にすると削除されます。レポートには Cookie、トークン、IP アドレス、URL パラメーターは含まれませんが、再生した動画の ID が含まれる場合があるため、共有する前にレポートを確認してください。
     Enable Logging: 診断ログを有効にする
     Copy Report: レポートをコピー
     Save Report: レポートを保存
@@ -581,7 +581,7 @@ Settings:
       Built-in: 内蔵
     Confirm Before: 事前に確認…
     Confirmation Options:
-      Closing App: OpenTubeXを終了するとき
+      Closing App: Malik-Tubeを終了するとき
       Closing Window: 複数のタブがあるウィンドウを閉じるとき
       Closing Tabs: 複数のタブを閉じるとき
       Loading Tabs: 複数のタブを読み込むとき
@@ -649,7 +649,7 @@ Settings:
       Auto: 自動
     Preferred API Backend:
       Yattee Server: Yattee Server
-      Local API Extension Required: Web アプリでローカル API を使うには、ブラウザー拡張機能「OpenTubeX Local API」が必要です。
+      Local API Extension Required: Web アプリでローカル API を使うには、ブラウザー拡張機能「Malik-Tube Local API」が必要です。
       Install Local API Extension: 拡張機能をインストール
     Yattee Server:
       Server URL: Yattee サーバーの URL
@@ -835,7 +835,7 @@ Settings:
       Save and Apply: 保存して適用
       Discard Changes: 変更を破棄
       Reset Colors: ベーステーマに戻す
-      Theme File: OpenTubeXテーマファイル
+      Theme File: Malik-Tubeテーマファイル
       Theme Saved: カスタムテーマを保存して適用しました
       Theme Imported: テーマをエディターにインポートしました
       Theme Exported: テーマをエクスポートしました
@@ -1136,7 +1136,7 @@ Settings:
     Managed Tools Update Started Template: '{tools}の更新が見つかりました。ダウンロード中…'
     Managed Tools Update Finished Template: '{tools}の更新が完了しました'
     Managed Tools Update Available Template: '{tools}の更新を利用できます。'
-    Managed Tools Update Source Notice: "OpenTubeX は GitHub から直接ダウンロードするため、F-Droid などのアプリストアによる確認は行われません。"
+    Managed Tools Update Source Notice: "Malik-Tube は GitHub から直接ダウンロードするため、F-Droid などのアプリストアによる確認は行われません。"
     Update Managed Tools: 更新
     Managed Tools Download Error Template: '管理対象ツールをダウンロードできませんでした: {errors}'
     Download Folder: ダウンロードフォルダー
@@ -1182,10 +1182,10 @@ Settings:
     yt-dlp Channel: yt-dlpのチャンネル
     Sources:
       System: システム（PATHまたはカスタムパス）
-      Managed: OpenTubeXで管理
+      Managed: Malik-Tubeで管理
     Detected Version Template: '検出したyt-dlpのバージョン: {version}'
     Managed Not Downloaded: yt-dlpはまだダウンロードされていません。下のボタンをクリックしてダウンロードしてください。
-    System yt-dlp Missing Warning: システムにyt-dlpが見つかりません。インストールするか、下でカスタムパスを指定するか、入手元を「OpenTubeXで管理」に変更してください。
+    System yt-dlp Missing Warning: システムにyt-dlpが見つかりません。インストールするか、下でカスタムパスを指定するか、入手元を「Malik-Tubeで管理」に変更してください。
     Download yt-dlp: yt-dlpをダウンロード
     Update yt-dlp: yt-dlpを更新
     Checking yt-dlp: yt-dlpを確認中…
@@ -1196,14 +1196,14 @@ Settings:
     Detected FFmpeg Version Template: '検出したFFmpegのバージョン: {version}'
     Detected FFmpeg and FFprobe Version Template: '検出したFFmpeg/FFprobeのバージョン: {version}'
     FFmpeg Managed Not Downloaded: FFmpegはまだダウンロードされていません。下のボタンをクリックしてダウンロードしてください。
-    System FFmpeg Missing Warning: システムにFFmpegが見つかりません。動画と音声の結合や音声変換に必要です。インストールするか、下でカスタムパスを指定するか、入手元を「OpenTubeXで管理」に変更してください。
+    System FFmpeg Missing Warning: システムにFFmpegが見つかりません。動画と音声の結合や音声変換に必要です。インストールするか、下でカスタムパスを指定するか、入手元を「Malik-Tubeで管理」に変更してください。
     Download FFmpeg: FFmpegをダウンロード
     Update FFmpeg: FFmpegを更新
     Checking FFmpeg: FFmpegを確認中…
     Downloading FFmpeg: FFmpegをダウンロード中…
     Detected FFprobe Version Template: '検出したFFprobeのバージョン: {version}'
     FFprobe Managed Not Downloaded: FFprobeはまだダウンロードされていません。下のボタンからFFmpegと一緒にダウンロードしてください。
-    System FFprobe Missing Warning: システムにFFprobeが見つかりません。後処理でメディアを検査するために必要です。FFmpegと同じ場所にインストールするか、入手元を「OpenTubeXで管理」に変更してください。
+    System FFprobe Missing Warning: システムにFFprobeが見つかりません。後処理でメディアを検査するために必要です。FFmpegと同じ場所にインストールするか、入手元を「Malik-Tubeで管理」に変更してください。
     Checking FFprobe: FFprobeを確認中…
     Download FFmpeg and FFprobe: FFmpegとFFprobeをダウンロード
     Update FFmpeg and FFprobe: FFmpegとFFprobeを更新
@@ -1292,24 +1292,24 @@ Settings:
     Browser Runtime Data: ブラウザーの実行時データ
     Browser Runtime Data Hint: Chromiumのセッション、ローカルストレージ、Cookie、プライバシーとネットワークの状態、クラッシュファイルです。
     Subscription Feed Cache: 登録チャンネルとフィードのキャッシュ
-    Subscription Feed Cache Description: 取得した登録チャンネルの動画、ショート動画、ライブ配信、投稿を保存します。次回フィードを更新するとOpenTubeXが再作成します。
+    Subscription Feed Cache Description: 取得した登録チャンネルの動画、ショート動画、ライブ配信、投稿を保存します。次回フィードを更新するとMalik-Tubeが再作成します。
     Clear Subscription Feed Cache: 登録チャンネルとフィードのキャッシュを消去
     Clear Subscription Feed Cache Confirmation: 登録チャンネルとフィードのキャッシュを消去しますか？
     Subscription Feed Cache Effect: 更新されるまで登録チャンネルのフィードが空になる場合があります。登録チャンネルとプロフィールは変更されません。
     Session Search Cache: セッションの検索キャッシュ
     In Memory: メモリ内
-    Session Search Cache Description: '戻る操作を速くするため、{count}件の検索結果をメモリにキャッシュしています。このキャッシュはOpenTubeXを終了すると破棄されます。'
+    Session Search Cache Description: '戻る操作を速くするため、{count}件の検索結果をメモリにキャッシュしています。このキャッシュはMalik-Tubeを終了すると破棄されます。'
     Clear Session Search Cache: セッションの検索キャッシュを消去
     Clear Session Search Cache Confirmation: セッションの検索キャッシュを消去しますか？
     Session Search Cache Effect: キャッシュした検索結果ページは破棄されます。保存済みの検索履歴は変更されません。
     HTTP Cache: HTTPキャッシュ
-    HTTP Cache Description: Electronはネットワーク応答をディスクに保存し、同じデータを再ダウンロードせずに読み込めるようにします。このキャッシュは必要に応じてOpenTubeXが再作成します。
+    HTTP Cache Description: Electronはネットワーク応答をディスクに保存し、同じデータを再ダウンロードせずに読み込めるようにします。このキャッシュは必要に応じてMalik-Tubeが再作成します。
     Managed By Electron: Electronが管理
     Clear HTTP Cache: HTTPキャッシュを消去
     Clear HTTP Cache Confirmation: ElectronのHTTPキャッシュを消去しますか？
     HTTP Cache Effect: キャッシュが再作成されるまで、画像などのネットワークリソースの初回読み込みが遅くなる場合があります。
     Tab Image Cache: タブのサムネイルとチャンネルのアバター
-    Tab Image Cache Description: 開いているタブと復元したタブのプレビュー画像やチャンネルのアバターを保存します。タブの使用中にOpenTubeXが再作成します。
+    Tab Image Cache Description: 開いているタブと復元したタブのプレビュー画像やチャンネルのアバターを保存します。タブの使用中にMalik-Tubeが再作成します。
     Clear Tab Image Cache: タブ画像のキャッシュを消去
     Clear Tab Image Cache Confirmation: タブのサムネイルとチャンネルのアバターを消去しますか？
     Tab Image Cache Effect: タブ画像が一時的に消える場合があります。各タブを使用すると再作成されます。
@@ -1337,7 +1337,7 @@ Settings:
     Search History Effect: 過去の検索から保存された検索候補が表示されなくなります。現在のセッションキャッシュは残ります。
     Other User Data: その他のユーザーデータ
     Other Profile Files: その他のプロフィールファイル
-    Other Profile Files Hint: バックアップ、一時ファイル、OpenTubeXがまだ認識できないプロフィール項目です。
+    Other Profile Files Hint: バックアップ、一時ファイル、Malik-Tubeがまだ認識できないプロフィール項目です。
     Subscriptions And Profiles: 登録チャンネルとプロフィール
     Subscriptions And Profiles Description: 登録チャンネル、プロフィール名、プロフィールの所属情報を保存します。
     Subscriptions And Profiles Effect: すべての登録チャンネルと追加プロフィールが完全に削除されます。フィードのキャッシュデータも消去されます。
@@ -1441,7 +1441,7 @@ Settings:
     Settings could not be imported: "設定をインポートできませんでした"
     Some settings could not be imported: "一部の設定をインポートできませんでした（{total} 件中 {failed} 件が失敗）"
     Scheduled backups: "定期バックアップ"
-    Scheduled backup description: "OpenTubeX の起動中に完全な ZIP バックアップを保存します。実行できなかったバックアップは次回起動時に作成されます。保存数の上限は、このフォルダー内の定期バックアップにのみ適用されます。"
+    Scheduled backup description: "Malik-Tube の起動中に完全な ZIP バックアップを保存します。実行できなかったバックアップは次回起動時に作成されます。保存数の上限は、このフォルダー内の定期バックアップにのみ適用されます。"
     Choose backup folder: "バックアップフォルダーを選択"
     No backup folder selected: "バックアップフォルダーが未選択です"
     Enable scheduled backups: "定期バックアップを有効にする"
@@ -1483,10 +1483,10 @@ Settings:
     Profile Directory: プロフィールディレクトリ
     Open Profile Directory: プロフィールディレクトリを開く
     Invalid JSON row, skipping item: '{row}行目のJSONが無効なため、この項目をスキップします'
-    Import subscriptions formats: '対応形式: OpenTubeX / FreeTube（.db）、YouTube Takeout（.csv、.json、.opml）、NewPipe（.json）、LibreTubeバックアップまたはFreeTubeエクスポート（.json）'
-    Import history formats: '対応形式: OpenTubeX / FreeTube（.db）、YouTube Takeout（.json）、LibreTubeバックアップ（.json）'
-    Import playlists formats: '対応形式: OpenTubeX / FreeTube（.db）、YouTube Takeout（.csv）'
-    Import search history formats: '対応形式: OpenTubeX / FreeTube（.db）、YouTube Takeout（.json）'
+    Import subscriptions formats: '対応形式: Malik-Tube / FreeTube（.db）、YouTube Takeout（.csv、.json、.opml）、NewPipe（.json）、LibreTubeバックアップまたはFreeTubeエクスポート（.json）'
+    Import history formats: '対応形式: Malik-Tube / FreeTube（.db）、YouTube Takeout（.json）、LibreTubeバックアップ（.json）'
+    Import playlists formats: '対応形式: Malik-Tube / FreeTube（.db）、YouTube Takeout（.csv）'
+    Import search history formats: '対応形式: Malik-Tube / FreeTube（.db）、YouTube Takeout（.json）'
     Channel playback speeds: "チャンネル別の再生速度"
     Import channel playback speeds: "チャンネル別再生速度のインポート"
     Channel playback speeds file: "チャンネル別再生速度ファイル"
@@ -1575,7 +1575,7 @@ Settings:
     Privacy Policy: このサーバーのプライバシーポリシー
     Enhanced Privacy Enabled: 強化プライバシーが有効です。サーバーには暗号化された同期データのみ保存されます。
     Enhanced Privacy Unsupported: '警告: このサーバーは強化プライバシーに対応していません。同期データはサーバーの運営者が閲覧できます。'
-    Description: 'OpenTubeX または LibreTube の同期サーバーと、登録チャンネル、プロフィール、再生リスト、視聴履歴、対応する設定を同期します。LibreTube サーバーでは一部の同期機能を利用できない場合があります。'
+    Description: 'Malik-Tube または LibreTube の同期サーバーと、登録チャンネル、プロフィール、再生リスト、視聴履歴、対応する設定を同期します。LibreTube サーバーでは一部の同期機能を利用できない場合があります。'
     Server URL: 同期サーバーのURL
     Checking Server: 同期サーバーを確認中…
     Server Unavailable: この同期サーバーに接続できません。URLを確認して再試行してください。
@@ -1616,7 +1616,7 @@ Settings:
     Approve Pairing: ペアリングを承認
     Try Again: 再試行
     Scan Again: 再スキャン
-    Camera Unavailable: OpenTubeXがカメラにアクセスできませんでした。カメラの権限を確認するか、ペアリングコードを手動で入力してください。
+    Camera Unavailable: Malik-Tubeがカメラにアクセスできませんでした。カメラの権限を確認するか、ペアリングコードを手動で入力してください。
     Pairing Unsupported: この同期サーバーは安全なデバイスペアリングに対応していません。
     Pairing Failed: デバイスのペアリングに失敗しました。新しいコードで再試行してください。
     Pairing Request Changed: ペアリング要求が変更されたか、期限切れになったか、すでに使用されています。新しいコードを作成してください。
@@ -1638,7 +1638,7 @@ Settings:
     Disconnect: 切断
     Delete Account: 同期アカウントを削除
     Delete Account Confirmation: 同期アカウントを削除しますか？
-    Delete Account Warning: 同期アカウントと、このサーバーに保存されているすべてのデータが完全に削除されます。OpenTubeXのローカルデータは削除されません。
+    Delete Account Warning: 同期アカウントと、このサーバーに保存されているすべてのデータが完全に削除されます。Malik-Tubeのローカルデータは削除されません。
     Confirm Delete Account: アカウントを削除
     Password Required: パスワードが必要です
     Account Deleted: 同期アカウントを削除しました
@@ -1680,7 +1680,7 @@ Settings:
     Server Update Required: "暗号化されたリアルタイム同期に対応するため、このサーバーを更新してください。"
     Log In with Provider: '{provider} でログイン'
     Log In with Single Sign-On: 'シングルサインオンでログイン'
-    Continue in Browser: 'ブラウザーで続行してください。完了すると OpenTubeX が再開します。'
+    Continue in Browser: 'ブラウザーで続行してください。完了すると Malik-Tube が再開します。'
     Connected with Single Sign-On: 'シングルサインオンで接続済み'
     Delete Single Sign-On Account Hint: 'ブラウザーが開き、ログインプロバイダーで削除を確認できます。'
   Proxy Settings:
@@ -1743,7 +1743,7 @@ Tutorial:
   Finish: 完了
   Done: 完了
   Welcome:
-    Title: OpenTubeXへようこそ
+    Title: Malik-Tubeへようこそ
     Description: 最初から始めるか、別のアプリやバックアップから登録チャンネル、履歴、プレイリストを取り込めます。
     Start Fresh: 最初から始める
     Import Data: データをインポート
@@ -1752,7 +1752,7 @@ Tutorial:
     Description: テーマ、スタートページ、地域を選べます。これらを含む各種設定は、いつでも設定から変更できます。
   Playback:
     Title: 再生とプライバシー
-    Description: 動画の再生方法、OpenTubeXが視聴内容を記憶するかどうか、使用するコミュニティ製アドオンを選べます。
+    Description: 動画の再生方法、Malik-Tubeが視聴内容を記憶するかどうか、使用するコミュニティ製アドオンを選べます。
   Navigation:
     Title: ライブラリへすぐにアクセス
     Description: ナビゲーションから登録チャンネル、プレイリスト、履歴などを開けます。
@@ -1843,15 +1843,15 @@ Channel:
   All Results: すべて
   Posts:
     Original post unavailable: "元の投稿は利用できません"
-    Members-only video hidden by OpenTubeX: "OpenTubeX がメンバー限定動画を非表示にしました"
-    Video hidden by OpenTubeX because of its title: "タイトルに非表示のテキストが含まれているため、OpenTubeX が動画を非表示にしました"
+    Members-only video hidden by Malik-Tube: "Malik-Tube がメンバー限定動画を非表示にしました"
+    Video hidden by Malik-Tube because of its title: "タイトルに非表示のテキストが含まれているため、Malik-Tube が動画を非表示にしました"
     Correct: "正解"
     Incorrect: "不正解"
   Show refresh errors: "更新エラーを表示"
 Video:
   Play in Background: "バックグラウンドで再生"
   Info panel source: '出典: {source}'
-  External DRM Protected: "DRMで保護された動画は、独自のクローズドソースコンポーネントが必要なため、OpenTubeXでは再生できません。"
+  External DRM Protected: "DRMで保護された動画は、独自のクローズドソースコンポーネントが必要なため、Malik-Tubeでは再生できません。"
   Invalid Media URL: "無効なメディアURL"
   Mark As Fully Watched: 最後まで視聴済みにする
   AI-generated video summary: "AI 生成の動画概要"
@@ -2449,7 +2449,7 @@ Tooltips:
     Sync Playlists: "YouTube の再生リスト、「後で見る」、「高く評価した動画」が「あなたの再生リスト」に表示され、ここで加えた変更は YouTube にも反映されます。これらは他のデバイスに同期されず、すべての再生リストのエクスポートやデータのバックアップにも含まれません。この設定をオフにするかログアウトするときに、通常の再生リストとしてこのデバイスに残すことができます。どちらの場合も YouTube からは削除されません。"
   General Settings:
     Invidious Instance Credentials: 'インスタンスがユーザー名とパスワードを求める場合にのみ必要です。この端末にのみ保存され、このインスタンスにのみ送信されます。'
-    Reply Notifications: "OpenTubeX は監視中のコメントに新しい返信がないか確認します。クリエイターがあなたのコメントにハートを付けたときにもお知らせします。新しい返信やハートがなく、ご自身も開かないまま 30 日が過ぎるまで、コメントは監視されたままになります。監視できるコメントは最大 50 件です。それを超えて監視すると、動きがない期間が最も長いコメントから監視が解除されます。コメントの横にあるベルボタンで、任意のコメントを監視できます。"
+    Reply Notifications: "Malik-Tube は監視中のコメントに新しい返信がないか確認します。クリエイターがあなたのコメントにハートを付けたときにもお知らせします。新しい返信やハートがなく、ご自身も開かないまま 30 日が過ぎるまで、コメントは監視されたままになります。監視できるコメントは最大 50 件です。それを超えて監視すると、動きがない期間が最も長いコメントから監視が解除されます。コメントの横にあるベルボタンで、任意のコメントを監視できます。"
     Built-in Streams: |
       自動では、ほとんどの動画を YouTube の visionOS クライアントで再生します。起動が速く、自動画質に対応しています。ライブ配信や再生できない動画には SABR を使用します。
       SABR のみでは、常に YouTube のウェブクライアントを使用します。起動が遅く、自動画質はありません。
@@ -2461,13 +2461,13 @@ Tooltips:
       VP9：効率と互換性のバランスが良く、通常は最高解像度まで利用できます。
       H.264：ほぼすべてのデバイスで最も軽くデコードできますが、データ量が多く、通常は1080pまでです。
       変更は次の動画に適用されます。優先コーデックが利用できない場合は、別のコーデックを使用します。
-    Always Use Backup Media Server: "割り当てられたサーバーの代わりに、YouTube が指定するバックアップサーバーから動画を再生します。インターネットプロバイダーのキャッシュが頻繁に遅い場合などに有効です。オフの場合、OpenTubeX は割り当てられたサーバーが応答しないときにのみ切り替えます。"
+    Always Use Backup Media Server: "割り当てられたサーバーの代わりに、YouTube が指定するバックアップサーバーから動画を再生します。インターネットプロバイダーのキャッシュが頻繁に遅い場合などに有効です。オフの場合、Malik-Tube は割り当てられたサーバーが応答しないときにのみ切り替えます。"
     Automatically switch stream extraction methods: "内蔵エンジンで再生できない場合はyt-dlpを、yt-dlpで再生できない場合は内蔵エンジンを試します。"
     Enable Tabs: "現在のページは開いたままになります。他のタブはアプリを再起動するまで保持されます。タブを再度有効にすると復元できます。"
     Data Saver Thumbnails: "低解像度のサムネイルを使用してデータ使用量を減らします。"
     Use AI Translation Completions: 人手による翻訳の不足部分をAI生成テキストで補います。人手による翻訳が常に優先されます。
     Stream Extraction Method: |
-      OpenTubeXが動画ストリームを取得する方法を選択します。yt-dlpを選択するには、yt-dlpが利用可能である必要があります。
+      Malik-Tubeが動画ストリームを取得する方法を選択します。yt-dlpを選択するには、yt-dlpが利用可能である必要があります。
       yt-dlpを使用すると、動画の再生開始に時間がかかる場合があります。
     Avoid translation: |
       YouTubeによる動画のタイトル、説明、チャプターの自動翻訳を無効にします。
@@ -2476,18 +2476,18 @@ Tooltips:
       アプリが一時的に不安定になる場合があります。
     Show Thumbnail Previews: 動画のサムネイルにポインターを合わせたときにアニメーションプレビューを表示します。
     Startup Behavior: |
-      OpenTubeXの起動時の動作を選択します。
+      Malik-Tubeの起動時の動作を選択します。
       「すべてのタブを読み込む」は保存済みのタブをすぐにすべて復元しますが、バックグラウンドのタブでは動画を自動再生しません。
-      「前回読み込まれていたタブを読み込む」は、OpenTubeXの終了時に読み込まれていたタブを再読み込みし、それ以外は解放したままにします。
+      「前回読み込まれていたタブを読み込む」は、Malik-Tubeの終了時に読み込まれていたタブを再読み込みし、それ以外は解放したままにします。
       「最後に使用したタブを読み込む」は、ほかのタブを開いた状態でメモリから解放して前回のセッションを復元します。クリックすると読み込まれます。
       「空のセッションで開始」は保存済みのタブを復元せず、新しいウィンドウを開きます。
-    Remember Tab Navigation History: 各タブの「戻る」と「進む」の履歴を保存し、OpenTubeXの再起動時に復元します。
-    Yattee Server: OpenTubeX が動画、チャンネル、再生リスト、検索結果を読み込む yattee-server インスタンスです。ユーザー名とパスワードはこのデバイスにのみ保存されます。
+    Remember Tab Navigation History: 各タブの「戻る」と「進む」の履歴を保存し、Malik-Tubeの再起動時に復元します。
+    Yattee Server: Malik-Tube が動画、チャンネル、再生リスト、検索結果を読み込む yattee-server インスタンスです。ユーザー名とパスワードはこのデバイスにのみ保存されます。
     Proxy Videos Through Yattee Server: 動画と音声のストリームをサーバー経由で中継します。YouTube はリクエスト元のアドレスにのみストリームを提供するため、サーバーとインターネット接続を共有している場合を除き、オンのままにしてください。サムネイルは常に YouTube から直接読み込まれます。
-    Notifications: ライブ配信、新しいアップロード、自動ダウンロードを OpenTubeX がどのように通知するかを選択します。「システムとアプリ内」では、OpenTubeX を使用中はアプリ内に、それ以外はシステム通知として表示され、ベルに保存されます。「オフ」では通知の設定項目も非表示になります。
+    Notifications: ライブ配信、新しいアップロード、自動ダウンロードを Malik-Tube がどのように通知するかを選択します。「システムとアプリ内」では、Malik-Tube を使用中はアプリ内に、それ以外はシステム通知として表示され、ベルに保存されます。「オフ」では通知の設定項目も非表示になります。
     Ignore System Haptics Setting: Android の設定でタッチ操作時のフィードバックがオフでも、長押しやジェスチャーで振動します。
   Proxy Settings:
-    IP Block Recovery Script Path: IPブロックを検出したときに実行するスクリプトファイルのパスです。OpenTubeXは処理の完了を待ってから動画を再読み込みします。フォールバックが有効な場合は、フォールバックにも失敗したときだけ実行します。
+    IP Block Recovery Script Path: IPブロックを検出したときに実行するスクリプトファイルのパスです。Malik-Tubeは処理の完了を待ってから動画を再読み込みします。フォールバックが有効な場合は、フォールバックにも失敗したときだけ実行します。
   Player Settings:
     Rewind on Resume: "一時停止した動画を再開するときに、この秒数だけ巻き戻して直前の場面をもう一度見られるようにします。0 にするとオフになります。"
     Minimum Pause Before Rewinding: "この時間以上一時停止していた場合にのみ巻き戻します。0 にすると一時停止のたびに巻き戻します。"
@@ -2527,14 +2527,14 @@ Tooltips:
     Concurrent Downloads: 同時に実行できるyt-dlpジョブの最大数です。
     Bandwidth Limit: この上限を同時実行中のジョブで分け、キュー全体の転送速度を制限します。無制限にするには0を入力してください。
   External Software Settings:
-    yt-dlp Source: システムにインストールされているyt-dlpを使用するか、OpenTubeXが独自にダウンロードして管理するyt-dlpを使用します。管理対象のコピーはユーザーデータディレクトリに保存されます。
-    yt-dlp Channel: OpenTubeXがダウンロードして管理するyt-dlpのリリースチャンネルを選択します。ほとんどの場合はStableを推奨します。
-    FFmpeg Source: システムにインストールされているFFmpegとFFprobeを使用するか、OpenTubeXが静的ビルドをダウンロードして管理します。管理対象のビルドはユーザーデータディレクトリに保存されます。
+    yt-dlp Source: システムにインストールされているyt-dlpを使用するか、Malik-Tubeが独自にダウンロードして管理するyt-dlpを使用します。管理対象のコピーはユーザーデータディレクトリに保存されます。
+    yt-dlp Channel: Malik-Tubeがダウンロードして管理するyt-dlpのリリースチャンネルを選択します。ほとんどの場合はStableを推奨します。
+    FFmpeg Source: システムにインストールされているFFmpegとFFprobeを使用するか、Malik-Tubeが静的ビルドをダウンロードして管理します。管理対象のビルドはユーザーデータディレクトリに保存されます。
     Managed Tool Updates: 管理対象ツールを自動更新するか、更新前に確認するか、手動ボタンからのみ更新するかを選択します。不足しているツールは必要になったときにダウンロードされます。
     yt-dlp Executable Path: 既定では、PATH環境変数からyt-dlpが見つかるものとみなします。必要に応じて、ここでカスタムパスを指定できます。
     Cookie Source: 認証が必要な再生で、yt-dlpがNetscape形式のCookieファイルとインストール済みブラウザーのCookieのどちらを読み取るか選択します。
     Cookie File: 認証が必要な再生に使用するNetscape形式のCookieファイルを選択します。
-    Browser for Cookies: 選択したyt-dlp実行ファイルからブラウザーの対応状況を取得します。認証が必要な再生を要求すると、OpenTubeXはyt-dlpにこのブラウザーのCookieを読み取るよう指示します。
+    Browser for Cookies: 選択したyt-dlp実行ファイルからブラウザーの対応状況を取得します。認証が必要な再生を要求すると、Malik-Tubeはyt-dlpにこのブラウザーのCookieを読み取るよう指示します。
     Browser Profile: ブラウザーのプロフィール名またはフォルダーを必要に応じて指定します。空欄にすると、最近使用したプロフィールを使います。
     Use Cookies For: yt-dlp が設定済みの Cookie を何に使用するかを選択します。再生では、yt-dlp がストリームを抽出するたびに Cookie を使用しますが、ストリーム抽出方式は yt-dlp に切り替わりません。yt-dlpを選択している場合は、アカウントに権限があればYouTube Premiumの高ビットレートなど、アカウント限定の形式を利用できる場合があります。字幕には自動翻訳も含まれます。
     FFmpeg Executable Path: FFmpegは、分離された動画と音声ストリームの結合や音声変換に必要です。既定では、PATH環境変数からFFmpegが見つかるものとみなします。必要に応じて、ここでカスタムパスを指定できます。
@@ -2553,20 +2553,20 @@ Tooltips:
     Blocked Items: 「非表示」は下のリストに一致する動画、再生リスト、チャンネルを取り除きます。「ぼかす」は表示するまでぼかして表示します。「表示」はリストを無視します。
   Subscription Settings:
     Refresh These Feeds Together: "チェックしたフィードのいずれかを更新すると、チェックした他のフィードもその直後に更新されます。自動更新は引き続き各フィードの間隔に従います。"
-    Fetch Feed on Startup: 有効にすると、OpenTubeXの起動時と新しいウィンドウを開いたときに登録チャンネルのフィードを自動取得します。
+    Fetch Feed on Startup: 有効にすると、Malik-Tubeの起動時と新しいウィンドウを開いたときに登録チャンネルのフィードを自動取得します。
     Show New Content Feed: 前回の取得時にはなかった登録チャンネルのフィード項目を「新着」タブに表示します。
     Enable RSS Feeds: 登録チャンネルページに RSS または Atom フィードの項目を含む RSS タブを表示し、他のプラットフォームのクリエイターをフォローできるようにします。項目は yt-dlp で開きます。
     Show New Content Indicators: 前回の取得時にはなかった登録チャンネルのフィード項目の横に小さな点を表示します。
     Show Scheduled Live Streams / Premieres First: 予定されているライブ配信とプレミア公開を登録チャンネルのフィード上部に表示します。無効にすると、開始するまで告知時の位置に表示されます。無効にした後、一度フィードを更新すると、既存の予定項目の告知日を取得できます。
-    Auto Refresh Interval: "アプリの起動中にOpenTubeXが登録チャンネルのフィードを自動更新する間隔です。 Android では、0 以外の間隔を選ぶと、アプリを閉じている間もフィードが更新されます。"
-    Refresh Subscriptions While App Is Closed: "選択した設定でフィードを更新します。デスクトップでは、終了するまでOpenTubeXがシステムトレイに常駐します。Androidでは、バックグラウンド更新の実行時刻をシステムが制御します。"
-    Notify About New Uploads: 登録設定で通知をオンにしたチャンネルについて、このデバイスにシステム通知を表示します。OpenTubeXは登録チャンネルの更新時に新着コンテンツを確認するため、自動更新の間隔を選択してください。アプリを閉じている間も通知を受け取るには、アプリを閉じている間の更新も有効にしてください。
-    RSS Feeds Auto Refresh Interval: アプリを開いている間に OpenTubeX が RSS フィードを自動更新する間隔です。
+    Auto Refresh Interval: "アプリの起動中にMalik-Tubeが登録チャンネルのフィードを自動更新する間隔です。 Android では、0 以外の間隔を選ぶと、アプリを閉じている間もフィードが更新されます。"
+    Refresh Subscriptions While App Is Closed: "選択した設定でフィードを更新します。デスクトップでは、終了するまでMalik-Tubeがシステムトレイに常駐します。Androidでは、バックグラウンド更新の実行時刻をシステムが制御します。"
+    Notify About New Uploads: 登録設定で通知をオンにしたチャンネルについて、このデバイスにシステム通知を表示します。Malik-Tubeは登録チャンネルの更新時に新着コンテンツを確認するため、自動更新の間隔を選択してください。アプリを閉じている間も通知を受け取るには、アプリを閉じている間の更新も有効にしてください。
+    RSS Feeds Auto Refresh Interval: アプリを開いている間に Malik-Tube が RSS フィードを自動更新する間隔です。
     Faster Subscription Refresh: "最初に各チャンネルの RSS フィードを確認し、新しいアップロードがあるチャンネルの動画、ショート、ライブ配信だけを読み込みます。自動更新では、過去 10 分以内に読み込んだチャンネルもスキップします。新しいアップロードがないチャンネルでは、再生回数、削除された動画、変更されたタイトルが数時間ごとにしか更新されず、RSS フィードが遅れている場合は新しいアップロードの表示が遅れることがあります。Invidious API では利用できません。"
     Show Collaborations From Other Channels: "登録チャンネルが、アップロードした別のチャンネルと一緒に制作した動画も表示します。YouTube はこれらをチャンネルのホームタブにしか表示しないため、動画を更新しても確認するのは最大でいくつかのチャンネルだけです。新しいコラボが表示されるまで 1 日以上かかることがあります。そこに表示される最新のコラボだけが見つかり、一部のチャンネルは何も表示せず、公開日はおおよそです。Invidious API では利用できません。"
-    Platforms Auto Refresh Interval: アプリを開いている間に OpenTubeX が他のプラットフォームでフォロー中のチャンネルを自動更新する間隔です。
+    Platforms Auto Refresh Interval: アプリを開いている間に Malik-Tube が他のプラットフォームでフォロー中のチャンネルを自動更新する間隔です。
     Enable Twitch Page: ナビゲーションとコマンドパレットから Twitch ページを開けるようにします。このページでは、人気のカテゴリーやライブ中のチャンネルを見たり、Twitch を検索したりできます。
-    Twitch Notify When Live: フォロー中の Twitch チャンネルが配信を開始すると通知します。OpenTubeX は開いている間は数分ごとに確認し、閉じている間も登録チャンネルを更新する設定であれば確認します。
+    Twitch Notify When Live: フォロー中の Twitch チャンネルが配信を開始すると通知します。Malik-Tube は開いている間は数分ごとに確認し、閉じている間も登録チャンネルを更新する設定であれば確認します。
   Theme Settings:
     Toggle Playback With Tab Icon: 再生中または一時停止中の動画があるタブのアイコンをクリックすると、そのタブに切り替えずに一時停止または再開します。
     Only Show Important Notifications: 操作の確認や状態を伝えるだけのアプリ内通知を非表示にします（「元に戻す」が表示されるものも含みます）。エラー、警告、設定したリマインダー、およびアップデートの確認など判断を求める通知は引き続き表示されます。登録チャンネルの更新などのバックグラウンド処理の進捗は、通知ではなく全体の進捗バーに表示されます。システム通知には影響しません。
@@ -2816,12 +2816,12 @@ App Icon:
   Title: "アプリアイコン"
   Error: "アプリアイコンを読み込むか変更することができませんでした"
   Running Only Hint: "開いているウィンドウに適用されます。Dock、パネル、ランチャーには元のアイコンが表示されたままになる場合があります。"
-  Windows Hint: "OpenTubeX のショートカットも変更します。タスクバーにピン留めしたアイコンは、サインアウトまたは Windows の再起動後に更新されます。"
+  Windows Hint: "Malik-Tube のショートカットも変更します。タスクバーにピン留めしたアイコンは、サインアウトまたは Windows の再起動後に更新されます。"
 
 App Lock:
   Title: "アプリロック"
   Enable: "画面ロックを必須にする"
-  Enable Tooltip: "OpenTubeX に戻ったときに、指紋、顔、PIN、パターン、パスワードの入力を求めます。Android 13 以降では、最近使用したアプリにもアプリのプレビューが表示されなくなります。"
+  Enable Tooltip: "Malik-Tube に戻ったときに、指紋、顔、PIN、パターン、パスワードの入力を求めます。Android 13 以降では、最近使用したアプリにもアプリのプレビューが表示されなくなります。"
   Lock After: "ロックするまでの時間"
   Immediately: "すぐに"
   1 Minute: "1 分"
@@ -2830,9 +2830,9 @@ App Lock:
   1 Hour: "1 時間"
   Unavailable: "アプリロックを使うには、Android の設定で画面ロックを設定してください。"
   Error: "アプリロックを変更できません"
-  Locked: "OpenTubeX はロックされています"
+  Locked: "Malik-Tube はロックされています"
   Unlock: "ロック解除"
-  Prompt Title: "OpenTubeX のロックを解除"
+  Prompt Title: "Malik-Tube のロックを解除"
 
 Tray:
   Hide All Windows: "すべてのウィンドウを非表示"
@@ -2887,11 +2887,11 @@ Search Filters:
 Storage Startup Error:
   Title: "アプリのデータを読み込めませんでした"
   Message: "端末の空き容量を増やしてから、もう一度お試しください。データの読み込みが完了するまで同期は一時停止されます。"
-  Web Message: "OpenTubeX が別のタブで開いている場合は、そのタブを閉じてからもう一度お試しください。"
-  Insecure Web Message: "OpenTubeX がデータを保存できるのは、HTTPS 経由または localhost で開いた場合のみです。代わりに https:// でこのアドレスを開いてください。"
+  Web Message: "Malik-Tube が別のタブで開いている場合は、そのタブを閉じてからもう一度お試しください。"
+  Insecure Web Message: "Malik-Tube がデータを保存できるのは、HTTPS 経由または localhost で開いた場合のみです。代わりに https:// でこのアドレスを開いてください。"
   Retry: "再試行"
-  In Use Title: "OpenTubeX は別のタブで開いています"
-  In Use Message: "OpenTubeX は一度に 1 つのタブでのみ使用できます。ここで使用すると、もう一方のタブでは閉じられます。"
+  In Use Title: "Malik-Tube は別のタブで開いています"
+  In Use Message: "Malik-Tube は一度に 1 つのタブでのみ使用できます。ここで使用すると、もう一方のタブでは閉じられます。"
   Use Here: "ここで使用"
 Search Bar:
   Use Suggestion: 候補を入力
@@ -2919,12 +2919,12 @@ Installer:
   Create Desktop Shortcut: デスクトップにショートカットを作成
 Older Version Changes:
   Title: "以前のバージョンでの変更"
-  Message: "以前のバージョンの OpenTubeX で行った変更をライブラリに反映しました。"
+  Message: "以前のバージョンの Malik-Tube で行った変更をライブラリに反映しました。"
   Detail: "両方のバージョンで変更された項目は、以前のバージョンの変更を保持しました。変更前のライブラリのバックアップはプロフィールディレクトリにあります。"
 Library Format Changed:
   Title: "ライブラリを新しい形式に移行しました"
   Message: "ライブラリは新しい保存形式を使用するようになりました。"
-  Detail: "以前のバージョンの OpenTubeX でもライブラリを開けますが、この更新前の状態で表示されます。以前のバージョンで行った変更は、このバージョンに戻ったときに追加されます。"
+  Detail: "以前のバージョンの Malik-Tube でもライブラリを開けますが、この更新前の状態で表示されます。以前のバージョンで行った変更は、このバージョンに戻ったときに追加されます。"
 Invidious Fallback Warning: "このリクエストは設定した Invidious インスタンスを経由せず、YouTube に直接接続するため、IP アドレスが公開されます。"
 Automatically unloaded to free memory: "メモリを解放するために自動的にアンロードされました"
 Home Widgets:
@@ -2970,7 +2970,7 @@ Yattee Server:
   Errors:
     Invalid credentials: Yattee サーバーがユーザー名またはパスワードを拒否しました。「設定」→「詳細設定」で確認してください。
     Rate limited: ログインの失敗回数が多すぎるため、Yattee サーバーがログインをブロックしています。しばらくしてから再試行してください。
-    Streams not relayed: Yattee サーバーがこの動画のストリームを中継しませんでした。動画をサーバー経由で取得している間、OpenTubeX は YouTube に直接接続しません。
+    Streams not relayed: Yattee サーバーがこの動画のストリームを中継しませんでした。動画をサーバー経由で取得している間、Malik-Tube は YouTube に直接接続しません。
     Not configured: 「設定」→「詳細設定」で Yattee サーバーの URL を入力してください。
     HTTPS required: Android では、HTTPS を使用する Yattee サーバーの動画しか再生できません。
     Streams unavailable: この動画のストリームを Yattee サーバーから読み込めませんでした。「設定」→「詳細設定」の「接続テスト」でサーバーを確認してください。

@@ -35,8 +35,8 @@ App Menu:
 Close Confirmation:
   Background Sync Warning: Thoát sẽ dừng làm mới gói đăng ký trong nền.
   Hide Window: Ẩn cửa sổ
-  Title: Thoát OpenTubeX?
-  Message: Bạn có chắc muốn thoát OpenTubeX không?
+  Title: Thoát Malik-Tube?
+  Message: Bạn có chắc muốn thoát Malik-Tube không?
   Quit: Thoát
   Never Ask Again: Không hỏi lại
 Close Window Confirmation:
@@ -224,7 +224,7 @@ Subscriptions:
     Invalid Feed URL: Nhập địa chỉ web bắt đầu bằng http:// hoặc https://.
     Feed Already Followed: Bạn đã theo dõi nguồn cấp này.
     Feed Could Not Be Loaded: Không thể tải nguồn cấp. Hãy kiểm tra xem địa chỉ có trỏ đến nguồn cấp RSS hoặc Atom không.
-    Feed Requires Browser Check: Trang này yêu cầu kiểm tra trình duyệt mà OpenTubeX không thể hoàn tất. Hãy thử địa chỉ khác hoặc máy chủ RSSHub khác cho nguồn cấp này.
+    Feed Requires Browser Check: Trang này yêu cầu kiểm tra trình duyệt mà Malik-Tube không thể hoàn tất. Hãy thử địa chỉ khác hoặc máy chủ RSSHub khác cho nguồn cấp này.
     Refresh Errors: Không thể làm mới {count} nguồn cấp.
     Description: Thêm nguồn cấp RSS hoặc Atom để theo dõi nhà sáng tạo từ các nền tảng khác. Các máy chủ {rssHub} cung cấp nguồn cấp cho nhiều trang web, chẳng hạn như Twitch.
     Empty Items: Các nguồn cấp của bạn hiện không có mục nào.
@@ -392,8 +392,8 @@ Settings:
   YouTube Account Settings:
     Watch Posted Comments: "Theo dõi phản hồi cho bình luận tôi đăng"
     YouTube Account Settings: "Tài khoản YouTube"
-    Unofficial App Warning: "OpenTubeX không phải là ứng dụng YouTube chính thức. Khi đăng nhập, những gì bạn làm ở đây sẽ được liên kết với tài khoản Google của bạn, và Google có thể hạn chế hoặc cấm các tài khoản dùng ứng dụng không chính thức. Chỉ đăng nhập bằng tài khoản mà bạn chấp nhận bị mất."
-    Sign In Explanation: "OpenTubeX đăng nhập giống như một ứng dụng TV: bạn phê duyệt trên trang web của Google và OpenTubeX không bao giờ thấy mật khẩu của bạn. Thông tin đăng nhập chỉ lưu trên thiết bị này và không được đồng bộ hay sao lưu."
+    Unofficial App Warning: "Malik-Tube không phải là ứng dụng YouTube chính thức. Khi đăng nhập, những gì bạn làm ở đây sẽ được liên kết với tài khoản Google của bạn, và Google có thể hạn chế hoặc cấm các tài khoản dùng ứng dụng không chính thức. Chỉ đăng nhập bằng tài khoản mà bạn chấp nhận bị mất."
+    Sign In Explanation: "Malik-Tube đăng nhập giống như một ứng dụng TV: bạn phê duyệt trên trang web của Google và Malik-Tube không bao giờ thấy mật khẩu của bạn. Thông tin đăng nhập chỉ lưu trên thiết bị này và không được đồng bộ hay sao lưu."
     Sign In: "Đăng nhập"
     Sign In Anyway: "Vẫn đăng nhập"
     Sign Out: "Đăng xuất"
@@ -436,7 +436,7 @@ Settings:
     Sync Failed: "Không thể đồng bộ với YouTube: {error}"
   Diagnostics:
     Diagnostics: Chẩn đoán
-    Description: Khi nhật ký chẩn đoán đang bật, OpenTubeX giữ các thông báo nhật ký gần đây trong bộ nhớ để bạn có thể đính kèm chúng vào báo cáo lỗi. Ứng dụng không bao giờ tự lưu hay gửi chúng, và tắt nhật ký sẽ xóa chúng. Báo cáo bỏ qua cookie, token, địa chỉ IP và tham số URL, nhưng có thể chứa ID của các video bạn đã phát, vì vậy hãy kiểm tra báo cáo trước khi chia sẻ.
+    Description: Khi nhật ký chẩn đoán đang bật, Malik-Tube giữ các thông báo nhật ký gần đây trong bộ nhớ để bạn có thể đính kèm chúng vào báo cáo lỗi. Ứng dụng không bao giờ tự lưu hay gửi chúng, và tắt nhật ký sẽ xóa chúng. Báo cáo bỏ qua cookie, token, địa chỉ IP và tham số URL, nhưng có thể chứa ID của các video bạn đã phát, vì vậy hãy kiểm tra báo cáo trước khi chia sẻ.
     Enable Logging: Bật nhật ký chẩn đoán
     Copy Report: Sao chép báo cáo
     Save Report: Lưu báo cáo
@@ -581,7 +581,7 @@ Settings:
       Built-in: Tích hợp sẵn
     Confirm Before: Xác nhận trước khi…
     Confirmation Options:
-      Closing App: Đóng OpenTubeX
+      Closing App: Đóng Malik-Tube
       Closing Window: Đóng cửa sổ có nhiều thẻ
       Closing Tabs: Đóng nhiều thẻ
       Loading Tabs: Tải nhiều thẻ
@@ -649,7 +649,7 @@ Settings:
       Auto: Tự động
     Preferred API Backend:
       Yattee Server: Máy chủ Yattee
-      Local API Extension Required: Ứng dụng web chỉ có thể dùng API cục bộ khi có tiện ích trình duyệt OpenTubeX Local API.
+      Local API Extension Required: Ứng dụng web chỉ có thể dùng API cục bộ khi có tiện ích trình duyệt Malik-Tube Local API.
       Install Local API Extension: Cài đặt tiện ích
     Yattee Server:
       Server URL: URL máy chủ Yattee
@@ -835,7 +835,7 @@ Settings:
       Save and Apply: Lưu và áp dụng
       Discard Changes: Hủy thay đổi
       Reset Colors: Đặt lại theo chủ đề gốc
-      Theme File: Tệp chủ đề OpenTubeX
+      Theme File: Tệp chủ đề Malik-Tube
       Theme Saved: Đã lưu và áp dụng chủ đề tùy chỉnh
       Theme Imported: Đã nhập chủ đề vào trình chỉnh sửa
       Theme Exported: Đã xuất chủ đề
@@ -1136,7 +1136,7 @@ Settings:
     Managed Tools Update Started Template: Đã tìm thấy bản cập nhật cho {tools}. Đang tải…
     Managed Tools Update Finished Template: Đã cập nhật xong {tools}
     Managed Tools Update Available Template: Có bản cập nhật cho {tools}.
-    Managed Tools Update Source Notice: "OpenTubeX tải bản cập nhật trực tiếp từ GitHub, nên F-Droid và các cửa hàng ứng dụng khác không kiểm tra bản này."
+    Managed Tools Update Source Notice: "Malik-Tube tải bản cập nhật trực tiếp từ GitHub, nên F-Droid và các cửa hàng ứng dụng khác không kiểm tra bản này."
     Update Managed Tools: Cập nhật
     Managed Tools Download Error Template: 'Không thể tải các công cụ được quản lý: {errors}'
     Download Folder: Thư mục tải xuống
@@ -1182,10 +1182,10 @@ Settings:
     yt-dlp Channel: Kênh yt-dlp
     Sources:
       System: Hệ thống (PATH hoặc đường dẫn tùy chỉnh)
-      Managed: Do OpenTubeX quản lý
+      Managed: Do Malik-Tube quản lý
     Detected Version Template: 'Phiên bản yt-dlp đã phát hiện: {version}'
     Managed Not Downloaded: Chưa tải yt-dlp. Nhấp vào nút bên dưới để tải.
-    System yt-dlp Missing Warning: Không tìm thấy yt-dlp trên hệ thống. Hãy cài đặt, đặt đường dẫn tùy chỉnh bên dưới hoặc chuyển nguồn sang "Do OpenTubeX quản lý".
+    System yt-dlp Missing Warning: Không tìm thấy yt-dlp trên hệ thống. Hãy cài đặt, đặt đường dẫn tùy chỉnh bên dưới hoặc chuyển nguồn sang "Do Malik-Tube quản lý".
     Download yt-dlp: Tải yt-dlp
     Update yt-dlp: Cập nhật yt-dlp
     Checking yt-dlp: Đang kiểm tra yt-dlp…
@@ -1196,14 +1196,14 @@ Settings:
     Detected FFmpeg Version Template: 'Phiên bản FFmpeg đã phát hiện: {version}'
     Detected FFmpeg and FFprobe Version Template: 'Phiên bản FFmpeg/FFprobe đã phát hiện: {version}'
     FFmpeg Managed Not Downloaded: Chưa tải FFmpeg. Nhấp vào nút bên dưới để tải.
-    System FFmpeg Missing Warning: Không tìm thấy FFmpeg trên hệ thống. Công cụ này cần thiết để ghép video với âm thanh và chuyển đổi âm thanh. Hãy cài đặt, đặt đường dẫn tùy chỉnh bên dưới hoặc chuyển nguồn sang "Do OpenTubeX quản lý".
+    System FFmpeg Missing Warning: Không tìm thấy FFmpeg trên hệ thống. Công cụ này cần thiết để ghép video với âm thanh và chuyển đổi âm thanh. Hãy cài đặt, đặt đường dẫn tùy chỉnh bên dưới hoặc chuyển nguồn sang "Do Malik-Tube quản lý".
     Download FFmpeg: Tải FFmpeg
     Update FFmpeg: Cập nhật FFmpeg
     Checking FFmpeg: Đang kiểm tra FFmpeg…
     Downloading FFmpeg: Đang tải FFmpeg…
     Detected FFprobe Version Template: 'Phiên bản FFprobe đã phát hiện: {version}'
     FFprobe Managed Not Downloaded: Chưa tải FFprobe. Nhấp vào nút bên dưới để tải cùng FFmpeg.
-    System FFprobe Missing Warning: Không tìm thấy FFprobe trên hệ thống. Công cụ này cần thiết để kiểm tra nội dung đa phương tiện trong quá trình xử lý hậu kỳ. Hãy cài đặt cạnh FFmpeg hoặc chuyển nguồn sang "Do OpenTubeX quản lý".
+    System FFprobe Missing Warning: Không tìm thấy FFprobe trên hệ thống. Công cụ này cần thiết để kiểm tra nội dung đa phương tiện trong quá trình xử lý hậu kỳ. Hãy cài đặt cạnh FFmpeg hoặc chuyển nguồn sang "Do Malik-Tube quản lý".
     Checking FFprobe: Đang kiểm tra FFprobe…
     Download FFmpeg and FFprobe: Tải FFmpeg và FFprobe
     Update FFmpeg and FFprobe: Cập nhật FFmpeg và FFprobe
@@ -1243,7 +1243,7 @@ Settings:
       Playback: Phát
       Downloads: Tải xuống
       Subtitles: Phụ đề
-    Restricted Playback Authentication Hint: Theo mặc định, OpenTubeX chỉ chuyển các cookie này cho yt-dlp sau khi bạn chọn "Thử bằng cookie đã thiết lập" trên video giới hạn độ tuổi hoặc chỉ dành cho hội viên.
+    Restricted Playback Authentication Hint: Theo mặc định, Malik-Tube chỉ chuyển các cookie này cho yt-dlp sau khi bạn chọn "Thử bằng cookie đã thiết lập" trên video giới hạn độ tuổi hoặc chỉ dành cho hội viên.
     Restricted Playback Authentication Warning: Dùng yt-dlp với tài khoản Google có thể khiến tài khoản bị hạn chế tạm thời hoặc vĩnh viễn.
   Privacy Settings:
     Internet Connectivity Checks: "Kiểm tra kết nối internet"
@@ -1292,24 +1292,24 @@ Settings:
     Browser Runtime Data: Dữ liệu thời gian chạy của trình duyệt
     Browser Runtime Data Hint: Bộ nhớ phiên và bộ nhớ cục bộ, cookie, trạng thái riêng tư và mạng cùng tệp sự cố của Chromium.
     Subscription Feed Cache: Bộ nhớ đệm đăng ký và bảng tin
-    Subscription Feed Cache Description: Lưu video, video ngắn, luồng trực tiếp và bài đăng đã tải từ kênh đăng ký. OpenTubeX sẽ tạo lại dữ liệu này trong lần làm mới bảng tin tiếp theo.
+    Subscription Feed Cache Description: Lưu video, video ngắn, luồng trực tiếp và bài đăng đã tải từ kênh đăng ký. Malik-Tube sẽ tạo lại dữ liệu này trong lần làm mới bảng tin tiếp theo.
     Clear Subscription Feed Cache: Xóa bộ nhớ đệm đăng ký và bảng tin
     Clear Subscription Feed Cache Confirmation: Xóa bộ nhớ đệm đăng ký và bảng tin?
     Subscription Feed Cache Effect: Bảng tin đăng ký có thể trống cho đến khi được làm mới. Các kênh đăng ký và hồ sơ sẽ không thay đổi.
     Session Search Cache: Bộ nhớ đệm tìm kiếm của phiên
     In Memory: Trong bộ nhớ
-    Session Search Cache Description: '{count} lượt tìm kiếm được lưu trong bộ nhớ để quay lại nhanh hơn. Bộ nhớ đệm này bị xóa khi đóng OpenTubeX.'
+    Session Search Cache Description: '{count} lượt tìm kiếm được lưu trong bộ nhớ để quay lại nhanh hơn. Bộ nhớ đệm này bị xóa khi đóng Malik-Tube.'
     Clear Session Search Cache: Xóa bộ nhớ đệm tìm kiếm của phiên
     Clear Session Search Cache Confirmation: Xóa bộ nhớ đệm tìm kiếm của phiên?
     Session Search Cache Effect: Các trang kết quả trong bộ nhớ đệm sẽ bị xóa. Lịch sử tìm kiếm đã lưu sẽ không thay đổi.
     HTTP Cache: Bộ nhớ đệm HTTP
-    HTTP Cache Description: Electron lưu phản hồi mạng trên ổ đĩa để các yêu cầu lặp lại có thể tải mà không phải tải xuống cùng dữ liệu lần nữa. OpenTubeX sẽ tạo lại bộ nhớ đệm này khi cần.
+    HTTP Cache Description: Electron lưu phản hồi mạng trên ổ đĩa để các yêu cầu lặp lại có thể tải mà không phải tải xuống cùng dữ liệu lần nữa. Malik-Tube sẽ tạo lại bộ nhớ đệm này khi cần.
     Managed By Electron: Do Electron quản lý
     Clear HTTP Cache: Xóa bộ nhớ đệm HTTP
     Clear HTTP Cache Confirmation: Xóa bộ nhớ đệm HTTP của Electron?
     HTTP Cache Effect: Ảnh và các tài nguyên mạng khác có thể tải chậm hơn một lần trong khi bộ nhớ đệm được tạo lại.
     Tab Image Cache: Hình thu nhỏ của thẻ và ảnh đại diện kênh
-    Tab Image Cache Description: Lưu ảnh xem trước và ảnh đại diện kênh cho các thẻ đang mở và được khôi phục. OpenTubeX sẽ tạo lại chúng khi các thẻ được dùng.
+    Tab Image Cache Description: Lưu ảnh xem trước và ảnh đại diện kênh cho các thẻ đang mở và được khôi phục. Malik-Tube sẽ tạo lại chúng khi các thẻ được dùng.
     Clear Tab Image Cache: Xóa bộ nhớ đệm ảnh thẻ
     Clear Tab Image Cache Confirmation: Xóa hình thu nhỏ của thẻ và ảnh đại diện kênh?
     Tab Image Cache Effect: Ảnh thẻ có thể biến mất trong giây lát và sẽ được tạo lại khi dùng thẻ tương ứng.
@@ -1337,7 +1337,7 @@ Settings:
     Search History Effect: Gợi ý tìm kiếm đã lưu từ các lượt tìm kiếm trước sẽ biến mất. Bộ nhớ đệm của phiên hiện tại vẫn được giữ lại.
     Other User Data: Dữ liệu người dùng khác
     Other Profile Files: Tệp hồ sơ khác
-    Other Profile Files Hint: Bản sao lưu, tệp tạm và mục hồ sơ mà OpenTubeX chưa nhận dạng.
+    Other Profile Files Hint: Bản sao lưu, tệp tạm và mục hồ sơ mà Malik-Tube chưa nhận dạng.
     Subscriptions And Profiles: Kênh đăng ký và hồ sơ
     Subscriptions And Profiles Description: Lưu các kênh đã đăng ký, tên hồ sơ và thành viên trong hồ sơ.
     Subscriptions And Profiles Effect: Tất cả kênh đăng ký và hồ sơ bổ sung sẽ bị xóa vĩnh viễn. Dữ liệu bộ nhớ đệm bảng tin cũng sẽ bị xóa.
@@ -1442,7 +1442,7 @@ Settings:
     Settings could not be imported: "Không thể nhập cài đặt"
     Some settings could not be imported: "Không thể nhập tất cả cài đặt ({failed}/{total} không thành công)"
     Scheduled backups: "Sao lưu theo lịch"
-    Scheduled backup description: "Lưu bản sao ZIP đầy đủ khi OpenTubeX đang mở. Các lần sao lưu bị lỡ sẽ chạy khi khởi động. Giới hạn chỉ áp dụng cho bản sao theo lịch trong thư mục này."
+    Scheduled backup description: "Lưu bản sao ZIP đầy đủ khi Malik-Tube đang mở. Các lần sao lưu bị lỡ sẽ chạy khi khởi động. Giới hạn chỉ áp dụng cho bản sao theo lịch trong thư mục này."
     Choose backup folder: "Chọn thư mục sao lưu"
     No backup folder selected: "Chưa chọn thư mục sao lưu"
     Enable scheduled backups: "Bật sao lưu theo lịch"
@@ -1487,10 +1487,10 @@ Settings:
     Setting object has insufficient data, skipping item: Đối tượng cài đặt thiếu dữ liệu, bỏ qua mục
     Unknown setting key: 'Khóa cài đặt không xác định: {key}'
     Non-transferable setting key: 'Khóa cài đặt không thể chuyển: {key}'
-    Import subscriptions formats: 'Định dạng được hỗ trợ: OpenTubeX / FreeTube (.db), YouTube Takeout (.csv, .json, .opml), NewPipe (.json), bản sao lưu LibreTube hoặc bản xuất FreeTube (.json)'
-    Import history formats: 'Định dạng được hỗ trợ: OpenTubeX / FreeTube (.db), YouTube Takeout (.json), bản sao lưu LibreTube (.json)'
-    Import playlists formats: 'Định dạng được hỗ trợ: OpenTubeX / FreeTube (.db), YouTube Takeout (.csv)'
-    Import search history formats: 'Định dạng được hỗ trợ: OpenTubeX / FreeTube (.db), YouTube Takeout (.json)'
+    Import subscriptions formats: 'Định dạng được hỗ trợ: Malik-Tube / FreeTube (.db), YouTube Takeout (.csv, .json, .opml), NewPipe (.json), bản sao lưu LibreTube hoặc bản xuất FreeTube (.json)'
+    Import history formats: 'Định dạng được hỗ trợ: Malik-Tube / FreeTube (.db), YouTube Takeout (.json), bản sao lưu LibreTube (.json)'
+    Import playlists formats: 'Định dạng được hỗ trợ: Malik-Tube / FreeTube (.db), YouTube Takeout (.csv)'
+    Import search history formats: 'Định dạng được hỗ trợ: Malik-Tube / FreeTube (.db), YouTube Takeout (.json)'
     Channel playback speeds: "Tốc độ phát của kênh"
     Import channel playback speeds: "Nhập tốc độ phát của kênh"
     Channel playback speeds file: "Tệp tốc độ phát của kênh"
@@ -1581,7 +1581,7 @@ Settings:
     Privacy Policy: Chính sách riêng tư của máy chủ này
     Enhanced Privacy Enabled: Đã bật quyền riêng tư nâng cao. Máy chủ chỉ lưu dữ liệu đồng bộ đã mã hóa.
     Enhanced Privacy Unsupported: Cảnh báo — máy chủ này không hỗ trợ quyền riêng tư nâng cao. Đơn vị vận hành có thể xem dữ liệu đã đồng bộ.
-    Description: 'Đồng bộ gói đăng ký, hồ sơ, danh sách phát, lịch sử xem và các cài đặt được hỗ trợ với máy chủ đồng bộ OpenTubeX hoặc LibreTube. Máy chủ LibreTube có thể không hỗ trợ mọi tính năng đồng bộ.'
+    Description: 'Đồng bộ gói đăng ký, hồ sơ, danh sách phát, lịch sử xem và các cài đặt được hỗ trợ với máy chủ đồng bộ Malik-Tube hoặc LibreTube. Máy chủ LibreTube có thể không hỗ trợ mọi tính năng đồng bộ.'
     Server URL: URL máy chủ đồng bộ
     Checking Server: Đang kiểm tra máy chủ đồng bộ…
     Server Unavailable: Không thể kết nối với máy chủ đồng bộ này. Hãy kiểm tra URL rồi thử lại.
@@ -1622,7 +1622,7 @@ Settings:
     Approve Pairing: Phê duyệt ghép nối
     Try Again: Thử lại
     Scan Again: Quét lại
-    Camera Unavailable: OpenTubeX không thể truy cập camera. Hãy kiểm tra quyền camera hoặc nhập mã ghép nối thủ công.
+    Camera Unavailable: Malik-Tube không thể truy cập camera. Hãy kiểm tra quyền camera hoặc nhập mã ghép nối thủ công.
     Pairing Unsupported: Máy chủ đồng bộ này không hỗ trợ ghép nối thiết bị an toàn.
     Pairing Failed: Ghép nối thiết bị không thành công. Hãy thử lại bằng mã mới.
     Pairing Request Changed: Yêu cầu ghép nối đã thay đổi, hết hạn hoặc đã được dùng. Hãy tạo mã mới.
@@ -1644,7 +1644,7 @@ Settings:
     Disconnect: Ngắt kết nối
     Delete Account: Xóa tài khoản đồng bộ
     Delete Account Confirmation: Xóa tài khoản đồng bộ?
-    Delete Account Warning: Thao tác này sẽ xóa vĩnh viễn tài khoản đồng bộ và mọi dữ liệu lưu trên máy chủ này. Dữ liệu OpenTubeX cục bộ sẽ không bị xóa.
+    Delete Account Warning: Thao tác này sẽ xóa vĩnh viễn tài khoản đồng bộ và mọi dữ liệu lưu trên máy chủ này. Dữ liệu Malik-Tube cục bộ sẽ không bị xóa.
     Confirm Delete Account: Xóa tài khoản
     Password Required: Cần nhập mật khẩu
     Account Deleted: Đã xóa tài khoản đồng bộ
@@ -1685,7 +1685,7 @@ Settings:
     Server Update Required: "Cập nhật máy chủ này để hỗ trợ đồng bộ theo thời gian thực được mã hóa."
     Log In with Provider: 'Đăng nhập bằng {provider}'
     Log In with Single Sign-On: 'Đăng nhập một lần (SSO)'
-    Continue in Browser: 'Tiếp tục trong trình duyệt. OpenTubeX sẽ tiếp tục khi bạn hoàn tất.'
+    Continue in Browser: 'Tiếp tục trong trình duyệt. Malik-Tube sẽ tiếp tục khi bạn hoàn tất.'
     Connected with Single Sign-On: 'Đã kết nối bằng đăng nhập một lần'
     Delete Single Sign-On Account Hint: 'Trình duyệt sẽ mở để bạn xác nhận việc xóa với nhà cung cấp đăng nhập.'
   Proxy Settings:
@@ -1749,7 +1749,7 @@ Tutorial:
   Finish: Hoàn tất
   Done: Xong
   Welcome:
-    Title: Chào mừng đến với OpenTubeX
+    Title: Chào mừng đến với Malik-Tube
     Description: Bắt đầu mới, hoặc chuyển kênh đăng ký, lịch sử và danh sách phát từ ứng dụng khác hoặc từ bản sao lưu.
     Start Fresh: Bắt đầu mới
     Import Data: Nhập dữ liệu
@@ -1758,7 +1758,7 @@ Tutorial:
     Description: Chọn chủ đề, trang khởi động và khu vực của bạn. Bạn có thể thay đổi các mục này và nhiều mục khác bất cứ lúc nào trong Cài đặt.
   Playback:
     Title: Phát video và quyền riêng tư
-    Description: Chọn cách phát video, OpenTubeX có ghi nhớ nội dung bạn xem hay không và dùng những tiện ích bổ sung nào của cộng đồng.
+    Description: Chọn cách phát video, Malik-Tube có ghi nhớ nội dung bạn xem hay không và dùng những tiện ích bổ sung nào của cộng đồng.
   Navigation:
     Title: Thư viện luôn trong tầm tay
     Description: Dùng thanh điều hướng để mở kênh đăng ký, danh sách phát, lịch sử và các mục khác.
@@ -1849,8 +1849,8 @@ Channel:
   All Results: Tất cả
   Posts:
     Original post unavailable: "Bài đăng gốc không khả dụng"
-    Members-only video hidden by OpenTubeX: "Video chỉ dành cho hội viên đã bị OpenTubeX ẩn"
-    Video hidden by OpenTubeX because of its title: "Video đã bị OpenTubeX ẩn vì tiêu đề chứa văn bản bị ẩn"
+    Members-only video hidden by Malik-Tube: "Video chỉ dành cho hội viên đã bị Malik-Tube ẩn"
+    Video hidden by Malik-Tube because of its title: "Video đã bị Malik-Tube ẩn vì tiêu đề chứa văn bản bị ẩn"
     Correct: "Đúng"
     Incorrect: "Sai"
   Shows:
@@ -1860,7 +1860,7 @@ Channel:
 Video:
   Play in Background: "Phát trong nền"
   Info panel source: 'Nguồn: {source}'
-  External DRM Protected: "Không thể phát video được bảo vệ DRM trong OpenTubeX vì chúng yêu cầu các thành phần nguồn đóng độc quyền."
+  External DRM Protected: "Không thể phát video được bảo vệ DRM trong Malik-Tube vì chúng yêu cầu các thành phần nguồn đóng độc quyền."
   Invalid Media URL: "URL phương tiện không hợp lệ"
   Mark As Fully Watched: Đánh dấu là đã xem hết
   AI-generated video summary: "Bản tóm tắt video do AI tạo"
@@ -2466,7 +2466,7 @@ Tooltips:
     Rate Videos: "Hiển thị nút thích và không thích trên video và bài đăng. Để hiển thị đánh giá của bạn, mỗi video bạn mở sẽ được tra cứu trên YouTube bằng tài khoản của bạn, vì vậy YouTube biết bạn mở những video nào, kể cả khi chúng không được thêm vào nhật ký xem. Đánh giá bài đăng không được tra cứu, nên chỉ những đánh giá bạn thực hiện ở đây mới hiển thị."
   General Settings:
     Invidious Instance Credentials: 'Chỉ cần khi máy chủ yêu cầu tên người dùng và mật khẩu. Chúng chỉ được lưu trên thiết bị này và chỉ được gửi đến máy chủ này.'
-    Reply Notifications: "OpenTubeX kiểm tra phản hồi mới cho các bình luận bạn theo dõi. Ứng dụng cũng thông báo khi nhà sáng tạo thả tim một bình luận của bạn. Một bình luận vẫn được theo dõi cho đến khi qua 30 ngày mà không có phản hồi mới, lượt thả tim mới hoặc bạn không mở nó. Tối đa 50 bình luận được theo dõi cùng lúc, vì vậy khi theo dõi thêm, các bình luận không hoạt động lâu nhất sẽ ngừng được theo dõi. Theo dõi bất kỳ bình luận nào bằng nút chuông bên cạnh."
+    Reply Notifications: "Malik-Tube kiểm tra phản hồi mới cho các bình luận bạn theo dõi. Ứng dụng cũng thông báo khi nhà sáng tạo thả tim một bình luận của bạn. Một bình luận vẫn được theo dõi cho đến khi qua 30 ngày mà không có phản hồi mới, lượt thả tim mới hoặc bạn không mở nó. Tối đa 50 bình luận được theo dõi cùng lúc, vì vậy khi theo dõi thêm, các bình luận không hoạt động lâu nhất sẽ ngừng được theo dõi. Theo dõi bất kỳ bình luận nào bằng nút chuông bên cạnh."
     Built-in Streams: |
       Tự động phát hầu hết video qua ứng dụng khách visionOS của YouTube, khởi động nhanh hơn và hỗ trợ chất lượng tự động. Các buổi phát trực tiếp và video mà nó không phát được sẽ dùng SABR.
       Chỉ SABR luôn dùng ứng dụng khách web của YouTube, khởi động chậm hơn và không có chất lượng tự động.
@@ -2478,13 +2478,13 @@ Tooltips:
       VP9: cân bằng giữa hiệu quả và khả năng tương thích, thường có đến độ phân giải cao nhất.
       H.264: dễ giải mã nhất trên hầu hết mọi thiết bị, nhưng tốn nhiều dữ liệu hơn và thường chỉ đến 1080p.
       Thay đổi áp dụng cho video tiếp theo. Nếu codec ưu tiên không khả dụng, một codec khác sẽ được dùng.
-    Always Use Backup Media Server: "Phát video từ máy chủ dự phòng mà YouTube chỉ định thay vì máy chủ được gán, ví dụ khi bộ nhớ đệm của nhà cung cấp internet của bạn thường chậm. Nếu không, OpenTubeX chỉ chuyển khi máy chủ được gán không phản hồi."
+    Always Use Backup Media Server: "Phát video từ máy chủ dự phòng mà YouTube chỉ định thay vì máy chủ được gán, ví dụ khi bộ nhớ đệm của nhà cung cấp internet của bạn thường chậm. Nếu không, Malik-Tube chỉ chuyển khi máy chủ được gán không phản hồi."
     Automatically switch stream extraction methods: "Thử yt-dlp nếu trình phát tích hợp bị lỗi, hoặc trình phát tích hợp nếu yt-dlp bị lỗi."
     Enable Tabs: "Giữ trang hiện tại mở. Các thẻ khác được giữ đến khi khởi động lại ứng dụng; bật lại thẻ để khôi phục chúng."
     Data Saver Thumbnails: "Sử dụng ảnh thu nhỏ có độ phân giải thấp hơn để giảm mức sử dụng dữ liệu."
     Use AI Translation Completions: Điền phần còn thiếu trong bản dịch của con người bằng văn bản do AI tạo. Bản dịch của con người luôn được ưu tiên.
     Stream Extraction Method: |
-      Chọn cách OpenTubeX lấy luồng video. yt-dlp phải dùng được khi được chọn.
+      Chọn cách Malik-Tube lấy luồng video. yt-dlp phải dùng được khi được chọn.
       Video có thể mất nhiều thời gian hơn để bắt đầu khi dùng yt-dlp.
     Avoid translation: |
       Tắt tính năng tự động dịch tiêu đề, mô tả và chương video của YouTube.
@@ -2493,18 +2493,18 @@ Tooltips:
       làm giảm độ ổn định của ứng dụng.
     Show Thumbnail Previews: Hiện bản xem trước động khi di chuột lên hình thu nhỏ của video.
     Startup Behavior: |
-      Chọn hành động của OpenTubeX khi khởi động.
+      Chọn hành động của Malik-Tube khi khởi động.
       Tải tất cả thẻ sẽ khôi phục ngay mọi thẻ đã lưu, nhưng các thẻ nền sẽ không tự động phát video.
-      Tải các thẻ đã tải trước đó sẽ tải lại những thẻ đang được tải khi đóng OpenTubeX và giữ các thẻ khác ở trạng thái đã dỡ.
+      Tải các thẻ đã tải trước đó sẽ tải lại những thẻ đang được tải khi đóng Malik-Tube và giữ các thẻ khác ở trạng thái đã dỡ.
       Tải thẻ hoạt động gần nhất sẽ khôi phục phiên trước với các thẻ khác được mở nhưng chưa tải; chúng sẽ tải khi bạn nhấp vào.
       Bắt đầu với phiên trống sẽ bỏ qua các thẻ đã lưu và mở một cửa sổ mới.
-    Remember Tab Navigation History: Lịch sử điều hướng tới và lui của từng thẻ sẽ được lưu và khôi phục khi OpenTubeX khởi động lại.
-    Yattee Server: Máy chủ yattee-server mà OpenTubeX dùng để tải video, kênh, danh sách phát và kết quả tìm kiếm. Tên người dùng và mật khẩu chỉ được lưu trên thiết bị này.
+    Remember Tab Navigation History: Lịch sử điều hướng tới và lui của từng thẻ sẽ được lưu và khôi phục khi Malik-Tube khởi động lại.
+    Yattee Server: Máy chủ yattee-server mà Malik-Tube dùng để tải video, kênh, danh sách phát và kết quả tìm kiếm. Tên người dùng và mật khẩu chỉ được lưu trên thiết bị này.
     Proxy Videos Through Yattee Server: Chuyển tiếp luồng video và âm thanh qua máy chủ. Hãy giữ tùy chọn này bật, trừ khi máy chủ dùng chung kết nối Internet với bạn, vì YouTube chỉ cung cấp luồng cho địa chỉ đã yêu cầu chúng. Ảnh xem trước luôn được tải trực tiếp từ YouTube.
-    Notifications: Chọn cách OpenTubeX thông báo cho bạn về phát trực tiếp, video mới và tải xuống tự động. Với Hệ thống và trong ứng dụng, thông báo xuất hiện trong OpenTubeX khi bạn đang dùng và dưới dạng thông báo hệ thống trong trường hợp khác, và chuông sẽ lưu giữ chúng. Tắt cũng ẩn các tùy chọn thông báo.
+    Notifications: Chọn cách Malik-Tube thông báo cho bạn về phát trực tiếp, video mới và tải xuống tự động. Với Hệ thống và trong ứng dụng, thông báo xuất hiện trong Malik-Tube khi bạn đang dùng và dưới dạng thông báo hệ thống trong trường hợp khác, và chuông sẽ lưu giữ chúng. Tắt cũng ẩn các tùy chọn thông báo.
     Ignore System Haptics Setting: Rung khi nhấn giữ và thực hiện cử chỉ ngay cả khi phản hồi chạm bị tắt trong cài đặt Android.
   Proxy Settings:
-    IP Block Recovery Script Path: Đường dẫn tệp tập lệnh sẽ chạy khi phát hiện bị chặn IP. OpenTubeX chờ tập lệnh chạy xong rồi tải lại video. Nếu bật phương án dự phòng, tập lệnh chỉ chạy khi phương án đó cũng thất bại.
+    IP Block Recovery Script Path: Đường dẫn tệp tập lệnh sẽ chạy khi phát hiện bị chặn IP. Malik-Tube chờ tập lệnh chạy xong rồi tải lại video. Nếu bật phương án dự phòng, tập lệnh chỉ chạy khi phương án đó cũng thất bại.
   Player Settings:
     Rewind on Resume: "Lùi lại số giây này khi bạn tiếp tục một video đang tạm dừng, để bạn có thể xem lại những khoảnh khắc cuối. Đặt thành 0 để tắt."
     Minimum Pause Before Rewinding: "Chỉ tua lại khi video đã tạm dừng ít nhất trong khoảng thời gian này. Đặt thành 0 để tua lại sau mỗi lần tạm dừng."
@@ -2544,17 +2544,17 @@ Tooltips:
     Concurrent Downloads: Số tác vụ yt-dlp tối đa có thể chạy cùng lúc.
     Bandwidth Limit: Giới hạn tổng tốc độ truyền của hàng đợi bằng cách chia giới hạn này cho các tác vụ đồng thời. Nhập 0 để không giới hạn.
   External Software Settings:
-    yt-dlp Source: OpenTubeX có thể dùng yt-dlp đã cài trên hệ thống hoặc tải và quản lý bản yt-dlp riêng trong thư mục dữ liệu người dùng.
-    yt-dlp Channel: Chọn kênh phát hành yt-dlp mà OpenTubeX sẽ tải và quản lý. Kênh ổn định phù hợp với hầu hết người dùng.
-    FFmpeg Source: OpenTubeX có thể dùng FFmpeg và FFprobe đã cài trên hệ thống hoặc tải và quản lý các bản dựng tĩnh riêng trong thư mục dữ liệu người dùng.
+    yt-dlp Source: Malik-Tube có thể dùng yt-dlp đã cài trên hệ thống hoặc tải và quản lý bản yt-dlp riêng trong thư mục dữ liệu người dùng.
+    yt-dlp Channel: Chọn kênh phát hành yt-dlp mà Malik-Tube sẽ tải và quản lý. Kênh ổn định phù hợp với hầu hết người dùng.
+    FFmpeg Source: Malik-Tube có thể dùng FFmpeg và FFprobe đã cài trên hệ thống hoặc tải và quản lý các bản dựng tĩnh riêng trong thư mục dữ liệu người dùng.
     Managed Tool Updates: Chọn tự động cập nhật công cụ được quản lý, hỏi trước khi cập nhật hoặc chỉ cập nhật bằng nút thủ công. Công cụ còn thiếu vẫn được tải khi cần.
-    yt-dlp Executable Path: Theo mặc định, OpenTubeX giả định có thể tìm thấy yt-dlp qua biến môi trường PATH. Bạn có thể đặt đường dẫn tùy chỉnh tại đây nếu cần.
+    yt-dlp Executable Path: Theo mặc định, Malik-Tube giả định có thể tìm thấy yt-dlp qua biến môi trường PATH. Bạn có thể đặt đường dẫn tùy chỉnh tại đây nếu cần.
     Cookie Source: Chọn để yt-dlp đọc tệp cookie Netscape hoặc cookie từ trình duyệt đã cài nhằm phát nội dung cần xác thực.
     Cookie File: Chọn tệp cookie định dạng Netscape để phát nội dung cần xác thực.
-    Browser for Cookies: Khả năng hỗ trợ trình duyệt được đọc từ tệp thực thi yt-dlp đã chọn. OpenTubeX yêu cầu yt-dlp đọc trình duyệt này khi cần phát nội dung xác thực.
+    Browser for Cookies: Khả năng hỗ trợ trình duyệt được đọc từ tệp thực thi yt-dlp đã chọn. Malik-Tube yêu cầu yt-dlp đọc trình duyệt này khi cần phát nội dung xác thực.
     Browser Profile: Tên hoặc thư mục hồ sơ trình duyệt không bắt buộc. Để trống để dùng hồ sơ được truy cập gần nhất.
     Use Cookies For: Chọn những gì yt-dlp dùng cookie đã cấu hình. Phát dùng cookie mỗi khi yt-dlp trích xuất luồng, mà không chuyển phương thức trích xuất luồng sang yt-dlp. Khi chọn yt-dlp, các định dạng chỉ dành cho tài khoản có thể xuất hiện, gồm tốc độ bit nâng cao của YouTube Premium nếu tài khoản có quyền truy cập. Phụ đề cũng bao gồm bản dịch tự động.
-    FFmpeg Executable Path: Cần FFmpeg để ghép luồng video và âm thanh riêng biệt cũng như chuyển đổi âm thanh. Theo mặc định, OpenTubeX giả định có thể tìm thấy FFmpeg qua biến môi trường PATH. Bạn có thể đặt đường dẫn tùy chỉnh tại đây nếu cần.
+    FFmpeg Executable Path: Cần FFmpeg để ghép luồng video và âm thanh riêng biệt cũng như chuyển đổi âm thanh. Theo mặc định, Malik-Tube giả định có thể tìm thấy FFmpeg qua biến môi trường PATH. Bạn có thể đặt đường dẫn tùy chỉnh tại đây nếu cần.
   Distraction Free Settings:
     Hide Watched in Search and Recommendations: "Ẩn video đã xem khỏi kết quả tìm kiếm, mục Tiếp theo trên trang xem và các đề xuất của YouTube trên Trang chủ. Tự động phát cũng bỏ qua chúng."
     Hide Playlist Stats: Ẩn số lượng video, số lượt xem, ngày cập nhật gần nhất và tổng thời lượng trên các trang danh sách phát.
@@ -2570,20 +2570,20 @@ Tooltips:
     Blocked Items: Ẩn sẽ loại bỏ video, danh sách phát và kênh khớp với các danh sách bên dưới. Làm mờ hiển thị chúng ở dạng mờ cho đến khi bạn mở. Hiện bỏ qua các danh sách.
   Subscription Settings:
     Refresh These Feeds Together: "Khi bạn làm mới một trong các bảng tin đã chọn, các bảng tin đã chọn khác sẽ được làm mới ngay sau đó. Việc làm mới tự động vẫn theo khoảng thời gian riêng của từng bảng tin."
-    Fetch Feed on Startup: Khi bật, OpenTubeX sẽ tự động tải bảng tin đăng ký lúc khởi động và khi mở cửa sổ mới.
+    Fetch Feed on Startup: Khi bật, Malik-Tube sẽ tự động tải bảng tin đăng ký lúc khởi động và khi mở cửa sổ mới.
     Show New Content Feed: Hiện thẻ Mới chứa các mục trong bảng tin đăng ký chưa có ở lần tải trước.
     Enable RSS Feeds: Hiện thẻ RSS trên trang Đăng ký với các mục từ nguồn cấp RSS hoặc Atom, để bạn có thể theo dõi nhà sáng tạo trên các nền tảng khác. Các mục của thẻ này được mở bằng yt-dlp.
     Show New Content Indicators: Hiện một chấm nhỏ bên cạnh các mục trong bảng tin đăng ký chưa có ở lần tải trước.
     Show Scheduled Live Streams / Premieres First: Giữ luồng trực tiếp và buổi công chiếu sắp tới ở đầu bảng tin đăng ký. Khi tắt, chúng vẫn ở vị trí thông báo cho đến khi bắt đầu. Hãy làm mới bảng tin đăng ký một lần sau khi tắt để lấy ngày thông báo cho các mục đã lên lịch hiện có.
-    Auto Refresh Interval: "Tần suất OpenTubeX tự động làm mới bảng tin đăng ký khi ứng dụng đang mở. Trên Android, khoảng thời gian khác 0 cũng làm mới bảng tin khi ứng dụng đã đóng."
-    Refresh Subscriptions While App Is Closed: "Làm mới nguồn cấp theo cài đặt đã chọn. Trên máy tính, OpenTubeX ở trong khay hệ thống cho đến khi bạn thoát. Android quyết định thời điểm làm mới trong nền."
-    Notify About New Uploads: Hiện thông báo hệ thống trên thiết bị này cho các kênh mà bạn đã bật thông báo trong cài đặt đăng ký của kênh. OpenTubeX kiểm tra nội dung mới khi làm mới đăng ký, vì vậy hãy chọn khoảng thời gian tự động làm mới. Để nhận thông báo khi ứng dụng đã đóng, hãy bật thêm tùy chọn làm mới khi ứng dụng đã đóng.
-    RSS Feeds Auto Refresh Interval: Tần suất OpenTubeX tự động làm mới các nguồn cấp RSS của bạn khi ứng dụng đang mở.
+    Auto Refresh Interval: "Tần suất Malik-Tube tự động làm mới bảng tin đăng ký khi ứng dụng đang mở. Trên Android, khoảng thời gian khác 0 cũng làm mới bảng tin khi ứng dụng đã đóng."
+    Refresh Subscriptions While App Is Closed: "Làm mới nguồn cấp theo cài đặt đã chọn. Trên máy tính, Malik-Tube ở trong khay hệ thống cho đến khi bạn thoát. Android quyết định thời điểm làm mới trong nền."
+    Notify About New Uploads: Hiện thông báo hệ thống trên thiết bị này cho các kênh mà bạn đã bật thông báo trong cài đặt đăng ký của kênh. Malik-Tube kiểm tra nội dung mới khi làm mới đăng ký, vì vậy hãy chọn khoảng thời gian tự động làm mới. Để nhận thông báo khi ứng dụng đã đóng, hãy bật thêm tùy chọn làm mới khi ứng dụng đã đóng.
+    RSS Feeds Auto Refresh Interval: Tần suất Malik-Tube tự động làm mới các nguồn cấp RSS của bạn khi ứng dụng đang mở.
     Faster Subscription Refresh: "Trước tiên kiểm tra nguồn cấp RSS của từng kênh và chỉ tải video, Shorts và sự kiện trực tiếp từ các kênh có nội dung tải lên mới. Làm mới tự động cũng bỏ qua các kênh đã tải trong 10 phút qua. Với các kênh không có nội dung mới, lượt xem, video đã xóa và tiêu đề đã thay đổi chỉ được cập nhật vài giờ một lần, và nội dung mới có thể xuất hiện muộn hơn khi nguồn cấp RSS bị chậm. Không khả dụng với API Invidious."
     Show Collaborations From Other Channels: "Cũng hiển thị các video mà kênh bạn đăng ký đã thực hiện cùng một kênh khác đã tải chúng lên. YouTube chỉ liệt kê chúng trên thẻ Trang chủ của kênh, nên mỗi lần làm mới video chỉ kiểm tra tối đa một vài kênh và nội dung cộng tác mới có thể mất một ngày hoặc lâu hơn mới xuất hiện. Chỉ tìm thấy các nội dung cộng tác mới nhất hiển thị ở đó, một số kênh không hiển thị nội dung nào và ngày đăng của chúng chỉ là ước tính. Không khả dụng với API Invidious."
-    Platforms Auto Refresh Interval: Tần suất OpenTubeX tự động làm mới các kênh bạn theo dõi trên các nền tảng khác khi ứng dụng đang mở.
+    Platforms Auto Refresh Interval: Tần suất Malik-Tube tự động làm mới các kênh bạn theo dõi trên các nền tảng khác khi ứng dụng đang mở.
     Enable Twitch Page: Cho phép bạn mở trang Twitch từ thanh điều hướng và bảng lệnh. Tại đó bạn có thể duyệt các danh mục phổ biến và kênh đang phát trực tiếp, đồng thời tìm kiếm trên Twitch.
-    Twitch Notify When Live: Thông báo cho bạn khi một trong các kênh Twitch bạn theo dõi bắt đầu phát. OpenTubeX kiểm tra vài phút một lần khi đang mở, và cả khi đã đóng nếu lúc đó ứng dụng làm mới mục đăng ký.
+    Twitch Notify When Live: Thông báo cho bạn khi một trong các kênh Twitch bạn theo dõi bắt đầu phát. Malik-Tube kiểm tra vài phút một lần khi đang mở, và cả khi đã đóng nếu lúc đó ứng dụng làm mới mục đăng ký.
   Theme Settings:
     Toggle Playback With Tab Icon: Nhấp vào biểu tượng của thẻ có video đang phát hoặc đã tạm dừng sẽ tạm dừng hoặc tiếp tục video mà không chuyển sang thẻ đó.
     Only Show Important Notifications: Ẩn các thông báo trong ứng dụng chỉ xác nhận một thao tác hoặc báo cáo trạng thái, kể cả những thông báo có Hoàn tác. Lỗi, cảnh báo, lời nhắc bạn đã thiết lập và các thông báo yêu cầu bạn đưa ra quyết định, chẳng hạn như đề nghị cập nhật, vẫn hiển thị. Tiến trình của các thao tác chạy nền, chẳng hạn như làm mới kênh đăng ký, được hiển thị trên thanh tiến trình chung thay vì trong thông báo. Thông báo hệ thống không bị ảnh hưởng.
@@ -2839,12 +2839,12 @@ App Icon:
   Title: "Biểu tượng ứng dụng"
   Error: "Không thể tải hoặc thay đổi biểu tượng ứng dụng"
   Running Only Hint: "Áp dụng cho các cửa sổ đang mở. Dock, bảng điều khiển hoặc trình khởi chạy có thể vẫn hiển thị biểu tượng gốc."
-  Windows Hint: "Cũng thay đổi các lối tắt của OpenTubeX. Biểu tượng đã ghim trên thanh tác vụ sẽ cập nhật sau khi bạn đăng xuất hoặc khởi động lại Windows."
+  Windows Hint: "Cũng thay đổi các lối tắt của Malik-Tube. Biểu tượng đã ghim trên thanh tác vụ sẽ cập nhật sau khi bạn đăng xuất hoặc khởi động lại Windows."
 
 App Lock:
   Title: "Khóa ứng dụng"
   Enable: "Yêu cầu khóa màn hình"
-  Enable Tooltip: "Yêu cầu vân tay, khuôn mặt, mã PIN, hình mở khóa hoặc mật khẩu khi bạn quay lại OpenTubeX. Trên Android 13 trở lên, danh sách ứng dụng gần đây cũng không còn hiển thị bản xem trước của ứng dụng."
+  Enable Tooltip: "Yêu cầu vân tay, khuôn mặt, mã PIN, hình mở khóa hoặc mật khẩu khi bạn quay lại Malik-Tube. Trên Android 13 trở lên, danh sách ứng dụng gần đây cũng không còn hiển thị bản xem trước của ứng dụng."
   Lock After: "Khóa sau"
   Immediately: "Ngay lập tức"
   1 Minute: "1 phút"
@@ -2853,9 +2853,9 @@ App Lock:
   1 Hour: "1 giờ"
   Unavailable: "Hãy đặt khóa màn hình trong phần cài đặt Android để dùng khóa ứng dụng."
   Error: "Không thể thay đổi khóa ứng dụng"
-  Locked: "OpenTubeX đã bị khóa"
+  Locked: "Malik-Tube đã bị khóa"
   Unlock: "Mở khóa"
-  Prompt Title: "Mở khóa OpenTubeX"
+  Prompt Title: "Mở khóa Malik-Tube"
 
 Tray:
   Hide All Windows: "Ẩn tất cả cửa sổ"
@@ -2910,11 +2910,11 @@ Search Filters:
 Storage Startup Error:
   Title: "Không thể tải dữ liệu ứng dụng"
   Message: "Giải phóng bộ nhớ thiết bị rồi thử lại. Đồng bộ hóa bị tạm dừng cho đến khi dữ liệu của bạn được tải."
-  Web Message: "Nếu OpenTubeX đang mở trong một thẻ khác, hãy đóng thẻ đó rồi thử lại."
-  Insecure Web Message: "OpenTubeX chỉ có thể lưu dữ liệu của bạn khi được mở qua HTTPS hoặc trên localhost. Thay vào đó, hãy mở địa chỉ này bằng https://."
+  Web Message: "Nếu Malik-Tube đang mở trong một thẻ khác, hãy đóng thẻ đó rồi thử lại."
+  Insecure Web Message: "Malik-Tube chỉ có thể lưu dữ liệu của bạn khi được mở qua HTTPS hoặc trên localhost. Thay vào đó, hãy mở địa chỉ này bằng https://."
   Retry: "Thử lại"
-  In Use Title: "OpenTubeX đang mở trong một thẻ khác"
-  In Use Message: "OpenTubeX chỉ có thể dùng trong một thẻ tại một thời điểm. Dùng ở đây sẽ đóng nó trong thẻ kia."
+  In Use Title: "Malik-Tube đang mở trong một thẻ khác"
+  In Use Message: "Malik-Tube chỉ có thể dùng trong một thẻ tại một thời điểm. Dùng ở đây sẽ đóng nó trong thẻ kia."
   Use Here: "Dùng ở đây"
 Native Permissions:
   Local Network Denied: "Quyền truy cập thiết bị ở gần đã bị từ chối."
@@ -2937,12 +2937,12 @@ Installer:
   Create Desktop Shortcut: Tạo lối tắt trên màn hình nền
 Older Version Changes:
   Title: "Thay đổi từ phiên bản cũ hơn"
-  Message: "Các thay đổi bạn đã thực hiện trong phiên bản cũ hơn của OpenTubeX đã được áp dụng cho thư viện của bạn."
+  Message: "Các thay đổi bạn đã thực hiện trong phiên bản cũ hơn của Malik-Tube đã được áp dụng cho thư viện của bạn."
   Detail: "Nếu một mục đã được thay đổi ở cả hai phiên bản, thay đổi từ phiên bản cũ hơn được giữ lại. Bản sao lưu thư viện trước đó của bạn nằm trong thư mục hồ sơ."
 Library Format Changed:
   Title: "Thư viện đã được chuyển sang định dạng mới"
   Message: "Thư viện của bạn hiện dùng định dạng lưu trữ mới."
-  Detail: "Các phiên bản cũ hơn của OpenTubeX vẫn có thể mở thư viện của bạn, nhưng hiển thị nó như trước bản cập nhật này. Các thay đổi bạn thực hiện trong phiên bản cũ hơn sẽ được thêm lại khi bạn quay lại phiên bản này."
+  Detail: "Các phiên bản cũ hơn của Malik-Tube vẫn có thể mở thư viện của bạn, nhưng hiển thị nó như trước bản cập nhật này. Các thay đổi bạn thực hiện trong phiên bản cũ hơn sẽ được thêm lại khi bạn quay lại phiên bản này."
 Invidious Fallback Warning: "Yêu cầu này bỏ qua máy chủ Invidious bạn đã cấu hình và kết nối trực tiếp đến YouTube, làm lộ địa chỉ IP của bạn."
 Automatically unloaded to free memory: "Đã tự động dỡ tải để giải phóng bộ nhớ"
 Home Widgets:
@@ -2988,7 +2988,7 @@ Yattee Server:
   Errors:
     Invalid credentials: Máy chủ Yattee đã từ chối tên người dùng hoặc mật khẩu. Hãy kiểm tra lại trong Cài đặt → Nâng cao.
     Rate limited: Máy chủ Yattee đang chặn đăng nhập do có quá nhiều lần thử không thành công. Vui lòng thử lại sau.
-    Streams not relayed: Máy chủ Yattee không chuyển tiếp luồng của video này. Khi video được proxy qua máy chủ, OpenTubeX không kết nối trực tiếp với YouTube.
+    Streams not relayed: Máy chủ Yattee không chuyển tiếp luồng của video này. Khi video được proxy qua máy chủ, Malik-Tube không kết nối trực tiếp với YouTube.
     Not configured: Nhập URL máy chủ Yattee của bạn trong Cài đặt → Nâng cao.
     HTTPS required: Android chỉ có thể phát video từ các máy chủ Yattee sử dụng HTTPS.
     Streams unavailable: Không thể tải luồng của video này từ máy chủ Yattee. Hãy dùng “Kiểm tra kết nối” trong Cài đặt → Nâng cao để kiểm tra máy chủ.

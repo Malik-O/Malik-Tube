@@ -157,7 +157,7 @@
           @change="updateHideLabelsSideBar"
         />
         <FtToggleSwitch
-          :label="$t('Settings.Theme Settings.Hide OpenTubeX Header Logo')"
+          :label="$t('Settings.Theme Settings.Hide Malik-Tube Header Logo')"
           compact
           :default-value="hideHeaderLogo"
           setting-key="hideHeaderLogo"

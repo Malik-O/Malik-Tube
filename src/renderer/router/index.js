@@ -86,6 +86,7 @@ function createPreloadedRoute(name, loader) {
 
 const settingsWindowRoute = createPreloadedRoute('SettingsWindowRoute', () => import('../views/Settings/Settings.vue'))
 const Stats = createAsyncRoute(() => import('../views/Stats/Stats.vue'))
+const Admin = createAsyncRoute(() => import('../views/Admin/Admin.vue'))
 
 // Keep Settings in its own chunk so its styles retain their established load
 // order. The app schedules this utility chunk once the first usable frame has
@@ -162,6 +163,15 @@ export const routes = [
       title: getFixedInternalRouteTitle('/stats')
     },
     component: Stats
+  },
+  {
+    // Deliberately absent from the navigation and command palette: reached by URL only.
+    path: '/admin',
+    name: 'admin',
+    meta: {
+      title: getFixedInternalRouteTitle('/admin')
+    },
+    component: Admin
   },
   // Settings, Downloads, About and the Profile Manager open in the settings
   // window. Released builds also had routes for them, so restored and synced

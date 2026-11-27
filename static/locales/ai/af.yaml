@@ -33,20 +33,20 @@ App Menu:
   Previous Tab: Vorige oortjie
   Help: Hulp
 Close Confirmation:
-  Title: Verlaat OpenTubeX?
-  Message: Is u seker u wil OpenTubeX verlaat?
+  Title: Verlaat Malik-Tube?
+  Message: Is u seker u wil Malik-Tube verlaat?
   Background Sync Warning: As u die toep verlaat, sal intekeninge nie meer in die agtergrond verfris word nie.
   Hide Window: Versteek venster
   Quit: Verlaat
   Never Ask Again: Moet nooit weer vra nie
 Older Version Changes:
   Title: Veranderinge van ’n ouer weergawe
-  Message: Veranderinge wat u in ’n ouer weergawe van OpenTubeX gemaak het, is op u biblioteek toegepas.
+  Message: Veranderinge wat u in ’n ouer weergawe van Malik-Tube gemaak het, is op u biblioteek toegepas.
   Detail: As ’n item in albei weergawes verander is, is die verandering van die ouer weergawe behou. ’n Rugsteun van u vorige biblioteek is in u profielvouer.
 Library Format Changed:
   Title: Biblioteek na ’n nuwe formaat geskuif
   Message: U biblioteek gebruik nou ’n nuwe bergingsformaat.
-  Detail: Ouer weergawes van OpenTubeX kan u biblioteek steeds oopmaak, maar wys dit soos dit voor hierdie bywerking was. Veranderinge wat u in ’n ouer weergawe maak, word weer bygevoeg wanneer u na hierdie weergawe terugkeer.
+  Detail: Ouer weergawes van Malik-Tube kan u biblioteek steeds oopmaak, maar wys dit soos dit voor hierdie bywerking was. Veranderinge wat u in ’n ouer weergawe maak, word weer bygevoeg wanneer u na hierdie weergawe terugkeer.
 Close Window Confirmation:
   Title: Sluit venster?
   Message: Hierdie venster bevat {count} oortjies. Is u seker u wil dit sluit?
@@ -272,7 +272,7 @@ Subscriptions:
     Invalid Feed URL: Voer ’n webadres in wat met http:// of https:// begin.
     Feed Already Followed: U volg reeds hierdie voer.
     Feed Could Not Be Loaded: Die voer kon nie gelaai word nie. Maak seker dat die adres na ’n RSS- of Atom-voer wys.
-    Feed Requires Browser Check: Hierdie webwerf vereis ’n blaaierkontrole wat OpenTubeX nie kan voltooi nie. Probeer ’n ander adres of RSSHub-instansie vir hierdie voer.
+    Feed Requires Browser Check: Hierdie webwerf vereis ’n blaaierkontrole wat Malik-Tube nie kan voltooi nie. Probeer ’n ander adres of RSSHub-instansie vir hierdie voer.
     Refresh Errors: 1 voer kon nie verfris word nie. | {count} voere kon nie verfris word nie.
     Description: Voeg ’n RSS- of Atom-voer by om skeppers van ander platforms te volg. {rssHub}-instansies verskaf voere vir baie werwe, soos Twitch.
     Empty Items: U voere het tans geen items nie.
@@ -557,8 +557,8 @@ Settings:
   YouTube Account Settings:
     Watch Posted Comments: "Volg kommentaar wat ek plaas vir antwoorde"
     YouTube Account Settings: "YouTube-rekening"
-    Unofficial App Warning: "OpenTubeX is nie ’n amptelike YouTube-toep nie. Wanneer u aanmeld, word wat u hier doen aan u Google-rekening gekoppel, en Google kan rekeninge wat nie-amptelike toeps gebruik, beperk of verban. Meld slegs aan met ’n rekening wat u kan bekostig om te verloor."
-    Sign In Explanation: "OpenTubeX meld aan soos ’n TV-toepassing: u keur dit op Google se webwerf goed, en OpenTubeX sien nooit u wagwoord nie. Die aanmelding bly op hierdie toestel en word nie gesinkroniseer of gerugsteun nie."
+    Unofficial App Warning: "Malik-Tube is nie ’n amptelike YouTube-toep nie. Wanneer u aanmeld, word wat u hier doen aan u Google-rekening gekoppel, en Google kan rekeninge wat nie-amptelike toeps gebruik, beperk of verban. Meld slegs aan met ’n rekening wat u kan bekostig om te verloor."
+    Sign In Explanation: "Malik-Tube meld aan soos ’n TV-toepassing: u keur dit op Google se webwerf goed, en Malik-Tube sien nooit u wagwoord nie. Die aanmelding bly op hierdie toestel en word nie gesinkroniseer of gerugsteun nie."
     Sign In: "Meld aan"
     Sign In Anyway: "Meld tog aan"
     Sign Out: "Meld af"
@@ -747,7 +747,7 @@ Settings:
     Check for Updates: Kyk vir bywerkings
     Confirm Before: Bevestig voor…
     Confirmation Options:
-      Closing App: OpenTubeX gesluit word
+      Closing App: Malik-Tube gesluit word
       Closing Window: ’n Venster met veelvuldige oortjies gesluit word
       Closing Tabs: Veelvuldige oortjies gesluit word
       Loading Tabs: Veelvuldige oortjies gelaai word
@@ -800,7 +800,7 @@ Settings:
       Entire App: Hele toep
     Preferred API Backend:
       Yattee Server: Yattee-bediener
-      Local API Extension Required: Die webtoep kan die plaaslike API slegs met die OpenTubeX Local API-blaaieruitbreiding gebruik.
+      Local API Extension Required: Die webtoep kan die plaaslike API slegs met die Malik-Tube Local API-blaaieruitbreiding gebruik.
       Install Local API Extension: Installeer die uitbreiding
     Video View Type:
       Full Width: Volle breedte
@@ -987,7 +987,7 @@ Settings:
       Save and Apply: Stoor en pas toe
       Discard Changes: Gooi veranderinge weg
       Reset Colors: Stel terug na basistema
-      Theme File: OpenTubeX-temalêer
+      Theme File: Malik-Tube-temalêer
       Theme Saved: Pasgemaakte tema gestoor en toegepas
       Theme Imported: Tema in die redigeerder ingevoer
       Theme Exported: Tema uitgestuur
@@ -1315,7 +1315,7 @@ Settings:
     Managed Tools Update Started Template: ’n Bywerking is vir {tools} gevind. Laai af…
     Managed Tools Update Finished Template: Klaar met bywerking van {tools}
     Managed Tools Update Available Template: ’n Bywerking is beskikbaar vir {tools}.
-    Managed Tools Update Source Notice: OpenTubeX laai dit direk van GitHub af, dus gaan F-Droid en ander toepwinkels dit nie na nie.
+    Managed Tools Update Source Notice: Malik-Tube laai dit direk van GitHub af, dus gaan F-Droid en ander toepwinkels dit nie na nie.
     Update Managed Tools: Werk by
     Managed Tools Download Error Template: 'Kon nie die bestuurde gereedskap aflaai nie: {errors}'
     Download Folder: Aflaaivouer
@@ -1361,10 +1361,10 @@ Settings:
     yt-dlp Channel: yt-dlp-kanaal
     Sources:
       System: Stelsel (PATH of pasgemaakte pad)
-      Managed: Bestuur deur OpenTubeX
+      Managed: Bestuur deur Malik-Tube
     Detected Version Template: 'Bespeurde yt-dlp-weergawe: {version}'
     Managed Not Downloaded: yt-dlp is nog nie afgelaai nie. Klik op die knoppie hieronder om dit af te laai.
-    System yt-dlp Missing Warning: yt-dlp is nie op u stelsel gevind nie. Installeer dit, stel hieronder ’n pasgemaakte pad in, of skakel die bron oor na "Bestuur deur OpenTubeX".
+    System yt-dlp Missing Warning: yt-dlp is nie op u stelsel gevind nie. Installeer dit, stel hieronder ’n pasgemaakte pad in, of skakel die bron oor na "Bestuur deur Malik-Tube".
     Download yt-dlp: Laai yt-dlp af
     Update yt-dlp: Werk yt-dlp by
     Checking yt-dlp: Gaan yt-dlp na…
@@ -1375,14 +1375,14 @@ Settings:
     Detected FFmpeg Version Template: 'Bespeurde FFmpeg-weergawe: {version}'
     Detected FFmpeg and FFprobe Version Template: 'Bespeurde FFmpeg/FFprobe-weergawe: {version}'
     FFmpeg Managed Not Downloaded: FFmpeg is nog nie afgelaai nie. Klik op die knoppie hieronder om dit af te laai.
-    System FFmpeg Missing Warning: FFmpeg is nie op u stelsel gevind nie. Dit word benodig om video en oudio saam te voeg en vir oudio-omskakeling. Installeer dit, stel hieronder ’n pasgemaakte pad in, of skakel die bron oor na "Bestuur deur OpenTubeX".
+    System FFmpeg Missing Warning: FFmpeg is nie op u stelsel gevind nie. Dit word benodig om video en oudio saam te voeg en vir oudio-omskakeling. Installeer dit, stel hieronder ’n pasgemaakte pad in, of skakel die bron oor na "Bestuur deur Malik-Tube".
     Download FFmpeg: Laai FFmpeg af
     Update FFmpeg: Werk FFmpeg by
     Checking FFmpeg: Gaan FFmpeg na…
     Downloading FFmpeg: Laai FFmpeg af…
     Detected FFprobe Version Template: 'Bespeurde FFprobe-weergawe: {version}'
     FFprobe Managed Not Downloaded: FFprobe is nog nie afgelaai nie. Klik op die knoppie hieronder om dit saam met FFmpeg af te laai.
-    System FFprobe Missing Warning: FFprobe is nie op u stelsel gevind nie. Dit word benodig om media tydens naverwerking te ondersoek. Installeer dit langs FFmpeg, of skakel die bron oor na "Bestuur deur OpenTubeX".
+    System FFprobe Missing Warning: FFprobe is nie op u stelsel gevind nie. Dit word benodig om media tydens naverwerking te ondersoek. Installeer dit langs FFmpeg, of skakel die bron oor na "Bestuur deur Malik-Tube".
     Checking FFprobe: Gaan FFprobe na…
     Download FFmpeg and FFprobe: Laai FFmpeg en FFprobe af
     Update FFmpeg and FFprobe: Werk FFmpeg en FFprobe by
@@ -1422,7 +1422,7 @@ Settings:
       Playback: Afspeel
       Downloads: Aflaaie
       Subtitles: Onderskrifte
-    Restricted Playback Authentication Hint: By verstek gee OpenTubeX hierdie koekies slegs aan yt-dlp deur nadat u "Probeer met opgestelde koekies" op ’n video met ouderdomsbeperking of vir slegs lede kies.
+    Restricted Playback Authentication Hint: By verstek gee Malik-Tube hierdie koekies slegs aan yt-dlp deur nadat u "Probeer met opgestelde koekies" op ’n video met ouderdomsbeperking of vir slegs lede kies.
     Restricted Playback Authentication Warning: Om yt-dlp met ’n Google-rekening te gebruik, kan tot tydelike of permanente rekeningbeperkings lei.
   Privacy Settings:
     Internet Connectivity Checks: Internetverbindingskontroles
@@ -1477,24 +1477,24 @@ Settings:
     Browser Runtime Data: Blaaierlooptyddata
     Browser Runtime Data Hint: Chromium se sessie- en plaaslike berging, koekies, privaatheids- en netwerkstatus, en omvallêers.
     Subscription Feed Cache: Intekening- en voerkas
-    Subscription Feed Cache Description: Stoor opgehaalde intekeningvideo’s, kortvideo’s, regstreekse uitsendings en plasings. OpenTubeX skep dit weer by die volgende voerverfrissing.
+    Subscription Feed Cache Description: Stoor opgehaalde intekeningvideo’s, kortvideo’s, regstreekse uitsendings en plasings. Malik-Tube skep dit weer by die volgende voerverfrissing.
     Clear Subscription Feed Cache: Wis intekening- en voerkas
     Clear Subscription Feed Cache Confirmation: Wis die intekening- en voerkas?
     Subscription Feed Cache Effect: Intekeningvoere kan leeg lyk totdat hulle verfris. U intekeninge en profiele sal nie verander word nie.
     Session Search Cache: Sessie-soekkas
     In Memory: In geheue
-    Session Search Cache Description: '{count} soektog word in die geheue gekas vir vinniger terugnavigasie. Hierdie kas word weggegooi wanneer OpenTubeX sluit. | {count} soektogte word in die geheue gekas vir vinniger terugnavigasie. Hierdie kas word weggegooi wanneer OpenTubeX sluit.'
+    Session Search Cache Description: '{count} soektog word in die geheue gekas vir vinniger terugnavigasie. Hierdie kas word weggegooi wanneer Malik-Tube sluit. | {count} soektogte word in die geheue gekas vir vinniger terugnavigasie. Hierdie kas word weggegooi wanneer Malik-Tube sluit.'
     Clear Session Search Cache: Wis sessie-soekkas
     Clear Session Search Cache Confirmation: Wis die sessie-soekkas?
     Session Search Cache Effect: Gekaste resultaatblaaie sal weggegooi word. Gestoorde soekgeskiedenis sal nie verander word nie.
     HTTP Cache: HTTP-kas
-    HTTP Cache Description: Electron stoor netwerkantwoorde op die skyf sodat herhaalde versoeke kan laai sonder om dieselfde data weer af te laai. OpenTubeX skep hierdie kas weer soos nodig.
+    HTTP Cache Description: Electron stoor netwerkantwoorde op die skyf sodat herhaalde versoeke kan laai sonder om dieselfde data weer af te laai. Malik-Tube skep hierdie kas weer soos nodig.
     Managed By Electron: Bestuur deur Electron
     Clear HTTP Cache: Wis HTTP-kas
     Clear HTTP Cache Confirmation: Wis Electron se HTTP-kas?
     HTTP Cache Effect: Prente en ander netwerkhulpbronne kan een keer stadiger laai terwyl die kas herbou word.
     Tab Image Cache: Oortjieduimnaels en kanaalavatars
-    Tab Image Cache Description: Stoor voorskouprente en kanaalavatars vir oop en herstelde oortjies. OpenTubeX skep hulle weer terwyl oortjies gebruik word.
+    Tab Image Cache Description: Stoor voorskouprente en kanaalavatars vir oop en herstelde oortjies. Malik-Tube skep hulle weer terwyl oortjies gebruik word.
     Clear Tab Image Cache: Wis oortjieprentkas
     Clear Tab Image Cache Confirmation: Wis oortjieduimnaels en kanaalavatars?
     Tab Image Cache Effect: Oortjieprente kan kortliks verdwyn en sal weer geskep word soos hul oortjies gebruik word.
@@ -1522,7 +1522,7 @@ Settings:
     Search History Effect: Gestoorde soekvoorstelle van u vorige soektogte sal verdwyn. Die huidige sessiekas sal bly.
     Other User Data: Ander gebruikersdata
     Other Profile Files: Ander profiellêers
-    Other Profile Files Hint: Rugsteune, tydelike lêers en profielinskrywings wat OpenTubeX nog nie herken nie.
+    Other Profile Files Hint: Rugsteune, tydelike lêers en profielinskrywings wat Malik-Tube nog nie herken nie.
     Subscriptions And Profiles: Intekeninge en profiele
     Subscriptions And Profiles Description: Stoor ingetekende kanale, profielname en profiellidmaatskap.
     Subscriptions And Profiles Effect: Alle intekeninge en ekstra profiele sal permanent geskrap word. Voerkasdata sal ook gewis word.
@@ -1632,7 +1632,7 @@ Settings:
     Settings could not be imported: "Instellings kon nie ingevoer word nie"
     Some settings could not be imported: "Nie alle instellings kon ingevoer word nie ({failed} van {total} het misluk)"
     Scheduled backups: Geskeduleerde rugsteune
-    Scheduled backup description: Stoor volledige ZIP-rugsteune terwyl OpenTubeX oop is. Gemiste rugsteune loop by opstart. Die limiet geld slegs vir geskeduleerde rugsteune in hierdie vouer.
+    Scheduled backup description: Stoor volledige ZIP-rugsteune terwyl Malik-Tube oop is. Gemiste rugsteune loop by opstart. Die limiet geld slegs vir geskeduleerde rugsteune in hierdie vouer.
     Choose backup folder: Kies rugsteunvouer
     No backup folder selected: Geen rugsteunvouer gekies nie
     Enable scheduled backups: Aktiveer geskeduleerde rugsteune
@@ -1689,10 +1689,10 @@ Settings:
     Setting object has insufficient data, skipping item: Instellingsobjek het onvoldoende data, item word oorgeslaan
     Unknown setting key: 'Onbekende instellingsleutel: {key}'
     Non-transferable setting key: 'Nie-oordraagbare instellingsleutel: {key}'
-    Import subscriptions formats: 'Ondersteunde formate: OpenTubeX / FreeTube (.db), YouTube Takeout (.csv, .json, .opml), NewPipe (.json), LibreTube-rugsteun of FreeTube-uitvoer (.json)'
-    Import history formats: 'Ondersteunde formate: OpenTubeX / FreeTube (.db), YouTube Takeout (.json), LibreTube-rugsteun (.json)'
-    Import playlists formats: 'Ondersteunde formate: OpenTubeX / FreeTube (.db), YouTube Takeout (.csv)'
-    Import search history formats: 'Ondersteunde formate: OpenTubeX / FreeTube (.db), YouTube Takeout (.json)'
+    Import subscriptions formats: 'Ondersteunde formate: Malik-Tube / FreeTube (.db), YouTube Takeout (.csv, .json, .opml), NewPipe (.json), LibreTube-rugsteun of FreeTube-uitvoer (.json)'
+    Import history formats: 'Ondersteunde formate: Malik-Tube / FreeTube (.db), YouTube Takeout (.json), LibreTube-rugsteun (.json)'
+    Import playlists formats: 'Ondersteunde formate: Malik-Tube / FreeTube (.db), YouTube Takeout (.csv)'
+    Import search history formats: 'Ondersteunde formate: Malik-Tube / FreeTube (.db), YouTube Takeout (.json)'
     Channel playback speeds: Afspeelspoed per kanaal
     Import channel playback speeds: Voer afspeelspoed per kanaal in
     Channel playback speeds file: Lêer met afspeelspoed per kanaal
@@ -1752,7 +1752,7 @@ Settings:
     Privacy Policy: Privaatheidsbeleid vir hierdie bediener
     Enhanced Privacy Enabled: Verbeterde privaatheid is geaktiveer. Die bediener stoor slegs geënkripteerde sinkroniseringsdata.
     Enhanced Privacy Unsupported: Waarskuwing — hierdie bediener ondersteun nie verbeterde privaatheid nie. Gesinkroniseerde data is sigbaar vir die operateur daarvan.
-    Description: Sinkroniseer intekeninge, profiele, afspeellyste, kykgeskiedenis en ondersteunde instellings met ’n OpenTubeX- of LibreTube-sinkroniseringsbediener. LibreTube-bedieners ondersteun dalk nie elke sinkroniseringsfunksie nie.
+    Description: Sinkroniseer intekeninge, profiele, afspeellyste, kykgeskiedenis en ondersteunde instellings met ’n Malik-Tube- of LibreTube-sinkroniseringsbediener. LibreTube-bedieners ondersteun dalk nie elke sinkroniseringsfunksie nie.
     Server URL: URL van sinkroniseringsbediener
     Checking Server: Gaan sinkroniseringsbediener na…
     Server Unavailable: Kan nie aan hierdie sinkroniseringsbediener koppel nie. Gaan die URL na en probeer weer.
@@ -1793,7 +1793,7 @@ Settings:
     Approve Pairing: Keur koppeling goed
     Try Again: Probeer weer
     Scan Again: Skandeer weer
-    Camera Unavailable: OpenTubeX kon nie toegang tot ’n kamera kry nie. Gaan die kameratoestemming na of voer die koppelkode handmatig in.
+    Camera Unavailable: Malik-Tube kon nie toegang tot ’n kamera kry nie. Gaan die kameratoestemming na of voer die koppelkode handmatig in.
     Pairing Unsupported: Hierdie sinkroniseringsbediener ondersteun nie veilige toestelkoppeling nie.
     Pairing Failed: Toestelkoppeling het misluk. Probeer weer met ’n nuwe kode.
     Pairing Request Changed: Die koppelversoek het verander, verval of is reeds gebruik. Skep ’n nuwe kode.
@@ -1815,7 +1815,7 @@ Settings:
     Disconnect: Ontkoppel
     Delete Account: Skrap sinkroniseringsrekening
     Delete Account Confirmation: Skrap sinkroniseringsrekening?
-    Delete Account Warning: Dit skrap u sinkroniseringsrekening en alle data wat op hierdie bediener gestoor is permanent. U plaaslike OpenTubeX-data sal nie geskrap word nie.
+    Delete Account Warning: Dit skrap u sinkroniseringsrekening en alle data wat op hierdie bediener gestoor is permanent. U plaaslike Malik-Tube-data sal nie geskrap word nie.
     Confirm Delete Account: Skrap rekening
     Password Required: Wagwoord word vereis
     Account Deleted: Sinkroniseringsrekening geskrap
@@ -1887,7 +1887,7 @@ Settings:
     Server Update Required: Werk hierdie bediener by om geënkripteerde regstreekse sinkronisering te ondersteun.
     Log In with Provider: 'Meld aan met {provider}'
     Log In with Single Sign-On: 'Meld aan met enkelaanmelding'
-    Continue in Browser: 'Gaan voort in jou blaaier. OpenTubeX gaan voort wanneer jy klaar is.'
+    Continue in Browser: 'Gaan voort in jou blaaier. Malik-Tube gaan voort wanneer jy klaar is.'
     Connected with Single Sign-On: 'Gekoppel met enkelaanmelding'
     Delete Single Sign-On Account Hint: 'Jou blaaier maak oop sodat jy die skrapping by jou aanmeldverskaffer kan bevestig.'
   Proxy Settings:
@@ -1933,7 +1933,7 @@ Settings:
     Disable Hardware Acceleration: Deaktiveer hardewareversnelling
   Diagnostics:
     Diagnostics: Diagnostiek
-    Description: Terwyl diagnostiese logging aan is, hou OpenTubeX onlangse logboodskappe in die geheue sodat u hulle by foutverslae kan aanheg. Dit stoor of stuur hulle nooit uit eie beweging nie, en as u logging afskakel, word hulle geskrap. Verslae laat koekies, tokens, IP-adresse en URL-parameters uit, maar kan ID’s bevat van video’s wat u gespeel het, dus gaan ’n verslag na voordat u dit deel.
+    Description: Terwyl diagnostiese logging aan is, hou Malik-Tube onlangse logboodskappe in die geheue sodat u hulle by foutverslae kan aanheg. Dit stoor of stuur hulle nooit uit eie beweging nie, en as u logging afskakel, word hulle geskrap. Verslae laat koekies, tokens, IP-adresse en URL-parameters uit, maar kan ID’s bevat van video’s wat u gespeel het, dus gaan ’n verslag na voordat u dit deel.
     Enable Logging: Aktiveer diagnostiese logging
     Copy Report: Kopieer verslag
     Save Report: Stoor verslag
@@ -1965,7 +1965,7 @@ Tutorial:
   Finish: Voltooi
   Done: Klaar
   Welcome:
-    Title: Welkom by OpenTubeX
+    Title: Welkom by Malik-Tube
     Description: Begin van voor af, of bring u intekeninge, geskiedenis en afspeellyste van ’n ander toepassing of ’n rugsteun saam.
     Start Fresh: Begin van voor af
     Import Data: Voer data in
@@ -1974,7 +1974,7 @@ Tutorial:
     Description: Kies u tema, beginblad en streek. U kan dit en meer enige tyd in Instellings verander.
   Playback:
     Title: Afspeel en privaatheid
-    Description: Kies hoe video’s speel, of OpenTubeX onthou wat u kyk, en watter gemeenskapsbyvoegings dit gebruik.
+    Description: Kies hoe video’s speel, of Malik-Tube onthou wat u kyk, en watter gemeenskapsbyvoegings dit gebruik.
   Navigation:
     Title: U biblioteek is altyd naby
     Description: Gebruik die navigasie om intekeninge, afspeellyste, geskiedenis en meer te bereik.
@@ -2000,7 +2000,7 @@ About:
   Matrix: Matrix
   Email: E-pos
   Please read the {roomRulesLink}: Lees asseblief die {roomRulesLink}
-  OpenTubeX is made possible by {creditsPageLink}: OpenTubeX word moontlik gemaak deur {creditsPageLink}
+  Malik-Tube is made possible by {creditsPageLink}: Malik-Tube word moontlik gemaak deur {creditsPageLink}
   Show tutorial: Wys tutoriaal
 Profile:
   Keep Data Separate: "Hou data afsonderlik"
@@ -2076,8 +2076,8 @@ Channel:
     Links: Skakels
   Posts:
     Original post unavailable: Oorspronklike plasing nie beskikbaar nie
-    Members-only video hidden by OpenTubeX: "Video slegs vir lede deur OpenTubeX versteek"
-    Video hidden by OpenTubeX because of its title: "Video deur OpenTubeX versteek omdat die titel versteekte teks bevat"
+    Members-only video hidden by Malik-Tube: "Video slegs vir lede deur Malik-Tube versteek"
+    Video hidden by Malik-Tube because of its title: "Video deur Malik-Tube versteek omdat die titel versteekte teks bevat"
     Correct: "Korrek"
     Incorrect: "Verkeerd"
   Shows:
@@ -2141,7 +2141,7 @@ Video:
   Configure Restricted Playback Cookies Hint: Stel koekies op in Instellings → Gevorderd → Eksterne sagteware → yt-dlp-koekies.
   Try With Configured Cookies: Probeer met opgestelde koekies
   Restricted Playback Authentication Failed Template: 'yt-dlp kon nie toegang tot hierdie video kry met die opgestelde koekies nie: {error}'
-  External DRM Protected: Video’s met DRM-beskerming kan nie in OpenTubeX gespeel word nie, aangesien hulle eiendoms-, geslotebron-komponente vereis.
+  External DRM Protected: Video’s met DRM-beskerming kan nie in Malik-Tube gespeel word nie, aangesien hulle eiendoms-, geslotebron-komponente vereis.
   Invalid Media URL: Ongeldige media-URL
   External Media:
     Open Local Network Link: "Maak {url} oop? Hierdie skakel wys na hierdie rekenaar of jou plaaslike netwerk."
@@ -2169,7 +2169,7 @@ Video:
       subscriber_only: Slegs intekenaars
       needs_auth: Aanmelding vereis
       unlisted: Ongelys
-  Private: Privaat video’s kan nie in OpenTubeX gekyk word nie, aangesien hulle Google-aanmelding en eienaarskap van die video vereis.
+  Private: Privaat video’s kan nie in Malik-Tube gekyk word nie, aangesien hulle Google-aanmelding en eienaarskap van die video vereis.
   Unmark As Watched: Ontmerk as gekyk
   Video has been unmarked as watched: Video is as ongekyk gemerk
   Save Watched Progress: Bewaar kykvoortgang
@@ -2710,7 +2710,7 @@ Tooltips:
     Rate Videos: "Wys knoppies om van video's en plasings te hou of nie te hou nie. Om jou gradering te wys, word elke video wat jy oopmaak met jou rekening op YouTube opgesoek, sodat YouTube leer watter video's jy oopmaak, selfs wanneer hulle nie by jou kykgeskiedenis gevoeg word nie. Graderings van plasings word nie opgesoek nie, so net dié wat jy hier gee, word gewys."
   General Settings:
     Invidious Instance Credentials: 'Slegs nodig as die instansie ''n gebruikersnaam en wagwoord vra. Hulle word slegs op hierdie toestel gestoor en slegs na hierdie instansie gestuur.'
-    Reply Notifications: "OpenTubeX kyk die kommentaar wat jy volg na vir nuwe antwoorde. Dit laat jou ook weet wanneer ’n skepper een van jou kommentare ’n hartjie gee. ’n Kommentaar bly gevolg totdat 30 dae verbygaan sonder nuwe antwoorde, hartjies of dat jy dit oopmaak. Tot 50 kommentare bly gevolg, so as jy meer volg, hou jy op om dié te volg wat die langste onaktief was. Volg enige kommentaar met die klokknoppie langsaan."
+    Reply Notifications: "Malik-Tube kyk die kommentaar wat jy volg na vir nuwe antwoorde. Dit laat jou ook weet wanneer ’n skepper een van jou kommentare ’n hartjie gee. ’n Kommentaar bly gevolg totdat 30 dae verbygaan sonder nuwe antwoorde, hartjies of dat jy dit oopmaak. Tot 50 kommentare bly gevolg, so as jy meer volg, hou jy op om dié te volg wat die langste onaktief was. Volg enige kommentaar met die klokknoppie langsaan."
     Built-in Streams: |
       Outomaties speel die meeste video's deur YouTube se visionOS-kliënt, wat vinniger begin en outomatiese kwaliteit ondersteun. Regstreekse strome en video's wat dit nie kan speel nie, gebruik SABR.
       Slegs SABR gebruik altyd YouTube se webkliënt, wat stadiger begin en geen outomatiese kwaliteit het nie.
@@ -2721,34 +2721,34 @@ Tooltips:
       VP9: ’n balans tussen doeltreffendheid en versoenbaarheid, gewoonlik beskikbaar tot by die hoogste resolusie.
       H.264: die maklikste om op byna enige toestel te dekodeer, maar dit gebruik meer data en stop gewoonlik by 1080p.
       Veranderinge geld vir die volgende video. As die voorkeurkodek nie beskikbaar is nie, word ’n ander een gebruik.
-    Yattee Server: Die yattee-server-instansie waarvandaan OpenTubeX video’s, kanale, afspeellyste en soekresultate laai. Die gebruikersnaam en wagwoord word slegs op hierdie toestel gestoor.
+    Yattee Server: Die yattee-server-instansie waarvandaan Malik-Tube video’s, kanale, afspeellyste en soekresultate laai. Die gebruikersnaam en wagwoord word slegs op hierdie toestel gestoor.
     Proxy Videos Through Yattee Server: Stuur video- en oudiostrome deur die bediener. Laat dit aan tensy die bediener u internetverbinding deel, want YouTube bedien strome slegs aan die adres wat hulle versoek het. Duimnaels laai altyd direk van YouTube.
     Enable Tabs: Hou die huidige blad oop. Ander oortjies word behou totdat die toep herbegin; aktiveer oortjies weer om hulle te herstel.
     Data Saver Thumbnails: Gebruik duimnaels met laer resolusie om datagebruik te verminder.
     Use AI Translation Completions: Vul gapings in menslike vertalings met KI-gegenereerde teks aan. Menslike vertalings kry altyd voorrang.
     Automatically switch stream extraction methods: Probeer yt-dlp as ingeboude afspeel misluk, of ingeboude afspeel as yt-dlp misluk.
     Stream Extraction Method: |
-      Kies hoe OpenTubeX videostrome verkry. yt-dlp moet beskikbaar wees wanneer dit gekies is.
+      Kies hoe Malik-Tube videostrome verkry. yt-dlp moet beskikbaar wees wanneer dit gekies is.
       Video’s kan langer neem om te begin wanneer yt-dlp gebruik word.
     Avoid translation: |
       Deaktiveer YouTube se outomatiese vertaling van die titel, beskrywing en hoofstukke van ’n video.
       „Hele toep” wys ook kanaalname en -beskrywings in hul oorspronklike taal.
       Te veel versoeke, soos om videotitels oor lyste heen op te haal, kan die toep se betroubaarheid
       tydelik beïnvloed.
-    Always Use Backup Media Server: Stroom video’s vanaf die rugsteunbediener wat YouTube noem in plaas van die toegewysde een, byvoorbeeld wanneer u internetverskaffer se kas dikwels stadig is. Andersins skakel OpenTubeX slegs oor wanneer die toegewysde bediener nie antwoord nie.
+    Always Use Backup Media Server: Stroom video’s vanaf die rugsteunbediener wat YouTube noem in plaas van die toegewysde een, byvoorbeeld wanneer u internetverskaffer se kas dikwels stadig is. Andersins skakel Malik-Tube slegs oor wanneer die toegewysde bediener nie antwoord nie.
     Show Thumbnail Previews: Wys geanimeerde voorskoue wanneer u oor videoduimnaels sweef.
     Startup Behavior: |
-      Kies wat OpenTubeX doen wanneer dit begin.
+      Kies wat Malik-Tube doen wanneer dit begin.
       Laai alle oortjies herstel elke gestoorde oortjie onmiddellik, maar agtergrondoortjies sal nie video’s outomaties afspeel nie.
-      Laai voorheen gelaaide oortjies herlaai die oortjies wat gelaai was toe OpenTubeX gesluit het en hou die ander ontlaai.
+      Laai voorheen gelaaide oortjies herlaai die oortjies wat gelaai was toe Malik-Tube gesluit het en hou die ander ontlaai.
       Laai laaste aktiewe oortjie herstel die vorige sessie met die ander oortjies oop maar ontlaai; hulle laai wanneer u daarop klik.
       Begin met ’n leë sessie slaan die gestoorde oortjies oor en maak ’n nuwe venster oop.
     Close Window With Last Tab: Wanneer af, maak die sluiting van die laaste oortjie eerder ’n nuwe oortjie oop, sodat die venster oop bly totdat u dit sluit.
-    Remember Tab Navigation History: Elke oortjie se terug- en vorentoe-navigasiegeskiedenis word gestoor en herstel wanneer OpenTubeX herbegin.
-    Notifications: Kies hoe OpenTubeX jou van regstreekse uitsendings, nuwe oplaaie en outomatiese aflaaie in kennis stel. Met Stelsel en in die app verskyn kennisgewings in OpenTubeX terwyl jy dit gebruik, andersins as stelselkennisgewings, en die klok hou hulle. Af versteek ook die kennisgewingopsies.
+    Remember Tab Navigation History: Elke oortjie se terug- en vorentoe-navigasiegeskiedenis word gestoor en herstel wanneer Malik-Tube herbegin.
+    Notifications: Kies hoe Malik-Tube jou van regstreekse uitsendings, nuwe oplaaie en outomatiese aflaaie in kennis stel. Met Stelsel en in die app verskyn kennisgewings in Malik-Tube terwyl jy dit gebruik, andersins as stelselkennisgewings, en die klok hou hulle. Af versteek ook die kennisgewingopsies.
     Ignore System Haptics Setting: Vibreer by lang drukke en gebare, selfs wanneer aanraakterugvoer in Android se instellings af is.
   Proxy Settings:
-    IP Block Recovery Script Path: Pad na skriplêer wat uitgevoer word wanneer ’n IP-blokkering bespeur word. OpenTubeX wag totdat dit klaar is en herlaai dan die video. As terugval geaktiveer is, loop dit slegs wanneer terugval ook misluk.
+    IP Block Recovery Script Path: Pad na skriplêer wat uitgevoer word wanneer ’n IP-blokkering bespeur word. Malik-Tube wag totdat dit klaar is en herlaai dan die video. As terugval geaktiveer is, loop dit slegs wanneer terugval ook misluk.
   Player Settings:
     Rewind on Resume: "Spring soveel sekondes terug wanneer jy ’n gepouseerde video hervat, sodat jy die laaste oomblikke weer kan sien. Stel op 0 om dit af te skakel."
     Minimum Pause Before Rewinding: "Spoel net terug wanneer die video ten minste so lank gepouseer was. Stel op 0 om na elke pouse terug te spoel."
@@ -2788,17 +2788,17 @@ Tooltips:
     Concurrent Downloads: Die maksimum aantal yt-dlp-take wat gelyktydig mag loop.
     Bandwidth Limit: Beperk die tou se gekombineerde oordragtempo deur hierdie limiet tussen gelyktydige take te verdeel. Voer 0 in vir geen limiet.
   External Software Settings:
-    yt-dlp Source: OpenTubeX kan óf die yt-dlp gebruik wat op u stelsel geïnstalleer is, óf sy eie kopie van yt-dlp aflaai en bestuur, wat in die gebruikersdatagids gestoor word.
-    yt-dlp Channel: Kies watter yt-dlp-vrystellingskanaal OpenTubeX aflaai en bestuur. Stable word vir die meeste gebruikers aanbeveel.
-    FFmpeg Source: OpenTubeX kan óf FFmpeg en FFprobe gebruik wat op u stelsel geïnstalleer is, óf sy eie statiese bouweergawes aflaai en bestuur, wat in die gebruikersdatagids gestoor word.
+    yt-dlp Source: Malik-Tube kan óf die yt-dlp gebruik wat op u stelsel geïnstalleer is, óf sy eie kopie van yt-dlp aflaai en bestuur, wat in die gebruikersdatagids gestoor word.
+    yt-dlp Channel: Kies watter yt-dlp-vrystellingskanaal Malik-Tube aflaai en bestuur. Stable word vir die meeste gebruikers aanbeveel.
+    FFmpeg Source: Malik-Tube kan óf FFmpeg en FFprobe gebruik wat op u stelsel geïnstalleer is, óf sy eie statiese bouweergawes aflaai en bestuur, wat in die gebruikersdatagids gestoor word.
     Managed Tool Updates: Kies of bestuurde gereedskap outomaties bygewerk word, vra voor bywerking, of slegs via die handmatige knoppies bygewerk word. Ontbrekende gereedskap word steeds afgelaai wanneer nodig.
-    yt-dlp Executable Path: By verstek sal OpenTubeX aanvaar dat yt-dlp via die PATH-omgewingsveranderlike gevind kan word. Indien nodig, kan ’n pasgemaakte pad hier gestel word.
+    yt-dlp Executable Path: By verstek sal Malik-Tube aanvaar dat yt-dlp via die PATH-omgewingsveranderlike gevind kan word. Indien nodig, kan ’n pasgemaakte pad hier gestel word.
     Cookie Source: Kies of yt-dlp ’n Netscape-koekielêer of koekies van ’n geïnstalleerde blaaier moet lees vir geverifieerde afspeel.
     Cookie File: Kies ’n koekielêer in Netscape-formaat vir geverifieerde afspeel.
-    Browser for Cookies: Blaaierondersteuning word van die gekose uitvoerbare yt-dlp-lêer gelees. OpenTubeX vra yt-dlp om hierdie blaaier te lees wanneer geverifieerde afspeel versoek word.
+    Browser for Cookies: Blaaierondersteuning word van die gekose uitvoerbare yt-dlp-lêer gelees. Malik-Tube vra yt-dlp om hierdie blaaier te lees wanneer geverifieerde afspeel versoek word.
     Browser Profile: Opsionele blaaierprofielnaam of -vouer. Laat leeg om die mees onlangs gebruikte profiel te gebruik.
     Use Cookies For: Kies waarvoor yt-dlp die opgestelde koekies gebruik. Afspeel gebruik hulle wanneer yt-dlp strome onttrek, sonder om die stroomonttrekkingsmetode na yt-dlp oor te skakel. Met yt-dlp gekies, kan formate wat slegs vir rekeninge is beskikbaar word, insluitend YouTube Premium se verbeterde bitsnelheid wanneer die rekening toegang het. Onderskrifte dek ook outomatiese vertalings.
-    FFmpeg Executable Path: FFmpeg word benodig om afsonderlike video- en oudiostrome saam te voeg en vir oudio-omskakeling. By verstek sal OpenTubeX aanvaar dat FFmpeg via die PATH-omgewingsveranderlike gevind kan word. Indien nodig, kan ’n pasgemaakte pad hier gestel word.
+    FFmpeg Executable Path: FFmpeg word benodig om afsonderlike video- en oudiostrome saam te voeg en vir oudio-omskakeling. By verstek sal Malik-Tube aanvaar dat FFmpeg via die PATH-omgewingsveranderlike gevind kan word. Indien nodig, kan ’n pasgemaakte pad hier gestel word.
   Distraction Free Settings:
     Hide Watched in Search and Recommendations: "Versteek gekykte video’s uit soekresultate, Volgende op die kykblad en YouTube-aanbevelings op die tuisblad. Outospeel slaan hulle ook oor."
     Hide Playlist Stats: Versteek die aantal video’s, die aantal kyke, die datum van die laaste opdatering en die totale duur op snitlysbladsye.
@@ -2814,20 +2814,20 @@ Tooltips:
     Blocked Items: Versteek verwyder video’s, afspeellyste en kanale wat by die lyste hieronder pas. Vervaag wys hulle vervaag totdat jy hulle onthul. Wys ignoreer die lyste.
   Subscription Settings:
     Refresh These Feeds Together: "Wanneer jy een van die gemerkte voere verfris, word die ander gemerkte voere direk daarna verfris. Outomatiese verfrissings volg steeds elke voer se eie interval."
-    Fetch Feed on Startup: Wanneer geaktiveer, sal OpenTubeX u intekeningvoer outomaties by opstart ophaal en wanneer ’n nuwe venster oopgemaak word.
+    Fetch Feed on Startup: Wanneer geaktiveer, sal Malik-Tube u intekeningvoer outomaties by opstart ophaal en wanneer ’n nuwe venster oopgemaak word.
     Show New Content Feed: Wys ’n Nuut-oortjie met intekeningvoeritems wat nie tydens die vorige ophaal teenwoordig was nie.
     Enable RSS Feeds: Wys ’n RSS-oortjie op die Intekeninge-blad met die items van RSS- of Atom-voere, sodat u skeppers op ander platforms kan volg. Die items daarvan word met yt-dlp oopgemaak.
     Show New Content Indicators: Wys ’n klein kolletjie langs intekeningvoeritems wat nie tydens die vorige ophaal teenwoordig was nie.
     Show Scheduled Live Streams / Premieres First: Hou komende regstreekse uitsendings en premières bo-aan die intekeningvoer. Wanneer gedeaktiveer, bly hulle op hul aankondigingsposisie totdat hulle begin. Verfris die intekeningvoer een keer nadat u dit gedeaktiveer het om aankondigingsdatums vir bestaande geskeduleerde inskrywings op te haal.
-    Auto Refresh Interval: Hoe gereeld OpenTubeX u intekeningvoer outomaties verfris terwyl die toep oop is. Op Android verfris ’n interval wat nie nul is nie dit ook terwyl die toep gesluit is.
-    Refresh Subscriptions While App Is Closed: Verfris voere met u gekose instellings. Op rekenaars bly OpenTubeX in die stelselbak totdat u dit verlaat. Android beheer wanneer agtergrondverfrissings loop.
-    Notify About New Uploads: Wys stelselkennisgewings op hierdie toestel vir kanale waarvoor u kennisgewings in hul intekeninginstellings aangeskakel het. OpenTubeX kyk vir nuwe inhoud wanneer intekeninge verfris, dus kies ’n outomatiese verfrissingsinterval. Om in kennis gestel te word terwyl die toep gesluit is, aktiveer ook verfrissing terwyl die toep gesluit is.
-    RSS Feeds Auto Refresh Interval: Hoe gereeld OpenTubeX jou RSS-voere outomaties verfris terwyl die toep oop is.
+    Auto Refresh Interval: Hoe gereeld Malik-Tube u intekeningvoer outomaties verfris terwyl die toep oop is. Op Android verfris ’n interval wat nie nul is nie dit ook terwyl die toep gesluit is.
+    Refresh Subscriptions While App Is Closed: Verfris voere met u gekose instellings. Op rekenaars bly Malik-Tube in die stelselbak totdat u dit verlaat. Android beheer wanneer agtergrondverfrissings loop.
+    Notify About New Uploads: Wys stelselkennisgewings op hierdie toestel vir kanale waarvoor u kennisgewings in hul intekeninginstellings aangeskakel het. Malik-Tube kyk vir nuwe inhoud wanneer intekeninge verfris, dus kies ’n outomatiese verfrissingsinterval. Om in kennis gestel te word terwyl die toep gesluit is, aktiveer ook verfrissing terwyl die toep gesluit is.
+    RSS Feeds Auto Refresh Interval: Hoe gereeld Malik-Tube jou RSS-voere outomaties verfris terwyl die toep oop is.
     Faster Subscription Refresh: "Gaan eers elke kanaal se RSS-voer na en laai slegs die video's, Shorts en regstreekse uitsendings van kanale met nuwe oplaaisels. Outomatiese verfrissings slaan ook kanale oor wat in die afgelope 10 minute gelaai is. Vir kanale sonder nuwe oplaaisels word kyktellings, verwyderde video's en veranderde titels slegs elke paar uur bygewerk, en nuwe oplaaisels kan later verskyn wanneer die RSS-voer agterloop. Nie beskikbaar met die Invidious-API nie."
     Show Collaborations From Other Channels: "Wys ook video's wat kanale waarop jy ingeteken is saam met 'n ander kanaal gemaak het wat dit opgelaai het. YouTube lys dit net op 'n kanaal se Tuis-oortjie, so 'n video-verfrissing gaan hoogstens 'n paar kanale na, en nuwes kan 'n dag of langer neem om te verskyn. Net die nuutste samewerkings wat daar gewys word, word gevind, sommige kanale wys geen nie, en hul publikasiedatums is benaderd. Nie beskikbaar met die Invidious-API nie."
-    Platforms Auto Refresh Interval: Hoe gereeld OpenTubeX die kanale wat u op ander platforms volg, outomaties verfris terwyl die toep oop is.
+    Platforms Auto Refresh Interval: Hoe gereeld Malik-Tube die kanale wat u op ander platforms volg, outomaties verfris terwyl die toep oop is.
     Enable Twitch Page: Laat jou die Twitch-bladsy vanaf die navigasie en die opdragpalet oopmaak. Daar kan jy gewilde kategorieë en regstreekse kanale deursoek en Twitch deursoek.
-    Twitch Notify When Live: Stel jou in kennis wanneer een van jou gevolgde Twitch-kanale begin uitsaai. OpenTubeX kyk elke paar minute terwyl dit oop is, en ook terwyl dit toe is as dit dan intekeninge verfris.
+    Twitch Notify When Live: Stel jou in kennis wanneer een van jou gevolgde Twitch-kanale begin uitsaai. Malik-Tube kyk elke paar minute terwyl dit oop is, en ook terwyl dit toe is as dit dan intekeninge verfris.
   Theme Settings:
     Toggle Playback With Tab Icon: Om op die ikoon van ’n oortjie met ’n video wat speel of gepouseer is te klik, pouseer of hervat dit sonder om na daardie oortjie oor te skakel.
     Only Show Important Notifications: Versteek kennisgewings in die app wat slegs 'n aksie bevestig of 'n status meld, insluitend dié wat Ontdoen bied. Foute, waarskuwings, herinneringe wat jy opgestel het en kennisgewings wat vir 'n besluit vra, soos bywerkingsversoeke, verskyn steeds. Agtergrondvordering, soos die verfris van intekeninge, word in die globale vorderingsbalk gewys in plaas van as 'n kennisgewing. Stelselkennisgewings word nie geraak nie.
@@ -2852,7 +2852,7 @@ Yattee Server:
   Errors:
     Invalid credentials: Die Yattee-bediener het die gebruikersnaam of wagwoord verwerp. Gaan hulle na in Instellings → Gevorderd.
     Rate limited: Die Yattee-bediener blokkeer aanmeldings na te veel mislukte pogings. Probeer later weer.
-    Streams not relayed: Die Yattee-bediener het nie die strome van hierdie video deurgestuur nie. Terwyl video’s deur die bediener gestuur word, koppel OpenTubeX nie direk aan YouTube nie.
+    Streams not relayed: Die Yattee-bediener het nie die strome van hierdie video deurgestuur nie. Terwyl video’s deur die bediener gestuur word, koppel Malik-Tube nie direk aan YouTube nie.
     Not configured: Voer die URL van u Yattee-bediener in Instellings → Gevorderd in.
     HTTPS required: Android kan slegs video’s speel van Yattee-bedieners wat HTTPS gebruik.
     Streams unavailable: Kon nie die strome van hierdie video van die Yattee-bediener laai nie. Gebruik Toets verbinding in Instellings → Gevorderd om die bediener na te gaan.
@@ -3088,11 +3088,11 @@ App Icon:
   Title: Toepikoon
   Error: Kan nie die toepikoon laai of verander nie
   Running Only Hint: "Geld vir oop vensters. Jou dok, paneel of lanseerder kan steeds die oorspronklike ikoon wys."
-  Windows Hint: "Verander ook OpenTubeX-kortpaaie. Vasgespelde taakbalkikone word opgedateer nadat jy afmeld of Windows herbegin."
+  Windows Hint: "Verander ook Malik-Tube-kortpaaie. Vasgespelde taakbalkikone word opgedateer nadat jy afmeld of Windows herbegin."
 App Lock:
   Title: "Toepslot"
   Enable: "Vereis skermslot"
-  Enable Tooltip: "Vra vir jou vingerafdruk, gesig, PIN, patroon of wagwoord wanneer jy na OpenTubeX terugkeer. Op Android 13 en later wys onlangse toepassings ook nie meer 'n voorskou van die toepassing nie."
+  Enable Tooltip: "Vra vir jou vingerafdruk, gesig, PIN, patroon of wagwoord wanneer jy na Malik-Tube terugkeer. Op Android 13 en later wys onlangse toepassings ook nie meer 'n voorskou van die toepassing nie."
   Lock After: "Sluit na"
   Immediately: "Onmiddellik"
   1 Minute: "1 minuut"
@@ -3101,9 +3101,9 @@ App Lock:
   1 Hour: "1 uur"
   Unavailable: "Stel 'n skermslot in Android-instellings in om die toepslot te gebruik."
   Error: "Kan nie toepslot verander nie"
-  Locked: "OpenTubeX is gesluit"
+  Locked: "Malik-Tube is gesluit"
   Unlock: "Ontsluit"
-  Prompt Title: "Ontsluit OpenTubeX"
+  Prompt Title: "Ontsluit Malik-Tube"
 
 Tray:
   Hide All Windows: Versteek alle vensters
@@ -3146,11 +3146,11 @@ Form Inputs:
 Storage Startup Error:
   Title: Kon nie toepdata laai nie
   Message: Maak toestelberging vry en probeer weer. Sinkronisering is gepouseer totdat u data gelaai is.
-  Web Message: "As OpenTubeX in 'n ander oortjie oop is, maak dit toe en probeer weer."
-  Insecure Web Message: "OpenTubeX kan jou data slegs stoor wanneer dit oor HTTPS of op localhost oopgemaak word. Maak hierdie adres eerder met https:// oop."
+  Web Message: "As Malik-Tube in 'n ander oortjie oop is, maak dit toe en probeer weer."
+  Insecure Web Message: "Malik-Tube kan jou data slegs stoor wanneer dit oor HTTPS of op localhost oopgemaak word. Maak hierdie adres eerder met https:// oop."
   Retry: Probeer weer
-  In Use Title: "OpenTubeX is in 'n ander oortjie oop"
-  In Use Message: "OpenTubeX kan net in een oortjie op 'n slag gebruik word. As jy dit hier gebruik, word dit in die ander oortjie toegemaak."
+  In Use Title: "Malik-Tube is in 'n ander oortjie oop"
+  In Use Message: "Malik-Tube kan net in een oortjie op 'n slag gebruik word. As jy dit hier gebruik, word dit in die ander oortjie toegemaak."
   Use Here: "Gebruik hier"
 Native Permissions:
   Local Network Denied: Toestemming vir nabygeleë toestelle is geweier.

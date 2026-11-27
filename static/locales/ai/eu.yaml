@@ -35,8 +35,8 @@ App Menu:
 Close Confirmation:
   Background Sync Warning: Irtetez gero, harpidetzen atzeko planoko eguneratzea geldituko da.
   Hide Window: Ezkutatu leihoa
-  Title: OpenTubeX aplikaziotik irten?
-  Message: Ziur OpenTubeX aplikaziotik irten nahi duzula?
+  Title: Malik-Tube aplikaziotik irten?
+  Message: Ziur Malik-Tube aplikaziotik irten nahi duzula?
   Quit: Irten
   Never Ask Again: Ez galdetu berriro
 Close Window Confirmation:
@@ -224,7 +224,7 @@ Subscriptions:
     Invalid Feed URL: Idatzi http:// edo https:// aurrizkiarekin hasten den web-helbide bat.
     Feed Already Followed: Dagoeneko jarraitzen duzu jario hau.
     Feed Could Not Be Loaded: Ezin izan da jarioa kargatu. Egiaztatu helbideak RSS edo Atom jario bat adierazten duela.
-    Feed Requires Browser Check: Gune honek OpenTubeX-ek egin ezin duen arakatzaile-egiaztapen bat eskatzen du. Saiatu beste helbide edo RSSHub instantzia batekin jario honetarako.
+    Feed Requires Browser Check: Gune honek Malik-Tube-ek egin ezin duen arakatzaile-egiaztapen bat eskatzen du. Saiatu beste helbide edo RSSHub instantzia batekin jario honetarako.
     Refresh Errors: Ezin izan da jario 1 freskatu. | Ezin izan dira {count} jario freskatu.
     Description: Gehitu RSS edo Atom jario bat beste plataformetako sortzaileei jarraitzeko. {rssHub} instantziek webgune askotarako jarioak eskaintzen dituzte, Twitch adibidez.
     Empty Items: Zure jarioek ez dute elementurik une honetan.
@@ -392,8 +392,8 @@ Settings:
   YouTube Account Settings:
     Watch Posted Comments: "Jarraitu argitaratzen ditudan iruzkinen erantzunak"
     YouTube Account Settings: "YouTube kontua"
-    Unofficial App Warning: "OpenTubeX ez da YouTube-ren aplikazio ofiziala. Saioa hastean, hemen egiten duzuna zure Google kontuarekin lotzen da, eta Google-k aplikazio ez-ofizialak erabiltzen dituzten kontuak mugatu edo blokeatu ditzake. Hasi saioa galtzea axola ez zaizun kontu batekin soilik."
-    Sign In Explanation: "OpenTubeX-ek telebista-aplikazio batek bezala hasten du saioa: Google-ren webgunean onartzen duzu, eta OpenTubeX-ek ez du inoiz zure pasahitza ikusten. Saioa gailu honetan geratzen da, eta ez da sinkronizatzen ez babeskopietan gordetzen."
+    Unofficial App Warning: "Malik-Tube ez da YouTube-ren aplikazio ofiziala. Saioa hastean, hemen egiten duzuna zure Google kontuarekin lotzen da, eta Google-k aplikazio ez-ofizialak erabiltzen dituzten kontuak mugatu edo blokeatu ditzake. Hasi saioa galtzea axola ez zaizun kontu batekin soilik."
+    Sign In Explanation: "Malik-Tube-ek telebista-aplikazio batek bezala hasten du saioa: Google-ren webgunean onartzen duzu, eta Malik-Tube-ek ez du inoiz zure pasahitza ikusten. Saioa gailu honetan geratzen da, eta ez da sinkronizatzen ez babeskopietan gordetzen."
     Sign In: "Hasi saioa"
     Sign In Anyway: "Hasi saioa hala ere"
     Sign Out: "Amaitu saioa"
@@ -436,7 +436,7 @@ Settings:
     Sync Failed: "Ezin izan da YouTube-rekin sinkronizatu: {error}"
   Diagnostics:
     Diagnostics: Diagnostikoa
-    Description: Diagnostiko-erregistroa aktibatuta dagoen bitartean, OpenTubeX-ek azken erregistro-mezuak memorian gordetzen ditu, akats-txostenei erantsi ahal izateko. Ez ditu inoiz bere kabuz gordetzen edo bidaltzen, eta erregistroa desaktibatzean ezabatu egiten dira. Txostenek ez dituzte cookieak, tokenak, IP helbideak eta URL parametroak barne hartzen, baina erreproduzitu dituzun bideoen IDak izan ditzakete; beraz, berrikusi txostena partekatu aurretik.
+    Description: Diagnostiko-erregistroa aktibatuta dagoen bitartean, Malik-Tube-ek azken erregistro-mezuak memorian gordetzen ditu, akats-txostenei erantsi ahal izateko. Ez ditu inoiz bere kabuz gordetzen edo bidaltzen, eta erregistroa desaktibatzean ezabatu egiten dira. Txostenek ez dituzte cookieak, tokenak, IP helbideak eta URL parametroak barne hartzen, baina erreproduzitu dituzun bideoen IDak izan ditzakete; beraz, berrikusi txostena partekatu aurretik.
     Enable Logging: Gaitu diagnostiko-erregistroa
     Copy Report: Kopiatu txostena
     Save Report: Gorde txostena
@@ -581,7 +581,7 @@ Settings:
       Built-in: Integratua
     Confirm Before: Berretsi aurretik…
     Confirmation Options:
-      Closing App: OpenTubeX ixtea
+      Closing App: Malik-Tube ixtea
       Closing Window: Hainbat fitxa dituen leiho bat ixtea
       Closing Tabs: Hainbat fitxa ixtea
       Loading Tabs: Hainbat fitxa kargatzea
@@ -649,7 +649,7 @@ Settings:
       Auto: Automatikoa
     Preferred API Backend:
       Yattee Server: Yattee zerbitzaria
-      Local API Extension Required: Web-aplikazioak OpenTubeX Local API nabigatzailearen luzapenarekin soilik erabil dezake API lokala.
+      Local API Extension Required: Web-aplikazioak Malik-Tube Local API nabigatzailearen luzapenarekin soilik erabil dezake API lokala.
       Install Local API Extension: Instalatu luzapena
     Yattee Server:
       Server URL: Yattee zerbitzariaren URLa
@@ -835,7 +835,7 @@ Settings:
       Save and Apply: Gorde eta aplikatu
       Discard Changes: Baztertu aldaketak
       Reset Colors: Berrezarri oinarrizko gaiaren koloreak
-      Theme File: OpenTubeX gai-fitxategia
+      Theme File: Malik-Tube gai-fitxategia
       Theme Saved: Gai pertsonalizatua gorde eta aplikatu da
       Theme Imported: Gaia editorera inportatu da
       Theme Exported: Gaia esportatu da
@@ -1136,7 +1136,7 @@ Settings:
     Managed Tools Update Started Template: Eguneratze bat aurkitu da {tools} tresnetarako. Deskargatzen…
     Managed Tools Update Finished Template: Amaitu da {tools} eguneratzen
     Managed Tools Update Available Template: Eguneratze bat dago erabilgarri {tools} tresnetarako.
-    Managed Tools Update Source Notice: "OpenTubeX-ek zuzenean GitHub-etik deskargatzen du, beraz F-Droid-ek eta beste aplikazio-dendek ez dute egiaztatzen."
+    Managed Tools Update Source Notice: "Malik-Tube-ek zuzenean GitHub-etik deskargatzen du, beraz F-Droid-ek eta beste aplikazio-dendek ez dute egiaztatzen."
     Update Managed Tools: Eguneratu
     Managed Tools Download Error Template: 'Ezin izan dira kudeatutako tresnak deskargatu: {errors}'
     Download Folder: Deskargen karpeta
@@ -1182,10 +1182,10 @@ Settings:
     yt-dlp Channel: yt-dlp-ren kanala
     Sources:
       System: Sistema (PATH edo bide-izen pertsonalizatua)
-      Managed: OpenTubeX aplikazioak kudeatua
+      Managed: Malik-Tube aplikazioak kudeatua
     Detected Version Template: 'Hautemandako yt-dlp bertsioa: {version}'
     Managed Not Downloaded: yt-dlp ez da deskargatu oraindik. Egin klik beheko botoian deskargatzeko.
-    System yt-dlp Missing Warning: Ez da yt-dlp aurkitu sisteman. Instalatu, ezarri bide-izen pertsonalizatu bat behean edo aldatu jatorria "OpenTubeX aplikazioak kudeatua" aukerara.
+    System yt-dlp Missing Warning: Ez da yt-dlp aurkitu sisteman. Instalatu, ezarri bide-izen pertsonalizatu bat behean edo aldatu jatorria "Malik-Tube aplikazioak kudeatua" aukerara.
     Download yt-dlp: Deskargatu yt-dlp
     Update yt-dlp: Eguneratu yt-dlp
     Checking yt-dlp: yt-dlp egiaztatzen…
@@ -1196,14 +1196,14 @@ Settings:
     Detected FFmpeg Version Template: 'Hautemandako FFmpeg bertsioa: {version}'
     Detected FFmpeg and FFprobe Version Template: 'Hautemandako FFmpeg/FFprobe bertsioa: {version}'
     FFmpeg Managed Not Downloaded: FFmpeg ez da deskargatu oraindik. Egin klik beheko botoian deskargatzeko.
-    System FFmpeg Missing Warning: Ez da FFmpeg aurkitu sisteman. Beharrezkoa da bideoa eta audioa bateratzeko eta audioa bihurtzeko. Instalatu, ezarri bide-izen pertsonalizatu bat behean edo aldatu jatorria "OpenTubeX aplikazioak kudeatua" aukerara.
+    System FFmpeg Missing Warning: Ez da FFmpeg aurkitu sisteman. Beharrezkoa da bideoa eta audioa bateratzeko eta audioa bihurtzeko. Instalatu, ezarri bide-izen pertsonalizatu bat behean edo aldatu jatorria "Malik-Tube aplikazioak kudeatua" aukerara.
     Download FFmpeg: Deskargatu FFmpeg
     Update FFmpeg: Eguneratu FFmpeg
     Checking FFmpeg: FFmpeg egiaztatzen…
     Downloading FFmpeg: FFmpeg deskargatzen…
     Detected FFprobe Version Template: 'Hautemandako FFprobe bertsioa: {version}'
     FFprobe Managed Not Downloaded: FFprobe ez da deskargatu oraindik. Egin klik beheko botoian FFmpeg-ekin batera deskargatzeko.
-    System FFprobe Missing Warning: Ez da FFprobe aurkitu sisteman. Beharrezkoa da prozesatu ondoren multimedia aztertzeko. Instalatu FFmpeg-en ondoan edo aldatu jatorria "OpenTubeX aplikazioak kudeatua" aukerara.
+    System FFprobe Missing Warning: Ez da FFprobe aurkitu sisteman. Beharrezkoa da prozesatu ondoren multimedia aztertzeko. Instalatu FFmpeg-en ondoan edo aldatu jatorria "Malik-Tube aplikazioak kudeatua" aukerara.
     Checking FFprobe: FFprobe egiaztatzen…
     Download FFmpeg and FFprobe: Deskargatu FFmpeg eta FFprobe
     Update FFmpeg and FFprobe: Eguneratu FFmpeg eta FFprobe
@@ -1243,7 +1243,7 @@ Settings:
       Playback: Erreprodukzioa
       Downloads: Deskargak
       Subtitles: Azpitituluak
-    Restricted Playback Authentication Hint: Modu lehenetsian, OpenTubeX aplikazioak cookie hauek yt-dlp-ri ematen dizkio soilik adin-muga duen edo kideentzat den bideo batean "Saiatu konfiguratutako cookieekin" aukeratu ondoren.
+    Restricted Playback Authentication Hint: Modu lehenetsian, Malik-Tube aplikazioak cookie hauek yt-dlp-ri ematen dizkio soilik adin-muga duen edo kideentzat den bideo batean "Saiatu konfiguratutako cookieekin" aukeratu ondoren.
     Restricted Playback Authentication Warning: yt-dlp Google kontu batekin erabiltzeak kontua aldi baterako edo behin betiko mugatzea eragin dezake.
   Privacy Settings:
     Internet Connectivity Checks: "Interneteko konexioaren egiaztapenak"
@@ -1292,24 +1292,24 @@ Settings:
     Browser Runtime Data: Arakatzailearen exekuzio-datuak
     Browser Runtime Data Hint: Chromium-en saio- eta biltegiratze lokala, cookieak, pribatutasun- eta sare-egoera eta hutsegite-fitxategiak.
     Subscription Feed Cache: Harpidetzen eta jarioen cachea
-    Subscription Feed Cache Description: Eskuratutako harpidetza-bideoak, Shorts bideoak, zuzeneko emankizunak eta argitalpenak gordetzen ditu. OpenTubeX aplikazioak hurrengo jario-freskatzean birsortuko du.
+    Subscription Feed Cache Description: Eskuratutako harpidetza-bideoak, Shorts bideoak, zuzeneko emankizunak eta argitalpenak gordetzen ditu. Malik-Tube aplikazioak hurrengo jario-freskatzean birsortuko du.
     Clear Subscription Feed Cache: Garbitu harpidetzen eta jarioen cachea
     Clear Subscription Feed Cache Confirmation: Harpidetzen eta jarioen cachea garbitu?
     Subscription Feed Cache Effect: Harpidetza-jarioak hutsik ager daitezke freskatu arte. Harpidetzak eta profilak ez dira aldatuko.
     Session Search Cache: Saioko bilaketen cachea
     In Memory: Memorian
-    Session Search Cache Description: 'Bilaketa {count} memorian gorde da cachean, atzerako nabigazioa bizkortzeko. Cache hau OpenTubeX ixtean baztertuko da. | {count} bilaketa memorian gorde dira cachean, atzerako nabigazioa bizkortzeko. Cache hau OpenTubeX ixtean baztertuko da.'
+    Session Search Cache Description: 'Bilaketa {count} memorian gorde da cachean, atzerako nabigazioa bizkortzeko. Cache hau Malik-Tube ixtean baztertuko da. | {count} bilaketa memorian gorde dira cachean, atzerako nabigazioa bizkortzeko. Cache hau Malik-Tube ixtean baztertuko da.'
     Clear Session Search Cache: Garbitu saioko bilaketen cachea
     Clear Session Search Cache Confirmation: Saioko bilaketen cachea garbitu?
     Session Search Cache Effect: Cacheko emaitza-orriak baztertuko dira. Gordetako bilaketa-historia ez da aldatuko.
     HTTP Cache: HTTP cachea
-    HTTP Cache Description: Electron-ek sareko erantzunak diskoan gordetzen ditu, eskaera errepikatuak datu berak berriro deskargatu gabe kargatzeko. OpenTubeX aplikazioak cache hau behar ahala birsortzen du.
+    HTTP Cache Description: Electron-ek sareko erantzunak diskoan gordetzen ditu, eskaera errepikatuak datu berak berriro deskargatu gabe kargatzeko. Malik-Tube aplikazioak cache hau behar ahala birsortzen du.
     Managed By Electron: Electron-ek kudeatua
     Clear HTTP Cache: Garbitu HTTP cachea
     Clear HTTP Cache Confirmation: Electron-en HTTP cachea garbitu?
     HTTP Cache Effect: Irudiak eta sareko beste baliabideak motelago karga daitezke behin, cachea birsortzen den bitartean.
     Tab Image Cache: Fitxen koadro txikiak eta kanalen abatarrak
-    Tab Image Cache Description: Irekitako eta leheneratutako fitxen aurrebista-irudiak eta kanalen abatarrak gordetzen ditu. OpenTubeX aplikazioak fitxak erabili ahala birsortzen ditu.
+    Tab Image Cache Description: Irekitako eta leheneratutako fitxen aurrebista-irudiak eta kanalen abatarrak gordetzen ditu. Malik-Tube aplikazioak fitxak erabili ahala birsortzen ditu.
     Clear Tab Image Cache: Garbitu fitxen irudien cachea
     Clear Tab Image Cache Confirmation: Fitxen koadro txikiak eta kanalen abatarrak garbitu?
     Tab Image Cache Effect: Fitxen irudiak une batez desager daitezke, eta fitxak erabili ahala birsortuko dira.
@@ -1337,7 +1337,7 @@ Settings:
     Search History Effect: Aurreko bilaketetan oinarritutako gordetako iradokizunak desagertuko dira. Uneko saioko cachea mantenduko da.
     Other User Data: Erabiltzailearen beste datu batzuk
     Other Profile Files: Profilaren beste fitxategi batzuk
-    Other Profile Files Hint: OpenTubeX aplikazioak oraindik ezagutzen ez dituen babeskopiak, aldi baterako fitxategiak eta profil-sarrerak.
+    Other Profile Files Hint: Malik-Tube aplikazioak oraindik ezagutzen ez dituen babeskopiak, aldi baterako fitxategiak eta profil-sarrerak.
     Subscriptions And Profiles: Harpidetzak eta profilak
     Subscriptions And Profiles Description: Harpidetutako kanalak, profilen izenak eta profiletako kidetza gordetzen ditu.
     Subscriptions And Profiles Effect: Harpidetza guztiak eta profil gehigarriak behin betiko ezabatuko dira. Jarioen cacheko datuak ere garbituko dira.
@@ -1441,7 +1441,7 @@ Settings:
     Settings could not be imported: "Ezin izan dira ezarpenak inportatu"
     Some settings could not be imported: "Ezin izan dira ezarpen guztiak inportatu ({total}etik {failed} huts egin dute)"
     Scheduled backups: "Programatutako babeskopiak"
-    Scheduled backup description: "Gorde ZIP babeskopia osoak OpenTubeX irekita dagoen bitartean. Egin gabeko kopiak abiaraztean egiten dira. Muga karpeta honetako programatutako kopiei soilik aplikatzen zaie."
+    Scheduled backup description: "Gorde ZIP babeskopia osoak Malik-Tube irekita dagoen bitartean. Egin gabeko kopiak abiaraztean egiten dira. Muga karpeta honetako programatutako kopiei soilik aplikatzen zaie."
     Choose backup folder: "Aukeratu babeskopien karpeta"
     No backup folder selected: "Ez da babeskopien karpetarik aukeratu"
     Enable scheduled backups: "Gaitu programatutako babeskopiak"
@@ -1483,10 +1483,10 @@ Settings:
     Profile Directory: Profilaren direktorioa
     Open Profile Directory: Ireki profilaren direktorioa
     Invalid JSON row, skipping item: '{row}. errenkadako JSONa ez da baliozkoa; elementua saltatzen'
-    Import subscriptions formats: 'Onartutako formatuak: OpenTubeX / FreeTube (.db), YouTube Takeout (.csv, .json, .opml), NewPipe (.json), LibreTube babeskopia edo FreeTube esportazioa (.json)'
-    Import history formats: 'Onartutako formatuak: OpenTubeX / FreeTube (.db), YouTube Takeout (.json), LibreTube babeskopia (.json)'
-    Import playlists formats: 'Onartutako formatuak: OpenTubeX / FreeTube (.db), YouTube Takeout (.csv)'
-    Import search history formats: 'Onartutako formatuak: OpenTubeX / FreeTube (.db), YouTube Takeout (.json)'
+    Import subscriptions formats: 'Onartutako formatuak: Malik-Tube / FreeTube (.db), YouTube Takeout (.csv, .json, .opml), NewPipe (.json), LibreTube babeskopia edo FreeTube esportazioa (.json)'
+    Import history formats: 'Onartutako formatuak: Malik-Tube / FreeTube (.db), YouTube Takeout (.json), LibreTube babeskopia (.json)'
+    Import playlists formats: 'Onartutako formatuak: Malik-Tube / FreeTube (.db), YouTube Takeout (.csv)'
+    Import search history formats: 'Onartutako formatuak: Malik-Tube / FreeTube (.db), YouTube Takeout (.json)'
     Channel playback speeds: "Kanalen erreprodukzio-abiadurak"
     Import channel playback speeds: "Inportatu kanalen erreprodukzio-abiadurak"
     Channel playback speeds file: "Kanalen erreprodukzio-abiaduren fitxategia"
@@ -1575,7 +1575,7 @@ Settings:
     Privacy Policy: Zerbitzari honen pribatutasun-politika
     Enhanced Privacy Enabled: Pribatutasun hobetua gaituta dago. Zerbitzariak sinkronizatutako datu zifratuak soilik gordetzen ditu.
     Enhanced Privacy Unsupported: Abisua. Zerbitzari honek ez du pribatutasun hobetua onartzen. Sinkronizatutako datuak zerbitzariaren operadoreak ikus ditzake.
-    Description: 'Sinkronizatu harpidetzak, profilak, erreprodukzio-zerrendak, ikustaldien historia eta onartutako ezarpenak OpenTubeX edo LibreTube sinkronizazio-zerbitzari batekin. Baliteke LibreTube zerbitzariek sinkronizazio-eginbide guztiak ez onartzea.'
+    Description: 'Sinkronizatu harpidetzak, profilak, erreprodukzio-zerrendak, ikustaldien historia eta onartutako ezarpenak Malik-Tube edo LibreTube sinkronizazio-zerbitzari batekin. Baliteke LibreTube zerbitzariek sinkronizazio-eginbide guztiak ez onartzea.'
     Server URL: Sinkronizazio-zerbitzariaren URLa
     Checking Server: Sinkronizazio-zerbitzaria egiaztatzen…
     Server Unavailable: Ezin da sinkronizazio-zerbitzari honekin konektatu. Egiaztatu URLa eta saiatu berriro.
@@ -1616,7 +1616,7 @@ Settings:
     Approve Pairing: Onartu parekatzea
     Try Again: Saiatu berriro
     Scan Again: Eskaneatu berriro
-    Camera Unavailable: OpenTubeX aplikazioak ezin izan du kamera erabili. Egiaztatu kameraren baimena edo idatzi parekatze-kodea eskuz.
+    Camera Unavailable: Malik-Tube aplikazioak ezin izan du kamera erabili. Egiaztatu kameraren baimena edo idatzi parekatze-kodea eskuz.
     Pairing Unsupported: Sinkronizazio-zerbitzari honek ez du gailuen parekatze segurua onartzen.
     Pairing Failed: Ezin izan da gailua parekatu. Saiatu berriro kode berri batekin.
     Pairing Request Changed: Parekatze-eskaera aldatu edo iraungi da, edo erabili da dagoeneko. Sortu kode berri bat.
@@ -1638,7 +1638,7 @@ Settings:
     Disconnect: Deskonektatu
     Delete Account: Ezabatu sinkronizazio-kontua
     Delete Account Confirmation: Sinkronizazio-kontua ezabatu?
-    Delete Account Warning: Sinkronizazio-kontua eta zerbitzari honetan gordetako datu guztiak behin betiko ezabatuko dira. OpenTubeX aplikazioko datu lokalak ez dira ezabatuko.
+    Delete Account Warning: Sinkronizazio-kontua eta zerbitzari honetan gordetako datu guztiak behin betiko ezabatuko dira. Malik-Tube aplikazioko datu lokalak ez dira ezabatuko.
     Confirm Delete Account: Ezabatu kontua
     Password Required: Pasahitza behar da
     Account Deleted: Sinkronizazio-kontua ezabatu da
@@ -1680,7 +1680,7 @@ Settings:
     Server Update Required: "Eguneratu zerbitzari hau zifratutako zuzeneko sinkronizazioa onartzeko."
     Log In with Provider: 'Hasi saioa {provider} erabiliz'
     Log In with Single Sign-On: 'Hasi saioa saio-hasiera bakarrarekin'
-    Continue in Browser: 'Jarraitu nabigatzailean. OpenTubeX-ek jarraituko du amaitzen duzunean.'
+    Continue in Browser: 'Jarraitu nabigatzailean. Malik-Tube-ek jarraituko du amaitzen duzunean.'
     Connected with Single Sign-On: 'Saio-hasiera bakarrarekin konektatuta'
     Delete Single Sign-On Account Hint: 'Nabigatzailea irekiko da, ezabatzea zure saio-hornitzailearekin berresteko.'
   Proxy Settings:
@@ -1743,7 +1743,7 @@ Tutorial:
   Finish: Amaitu
   Done: Eginda
   Welcome:
-    Title: Ongi etorri OpenTubeX aplikaziora
+    Title: Ongi etorri Malik-Tube aplikaziora
     Description: Hasi hutsetik, edo ekarri harpidetzak, historia eta erreprodukzio-zerrendak beste aplikazio batetik edo babeskopia batetik.
     Start Fresh: Hasi hutsetik
     Import Data: Inportatu datuak
@@ -1752,7 +1752,7 @@ Tutorial:
     Description: Aukeratu gaia, hasierako orria eta eskualdea. Hauek eta beste hainbat ezarpen edonoiz alda ditzakezu Ezarpenak atalean.
   Playback:
     Title: Erreprodukzioa eta pribatutasuna
-    Description: Aukeratu nola erreproduzitzen diren bideoak, OpenTubeX-ek ikusten duzuna gogoratzen duen ala ez, eta komunitatearen zein gehigarri erabiltzen dituen.
+    Description: Aukeratu nola erreproduzitzen diren bideoak, Malik-Tube-ek ikusten duzuna gogoratzen duen ala ez, eta komunitatearen zein gehigarri erabiltzen dituen.
   Navigation:
     Title: Liburutegia beti eskura
     Description: Erabili nabigazioa harpidetzak, erreprodukzio-zerrendak, historia eta beste atal batzuk irekitzeko.
@@ -1843,15 +1843,15 @@ Channel:
   All Results: Guztiak
   Posts:
     Original post unavailable: "Jatorrizko argitalpena ez dago erabilgarri"
-    Members-only video hidden by OpenTubeX: "OpenTubeX-ek kideentzako soilik den bideoa ezkutatu du"
-    Video hidden by OpenTubeX because of its title: "OpenTubeX-ek bideoa ezkutatu du, izenburuak testu ezkutatua duelako"
+    Members-only video hidden by Malik-Tube: "Malik-Tube-ek kideentzako soilik den bideoa ezkutatu du"
+    Video hidden by Malik-Tube because of its title: "Malik-Tube-ek bideoa ezkutatu du, izenburuak testu ezkutatua duelako"
     Correct: "Zuzena"
     Incorrect: "Okerra"
   Show refresh errors: "Erakutsi freskatze-erroreak"
 Video:
   Play in Background: "Erreproduzitu atzeko planoan"
   Info panel source: 'Iturria: {source}'
-  External DRM Protected: "DRM babestutako bideoak ezin dira erreproduzitu OpenTubeXn, kode itxiko osagai jabedunak behar baitituzte."
+  External DRM Protected: "DRM babestutako bideoak ezin dira erreproduzitu Malik-Tuben, kode itxiko osagai jabedunak behar baitituzte."
   Invalid Media URL: "Multimedia URLa ez da baliozkoa"
   Mark As Fully Watched: Markatu osorik ikusita bezala
   AI-generated video summary: "AAk sortutako bideo-laburpena"
@@ -2459,7 +2459,7 @@ Tooltips:
     Sync Playlists: "Zure YouTube-ko erreprodukzio-zerrendak, «Ikusi geroago» eta «Gustuko bideoak» «Zure erreprodukzio-zerrendak» atalean agertzen dira, eta hemen haietan egiten dituzun aldaketak YouTube-n ere egiten dira. Ez dira zure beste gailuekin sinkronizatzen, eta ez dira sartzen erreprodukzio-zerrenda guztiak esportatzen dituzunean edo zure datuen babeskopia egiten duzunean. Hau desaktibatzean edo saioa amaitzean, gailu honetan erreprodukzio-zerrenda arrunt gisa mantendu ditzakezu. Edonola ere, YouTube-n jarraitzen dute."
   General Settings:
     Invidious Instance Credentials: 'Instantziak erabiltzaile-izena eta pasahitza eskatzen baditu bakarrik behar da. Gailu honetan bakarrik gordetzen dira eta instantzia honi bakarrik bidaltzen zaizkio.'
-    Reply Notifications: "OpenTubeX-ek egiaztatzen du jarraitzen dituzun iruzkinek erantzun berririk duten. Sortzaile batek zure iruzkinetako bati bihotz bat ematen dionean ere jakinarazten dizu. Iruzkin bat jarraituta egoten da, erantzun berririk, bihotzik edo zuk irekitzerik gabe 30 egun igaro arte. Gehienez 50 iruzkin jarrai daitezke aldi berean; beraz, gehiago jarraitzen badituzu, gehien denbora daramaten aktibitaterik gabe dauden iruzkinak jarraitzeari utziko zaio. Jarraitu edozein iruzkin ondoko kanpai-botoiarekin."
+    Reply Notifications: "Malik-Tube-ek egiaztatzen du jarraitzen dituzun iruzkinek erantzun berririk duten. Sortzaile batek zure iruzkinetako bati bihotz bat ematen dionean ere jakinarazten dizu. Iruzkin bat jarraituta egoten da, erantzun berririk, bihotzik edo zuk irekitzerik gabe 30 egun igaro arte. Gehienez 50 iruzkin jarrai daitezke aldi berean; beraz, gehiago jarraitzen badituzu, gehien denbora daramaten aktibitaterik gabe dauden iruzkinak jarraitzeari utziko zaio. Jarraitu edozein iruzkin ondoko kanpai-botoiarekin."
     Built-in Streams: |
       Automatikoak bideo gehienak YouTuberen visionOS bezeroaren bidez erreproduzitzen ditu; azkarrago hasten da eta kalitate automatikoa onartzen du. Zuzeneko emanaldiek eta erreproduzitu ezin dituen bideoek SABR erabiltzen dute.
       SABR soilik aukerak beti YouTuberen web bezeroa erabiltzen du; motelago hasten da eta ez du kalitate automatikorik.
@@ -2471,13 +2471,13 @@ Tooltips:
       VP9: eraginkortasunaren eta bateragarritasunaren arteko oreka, normalean bereizmen handieneraino erabilgarri.
       H.264: ia edozein gailutan deskodetzeko errazena, baina datu gehiago erabiltzen ditu eta normalean 1080p-n gelditzen da.
       Aldaketak hurrengo bideoan aplikatzen dira. Hobetsitako kodeka erabilgarri ez badago, beste bat erabiltzen da.
-    Always Use Backup Media Server: "YouTubek adierazten duen ordezko zerbitzaritik erreproduzitzen ditu bideoak esleitutakotik beharrean, adibidez zure Interneteko hornitzailearen cachea sarritan motela denean. Bestela, esleitutako zerbitzariak erantzuten ez duenean soilik aldatzen du OpenTubeXek."
+    Always Use Backup Media Server: "YouTubek adierazten duen ordezko zerbitzaritik erreproduzitzen ditu bideoak esleitutakotik beharrean, adibidez zure Interneteko hornitzailearen cachea sarritan motela denean. Bestela, esleitutako zerbitzariak erantzuten ez duenean soilik aldatzen du Malik-Tubeek."
     Automatically switch stream extraction methods: "Probatu yt-dlp erreprodukzio integratuak huts egiten badu, edo erreprodukzio integratua yt-dlp-k huts egiten badu."
     Enable Tabs: "Uneko orria irekita mantentzen du. Beste fitxak aplikazioa berrabiarazi arte gordetzen dira; gaitu fitxak berriro berreskuratzeko."
     Data Saver Thumbnails: "Erabili bereizmen txikiagoko miniaturak datuen erabilera murrizteko."
     Use AI Translation Completions: Bete giza itzulpenetan falta diren zatiak adimen artifizialak sortutako testuarekin. Giza itzulpenek beti dute lehentasuna.
     Stream Extraction Method: |
-      Aukeratu OpenTubeX aplikazioak bideo-korronteak nola eskuratuko dituen. yt-dlp erabilgarri egon behar da hautatuta dagoenean.
+      Aukeratu Malik-Tube aplikazioak bideo-korronteak nola eskuratuko dituen. yt-dlp erabilgarri egon behar da hautatuta dagoenean.
       Baliteke bideoek denbora gehiago behar izatea hasteko yt-dlp erabiltzean.
     Avoid translation: |
       Desgaitu YouTube-k bideo baten izenburua, deskribapena eta kapituluak automatikoki itzultzea.
@@ -2486,18 +2486,18 @@ Tooltips:
       aplikazioaren fidagarritasuna aldi baterako murriztu dezakete.
     Show Thumbnail Previews: Erakutsi aurrebista animatuak bideoen koadro txikiak seinalatzean.
     Startup Behavior: |
-      Aukeratu OpenTubeX aplikazioak zer egingo duen abiaraztean.
+      Aukeratu Malik-Tube aplikazioak zer egingo duen abiaraztean.
       Kargatu fitxa guztiak aukerak berehala leheneratzen ditu gordetako fitxa guztiak, baina atzeko planoko fitxek ez dituzte bideoak automatikoki erreproduzituko.
-      Kargatu aurretik kargatutako fitxak aukerak OpenTubeX itxi zenean kargatuta zeuden fitxak berriro kargatzen ditu eta gainerakoak memoriatik kenduta mantentzen ditu.
+      Kargatu aurretik kargatutako fitxak aukerak Malik-Tube itxi zenean kargatuta zeuden fitxak berriro kargatzen ditu eta gainerakoak memoriatik kenduta mantentzen ditu.
       Kargatu aktibo egon den azken fitxa aukerak aurreko saioa leheneratzen du beste fitxak irekita baina memoriatik kenduta dituela; haietan klik egitean kargatuko dira.
       Hasi saio huts batekin aukerak gordetako fitxak saltatu eta leiho berri bat irekitzen du.
-    Remember Tab Navigation History: Fitxa bakoitzaren atzerako eta aurrerako nabigazio-historia gorde eta leheneratzen da OpenTubeX berrabiaraztean.
-    Yattee Server: OpenTubeXk bideoak, kanalak, erreprodukzio-zerrendak eta bilaketa-emaitzak kargatzeko erabiltzen duen yattee-server instantzia. Erabiltzaile-izena eta pasahitza gailu honetan soilik gordetzen dira.
+    Remember Tab Navigation History: Fitxa bakoitzaren atzerako eta aurrerako nabigazio-historia gorde eta leheneratzen da Malik-Tube berrabiaraztean.
+    Yattee Server: Malik-Tubek bideoak, kanalak, erreprodukzio-zerrendak eta bilaketa-emaitzak kargatzeko erabiltzen duen yattee-server instantzia. Erabiltzaile-izena eta pasahitza gailu honetan soilik gordetzen dira.
     Proxy Videos Through Yattee Server: Bideo- eta audio-jarioak zerbitzariaren bidez igortzen ditu. Utzi gaituta, zerbitzariak zure Interneteko konexioa partekatzen ez badu behintzat, YouTubek jarioak eskatu dituen helbideari soilik bidaltzen baitizkio. Miniaturak beti YouTubetik zuzenean kargatzen dira.
-    Notifications: Aukeratu OpenTubeX-ek nola jakinarazten dizkizun zuzeneko emanaldiak, igoera berriak eta deskarga automatikoak. Sistema eta aplikazioan aukerarekin, jakinarazpenak OpenTubeX-en agertzen dira erabiltzen duzun bitartean, eta bestela sistemaren jakinarazpen gisa, eta kanpaiak gordetzen ditu. Desaktibatuta aukerak jakinarazpenen aukerak ere ezkutatzen ditu.
+    Notifications: Aukeratu Malik-Tube-ek nola jakinarazten dizkizun zuzeneko emanaldiak, igoera berriak eta deskarga automatikoak. Sistema eta aplikazioan aukerarekin, jakinarazpenak Malik-Tube-en agertzen dira erabiltzen duzun bitartean, eta bestela sistemaren jakinarazpen gisa, eta kanpaiak gordetzen ditu. Desaktibatuta aukerak jakinarazpenen aukerak ere ezkutatzen ditu.
     Ignore System Haptics Setting: Bibratu sakatze luzeetan eta keinuetan, Android-en ezarpenetan ukipen-erantzuna desaktibatuta egon arren.
   Proxy Settings:
-    IP Block Recovery Script Path: IP blokeoa hautematean exekutatuko den script-fitxategiaren bide-izena. OpenTubeX aplikazioak amaitu arte itxaroten du eta gero bideoa berriro kargatzen du. Ordezko motorra gaituta badago, hark ere huts egiten duenean soilik exekutatzen da.
+    IP Block Recovery Script Path: IP blokeoa hautematean exekutatuko den script-fitxategiaren bide-izena. Malik-Tube aplikazioak amaitu arte itxaroten du eta gero bideoa berriro kargatzen du. Ordezko motorra gaituta badago, hark ere huts egiten duenean soilik exekutatzen da.
   Player Settings:
     Rewind on Resume: "Pausatutako bideo bat berrekitean, segundo kopuru hori atzera egiten du azken uneak berriro ikus ditzazun. Ezarri 0 desaktibatzeko."
     Minimum Pause Before Rewinding: "Bideoa gutxienez denbora horretan pausatuta egon bada bakarrik egiten du atzera. Ezarri 0 pausa bakoitzaren ondoren atzera egiteko."
@@ -2537,17 +2537,17 @@ Tooltips:
     Concurrent Downloads: Aldi berean exekuta daitezkeen yt-dlp lanen gehieneko kopurua.
     Bandwidth Limit: Ilararen transferentzia-tasa bateratua mugatzen du balio hau aldibereko lanen artean zatituta. Idatzi 0 mugarik ez ezartzeko.
   External Software Settings:
-    yt-dlp Source: OpenTubeX aplikazioak sisteman instalatutako yt-dlp erabil dezake, edo yt-dlp-ren berezko kopia deskargatu eta kudeatu. Kopia hori erabiltzaile-datuen direktorioan gordetzen da.
-    yt-dlp Channel: Hautatu OpenTubeX aplikazioak deskargatu eta kudeatuko duen yt-dlp argitalpen-kanala. Stable kanala gomendatzen da erabiltzaile gehienentzat.
-    FFmpeg Source: OpenTubeX aplikazioak sisteman instalatutako FFmpeg eta FFprobe erabil ditzake, edo haien konpilazio estatikoak deskargatu eta kudeatu. Konpilazioak erabiltzaile-datuen direktorioan gordetzen dira.
+    yt-dlp Source: Malik-Tube aplikazioak sisteman instalatutako yt-dlp erabil dezake, edo yt-dlp-ren berezko kopia deskargatu eta kudeatu. Kopia hori erabiltzaile-datuen direktorioan gordetzen da.
+    yt-dlp Channel: Hautatu Malik-Tube aplikazioak deskargatu eta kudeatuko duen yt-dlp argitalpen-kanala. Stable kanala gomendatzen da erabiltzaile gehienentzat.
+    FFmpeg Source: Malik-Tube aplikazioak sisteman instalatutako FFmpeg eta FFprobe erabil ditzake, edo haien konpilazio estatikoak deskargatu eta kudeatu. Konpilazioak erabiltzaile-datuen direktorioan gordetzen dira.
     Managed Tool Updates: Aukeratu kudeatutako tresnak automatikoki eguneratuko diren, eguneratu aurretik galdetuko den edo eskuzko botoiekin soilik eguneratuko diren. Falta diren tresnak behar direnean deskargatuko dira hala ere.
-    yt-dlp Executable Path: Modu lehenetsian, OpenTubeX aplikazioak yt-dlp PATH ingurune-aldagaiaren bidez aurki daitekeela joko du. Behar izanez gero, bide-izen pertsonalizatu bat ezar daiteke hemen.
+    yt-dlp Executable Path: Modu lehenetsian, Malik-Tube aplikazioak yt-dlp PATH ingurune-aldagaiaren bidez aurki daitekeela joko du. Behar izanez gero, bide-izen pertsonalizatu bat ezar daiteke hemen.
     Cookie Source: Aukeratu yt-dlp-k Netscape cookie-fitxategi bat edo instalatutako arakatzaile baten cookieak irakurriko dituen autentifikatutako erreprodukziorako.
     Cookie File: Hautatu Netscape formatuko cookie-fitxategi bat autentifikatutako erreprodukziorako.
-    Browser for Cookies: Hautatutako yt-dlp exekutagarriak adierazten du zein arakatzaile onartzen diren. Autentifikatutako erreprodukzioa eskatzean, OpenTubeX aplikazioak arakatzaile hau irakurtzeko eskatzen dio yt-dlp-ri.
+    Browser for Cookies: Hautatutako yt-dlp exekutagarriak adierazten du zein arakatzaile onartzen diren. Autentifikatutako erreprodukzioa eskatzean, Malik-Tube aplikazioak arakatzaile hau irakurtzeko eskatzen dio yt-dlp-ri.
     Browser Profile: Arakatzailearen aukerako profil-izena edo karpeta. Utzi hutsik azkena erabilitako profila erabiltzeko.
     Use Cookies For: Aukeratu zertarako erabiltzen dituen yt-dlp-k konfiguratutako cookieak. Erreprodukzioak yt-dlp-k korronteak ateratzen dituen bakoitzean erabiltzen ditu, korronteak erauzteko metodoa yt-dlp aukerara aldatu gabe. yt-dlp hautatuta dagoenean, kontuarekin soilik erabil daitezkeen formatuak egon daitezke erabilgarri, YouTube Premium-en bit-tasa hobetua barne kontuak sarbidea badu. Azpitituluek itzulpen automatikoak ere hartzen dituzte.
-    FFmpeg Executable Path: FFmpeg beharrezkoa da bideo- eta audio-korronte bereiziak bateratzeko eta audioa bihurtzeko. Modu lehenetsian, OpenTubeX aplikazioak FFmpeg PATH ingurune-aldagaiaren bidez aurki daitekeela joko du. Behar izanez gero, bide-izen pertsonalizatu bat ezar daiteke hemen.
+    FFmpeg Executable Path: FFmpeg beharrezkoa da bideo- eta audio-korronte bereiziak bateratzeko eta audioa bihurtzeko. Modu lehenetsian, Malik-Tube aplikazioak FFmpeg PATH ingurune-aldagaiaren bidez aurki daitekeela joko du. Behar izanez gero, bide-izen pertsonalizatu bat ezar daiteke hemen.
   Distraction Free Settings:
     Hide Watched in Search and Recommendations: "Ikusitako bideoak ezkutatzen ditu bilaketa-emaitzetatik, ikusteko orriko Hurrengoa ataletik eta Hasierako YouTube gomendioetatik. Erreprodukzio automatikoak ere saltatu egiten ditu."
     Hide Playlist Stats: Erreprodukzio-zerrenden orrietan bideo kopurua, ikustaldi kopurua, azken eguneratzearen data eta iraupen osoa ezkutatzen ditu.
@@ -2563,20 +2563,20 @@ Tooltips:
     Blocked Items: Ezkutatu aukerak behean dauden zerrendekin bat datozen bideoak, erreprodukzio-zerrendak eta kanalak kentzen ditu. Lausotu aukerak lausotuta erakusten ditu agerian jarri arte. Erakutsi aukerak zerrendei ez die jaramonik egiten.
   Subscription Settings:
     Refresh These Feeds Together: "Markatutako jarioetako bat freskatzean, markatutako beste jarioak berehala freskatzen dira haren ondoren. Freskatze automatikoek jario bakoitzaren tartea jarraitzen dute."
-    Fetch Feed on Startup: Gaituta dagoenean, OpenTubeX aplikazioak harpidetza-jarioa automatikoki eskuratuko du abioan eta leiho berri bat irekitzean.
+    Fetch Feed on Startup: Gaituta dagoenean, Malik-Tube aplikazioak harpidetza-jarioa automatikoki eskuratuko du abioan eta leiho berri bat irekitzean.
     Show New Content Feed: Berria fitxa erakusten du, aurreko eskuratzean ez zeuden harpidetza-jarioko elementuekin.
     Enable RSS Feeds: RSS fitxa bat erakusten du Harpidetzak orrian RSS edo Atom jarioen elementuekin, beste plataformetako sortzaileei jarraitu ahal izateko. Bere elementuak yt-dlp-rekin irekitzen dira.
     Show New Content Indicators: Puntu txiki bat erakusten du aurreko eskuratzean ez zeuden harpidetza-jarioko elementuen ondoan.
     Show Scheduled Live Streams / Premieres First: Laster hasiko diren zuzeneko emankizunak eta estreinaldiak harpidetza-jarioaren goialdean mantentzen ditu. Desgaituta dagoenean, iragarpenaren kokapenean geratzen dira hasi arte. Desgaitu ondoren, freskatu behin harpidetza-jarioa lehendik programatutako elementuen iragarpen-datak eskuratzeko.
-    Auto Refresh Interval: "OpenTubeX aplikazioak harpidetza-jarioa automatikoki freskatuko duen maiztasuna, aplikazioa irekita dagoen bitartean. Androiden, zero ez den tarte batek jarioa freskatzen du aplikazioa itxita dagoenean ere."
-    Refresh Subscriptions While App Is Closed: "Jarioak hautatutako ezarpenekin eguneratzen ditu. Ordenagailuan, OpenTubeX sistemaren erretiluan geratzen da irten arte. Android-ek atzeko planoko eguneratzeen unea kontrolatzen du."
-    Notify About New Uploads: Gailu honetan sistemaren jakinarazpenak erakusten ditu harpidetza-ezarpenetan jakinarazpenak aktibatu dituzun kanaletarako. OpenTubeX-ek eduki berria bilatzen du harpidetzak freskatzean; beraz, aukeratu freskatze automatikoaren tarte bat. Aplikazioa itxita dagoenean jakinarazpenak jasotzeko, gaitu ere freskatzea aplikazioa itxita dagoenean.
-    RSS Feeds Auto Refresh Interval: Aplikazioa irekita dagoen bitartean OpenTubeX-ek zure RSS jarioak zenbatero freskatzen dituen automatikoki.
+    Auto Refresh Interval: "Malik-Tube aplikazioak harpidetza-jarioa automatikoki freskatuko duen maiztasuna, aplikazioa irekita dagoen bitartean. Androiden, zero ez den tarte batek jarioa freskatzen du aplikazioa itxita dagoenean ere."
+    Refresh Subscriptions While App Is Closed: "Jarioak hautatutako ezarpenekin eguneratzen ditu. Ordenagailuan, Malik-Tube sistemaren erretiluan geratzen da irten arte. Android-ek atzeko planoko eguneratzeen unea kontrolatzen du."
+    Notify About New Uploads: Gailu honetan sistemaren jakinarazpenak erakusten ditu harpidetza-ezarpenetan jakinarazpenak aktibatu dituzun kanaletarako. Malik-Tube-ek eduki berria bilatzen du harpidetzak freskatzean; beraz, aukeratu freskatze automatikoaren tarte bat. Aplikazioa itxita dagoenean jakinarazpenak jasotzeko, gaitu ere freskatzea aplikazioa itxita dagoenean.
+    RSS Feeds Auto Refresh Interval: Aplikazioa irekita dagoen bitartean Malik-Tube-ek zure RSS jarioak zenbatero freskatzen dituen automatikoki.
     Faster Subscription Refresh: "Lehenik kanal bakoitzaren RSS jarioa egiaztatzen du, eta igoera berriak dituzten kanalen bideoak, Shorts-ak eta zuzeneko emanaldiak soilik kargatzen ditu. Freskatze automatikoek azken 10 minutuetan kargatutako kanalak ere saltatzen dituzte. Igoera berririk ez duten kanaletan, ikustaldi kopuruak, kendutako bideoak eta aldatutako izenburuak ordu batzuetan behin bakarrik eguneratzen dira, eta igoera berriak beranduago ager daitezke RSS jarioa atzeratuta dagoenean. Ez dago erabilgarri Invidious APIarekin."
     Show Collaborations From Other Channels: "Harpidetuta zauden kanalek igo dituen beste kanal batekin batera egindako bideoak ere erakusten ditu. YouTubek kanal baten Hasiera fitxan bakarrik zerrendatzen ditu, beraz, bideoen freskatze batek gehienez kanal gutxi batzuk egiaztatzen ditu, eta berriak agertzeko egun bat edo gehiago behar izan daiteke. Han erakutsitako lankidetza berrienak bakarrik aurkitzen dira, kanal batzuek ez dute bat ere erakusten, eta argitaratze-datak gutxi gorabeherakoak dira. Ez dago erabilgarri Invidious APIarekin."
-    Platforms Auto Refresh Interval: Aplikazioa irekita dagoen bitartean OpenTubeX-ek beste plataformetan jarraitzen dituzun kanalak zenbatero freskatzen dituen automatikoki.
+    Platforms Auto Refresh Interval: Aplikazioa irekita dagoen bitartean Malik-Tube-ek beste plataformetan jarraitzen dituzun kanalak zenbatero freskatzen dituen automatikoki.
     Enable Twitch Page: Twitch orria nabigaziotik eta komando-paletatik irekitzeko aukera ematen dizu. Han kategoria ezagunak eta zuzeneko kanalak arakatu eta Twitch-en bilatu ditzakezu.
-    Twitch Notify When Live: Jakinarazi egiten dizu jarraitzen dituzun Twitch kanaletako batek emanaldia hasten duenean. OpenTubeX-ek minutu gutxitik behin egiaztatzen du irekita dagoen bitartean, baita itxita dagoenean ere, orduan harpidetzak freskatzen baditu.
+    Twitch Notify When Live: Jakinarazi egiten dizu jarraitzen dituzun Twitch kanaletako batek emanaldia hasten duenean. Malik-Tube-ek minutu gutxitik behin egiaztatzen du irekita dagoen bitartean, baita itxita dagoenean ere, orduan harpidetzak freskatzen baditu.
   Theme Settings:
     Toggle Playback With Tab Icon: Erreproduzitzen ari den edo pausatuta dagoen bideo bat duen fitxa baten ikonoan klik eginez gero, pausatu edo berrekin egiten da fitxa horretara aldatu gabe.
     Only Show Important Notifications: Ekintza bat berretsi edo egoera bat jakinarazi besterik egiten ez duten aplikazioko jakinarazpenak ezkutatzen ditu, Desegin eskaintzen dutenak barne. Erroreak, abisuak, konfiguratu dituzun gogorarazpenak eta erabaki bat eskatzen duten jakinarazpenak, eguneratze-eskaerak adibidez, agertzen jarraitzen dute. Atzeko planoko eragiketen aurrerapena, harpidetzak freskatzea adibidez, aurrerapen-barra orokorrean erakusten da jakinarazpen baten ordez. Sistemaren jakinarazpenei ez die eragiten.
@@ -2826,12 +2826,12 @@ App Icon:
   Title: "Aplikazioaren ikonoa"
   Error: "Ezin izan da aplikazioaren ikonoa kargatu edo aldatu"
   Running Only Hint: "Leiho irekiei aplikatzen zaie. Zure atrakeak, panelak edo abiarazleak jatorrizko ikonoa erakusten jarrai dezake."
-  Windows Hint: "OpenTubeX-en lasterbideak ere aldatzen ditu. Ataza-barran ainguratutako ikonoak saioa amaitu edo Windows berrabiarazi ondoren eguneratzen dira."
+  Windows Hint: "Malik-Tube-en lasterbideak ere aldatzen ditu. Ataza-barran ainguratutako ikonoak saioa amaitu edo Windows berrabiarazi ondoren eguneratzen dira."
 
 App Lock:
   Title: "Aplikazioaren blokeoa"
   Enable: "Eskatu pantaila-blokeoa"
-  Enable Tooltip: "Hatz-marka, aurpegia, PINa, eredua edo pasahitza eskatzen du OpenTubeX-era itzultzean. Android 13 eta berriagoetan, azken aplikazioek ere ez dute aplikazioaren aurrebistarik erakusten."
+  Enable Tooltip: "Hatz-marka, aurpegia, PINa, eredua edo pasahitza eskatzen du Malik-Tube-era itzultzean. Android 13 eta berriagoetan, azken aplikazioek ere ez dute aplikazioaren aurrebistarik erakusten."
   Lock After: "Blokeatu hau igarotakoan"
   Immediately: "Berehala"
   1 Minute: "1 minutu"
@@ -2840,9 +2840,9 @@ App Lock:
   1 Hour: "1 ordu"
   Unavailable: "Aplikazioaren blokeoa erabiltzeko, ezarri pantaila-blokeoa Androiden ezarpenetan."
   Error: "Ezin izan da aplikazioaren blokeoa aldatu"
-  Locked: "OpenTubeX blokeatuta dago"
+  Locked: "Malik-Tube blokeatuta dago"
   Unlock: "Desblokeatu"
-  Prompt Title: "Desblokeatu OpenTubeX"
+  Prompt Title: "Desblokeatu Malik-Tube"
 
 Tray:
   Hide All Windows: "Ezkutatu leiho guztiak"
@@ -2897,11 +2897,11 @@ Search Filters:
 Storage Startup Error:
   Title: "Ezin izan dira aplikazioaren datuak kargatu"
   Message: "Askatu biltegiratze-lekua gailuan eta saiatu berriro. Sinkronizazioa etenda dago zure datuak kargatu arte."
-  Web Message: "OpenTubeX beste fitxa batean irekita badago, itxi eta saiatu berriro."
-  Insecure Web Message: "OpenTubeX-ek zure datuak HTTPS bidez edo localhost-en irekitzen denean bakarrik gorde ditzake. Ireki helbide hau https:// erabiliz."
+  Web Message: "Malik-Tube beste fitxa batean irekita badago, itxi eta saiatu berriro."
+  Insecure Web Message: "Malik-Tube-ek zure datuak HTTPS bidez edo localhost-en irekitzen denean bakarrik gorde ditzake. Ireki helbide hau https:// erabiliz."
   Retry: "Saiatu berriro"
-  In Use Title: "OpenTubeX beste fitxa batean irekita dago"
-  In Use Message: "OpenTubeX fitxa bakarrean erabil daiteke aldi berean. Hemen erabiltzen baduzu, beste fitxan itxiko da."
+  In Use Title: "Malik-Tube beste fitxa batean irekita dago"
+  In Use Message: "Malik-Tube fitxa bakarrean erabil daiteke aldi berean. Hemen erabiltzen baduzu, beste fitxan itxiko da."
   Use Here: "Erabili hemen"
 Search Bar:
   Use Suggestion: Erabili iradokizuna
@@ -2929,12 +2929,12 @@ Installer:
   Create Desktop Shortcut: Sortu lasterbide bat mahaigainean
 Older Version Changes:
   Title: "Bertsio zaharrago bateko aldaketak"
-  Message: "OpenTubeX-en bertsio zaharrago batean egindako aldaketak zure liburutegian aplikatu dira."
+  Message: "Malik-Tube-en bertsio zaharrago batean egindako aldaketak zure liburutegian aplikatu dira."
   Detail: "Elementu bat bi bertsioetan aldatu bada, bertsio zaharragoko aldaketa gorde da. Zure aurreko liburutegiaren babeskopia profileko karpetan dago."
 Library Format Changed:
   Title: "Liburutegia formatu berri batera eraman da"
   Message: "Zure liburutegiak biltegiratze formatu berria erabiltzen du orain."
-  Detail: "OpenTubeX-en bertsio zaharragoek zure liburutegia ireki dezakete oraindik, baina eguneratze honen aurretik zegoen bezala erakusten dute. Bertsio zaharrago batean egiten dituzun aldaketak bertsio honetara itzultzen zarenean gehitzen dira."
+  Detail: "Malik-Tube-en bertsio zaharragoek zure liburutegia ireki dezakete oraindik, baina eguneratze honen aurretik zegoen bezala erakusten dute. Bertsio zaharrago batean egiten dituzun aldaketak bertsio honetara itzultzen zarenean gehitzen dira."
 Invidious Fallback Warning: "Eskaera honek konfiguratutako Invidious instantzia saihesten du eta zuzenean YouTubera konektatzen da, zure IP helbidea agerian utziz."
 Automatically unloaded to free memory: "Automatikoki deskargatuta memoria askatzeko"
 Home Widgets:
@@ -2980,7 +2980,7 @@ Yattee Server:
   Errors:
     Invalid credentials: Yattee zerbitzariak erabiltzaile-izena edo pasahitza baztertu du. Egiaztatu Ezarpenak → Aurreratua atalean.
     Rate limited: Yattee zerbitzaria saio-hasierak blokeatzen ari da, huts egindako saiakera gehiegi egon direlako. Saiatu berriro geroago.
-    Streams not relayed: Yattee zerbitzariak ez ditu bideo honen jarioak igorri. Bideoak zerbitzariaren bidez igortzen diren bitartean, OpenTubeX ez da YouTubera zuzenean konektatzen.
+    Streams not relayed: Yattee zerbitzariak ez ditu bideo honen jarioak igorri. Bideoak zerbitzariaren bidez igortzen diren bitartean, Malik-Tube ez da YouTubera zuzenean konektatzen.
     Not configured: Sartu zure Yattee zerbitzariaren URLa Ezarpenak → Aurreratua atalean.
     HTTPS required: Android-ek HTTPS erabiltzen duten Yattee zerbitzarietako bideoak soilik erreproduzi ditzake.
     Streams unavailable: Ezin izan dira bideo honen jarioak Yattee zerbitzaritik kargatu. Erabili «Probatu konexioa» Ezarpenak → Aurreratua atalean zerbitzaria egiaztatzeko.

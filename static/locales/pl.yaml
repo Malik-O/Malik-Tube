@@ -281,7 +281,7 @@ Settings:
     Auto Load Next Page:
       Tooltip: Wczytuj kolejne strony oraz komentarze automatycznie.
       Label: Automatycznie wczytaj kolejną stronę
-    Open Deep Links In New Window: Odnośniki URL przekazane do OpenTubeX otwieraj w nowym oknie
+    Open Deep Links In New Window: Odnośniki URL przekazane do Malik-Tube otwieraj w nowym oknie
     Minimize to system tray: Minimalizuj do zasobnika systemowego
     New Tab Position:
       New Tab Position: Położenie Nowej Karty
@@ -299,7 +299,7 @@ Settings:
       Disabled: Wyłączone
       Entire App: Cała aplikacja
       Watch Only: Tylko na stronie odtwarzacza
-    Confirm Before Closing App: Potwierdzaj zamknięcie OpenTubeX
+    Confirm Before Closing App: Potwierdzaj zamknięcie Malik-Tube
     Extra Thumbnail Action Button:
       Extra Thumbnail Action Button: Dodatkowy przycisk akcji na miniaturze
       None: Żaden
@@ -324,7 +324,7 @@ Settings:
     Update Relative Timestamps: Aktualizuj względne znaczniki czasu
     Confirm Before: Potwierdź przed…
     Confirmation Options:
-      Closing App: Zamknięciem OpenTubeX
+      Closing App: Zamknięciem Malik-Tube
       Closing Window: Zamknięciem okna z wieloma kartami
       Closing Tabs: Zamknięciem wielu kart
       Loading Tabs: Ładowaniem wielu kart
@@ -449,7 +449,7 @@ Settings:
     Expand Side Bar by Default: Domyślnie rozwiń pasek boczny
     Disable Smooth Scrolling: Wyłącz płynne przewijanie
     Hide Side Bar Labels: Schowaj etykiety paska bocznego
-    Hide OpenTubeX Header Logo: Schowaj logo OpenTubeX z paska górnego
+    Hide Malik-Tube Header Logo: Schowaj logo Malik-Tube z paska górnego
     Hide Side Bar on Watch Pages: Ukryj pasek boczny na stronie odtwarzacza
     Thumbnail Size: Rozmiar miniatury
     UI Roundness: Zaokrąglenie elementów UI
@@ -493,7 +493,7 @@ Settings:
       Save and Apply: Zapisz i zastosuj
       Discard Changes: Odrzuć zmiany
       Reset Colors: Zresetuj kolory i efekty
-      Theme File: Plik motywu OpenTubeX
+      Theme File: Plik motywu Malik-Tube
       Theme Saved: Niestandardowy motyw został zapisany i zastosowany
       Theme Imported: Motyw zaimportowany do edytora
       Theme Exported: Motyw wyeksportowany
@@ -737,7 +737,7 @@ Settings:
     Profile object has insufficient data, skipping item: Obiekt profilu ma niewystarczającą ilość danych, pomijam element
     Export History: Wyeksportuj historię
     Import History: Zaimportuj historię
-    Export OpenTubeX: Eksport do OpenTubeX
+    Export Malik-Tube: Eksport do Malik-Tube
     Export YouTube: Eksport do YouTube
     Export NewPipe: Eksport do NewPipe
     Export Subscriptions: Wyeksportuj subskrypcje
@@ -752,19 +752,19 @@ Settings:
     History File: Plik historii
     Playlist File: Plik playlist
     Subscription File: Plik subskrypcji
-    Export Playlists For Older OpenTubeX Versions:
-      Tooltip: "Opcja ta wyeksportuje filmy ze wszystkich playlist, jako jedną playlistę o nazwie „Ulubione”.\nOto jak wyeksportować i zaimportować filmy z playlist do starszych wersji OpenTubeX:\n1. Wyeksportuj swoje playlisty z tą opcją włączoną.\n 2. Usuń wszystkie swoje istniejące playlisty przy użyciu opcji „Usuń wszystkie playlisty” z ustawień prywatności.\n3. Uruchom starszą wersję OpenTubeX, następnie zaimportuj wyeksportowane playlisty."
-      Label: Wyeksportuj playlisty dla starszych wersji OpenTubeX
+    Export Playlists For Older Malik-Tube Versions:
+      Tooltip: "Opcja ta wyeksportuje filmy ze wszystkich playlist, jako jedną playlistę o nazwie „Ulubione”.\nOto jak wyeksportować i zaimportować filmy z playlist do starszych wersji Malik-Tube:\n1. Wyeksportuj swoje playlisty z tą opcją włączoną.\n 2. Usuń wszystkie swoje istniejące playlisty przy użyciu opcji „Usuń wszystkie playlisty” z ustawień prywatności.\n3. Uruchom starszą wersję Malik-Tube, następnie zaimportuj wyeksportowane playlisty."
+      Label: Wyeksportuj playlisty dla starszych wersji Malik-Tube
     Search history file: Plik historii wyszukiwania
     Search history: Historia wyszukiwania
     Import search history: Zaimportuj historię wyszukiwania
     Export search history: Wyeksportuj historię wyszukiwania
     All search history has been successfully imported: Cała historia wyszukiwania została pomyślnie zaimportowana
     All search history has been successfully exported: Cała historia wyszukiwania została pomyślnie wyeksportowana
-    Import subscriptions formats: 'Obsługiwane formaty: OpenTubeX / FreeTube (.db), YouTube Takeout (.csv, .json, .opml), NewPipe (.json), LibreTube backup lub FreeTube export (.json)'
-    Import history formats: 'Obsługiwane formaty: OpenTubeX / FreeTube (.db), YouTube Takeout (.json), LibreTube backup (.json)'
-    Import playlists formats: 'Obsługiwane formaty: OpenTubeX / FreeTube (.db)'
-    Import search history formats: 'Obsługiwane formaty: OpenTubeX / FreeTube (.db), YouTube Takeout (.json)'
+    Import subscriptions formats: 'Obsługiwane formaty: Malik-Tube / FreeTube (.db), YouTube Takeout (.csv, .json, .opml), NewPipe (.json), LibreTube backup lub FreeTube export (.json)'
+    Import history formats: 'Obsługiwane formaty: Malik-Tube / FreeTube (.db), YouTube Takeout (.json), LibreTube backup (.json)'
+    Import playlists formats: 'Obsługiwane formaty: Malik-Tube / FreeTube (.db)'
+    Import search history formats: 'Obsługiwane formaty: Malik-Tube / FreeTube (.db), YouTube Takeout (.json)'
     Settings File: Plik ustawień
     Import Settings: Zaimportuj ustawienia
     Export Settings: Wyeksportuj ustawienia
@@ -842,7 +842,7 @@ Settings:
     Proxy Protocol: Protokół proxy
     Enable Tor / Proxy: Włącz Tor / Proxy
     Proxy Settings: Proxy
-    Proxy Warning: OpenTubeX nie ma wbudowanego proxy, ale może połączyć z zewnętrznym proxy. Na przykład z uruchomionym na Twoim komputerze, jak Tor, albo z uruchomionym na zewnętrznym serwerze, takim jak SOCKS5 proxy, oferowanym przez niektórych dostawców VPN. Po włączeniu upewnij się, że Twoje proxy lub Tor są skonfigurowane poprawnie, by OpenTubeX był w stanie wymieniać jakiekolwiek dane.
+    Proxy Warning: Malik-Tube nie ma wbudowanego proxy, ale może połączyć z zewnętrznym proxy. Na przykład z uruchomionym na Twoim komputerze, jak Tor, albo z uruchomionym na zewnętrznym serwerze, takim jak SOCKS5 proxy, oferowanym przez niektórych dostawców VPN. Po włączeniu upewnij się, że Twoje proxy lub Tor są skonfigurowane poprawnie, by Malik-Tube był w stanie wymieniać jakiekolwiek dane.
     Proxy Username: Nazwa użytkownika usługi proxy
     Proxy Password: Hasło do usługi proxy
     IP Block Recovery Script Path: Ścieżka do skryptu omijania blokady IP
@@ -868,9 +868,9 @@ Settings:
     'DeArrow Thumbnail Generator API Url (Default is https://dearrow-thumb.ajay.app)': URL do API generatora miniaturek DeArrow (Domyślny jest https://dearrow-thumb.ajay.app)
     Enable SponsorBlock Submission: Włącz raportowanie SponsorBlock
     SponsorBlock Private User ID (optional): Prywatny ID użytkownika SponsorBlock (opcjonalny)
-    SponsorBlock Private User ID Tooltip: Prywatny ID użytkownika SponsorBlock skopiowany z rozszerzenia przeglądarki. Pozostaw puste by używać ID użytkownika wygenerowane przez OpenTubeX.
+    SponsorBlock Private User ID Tooltip: Prywatny ID użytkownika SponsorBlock skopiowany z rozszerzenia przeglądarki. Pozostaw puste by używać ID użytkownika wygenerowane przez Malik-Tube.
     Generated SponsorBlock User ID: Wygenerowany ID użytkownika SponsorBlock
-    Generated SponsorBlock User ID Tooltip: Ten wygenerowany przez OpenTubeX ID użytkownika SponsorBlock może być używany w rozszerzeniu przeglądarki, lub w OpenTubeX na innym komputerze.
+    Generated SponsorBlock User ID Tooltip: Ten wygenerowany przez Malik-Tube ID użytkownika SponsorBlock może być używany w rozszerzeniu przeglądarki, lub w Malik-Tube na innym komputerze.
     Export Generated User ID: Wyeksportuj wygenerowany ID
     Generated SponsorBlock User ID Copy Button: Skopiuj wygenerowany ID użytkownika SponsorBlock
     Generated SponsorBlock User ID Copied: Wygenerowany ID użytkownika SponsorBlock został skopiowany do schowka
@@ -963,10 +963,10 @@ Settings:
     yt-dlp Channel: Kanał wersji yt-dlp
     Sources:
       System: System (PATH lub ścieżka niestandardowa)
-      Managed: Zarządzane przez OpenTubeX
+      Managed: Zarządzane przez Malik-Tube
     Detected Version Template: 'Wykryta wersja yt-dlp: {version}'
     Managed Not Downloaded: yt-dlp nie został jeszcze pobrany. Kliknij przycisk poniżej, aby go pobrać.
-    System yt-dlp Missing Warning: W twoim systemie nie znaleziono yt-dlp. Zainstaluj go, ustaw poniżej niestandardową ścieżkę lub zmień źródło na „Zarządzane przez OpenTubeX”.
+    System yt-dlp Missing Warning: W twoim systemie nie znaleziono yt-dlp. Zainstaluj go, ustaw poniżej niestandardową ścieżkę lub zmień źródło na „Zarządzane przez Malik-Tube”.
     Download yt-dlp: Pobierz yt-dlp
     Update yt-dlp: Zaktualizuj yt-dlp
     Checking yt-dlp: Sprawdzanie yt-dlp…
@@ -976,7 +976,7 @@ Settings:
     FFmpeg Source: Źródło FFmpeg
     Detected FFmpeg Version Template: 'Wykryta wersja FFmpeg: {version}'
     FFmpeg Managed Not Downloaded: FFmpeg nie został jeszcze pobrany. Kliknij przycisk poniżej, aby go pobrać.
-    System FFmpeg Missing Warning: FFmpeg nie został znaleziony w Twoim systemie. Jest on wymagany do scalania wideo i dźwięku oraz do konwersji audio. Zainstaluj go, ustaw poniżej niestandardową ścieżkę lub zmień źródło na „Zarządzane przez OpenTubeX”.
+    System FFmpeg Missing Warning: FFmpeg nie został znaleziony w Twoim systemie. Jest on wymagany do scalania wideo i dźwięku oraz do konwersji audio. Zainstaluj go, ustaw poniżej niestandardową ścieżkę lub zmień źródło na „Zarządzane przez Malik-Tube”.
     Download FFmpeg: Pobierz FFmpeg
     Update FFmpeg: Zaktualizuj FFmpeg
     Checking FFmpeg: Sprawdzanie FFmpeg…
@@ -989,7 +989,7 @@ Settings:
     External Software Settings: Oprogramowanie zewnętrzne
     Detected FFprobe Version Template: 'Wykryta wersja FFprobe: {version}'
     FFprobe Managed Not Downloaded: FFprobe nie został jeszcze pobrany. Kliknij poniższy przycisk, aby pobrać go z FFmpeg.
-    System FFprobe Missing Warning: FFprobe nie został znaleziony w Twoim systemie. Jest on wymagany do inspekcji multimediów podczas postprodukcji. Zainstaluj go obok FFmpeg lub zmień źródło na „Zarządzane przez OpenTubeX”.
+    System FFprobe Missing Warning: FFprobe nie został znaleziony w Twoim systemie. Jest on wymagany do inspekcji multimediów podczas postprodukcji. Zainstaluj go obok FFmpeg lub zmień źródło na „Zarządzane przez Malik-Tube”.
     Checking FFprobe: Sprawdzanie FFprobe…
   Sync Settings:
     Sync Settings: Synchronizacja
@@ -1003,7 +1003,7 @@ Settings:
     Disconnect: Rozłącz
     Delete Account: Usuń konto synchronizacji
     Delete Account Confirmation: Usunąć konto synchronizacji?
-    Delete Account Warning: To trwale usunie Twoje konto synchronizacji i wszystkie dane przechowywane na tym serwerze. Twoje lokalne dane OpenTubeX nie zostaną usunięte.
+    Delete Account Warning: To trwale usunie Twoje konto synchronizacji i wszystkie dane przechowywane na tym serwerze. Twoje lokalne dane Malik-Tube nie zostaną usunięte.
     Confirm Delete Account: Usuwanie konta
     Password Required: Hasło jest wymagane
     Account Deleted: Konto synchronizacji zostało usunięte
@@ -1034,7 +1034,7 @@ Settings:
     Data Loss Confirmation: Potwierdzić synchronizację z ryzykiem utraty danych?
     Data Loss Warning: Stan serwera spowoduje usunięcie {deleted} z {previous} wcześniej zsynchronizowanych elementów {collection}. Może to wskazywać na nieudaną migrację serwera lub jego reset. Kontynuuj tylko wtedy, gdy usunięcie jest celowe i masz kopię zapasową.
     Confirm Data Loss: Usuń i kontynuuj
-    Description: Synchronizuj subskrypcje, profile, playlisty, historię oglądania, ustawienia i otwarte karty z serwerem synchronizacji OpenTubeX lub LibreTube. Serwery LibreTube mogą nie obsługiwać wszystkich funkcji synchronizacji.
+    Description: Synchronizuj subskrypcje, profile, playlisty, historię oglądania, ustawienia i otwarte karty z serwerem synchronizacji Malik-Tube lub LibreTube. Serwery LibreTube mogą nie obsługiwać wszystkich funkcji synchronizacji.
     Server URL: Adres URL serwera
     Checking Server: Sprawdzanie serwera synchronizacji…
     Server Unavailable: Nie można połączyć się z tym serwerem synchronizacji. Sprawdź adres URL i spróbuj ponownie.
@@ -1113,7 +1113,7 @@ About:
   Please check for duplicates before posting: Proszę poszukać duplikatów przed wysłaniem
   GitHub issues: problemy na GitHub
   Report a problem: Zgłoś problem
-  OpenTubeX Wiki: Wiki OpenTubeX
+  Malik-Tube Wiki: Wiki Malik-Tube
   GitHub releases: Wydania na GitHub
   Downloads / Changelog: Wydania / Lista zmian
   Source code: Kod źródłowy
@@ -1121,7 +1121,7 @@ About:
   AGPLv3: AGPLv3
   Licensed under the {licenseLink}: Licencjonowany na {licenseLink}
   Please read the {roomRulesLink}: Proszę przeczytać {roomRulesLink}
-  OpenTubeX is made possible by {creditsPageLink}: OpenTubeX powstał dzięki {creditsPageLink}
+  Malik-Tube is made possible by {creditsPageLink}: Malik-Tube powstał dzięki {creditsPageLink}
 Channel:
   Subscribe: 'Zasubskrybuj'
   Unsubscribe: 'Odsubskrybuj'
@@ -1156,7 +1156,7 @@ Channel:
   Added channel to your subscriptions: Dodano kanał do twoich subskrypcji
   Removed subscription from {count} other channel(s): Usunięto subskrypcję z 1 innego kanału | Usunięto subskrypcję z {count} innych kanałów
   Channel has been removed from your subscriptions: Kanał został usunięty z twoich subskrypcji
-  This channel is age-restricted and currently cannot be viewed in OpenTubeX.: Kanał ten ma ograniczenie wiekowe, dlatego nie zostanie wyświetlony we OpenTubeX.
+  This channel is age-restricted and currently cannot be viewed in Malik-Tube.: Kanał ten ma ograniczenie wiekowe, dlatego nie zostanie wyświetlony we Malik-Tube.
   Channel Tabs: Karty kanału
   This channel does not exist: Nie ma takiego kanału
   This channel does not allow searching: Ten kanał nie zezwala na przeszukiwanie
@@ -1165,7 +1165,7 @@ Channel:
     votes: '{votes} głos | {votes} głosy | {votes} głosów'
     Reveal Answers: Pokaż odpowiedzi
     Hide Answers: Schowaj odpowiedzi
-    Video hidden by OpenTubeX: Film schowany przez OpenTubeX
+    Video hidden by Malik-Tube: Film schowany przez Malik-Tube
     View Full Post: Zobacz całe wpisy
     Viewing Posts Only Supported By Invidious: Wyświetlanie postów jest wspierane tylko przez Invidious. Możesz zobaczyć zawartość nie korzystając z Invidious, przechodząc do karty „Społeczność” danego kanału.
   Live:
@@ -1391,13 +1391,13 @@ Video:
     Play now: Odtwórz teraz
     Resize dock: Zmień rozmiar doku
   IP block: Serwis YouTube zablokował Twój adres IP, uniemożliwiając oglądanie filmów, lub ten film może zawierać treści przedstawiające osoby niepełnoletnie, do których serwis YouTube ogranicza dostęp użytkownikom niezalogowanym. Jeśli jest to blokada adresu IP, spróbuj przełączyć się na inną sieć VPN lub serwer proxy.
-  AgeRestricted: Filmy z ograniczeniem wiekowym nie mogą być odtwarzane przez OpenTubeX, ponieważ wymagają danych logowania do konta Google z potwierdzonym wiekiem użytkownika.
-  MembersOnly: Filmy tylko dla wspierających nie mogą być odtwarzane przez OpenTubeX, ponieważ wymagają danych logowania do konta Googla oraz płatną subskrypcje kanału.
+  AgeRestricted: Filmy z ograniczeniem wiekowym nie mogą być odtwarzane przez Malik-Tube, ponieważ wymagają danych logowania do konta Google z potwierdzonym wiekiem użytkownika.
+  MembersOnly: Filmy tylko dla wspierających nie mogą być odtwarzane przez Malik-Tube, ponieważ wymagają danych logowania do konta Googla oraz płatną subskrypcje kanału.
   Unlisted: Niepubliczny
   DeArrow:
     Show Original Details: Pokaż oryginał
     Show Modified Details: Pokaż zmienione szczegóły
-  DRMProtected: OpenTubeX nie może odtwarzać filmów chronionych przez DRM, ponieważ wymagają one obsługi zastrzeżonych prawnie komponentów o zamkniętym kodzie. By obejrzeć ten film, możesz odwiedzić oficjalną stronę YouTube, korzystając z przeglądarki z włączoną obsługą DRM.
+  DRMProtected: Malik-Tube nie może odtwarzać filmów chronionych przez DRM, ponieważ wymagają one obsługi zastrzeżonych prawnie komponentów o zamkniętym kodzie. By obejrzeć ten film, możesz odwiedzić oficjalną stronę YouTube, korzystając z przeglądarki z włączoną obsługą DRM.
 #& Playlists
   Watched Progress Saved: Postęp odtwarzania zapisany
   Save Watched Progress: Zapisz postęp odtwarzania
@@ -1405,7 +1405,7 @@ Video:
   Watch:
     'Remaining preroll-ad time: {remindingTimeSeconds}s': 'Do końca reklamy z początku pozostało: {remindingTimeSeconds}s'
     'Remaining SABR backoff time: {remindingTimeSeconds}s': 'SABR – do przeczekania pozostało: {remindingTimeSeconds}s'
-  Private: Prywatnych filmów nie można oglądać w OpenTubeX, ponieważ do oglądania filmu wymagane jest zalogowanie się przez Google i potwierdzenie, że jest się właścicielem filmu.
+  Private: Prywatnych filmów nie można oglądać w Malik-Tube, ponieważ do oglądania filmu wymagane jest zalogowanie się przez Google i potwierdzenie, że jest się właścicielem filmu.
   Save Channel Playback Speed: Zapisz prędkość odtwarzania kanału
   Channel Playback Speed Saved: Zapisano prędkość odtwarzania kanału
   Save Channel Video Quality: Zapisz jakość wideo kanału
@@ -1599,30 +1599,30 @@ Version {versionNumber} is now available!  Click for more details: Wersja {versi
 This video is unavailable because of missing formats. This can happen due to country unavailability.: Ten film jest niedostępny z powodu brakujących formatów. Przyczyną może być blokada regionalna.
 Tooltips:
   Subscription Settings:
-    Fetch Feeds from RSS: Po włączeniu OpenTubeX będzie używać RSS zamiast domyślnej metody pobierania subskrypcji. RSS jest szybszy i zapobiega blokadzie IP, ale nie dostarcza informacji, takich jak czas trwania filmu, status transmisji na żywo, czy wpisy
-    Auto Refresh Interval: Jak często OpenTubeX automatycznie odświeża subskrypcje, w czasie działania aplikacji.
-    Fetch Feed on Startup: Jeśli włączone, OpenTubeX będzie automatycznie pobierał subskrypcje po uruchomieniu, lub otwarciu nowego okna.
+    Fetch Feeds from RSS: Po włączeniu Malik-Tube będzie używać RSS zamiast domyślnej metody pobierania subskrypcji. RSS jest szybszy i zapobiega blokadzie IP, ale nie dostarcza informacji, takich jak czas trwania filmu, status transmisji na żywo, czy wpisy
+    Auto Refresh Interval: Jak często Malik-Tube automatycznie odświeża subskrypcje, w czasie działania aplikacji.
+    Fetch Feed on Startup: Jeśli włączone, Malik-Tube będzie automatycznie pobierał subskrypcje po uruchomieniu, lub otwarciu nowego okna.
     Show New Content Feed: Pokazuje nową zakładkę zawierającą subskrypcje, których nie było podczas poprzedniego odświeżania.
     Show New Content Indicators: Pokazuje małą kropkę obok subskrypcji, które nie były obecne podczas poprzedniego odświeżania.
   General Settings:
-    Fallback to Non-Preferred Backend on Failure: Po włączeniu, kiedy Twój preferowany API napotka problem, OpenTubeX automatycznie spróbuje użyć niepreferowanego API jako metody zapasowej.
-    Preferred API Backend: Wybierz back-end , który OpenTubeX użyje do uzyskiwania danych. Lokalne API jest wbudowanym ekstraktorem. API Invidious wymaga połączenia z serwerem Invidious.
+    Fallback to Non-Preferred Backend on Failure: Po włączeniu, kiedy Twój preferowany API napotka problem, Malik-Tube automatycznie spróbuje użyć niepreferowanego API jako metody zapasowej.
+    Preferred API Backend: Wybierz back-end , który Malik-Tube użyje do uzyskiwania danych. Lokalne API jest wbudowanym ekstraktorem. API Invidious wymaga połączenia z serwerem Invidious.
     Region for Trending: Obszar filmów „Na czasie” pozwala wybrać kraj, z którego chciałbyś zobaczyć filmy zdobywające popularność.
-    Invidious Instance: Serwer Invidious, z którym OpenTubeX będzie się łączył do wywołań API. Zmiana tego ustawienia wpływa tylko na aktywne okno, chyba że instancja zostanie ustawiona jako domyślna.
-    Thumbnail Preference: Wszystkie miniaturki na OpenTubeX zostaną ukryte, rozmazane albo zastąpione klatką z filmu zamiast miniaturki domyślnej.
-    External Link Handling: "Wybierz domyślne zachowanie kiedy odnośnik, który nie może zostać otworzony w OpenTubeX, został kliknięty.\nDomyślnie OpenTubeX otworzy kliknięty odnośnik w domyślnej przeglądarce.\n"
-    Open Deep Links In New Window: Odnośniki URL przekazane do OpenTubeX (np. przez rozszerzenie przeglądarki, albo argumenty linii komend) są otwierane w nowym oknie.
+    Invidious Instance: Serwer Invidious, z którym Malik-Tube będzie się łączył do wywołań API. Zmiana tego ustawienia wpływa tylko na aktywne okno, chyba że instancja zostanie ustawiona jako domyślna.
+    Thumbnail Preference: Wszystkie miniaturki na Malik-Tube zostaną ukryte, rozmazane albo zastąpione klatką z filmu zamiast miniaturki domyślnej.
+    External Link Handling: "Wybierz domyślne zachowanie kiedy odnośnik, który nie może zostać otworzony w Malik-Tube, został kliknięty.\nDomyślnie Malik-Tube otworzy kliknięty odnośnik w domyślnej przeglądarce.\n"
+    Open Deep Links In New Window: Odnośniki URL przekazane do Malik-Tube (np. przez rozszerzenie przeglądarki, albo argumenty linii komend) są otwierane w nowym oknie.
     Avoid translation: |
       Wyłącz automatyczne tłumaczenie tytułu, opisu i rozdziałów filmu przez YouTube.
       Może to poprawić responsywność aplikacji, a także bywa pomocne, gdy YouTube
       niepotrzebnie tłumaczy z języka narodowego na angielski.
     Startup Behavior: |
-      Wybierz, co OpenTubeX zrobi po uruchomieniu:
+      Wybierz, co Malik-Tube zrobi po uruchomieniu:
       Opcja „Załaduj wszystkie karty” ładuje do pamięci wszystkie zapisane karty (zwiększa czas uruchomienia i użycie zasobów przy dużej liczbie kart).
-      Opcja „Załaduj wcześniej załadowane karty” ładuje karty, które były załadowane w momencie zamknięcia OpenTubeX, i pozostawia pozostałe karty niezaładowane.
+      Opcja „Załaduj wcześniej załadowane karty” ładuje karty, które były załadowane w momencie zamknięcia Malik-Tube, i pozostawia pozostałe karty niezaładowane.
       Opcja „Załaduj aktywną kartę” ładuje tylko aktywną kartę, pozostałe ładują się dopiero po kliknięciu na nie.
       Opcja „Uruchom nową sesję” anuluje zapisane karty i otwiera nowe okno z pustą sesją.
-    Remember Tab Navigation History: Historia nawigacji wstecz i do przodu dla każdej karty jest zapisywana i przywracana po ponownym uruchomieniu OpenTubeX.
+    Remember Tab Navigation History: Historia nawigacji wstecz i do przodu dla każdej karty jest zapisywana i przywracana po ponownym uruchomieniu Malik-Tube.
   Player Settings:
     Default Media Format: Ustaw formaty, które zostaną użyte do odtwarzania filmów. Formaty DASH obsługują wyższe rozdzielczości. Stare formaty są ograniczone do 360p, ale zużywają mniej przepustowości. Formaty audio odtwarzają tylko dźwięk.
     Proxy Videos Through Invidious: Filmy dostarczane będą poprzez Invidious, a nie przez bezpośrednie połączenie z YouTube.
@@ -1640,7 +1640,7 @@ Tooltips:
     Ignore Warnings: Nie pokazuj ostrzeżeń o nieobsługiwanych akcjach przez zewnętrzny odtwarzacz (n.p. odwracanie playlist, itp.).
     External Player: Wybranie zewnętrznego odtwarzacza spowoduje wyświetlenie na miniaturkach ikony, która otworzy film (playlistę, jeśli są obsługiwane) w zewnętrznym odtwarzaczu. Uwaga! Ustawienia Invidious nie mają wpływu na zewnętrzny odtwarzacz.
     Custom External Player Arguments: Wszelkie niestandardowe argumenty wiersza poleceń, które chcesz przekazać do zewnętrznego odtwarzacza.
-    Custom External Player Executable: OpenTubeX domyślnie przyjmie, że wybrany odtwarzacz jest do znalezienia za pomocą zmiennej środowiskowej PATH. Jeśli trzeba, można tutaj ustawić niestandardową ścieżkę.
+    Custom External Player Executable: Malik-Tube domyślnie przyjmie, że wybrany odtwarzacz jest do znalezienia za pomocą zmiennej środowiskowej PATH. Jeśli trzeba, można tutaj ustawić niestandardową ścieżkę.
     DefaultCustomArgumentsTemplate: "(Domyślnie: '{defaultCustomArguments}')"
     Ignore Default Arguments: Nie wysyłaj do zewnętrznego odtwarzacza żadnych domyślnych argumentów (takich jak prędkość odtwarzania, URL playlisty itp.), oprócz URL-u filmu. Niestandardowe argumenty zostaną wysłane.
   Experimental Settings:
@@ -1649,23 +1649,23 @@ Tooltips:
   Distraction Free Settings:
     Hide Channels: Wprowadź ID kanału, aby schować wszystkie filmy i playlisty tego kanału, oraz sam kanał z wyszukiwań, z zakładek „Na czasie” i „Popularne” oraz z polecanych. ID kanału musi być dokładnym dopasowaniem, z uwzględnieniem wielkości liter.
     Hide Subscriptions Live: Ta opcja została nadpisana opcją ogólną „{appWideSetting}” z podgrupy „{subsection}” grupy „{settingsSection}”
-    Hide Videos, Playlists and Channels Containing Text: Wprowadź słowo, fragment słowa, lub wyrażenie (bez znaczenia jest wielkość liter), by schować wszystkie filmy i playlisty zawierające w tytule podane sformułowanie w całym programie OpenTubeX, poza Historią, Twoimi playlistami i filmami w tych playlistach.
+    Hide Videos, Playlists and Channels Containing Text: Wprowadź słowo, fragment słowa, lub wyrażenie (bez znaczenia jest wielkość liter), by schować wszystkie filmy i playlisty zawierające w tytule podane sformułowanie w całym programie Malik-Tube, poza Historią, Twoimi playlistami i filmami w tych playlistach.
     Hide Videos on Watch: Ukryj obejrzane filmy z kart „Filmy”, „Filmy Short” oraz z „Na żywo” na stronie subskrypcji oraz na stronie kanału. Opcja ta nie wpływa na kartę „Główna” ze strony kanału
   SponsorBlock Settings:
     UseDeArrowTitles: Zastąp tytuły filmów tytułami zasugerowanymi przez użytkowników DeArrow.
     UseDeArrowThumbnails: Zastąp miniaturki filmów miniaturkami z DeArrow.
   Proxy Settings:
-    IP Block Recovery Script Path: Ścieżka do pliku skryptu uruchamianego po wykryciu blokady IP. OpenTubeX czeka na zakończenie skryptu, a następnie przeładowuje wideo. Jeśli włączony jest tryb awaryjny, skrypt uruchamia się tylko wtedy, gdy tryb awaryjny również zawiedzie.
+    IP Block Recovery Script Path: Ścieżka do pliku skryptu uruchamianego po wykryciu blokady IP. Malik-Tube czeka na zakończenie skryptu, a następnie przeładowuje wideo. Jeśli włączony jest tryb awaryjny, skrypt uruchamia się tylko wtedy, gdy tryb awaryjny również zawiedzie.
   Theme Settings:
     Always Show Scrollbars: Utrzymuje paski przewijania widoczne przez cały czas. Po wyłączeniu, znikają one wkrótce po zatrzymaniu ruchu myszy i pojawiają się ponownie, gdy tylko ponownie nią poruszysz.
   Download Settings:
     Download Folder: Filmy będą zapisywane w tym folderze. Pozostaw puste, aby użyć systemowego folderu Pobrane.
   External Software Settings:
-    yt-dlp Source: OpenTubeX może wykorzystać zainstalowany w systemie pakiet yt-dlp lub pobrać i zarządzać własną kopią pakietu yt-dlp, która jest przechowywana w katalogu danych użytkownika.
-    yt-dlp Channel: Wybierz kanał wydania yt-dlp, który OpenTubeX będzie pobierał i zarządzał. Dla większości użytkowników zalecana jest wersja stabilna.
-    FFmpeg Source: OpenTubeX może używać FFmpeg i FFprobe zainstalowanych w twoim systemie lub pobierać i zarządzać własnymi kompilacjami statycznymi, które są przechowywane w katalogu danych użytkownika.
-    yt-dlp Executable Path: Domyślnie OpenTubeX zakłada, że yt-dlp można znaleźć za pomocą zmiennej środowiskowej PATH. W razie potrzeby można tutaj ustawić własną ścieżkę.
-    FFmpeg Executable Path: FFmpeg jest wymagany do łączenia oddzielnych strumieni wideo i audio oraz do konwersji audio. Domyślnie OpenTubeX zakłada, że FFmpeg można znaleźć za pomocą zmiennej środowiskowej PATH. W razie potrzeby można tutaj ustawić własną ścieżkę.
+    yt-dlp Source: Malik-Tube może wykorzystać zainstalowany w systemie pakiet yt-dlp lub pobrać i zarządzać własną kopią pakietu yt-dlp, która jest przechowywana w katalogu danych użytkownika.
+    yt-dlp Channel: Wybierz kanał wydania yt-dlp, który Malik-Tube będzie pobierał i zarządzał. Dla większości użytkowników zalecana jest wersja stabilna.
+    FFmpeg Source: Malik-Tube może używać FFmpeg i FFprobe zainstalowanych w twoim systemie lub pobierać i zarządzać własnymi kompilacjami statycznymi, które są przechowywane w katalogu danych użytkownika.
+    yt-dlp Executable Path: Domyślnie Malik-Tube zakłada, że yt-dlp można znaleźć za pomocą zmiennej środowiskowej PATH. W razie potrzeby można tutaj ustawić własną ścieżkę.
+    FFmpeg Executable Path: FFmpeg jest wymagany do łączenia oddzielnych strumieni wideo i audio oraz do konwersji audio. Domyślnie Malik-Tube zakłada, że FFmpeg można znaleźć za pomocą zmiennej środowiskowej PATH. W razie potrzeby można tutaj ustawić własną ścieżkę.
 Playing Next Video Interval: Odtwarzanie kolejnego filmu już za chwilę. Wciśnij aby przerwać. | Odtwarzanie kolejnego filmu za {nextVideoInterval} sekundę. Wciśnij aby przerwać. | Odtwarzanie kolejnego filmu za {nextVideoInterval} sekund. Wciśnij aby przerwać.
 More: Więcej
 Unknown YouTube url type, cannot be opened in app: Nieznany typ adresu URL YouTube. Nie można go otworzyć w aplikacji
@@ -1840,8 +1840,8 @@ Screenshot Clipboard Error: Zapisanie kopii zrzutu do schowka nie powiodło się
 New Tab: Nowa karta
 Close Tab: Zamknij kartę
 Close Confirmation:
-  Title: Zamykanie OpenTubeX
-  Message: Czy na pewno chcesz wyjść z OpenTubeX?
+  Title: Zamykanie Malik-Tube
+  Message: Czy na pewno chcesz wyjść z Malik-Tube?
   Quit: Wyjdź
   Never Ask Again: Nie pytaj ponownie
 Find in page: Znajdź na stronie

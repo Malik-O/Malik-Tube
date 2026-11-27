@@ -362,10 +362,10 @@ const videoTitleBlocked = computed(() => {
 const hiddenVideoReason = computed(() => {
   const video = props.data.postContent.content
   if (isVideoHiddenByPreferences(video, { membersOnlyChannelIds: store.getters.getMembersOnlyChannelIdSet })) {
-    return t('Channel.Posts.Members-only video hidden by OpenTubeX')
+    return t('Channel.Posts.Members-only video hidden by Malik-Tube')
   }
   if (!store.getters.getBlurBlockedItemsActive && videoTitleBlocked.value) {
-    return t('Channel.Posts.Video hidden by OpenTubeX because of its title')
+    return t('Channel.Posts.Video hidden by Malik-Tube because of its title')
   }
   return null
 })

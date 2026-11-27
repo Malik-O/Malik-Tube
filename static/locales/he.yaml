@@ -247,7 +247,7 @@ Settings:
     Auto Load Next Page:
       Label: טעינת העמוד הבא אוטומטית
       Tooltip: טען דפים ותגובות נוספים באופן אוטומטי.
-    Open Deep Links In New Window: פתיחת כתובות שהועברו ל־OpenTubeX בחלון חדש
+    Open Deep Links In New Window: פתיחת כתובות שהועברו ל־Malik-Tube בחלון חדש
     Minimize to system tray: מזעור לשורת המערכת
   Theme Settings:
     Theme Settings: 'ערכת עיצוב'
@@ -368,7 +368,7 @@ Settings:
     Expand Side Bar by Default: הרחבת סרגל צד כברירת מחדל
     Disable Smooth Scrolling: השבתת גלילה חלקה
     Hide Side Bar Labels: הסתרת התוויות בסרגל הצד
-    Hide OpenTubeX Header Logo: הסתרת הלוגו התחתון של OpenTubeX
+    Hide Malik-Tube Header Logo: הסתרת הלוגו התחתון של Malik-Tube
   Player Settings:
     Player Settings: 'נגן'
     Play Next Video: 'הפעלה אוטומטית של סרטונים מומלצים'
@@ -461,7 +461,7 @@ Settings:
     Select Export Type: 'נא לבחור את תסדיר הייצוא'
     Import Subscriptions: 'ייבוא מינויים'
     Export Subscriptions: 'ייצוא מינויים'
-    Export OpenTubeX: 'ייצוא בתסדיר של OpenTubeX'
+    Export Malik-Tube: 'ייצוא בתסדיר של Malik-Tube'
     Export YouTube: 'ייצוא בתסדיר של YouTube'
     Export NewPipe: 'ייצוא בתסדיר של NewPipe'
     Import History: 'ייבוא היסטוריה'
@@ -487,9 +487,9 @@ Settings:
     Playlist File: קובץ רשימות נגינה
     Subscription File: קובץ מינויים
     History File: קובץ היסטוריה
-    Export Playlists For Older OpenTubeX Versions:
-      Tooltip: "אפשרות זו מייצאת סרטונים מכל הרשימות לרשימת שידורים אחת בשם 'מועדפים'.\n איך לייצא ולייבא סרטונים ברשימות לגרסה ישנה של OpenTubeX:\n1. יצא את הרשימות שלך עם אפשרות זו מופעלת.\n2. מחק את כל הרשימות הקיימות שלך באמצעות אפשרות הסרת כל הרשימות בהגדרות הפרטיות.\n3. הפעל את הגרסה הישנה של OpenTubeX וייבא את הרשימות שיוצאו."
-      Label: ייצוא רשימות לגרסאות ישנות של OpenTubeX
+    Export Playlists For Older Malik-Tube Versions:
+      Tooltip: "אפשרות זו מייצאת סרטונים מכל הרשימות לרשימת שידורים אחת בשם 'מועדפים'.\n איך לייצא ולייבא סרטונים ברשימות לגרסה ישנה של Malik-Tube:\n1. יצא את הרשימות שלך עם אפשרות זו מופעלת.\n2. מחק את כל הרשימות הקיימות שלך באמצעות אפשרות הסרת כל הרשימות בהגדרות הפרטיות.\n3. הפעל את הגרסה הישנה של Malik-Tube וייבא את הרשימות שיוצאו."
+      Label: ייצוא רשימות לגרסאות ישנות של Malik-Tube
 
     Search history file: קובץ היסטוריית חיפוש
     Search history: היסטוריית חיפוש
@@ -560,7 +560,7 @@ Settings:
     Proxy Protocol: פרוטוקול מתווך
     Enable Tor / Proxy: הפעלת Tor / מתווך
     Proxy Settings: מתווך (פרוקסי)
-    Proxy Warning: ל־OpenTubeX אין מתווך מובנה אבל הוא יכול להתחבר למתווך חיצוני, כמו למשל כזה שרץ על המחשב שלך כמו Tor או מתווך חיצוני כגון מתווך SOCKS5 שמסופק על ידי איזשהו ספק VPN. אם האפשרות פעילה, נא לוודא שהמתווך/Tor שלך מוגדרים כראוי, או ש־OpenTubeX לא יוכל למשוך נתונים כלל.
+    Proxy Warning: ל־Malik-Tube אין מתווך מובנה אבל הוא יכול להתחבר למתווך חיצוני, כמו למשל כזה שרץ על המחשב שלך כמו Tor או מתווך חיצוני כגון מתווך SOCKS5 שמסופק על ידי איזשהו ספק VPN. אם האפשרות פעילה, נא לוודא שהמתווך/Tor שלך מוגדרים כראוי, או ש־Malik-Tube לא יוכל למשוך נתונים כלל.
     Proxy Password: סיסמת מתווך
     Proxy Username: שם משתמש במתווך
   External Player Settings:
@@ -626,7 +626,7 @@ About:
   Please check for duplicates before posting: נא לבדוק כפילויות בטרם פרסום תקלה
   GitHub issues: תקלות ב־GitHub
   Report a problem: דיווח על תקלה
-  OpenTubeX Wiki: הוויקי של OpenTubeX
+  Malik-Tube Wiki: הוויקי של Malik-Tube
   GitHub releases: מהדורות ב־GitHub
   Downloads / Changelog: הורדות / יומן שינויים
   Source code: קוד מקור
@@ -634,7 +634,7 @@ About:
   AGPLv3: AGPLv3
   Licensed under the {licenseLink}: כפוף לרישיון {licenseLink}
   Please read the {roomRulesLink}: נא לקרוא את {roomRulesLink}
-  OpenTubeX is made possible by {creditsPageLink}: OpenTubeX קיים בזכות {creditsPageLink}
+  Malik-Tube is made possible by {creditsPageLink}: Malik-Tube קיים בזכות {creditsPageLink}
 Profile:
   Profile Select: 'בחירת פרופיל'
   All Channels: 'כל הערוצים'
@@ -712,7 +712,7 @@ Channel:
   This channel does not allow searching: הערוץ הזה לא מאפשר חיפוש
   Channel Tabs: לשוניות ערוצים
   This channel does not exist: הערוץ הזה לא קיים
-  This channel is age-restricted and currently cannot be viewed in OpenTubeX.: הערוץ מוגבל לפי גיל וכרגע אי אפשר לצפות בו ב־OpenTubeX.
+  This channel is age-restricted and currently cannot be viewed in Malik-Tube.: הערוץ מוגבל לפי גיל וכרגע אי אפשר לצפות בו ב־Malik-Tube.
   Posts:
     This channel currently does not have any posts: אין רשומות בערוץ הזה כרגע
     votes: '{votes} הצבעות'
@@ -720,7 +720,7 @@ Channel:
     Hide Answers: הסתרת התשובות
     View Full Post: צפה בפוסט המלא
     Viewing Posts Only Supported By Invidious: צפייה בפוסטים מתאפשרת רק באמצעות Invidious. עבור ללשונית הקהילה של הערוץ כדי לצפות בתוכן שם ללא Invidious.
-    Video hidden by OpenTubeX: סרטון מוסתר על ידי OpenTubeX
+    Video hidden by Malik-Tube: סרטון מוסתר על ידי Malik-Tube
   Live:
     Live: חי
     This channel does not currently have any live streams: לערוץ הזה אין שידורים חיים כרגע
@@ -848,15 +848,15 @@ Video:
   Unhide Channel: הצג ערוץ
   More Options: אפשרויות נוספות
   IP block: YouTube חסמו את כתובת ה־IP לצפייה בסרטונים. נא לנסות לעבור ל־VPN או למתווך אחרים.
-  MembersOnly: אי אפשר לצפות בסרטונים לחברים בלבד עם OpenTubeX כיוון שהם דורשים כניסה ל־Google וחברות בתשלום לערוץ של מי שהעלה.
-  AgeRestricted: אי אפשר לצפות בסרטונים שמוגבלים בגיל עם OpenTubeX כיוון שהם דורשים כניסה עם Google ושימוש בחשבון YouTube עם גיל מאומת.
+  MembersOnly: אי אפשר לצפות בסרטונים לחברים בלבד עם Malik-Tube כיוון שהם דורשים כניסה ל־Google וחברות בתשלום לערוץ של מי שהעלה.
+  AgeRestricted: אי אפשר לצפות בסרטונים שמוגבלים בגיל עם Malik-Tube כיוון שהם דורשים כניסה עם Google ושימוש בחשבון YouTube עם גיל מאומת.
   Unlisted: לא מופיע
   DeArrow:
     Show Modified Details: הצג פרטים ערוכים
     Show Original Details: הצג פרטים מקוריים
 #& Playlists
   Save Watched Progress: שמור התקדמות נצפית
-  DRMProtected: סרטונים המוגנים ב-DRM אינם יכולים להתנגן ב-OpenTubeX, מכיוון שהם דורשים רכיבים סגורים ובעלים. אם אתה רוצה לצפות בסרטון הזה, אנא צפה בו באתר הרשמי של YouTube בדפדפן אינטרנט עם תמיכה ב-DRM.
+  DRMProtected: סרטונים המוגנים ב-DRM אינם יכולים להתנגן ב-Malik-Tube, מכיוון שהם דורשים רכיבים סגורים ובעלים. אם אתה רוצה לצפות בסרטון הזה, אנא צפה בו באתר הרשמי של YouTube בדפדפן אינטרנט עם תמיכה ב-DRM.
   Watched Progress Saved: התקדמות שנשמרה נצפתה
   Popout Live Chat: צ׳אט קופץ
   Watch:
@@ -951,25 +951,25 @@ Yes: 'כן'
 No: 'לא'
 Tooltips:
   General Settings:
-    Fallback to Non-Preferred Backend on Failure: כאשר ל־API המועדף עליך יש בעיה, OpenTubeX ינסה להשתמש ב־API בעדיפות הנמוכה יותר באופן אוטומטי כשיטת נסיגה כאשר האפשרות פעילה.
-    Preferred API Backend: נא לבחור את המנגנון לשימוש OpenTubeX כדי לקבל נתונים. ה־API המקומי הוא מחלץ מובנה. ה־API של Invidious דורש התחברות לשרת Invidious.
-    Invidious Instance: העותק של Invidious שאליו OpenTubeX יתחבר לקבלת פניות API.
-    Thumbnail Preference: כל התמונות הממוזערות ברחבי OpenTubeX יוחלפו בתמונית מתוך הסרטון, בצורה מטושטשת או מוסתרת במקום התמונה הממוזערת כברירת המחדל.
-    External Link Handling: "נא לבחור את התנהגות ברירת המחדל כשנלחץ קישור שלא ניתן לפתוח ב־OpenTubeX.\nכברירת מחדל OpenTubeX יפתח את הקישור שנלחץ בדפדפן ברירת המחדל שלך.\n"
+    Fallback to Non-Preferred Backend on Failure: כאשר ל־API המועדף עליך יש בעיה, Malik-Tube ינסה להשתמש ב־API בעדיפות הנמוכה יותר באופן אוטומטי כשיטת נסיגה כאשר האפשרות פעילה.
+    Preferred API Backend: נא לבחור את המנגנון לשימוש Malik-Tube כדי לקבל נתונים. ה־API המקומי הוא מחלץ מובנה. ה־API של Invidious דורש התחברות לשרת Invidious.
+    Invidious Instance: העותק של Invidious שאליו Malik-Tube יתחבר לקבלת פניות API.
+    Thumbnail Preference: כל התמונות הממוזערות ברחבי Malik-Tube יוחלפו בתמונית מתוך הסרטון, בצורה מטושטשת או מוסתרת במקום התמונה הממוזערת כברירת המחדל.
+    External Link Handling: "נא לבחור את התנהגות ברירת המחדל כשנלחץ קישור שלא ניתן לפתוח ב־Malik-Tube.\nכברירת מחדל Malik-Tube יפתח את הקישור שנלחץ בדפדפן ברירת המחדל שלך.\n"
     Region for Trending: מגמות אזוריות מאפשרות לך לבחור סרטונים חמים של איזו מדינה שמעניין אותך לראות.
-    Open Deep Links In New Window: כתובות שמועברות ל־OpenTubeX, כגון העברת הרחבות דפדפן או ארגומנטים בשורת הפקודה, תיפתחנה בחלון חדש.
+    Open Deep Links In New Window: כתובות שמועברות ל־Malik-Tube, כגון העברת הרחבות דפדפן או ארגומנטים בשורת הפקודה, תיפתחנה בחלון חדש.
   Player Settings:
     Proxy Videos Through Invidious: יתבצע חיבור ל־Invidious כדי להגיש סרטונים במקום להתחבר ישירות ל־YouTube.
     Default Media Format: קביעת התסדירים בעת ניגון סרטונים. תסדירי DASH יכולים להתנגן באיכויות גבוהות יותר. התסדירים המיושנים מוגבלים ל־360 פיקסלים לכל היותר אך משתמשים בפחות רוחב פס. תסדירי שמע הם הזרמות של שמע בלבד.
     Scroll Playback Rate Over Video Player: כאשר הסמן מעל הסרטון, יש ללחוץ ולהחזיק את מקש ה־Control (או Command ב־Mac) ולגלול עם גלגלת העכבר קדימה או אחורה כדי לשלוט בקצב הנגינה. לחיצה והחזקה של מקש Control (או Command ב־Mac) ולחיצה על הכפתור השמאלי בעכבר מחזירה במהירות לקצב הנגינה כברירת מחדל (1x אלמלא בוצע שינוי בהגדרות).
     Skip by Scrolling Over Video Player: ניתן להשתמש בגלגלת כדי לדלג בתוך הסרטון, כמו ב־MPV.
   Subscription Settings:
-    Fetch Feeds from RSS: כאשר זה מופעל, OpenTubeX ישתמש ב-RSS במקום בשיטה המוגדרת כברירת מחדל כדי לתפוס את זרם המנויים שלך. RSS מהיר יותר ומונע חסימת IP, אך אינו מספק מידע מסוים כמו משך הווידאו, מצב חי או פוסטים
+    Fetch Feeds from RSS: כאשר זה מופעל, Malik-Tube ישתמש ב-RSS במקום בשיטה המוגדרת כברירת מחדל כדי לתפוס את זרם המנויים שלך. RSS מהיר יותר ומונע חסימת IP, אך אינו מספק מידע מסוים כמו משך הווידאו, מצב חי או פוסטים
   External Player Settings:
     DefaultCustomArgumentsTemplate: '(ברירת מחדל: ‚{defaultCustomArguments}’)'
     Ignore Warnings: 'להשבית אזהרות כאשר הנגן החיצוני הנוכחי לא תומך בפעולה הנוכחית (למשל: היפוך רשימת נגינה וכו׳).'
     External Player: בחירה בנגן חיצוני תציג סמל, לפתיחת הווידאו (רשימת הנגינה אם יש תמיכה) בנגן חיצוני, על גבי התמונה הממוזערת. אזהרה, הגדרות Invidious לא משפיעות על נגנים חיצוניים.
-    Custom External Player Executable: כברירת מחדל OpenTubeX יניח שהנגן החיצוני הנבחר נגיש דרך משתנה הסביבה PATH. במקרה הצורך, ניתן להגדיר כאן נתיב משלך.
+    Custom External Player Executable: כברירת מחדל Malik-Tube יניח שהנגן החיצוני הנבחר נגיש דרך משתנה הסביבה PATH. במקרה הצורך, ניתן להגדיר כאן נתיב משלך.
     Custom External Player Arguments: ארגומנטים כלשהם משלך לשורת הפקודה להעברה הלאה לנגן החיצוני.
     Ignore Default Arguments: אל תשלח אף ארגומנט סטנדרטי לנגן החיצוני, מלבד כתובת הסרטון (למשל, קצב הפלייבק, כתובת הרשימה, וכו'). ארגומנטים מותאמים ימשיכו להיות מועברים.
   Experimental Settings:
@@ -977,7 +977,7 @@ Tooltips:
   Distraction Free Settings:
     Hide Channels: יש למלא את שם או מזהה הערוץ כדי להסתיר את כל הסרטונים, רשימות הנגינה ואת הערוץ עצמו כך שלא יופיע בחיפוש, במובילים, בנפוצים ביותר או במומלצים. שם הערוץ שמילאת צריך להיות תואם במלואו ותואם מבחינת רישיות (אותיות גדולות/קטנות).
     Hide Subscriptions Live: הגדרה זו נדרסת על ידי ההגדרה הכללית „{appWideSetting}”, בסעיף „{subsection}” שב„{settingsSection}”
-    Hide Videos, Playlists and Channels Containing Text: הכנס מילה, חלק ממילה או ביטוי (ללא הבחנה בין אותיות גדולות וקטנות) כדי להסתיר את כל הסרטונים והרשימות שבשמם המקורי מופיע הביטוי, בכל OpenTubeX, למעט ההיסטוריה, הרשימות שלך וסרטונים בתוך רשימות.
+    Hide Videos, Playlists and Channels Containing Text: הכנס מילה, חלק ממילה או ביטוי (ללא הבחנה בין אותיות גדולות וקטנות) כדי להסתיר את כל הסרטונים והרשימות שבשמם המקורי מופיע הביטוי, בכל Malik-Tube, למעט ההיסטוריה, הרשימות שלך וסרטונים בתוך רשימות.
     Hide Videos on Watch: הסתרת סרטונים שנצפו מלשוניות סרטונים, Shorts וחי בעמודי המינוי והערוץ. לא משפיע על לשונית הבית בעמודי הערוצים
   SponsorBlock Settings:
     UseDeArrowTitles: החלפת כותרות הסרטונים עם כותרות ששלחו משתמשים ב־DeArrow.

@@ -35,8 +35,8 @@ App Menu:
 Close Confirmation:
   Background Sync Warning: Ef þú hættir stöðvast uppfærsla áskrifta í bakgrunni.
   Hide Window: Fela glugga
-  Title: Hætta í OpenTubeX?
-  Message: Viltu örugglega hætta í OpenTubeX?
+  Title: Hætta í Malik-Tube?
+  Message: Viltu örugglega hætta í Malik-Tube?
   Quit: Hætta
   Never Ask Again: Ekki spyrja aftur
 Close Window Confirmation:
@@ -224,7 +224,7 @@ Subscriptions:
     Invalid Feed URL: Sláðu inn vefslóð sem byrjar á http:// eða https://.
     Feed Already Followed: Þú fylgist nú þegar með þessum straumi.
     Feed Could Not Be Loaded: Ekki tókst að hlaða inn straumnum. Gakktu úr skugga um að slóðin vísi á RSS- eða Atom-straum.
-    Feed Requires Browser Check: Þessi vefur krefst vafraathugunar sem OpenTubeX getur ekki lokið. Prófaðu aðra slóð eða annað RSSHub-tilvik fyrir þetta streymi.
+    Feed Requires Browser Check: Þessi vefur krefst vafraathugunar sem Malik-Tube getur ekki lokið. Prófaðu aðra slóð eða annað RSSHub-tilvik fyrir þetta streymi.
     Refresh Errors: Ekki tókst að uppfæra {count} straum. | Ekki tókst að uppfæra {count} strauma.
     Description: Bættu við RSS- eða Atom-straumi til að fylgjast með höfundum á öðrum kerfum. {rssHub}-tilvik bjóða upp á strauma fyrir mörg vefsvæði, til dæmis Twitch.
     Empty Items: Straumarnir þínir innihalda engin atriði eins og er.
@@ -392,8 +392,8 @@ Settings:
   YouTube Account Settings:
     Watch Posted Comments: "Vakta svör við athugasemdum sem ég birti"
     YouTube Account Settings: "YouTube-reikningur"
-    Unofficial App Warning: "OpenTubeX er ekki opinbert YouTube-forrit. Þegar þú skráir þig inn tengist það sem þú gerir hér Google-reikningnum þínum og Google getur takmarkað eða bannað reikninga sem nota óopinber forrit. Skráðu þig aðeins inn með reikningi sem þú mátt við að missa."
-    Sign In Explanation: "OpenTubeX skráir sig inn eins og sjónvarpsforrit: þú samþykkir innskráninguna á vefsvæði Google og OpenTubeX sér aldrei lykilorðið þitt. Innskráningin helst á þessu tæki og er hvorki samstillt né afrituð."
+    Unofficial App Warning: "Malik-Tube er ekki opinbert YouTube-forrit. Þegar þú skráir þig inn tengist það sem þú gerir hér Google-reikningnum þínum og Google getur takmarkað eða bannað reikninga sem nota óopinber forrit. Skráðu þig aðeins inn með reikningi sem þú mátt við að missa."
+    Sign In Explanation: "Malik-Tube skráir sig inn eins og sjónvarpsforrit: þú samþykkir innskráninguna á vefsvæði Google og Malik-Tube sér aldrei lykilorðið þitt. Innskráningin helst á þessu tæki og er hvorki samstillt né afrituð."
     Sign In: "Skrá inn"
     Sign In Anyway: "Skrá inn samt"
     Sign Out: "Skrá út"
@@ -436,7 +436,7 @@ Settings:
     Sync Failed: "Ekki tókst að samstilla við YouTube: {error}"
   Diagnostics:
     Diagnostics: Greining
-    Description: Á meðan greiningarannáll er virkur geymir OpenTubeX nýleg annálaskilaboð í minni svo þú getir hengt þau við villutilkynningar. Það vistar þau aldrei né sendir að eigin frumkvæði og ef slökkt er á annálnum er þeim eytt. Skýrslur sleppa vafrakökum, tókum, IP-tölum og URL-færibreytum, en þær geta innihaldið auðkenni myndskeiða sem þú spilaðir, svo farðu yfir skýrslu áður en þú deilir henni.
+    Description: Á meðan greiningarannáll er virkur geymir Malik-Tube nýleg annálaskilaboð í minni svo þú getir hengt þau við villutilkynningar. Það vistar þau aldrei né sendir að eigin frumkvæði og ef slökkt er á annálnum er þeim eytt. Skýrslur sleppa vafrakökum, tókum, IP-tölum og URL-færibreytum, en þær geta innihaldið auðkenni myndskeiða sem þú spilaðir, svo farðu yfir skýrslu áður en þú deilir henni.
     Enable Logging: Virkja greiningarannál
     Copy Report: Afrita skýrslu
     Save Report: Vista skýrslu
@@ -581,7 +581,7 @@ Settings:
       Built-in: Innbyggð
     Confirm Before: Staðfesta áður en…
     Confirmation Options:
-      Closing App: Hætta í OpenTubeX
+      Closing App: Hætta í Malik-Tube
       Closing Window: Loka glugga með mörgum flipum
       Closing Tabs: Loka mörgum flipum
       Loading Tabs: Hlaða inn mörgum flipum
@@ -649,7 +649,7 @@ Settings:
       Auto: Sjálfvirkt
     Preferred API Backend:
       Yattee Server: Yattee-netþjónn
-      Local API Extension Required: Vefforritið getur aðeins notað staðbundna API-ið með vafraviðbótinni OpenTubeX Local API.
+      Local API Extension Required: Vefforritið getur aðeins notað staðbundna API-ið með vafraviðbótinni Malik-Tube Local API.
       Install Local API Extension: Setja upp viðbótina
     Yattee Server:
       Server URL: Slóð Yattee-netþjóns
@@ -835,7 +835,7 @@ Settings:
       Save and Apply: Vista og nota
       Discard Changes: Henda breytingum
       Reset Colors: Endurstilla á grunnþema
-      Theme File: OpenTubeX-þemaskrá
+      Theme File: Malik-Tube-þemaskrá
       Theme Saved: Sérsniðna þemað var vistað og tekið í notkun
       Theme Imported: Þemað var flutt inn í ritilinn
       Theme Exported: Þemað var flutt út
@@ -1133,14 +1133,14 @@ Settings:
   Download Settings:
     Download Settings: Niðurhal
     Enable Downloads: Virkja niðurhal
-    Managed Tools Download Started Template: 'Nauðsynlegur utanaðkomandi hugbúnaður fannst ekki: {tools}. Hleð niður eintökum í umsjón OpenTubeX…'
+    Managed Tools Download Started Template: 'Nauðsynlegur utanaðkomandi hugbúnaður fannst ekki: {tools}. Hleð niður eintökum í umsjón Malik-Tube…'
     Managed Tools Download Finished Template: Niðurhali á {tools} lokið
     Managed Tools Update Started Template: Uppfærsla fannst fyrir {tools}. Hleð niður…
     Managed Tools Update Finished Template: Uppfærslu á {tools} lokið
     Managed Tools Update Available Template: Uppfærsla er tiltæk fyrir {tools}.
-    Managed Tools Update Source Notice: "OpenTubeX sækir hana beint af GitHub, svo F-Droid og aðrar forritaverslanir yfirfara hana ekki."
+    Managed Tools Update Source Notice: "Malik-Tube sækir hana beint af GitHub, svo F-Droid og aðrar forritaverslanir yfirfara hana ekki."
     Update Managed Tools: Uppfæra
-    Managed Tools Download Error Template: 'Ekki tókst að hlaða niður verkfærunum í umsjón OpenTubeX: {errors}'
+    Managed Tools Download Error Template: 'Ekki tókst að hlaða niður verkfærunum í umsjón Malik-Tube: {errors}'
     Download Folder: Niðurhalsmappa
     Global Additional yt-dlp Arguments: Viðbótarviðföng yt-dlp
     Concurrent Downloads: Samtímis niðurhöl
@@ -1184,10 +1184,10 @@ Settings:
     yt-dlp Channel: Útgáfurás yt-dlp
     Sources:
       System: Kerfið (PATH eða sérsniðin slóð)
-      Managed: Umsjón OpenTubeX
+      Managed: Umsjón Malik-Tube
     Detected Version Template: 'Útgáfa yt-dlp fannst: {version}'
     Managed Not Downloaded: yt-dlp hefur ekki verið hlaðið niður enn. Smelltu á hnappinn fyrir neðan til að hlaða því niður.
-    System yt-dlp Missing Warning: yt-dlp fannst ekki í kerfinu. Settu það upp, tilgreindu sérsniðna slóð fyrir neðan eða veldu "Umsjón OpenTubeX" sem uppruna.
+    System yt-dlp Missing Warning: yt-dlp fannst ekki í kerfinu. Settu það upp, tilgreindu sérsniðna slóð fyrir neðan eða veldu "Umsjón Malik-Tube" sem uppruna.
     Download yt-dlp: Hlaða niður yt-dlp
     Update yt-dlp: Uppfæra yt-dlp
     Checking yt-dlp: Athuga yt-dlp…
@@ -1198,14 +1198,14 @@ Settings:
     Detected FFmpeg Version Template: 'Útgáfa FFmpeg fannst: {version}'
     Detected FFmpeg and FFprobe Version Template: 'Útgáfa FFmpeg/FFprobe fannst: {version}'
     FFmpeg Managed Not Downloaded: FFmpeg hefur ekki verið hlaðið niður enn. Smelltu á hnappinn fyrir neðan til að hlaða því niður.
-    System FFmpeg Missing Warning: FFmpeg fannst ekki í kerfinu. Það er nauðsynlegt til að sameina mynd og hljóð og til að umbreyta hljóði. Settu það upp, tilgreindu sérsniðna slóð fyrir neðan eða veldu "Umsjón OpenTubeX" sem uppruna.
+    System FFmpeg Missing Warning: FFmpeg fannst ekki í kerfinu. Það er nauðsynlegt til að sameina mynd og hljóð og til að umbreyta hljóði. Settu það upp, tilgreindu sérsniðna slóð fyrir neðan eða veldu "Umsjón Malik-Tube" sem uppruna.
     Download FFmpeg: Hlaða niður FFmpeg
     Update FFmpeg: Uppfæra FFmpeg
     Checking FFmpeg: Athuga FFmpeg…
     Downloading FFmpeg: Hleð niður FFmpeg…
     Detected FFprobe Version Template: 'Útgáfa FFprobe fannst: {version}'
     FFprobe Managed Not Downloaded: FFprobe hefur ekki verið hlaðið niður enn. Smelltu á hnappinn fyrir neðan til að hlaða því niður með FFmpeg.
-    System FFprobe Missing Warning: FFprobe fannst ekki í kerfinu. Það er nauðsynlegt til að skoða margmiðlunarefni í eftirvinnslu. Settu það upp við hlið FFmpeg eða veldu "Umsjón OpenTubeX" sem uppruna.
+    System FFprobe Missing Warning: FFprobe fannst ekki í kerfinu. Það er nauðsynlegt til að skoða margmiðlunarefni í eftirvinnslu. Settu það upp við hlið FFmpeg eða veldu "Umsjón Malik-Tube" sem uppruna.
     Checking FFprobe: Athuga FFprobe…
     Download FFmpeg and FFprobe: Hlaða niður FFmpeg og FFprobe
     Update FFmpeg and FFprobe: Uppfæra FFmpeg og FFprobe
@@ -1221,7 +1221,7 @@ Settings:
       Downgrade: 'Útgáfan sem var sótt er eldri en sú sem er uppsett'
       Invalid Archive: 'Safnskráin sem var sótt er ógild'
       Rollback Failed: 'Uppfærslan mistókst og ekki tókst að endurheimta fyrri útgáfu að fullu'
-    Managed Tool Updates: Uppfærslur verkfæra í umsjón OpenTubeX
+    Managed Tool Updates: Uppfærslur verkfæra í umsjón Malik-Tube
     Update Modes:
       Automatic: Uppfæra sjálfkrafa
       Ask: Spyrja áður en uppfært er
@@ -1245,7 +1245,7 @@ Settings:
       Playback: Spilun
       Downloads: Niðurhal
       Subtitles: Skjátextar
-    Restricted Playback Authentication Hint: Sjálfgefið sendir OpenTubeX þessar vafrakökur aðeins til yt-dlp eftir að þú velur "Reyna með stilltum vafrakökum" fyrir aldurstakmarkað myndband eða myndband sem aðeins er fyrir meðlimi.
+    Restricted Playback Authentication Hint: Sjálfgefið sendir Malik-Tube þessar vafrakökur aðeins til yt-dlp eftir að þú velur "Reyna með stilltum vafrakökum" fyrir aldurstakmarkað myndband eða myndband sem aðeins er fyrir meðlimi.
     Restricted Playback Authentication Warning: Notkun yt-dlp með Google-reikningi getur leitt til tímabundinna eða varanlegra takmarkana á reikningnum.
   Privacy Settings:
     Internet Connectivity Checks: "Athuganir á nettengingu"
@@ -1294,24 +1294,24 @@ Settings:
     Browser Runtime Data: Keyrslugögn vafrans
     Browser Runtime Data Hint: Setugeymsla og staðbundin geymsla Chromium, vefkökur, persónuverndar- og netkerfisstaða og hrunskrár.
     Subscription Feed Cache: Skyndiminni áskrifta og efnisstraums
-    Subscription Feed Cache Description: Geymir sótt myndbönd úr áskriftum, Shorts-myndbönd, beinar útsendingar og færslur. OpenTubeX endurgerir skyndiminnið næst þegar efnisstraumurinn er uppfærður.
+    Subscription Feed Cache Description: Geymir sótt myndbönd úr áskriftum, Shorts-myndbönd, beinar útsendingar og færslur. Malik-Tube endurgerir skyndiminnið næst þegar efnisstraumurinn er uppfærður.
     Clear Subscription Feed Cache: Hreinsa skyndiminni áskrifta og efnisstraums
     Clear Subscription Feed Cache Confirmation: Hreinsa skyndiminni áskrifta og efnisstraums?
     Subscription Feed Cache Effect: Efnisstraumar áskrifta kunna að virðast auðir þar til þeir eru uppfærðir. Áskriftum og notandasniðum verður ekki breytt.
     Session Search Cache: Leitarskyndiminni setunnar
     In Memory: Í minni
-    Session Search Cache Description: '{count} leit er geymd í minni svo fljótlegra sé að fara til baka. Skyndiminninu er eytt þegar OpenTubeX er lokað. | {count} leitir eru geymdar í minni svo fljótlegra sé að fara til baka. Skyndiminninu er eytt þegar OpenTubeX er lokað.'
+    Session Search Cache Description: '{count} leit er geymd í minni svo fljótlegra sé að fara til baka. Skyndiminninu er eytt þegar Malik-Tube er lokað. | {count} leitir eru geymdar í minni svo fljótlegra sé að fara til baka. Skyndiminninu er eytt þegar Malik-Tube er lokað.'
     Clear Session Search Cache: Hreinsa leitarskyndiminni setunnar
     Clear Session Search Cache Confirmation: Hreinsa leitarskyndiminni setunnar?
     Session Search Cache Effect: Vistuðum niðurstöðusíðum verður eytt. Vistuðum leitarferli verður ekki breytt.
     HTTP Cache: HTTP-skyndiminni
-    HTTP Cache Description: Electron geymir netsvör á diski svo hægt sé að afgreiða endurteknar beiðnir án þess að sækja sömu gögn aftur. OpenTubeX endurgerir skyndiminnið eftir þörfum.
+    HTTP Cache Description: Electron geymir netsvör á diski svo hægt sé að afgreiða endurteknar beiðnir án þess að sækja sömu gögn aftur. Malik-Tube endurgerir skyndiminnið eftir þörfum.
     Managed By Electron: Umsjón Electron
     Clear HTTP Cache: Hreinsa HTTP-skyndiminni
     Clear HTTP Cache Confirmation: Hreinsa HTTP-skyndiminni Electron?
     HTTP Cache Effect: Myndir og önnur tilföng af netinu kunna að hlaðast hægar í eitt skipti á meðan skyndiminnið er endurgert.
     Tab Image Cache: Smámyndir flipa og auðkennismyndir rása
-    Tab Image Cache Description: Geymir forskoðunarmyndir og auðkennismyndir rása fyrir opna og endurheimta flipa. OpenTubeX endurgerir þær þegar fliparnir eru notaðir.
+    Tab Image Cache Description: Geymir forskoðunarmyndir og auðkennismyndir rása fyrir opna og endurheimta flipa. Malik-Tube endurgerir þær þegar fliparnir eru notaðir.
     Clear Tab Image Cache: Hreinsa myndaskyndiminni flipa
     Clear Tab Image Cache Confirmation: Hreinsa smámyndir flipa og auðkennismyndir rása?
     Tab Image Cache Effect: Myndir flipa kunna að hverfa um stund og verða endurgerðar þegar fliparnir eru notaðir.
@@ -1339,7 +1339,7 @@ Settings:
     Search History Effect: Vistaðar leitartillögur úr fyrri leitum hverfa. Skyndiminni núverandi setu verður áfram til staðar.
     Other User Data: Önnur notandagögn
     Other Profile Files: Aðrar skrár notandasniðs
-    Other Profile Files Hint: Öryggisafrit, tímabundnar skrár og færslur notandasniðs sem OpenTubeX þekkir ekki enn.
+    Other Profile Files Hint: Öryggisafrit, tímabundnar skrár og færslur notandasniðs sem Malik-Tube þekkir ekki enn.
     Subscriptions And Profiles: Áskriftir og notandasnið
     Subscriptions And Profiles Description: Geymir rásir í áskrift, heiti notandasniða og upplýsingar um aðild að notandasniðum.
     Subscriptions And Profiles Effect: Öllum áskriftum og viðbótarnotandasniðum verður eytt varanlega. Gögn efnisstraumsskyndiminnis verða einnig hreinsuð.
@@ -1443,7 +1443,7 @@ Settings:
     Settings could not be imported: "Ekki tókst að flytja inn stillingarnar"
     Some settings could not be imported: "Ekki tókst að flytja inn allar stillingar ({failed} af {total} mistókust)"
     Scheduled backups: "Áætluð öryggisafrit"
-    Scheduled backup description: "Vistaðu heil ZIP-öryggisafrit á meðan OpenTubeX er opið. Afrit sem gleymdust eru gerð við ræsingu. Hámarkið gildir aðeins um áætluð afrit í þessari möppu."
+    Scheduled backup description: "Vistaðu heil ZIP-öryggisafrit á meðan Malik-Tube er opið. Afrit sem gleymdust eru gerð við ræsingu. Hámarkið gildir aðeins um áætluð afrit í þessari möppu."
     Choose backup folder: "Velja möppu fyrir öryggisafrit"
     No backup folder selected: "Engin afritamappa valin"
     Enable scheduled backups: "Virkja áætluð öryggisafrit"
@@ -1486,10 +1486,10 @@ Settings:
     Open Profile Directory: Opna möppu notandasniðs
     Settings Tooltip: Ekki er hægt að flytja út eða inn stillingar sem eru sértækar fyrir stýrikerfi eða notanda eða eru á tilraunastigi, svo sem milliþjón, ytri spilara og möppu skjámynda.
     Invalid JSON row, skipping item: Ógilt JSON í línu {row}, sleppi atriði
-    Import subscriptions formats: 'Studd snið: OpenTubeX / FreeTube (.db), YouTube Takeout (.csv, .json, .opml), NewPipe (.json), öryggisafrit LibreTube eða útflutningur úr FreeTube (.json)'
-    Import history formats: 'Studd snið: OpenTubeX / FreeTube (.db), YouTube Takeout (.json), öryggisafrit LibreTube (.json)'
-    Import playlists formats: 'Studd snið: OpenTubeX / FreeTube (.db), YouTube Takeout (.csv)'
-    Import search history formats: 'Studd snið: OpenTubeX / FreeTube (.db), YouTube Takeout (.json)'
+    Import subscriptions formats: 'Studd snið: Malik-Tube / FreeTube (.db), YouTube Takeout (.csv, .json, .opml), NewPipe (.json), öryggisafrit LibreTube eða útflutningur úr FreeTube (.json)'
+    Import history formats: 'Studd snið: Malik-Tube / FreeTube (.db), YouTube Takeout (.json), öryggisafrit LibreTube (.json)'
+    Import playlists formats: 'Studd snið: Malik-Tube / FreeTube (.db), YouTube Takeout (.csv)'
+    Import search history formats: 'Studd snið: Malik-Tube / FreeTube (.db), YouTube Takeout (.json)'
     Channel playback speeds: "Spilunarhraði rása"
     Import channel playback speeds: "Flytja inn spilunarhraða rása"
     Channel playback speeds file: "Skrá með spilunarhraða rása"
@@ -1579,7 +1579,7 @@ Settings:
     Privacy Policy: Persónuverndarstefna þessa þjóns
     Enhanced Privacy Enabled: Aukin persónuvernd er virk. Þjónninn geymir aðeins dulkóðuð samstillingargögn.
     Enhanced Privacy Unsupported: Viðvörun. Þessi þjónn styður ekki aukna persónuvernd. Rekstraraðili hans getur séð samstillt gögn.
-    Description: 'Samstilltu áskriftir, notandasnið, spilunarlista, áhorfsferil og studdar stillingar við OpenTubeX- eða LibreTube-samstillingarþjón. LibreTube-þjónar styðja hugsanlega ekki alla samstillingareiginleika.'
+    Description: 'Samstilltu áskriftir, notandasnið, spilunarlista, áhorfsferil og studdar stillingar við Malik-Tube- eða LibreTube-samstillingarþjón. LibreTube-þjónar styðja hugsanlega ekki alla samstillingareiginleika.'
     Server URL: Slóð samstillingarþjóns
     Checking Server: Athuga samstillingarþjón…
     Server Unavailable: Ekki tókst að tengjast þessum samstillingarþjóni. Athugaðu vefslóðina og reyndu aftur.
@@ -1620,7 +1620,7 @@ Settings:
     Approve Pairing: Samþykkja pörun
     Try Again: Reyna aftur
     Scan Again: Skanna aftur
-    Camera Unavailable: OpenTubeX fékk ekki aðgang að myndavél. Athugaðu heimild myndavélarinnar eða sláðu pörunarkóðann inn handvirkt.
+    Camera Unavailable: Malik-Tube fékk ekki aðgang að myndavél. Athugaðu heimild myndavélarinnar eða sláðu pörunarkóðann inn handvirkt.
     Pairing Unsupported: Þessi samstillingarþjónn styður ekki örugga pörun tækja.
     Pairing Failed: Pörun tækis mistókst. Reyndu aftur með nýjum kóða.
     Pairing Request Changed: Pörunarbeiðnin breyttist, rann út eða hafði þegar verið notuð. Búðu til nýjan kóða.
@@ -1642,7 +1642,7 @@ Settings:
     Disconnect: Aftengja
     Delete Account: Eyða samstillingarreikningi
     Delete Account Confirmation: Eyða samstillingarreikningi?
-    Delete Account Warning: Þetta eyðir samstillingarreikningnum þínum og öllum gögnum sem eru geymd á þessum þjóni varanlega. Staðbundnum OpenTubeX-gögnum þínum verður ekki eytt.
+    Delete Account Warning: Þetta eyðir samstillingarreikningnum þínum og öllum gögnum sem eru geymd á þessum þjóni varanlega. Staðbundnum Malik-Tube-gögnum þínum verður ekki eytt.
     Confirm Delete Account: Eyða reikningi
     Password Required: Aðgangsorð vantar
     Account Deleted: Samstillingarreikningi eytt
@@ -1684,7 +1684,7 @@ Settings:
     Server Update Required: "Uppfærðu þennan þjón til að styðja dulkóðaða samstillingu í rauntíma."
     Log In with Provider: 'Skrá inn með {provider}'
     Log In with Single Sign-On: 'Skrá inn með einskráningu'
-    Continue in Browser: 'Haltu áfram í vafranum. OpenTubeX heldur áfram þegar þú ert búin(n).'
+    Continue in Browser: 'Haltu áfram í vafranum. Malik-Tube heldur áfram þegar þú ert búin(n).'
     Connected with Single Sign-On: 'Tengt með einskráningu'
     Delete Single Sign-On Account Hint: 'Vafrinn opnast svo þú getir staðfest eyðinguna hjá innskráningarveitunni þinni.'
   Proxy Settings:
@@ -1749,7 +1749,7 @@ Tutorial:
   Finish: Ljúka
   Done: Lokið
   Welcome:
-    Title: Velkomin í OpenTubeX
+    Title: Velkomin í Malik-Tube
     Description: Byrjaðu upp á nýtt eða fluttu inn áskriftir, feril og spilunarlista úr öðru forriti eða öryggisafriti.
     Start Fresh: Byrja upp á nýtt
     Import Data: Flytja inn gögn
@@ -1758,7 +1758,7 @@ Tutorial:
     Description: Veldu þema, upphafssíðu og landssvæði. Þú getur breytt þessu og fleiru hvenær sem er í Stillingum.
   Playback:
     Title: Spilun og gagnaleynd
-    Description: Veldu hvernig myndbönd eru spiluð, hvort OpenTubeX muni hvað þú horfir á og hvaða viðbætur frá samfélaginu það notar.
+    Description: Veldu hvernig myndbönd eru spiluð, hvort Malik-Tube muni hvað þú horfir á og hvaða viðbætur frá samfélaginu það notar.
   Navigation:
     Title: Safnið þitt er alltaf innan seilingar
     Description: Notaðu yfirlitsstikuna til að opna áskriftir, spilunarlista, feril og fleira.
@@ -1849,15 +1849,15 @@ Channel:
   All Results: Allt
   Posts:
     Original post unavailable: "Upprunalega færslan er ekki tiltæk"
-    Members-only video hidden by OpenTubeX: "OpenTubeX faldi myndskeið eingöngu fyrir meðlimi"
-    Video hidden by OpenTubeX because of its title: "OpenTubeX faldi myndskeiðið því titill þess inniheldur falinn texta"
+    Members-only video hidden by Malik-Tube: "Malik-Tube faldi myndskeið eingöngu fyrir meðlimi"
+    Video hidden by Malik-Tube because of its title: "Malik-Tube faldi myndskeiðið því titill þess inniheldur falinn texta"
     Correct: "Rétt"
     Incorrect: "Rangt"
   Show refresh errors: "Sýna villur við uppfærslu"
 Video:
   Play in Background: "Spila í bakgrunni"
   Info panel source: 'Heimild: {source}'
-  External DRM Protected: "Ekki er hægt að spila DRM-varin myndskeið í OpenTubeX, þar sem þau krefjast notkunar lokaðs séreignarhugbúnaðar."
+  External DRM Protected: "Ekki er hægt að spila DRM-varin myndskeið í Malik-Tube, þar sem þau krefjast notkunar lokaðs séreignarhugbúnaðar."
   Invalid Media URL: "Ógild slóð á miðil"
   Mark As Fully Watched: Merkja sem fullhorft
   AI-generated video summary: "Myndbandsyfirlit búið til með gervigreind"
@@ -2465,7 +2465,7 @@ Tooltips:
     Sync Playlists: "YouTube-spilunarlistarnir þínir, „Horfa síðar“ og „Myndskeið sem mér líkar“ birtast í „Spilunarlistarnir þínir“, og breytingar sem þú gerir á þeim hér eru einnig gerðar á YouTube. Þeir eru ekki samstilltir við önnur tæki þín og eru ekki teknir með þegar þú flytur út alla spilunarlista eða tekur afrit af gögnunum þínum. Þegar þú slekkur á þessu eða skráir þig út geturðu haldið þeim á þessu tæki sem venjulegum spilunarlistum. Þeir verða áfram á YouTube hvort sem er."
   General Settings:
     Invidious Instance Credentials: 'Aðeins nauðsynlegt ef tilvikið biður um notandanafn og lykilorð. Þau eru aðeins vistuð á þessu tæki og aðeins send til þessa tilviks.'
-    Reply Notifications: "OpenTubeX athugar hvort ný svör berist við athugasemdunum sem þú vaktar. Það lætur þig líka vita þegar höfundur gefur einni af athugasemdunum þínum hjarta. Athugasemd helst vöktuð þar til 30 dagar líða án nýrra svara, hjarta eða þess að þú opnir hana. Allt að 50 athugasemdir haldast vöktaðar, þannig að ef þú vaktar fleiri hættir vöktun á þeim sem hafa verið óvirkar lengst. Vaktaðu hvaða athugasemd sem er með bjölluhnappnum við hliðina á henni."
+    Reply Notifications: "Malik-Tube athugar hvort ný svör berist við athugasemdunum sem þú vaktar. Það lætur þig líka vita þegar höfundur gefur einni af athugasemdunum þínum hjarta. Athugasemd helst vöktuð þar til 30 dagar líða án nýrra svara, hjarta eða þess að þú opnir hana. Allt að 50 athugasemdir haldast vöktaðar, þannig að ef þú vaktar fleiri hættir vöktun á þeim sem hafa verið óvirkar lengst. Vaktaðu hvaða athugasemd sem er með bjölluhnappnum við hliðina á henni."
     Built-in Streams: |
       Sjálfvirkt spilar flest myndskeið í gegnum visionOS-biðlara YouTube, sem byrjar hraðar og styður sjálfvirk gæði. Beinar útsendingar og myndskeið sem hann getur ekki spilað nota SABR.
       Aðeins SABR notar alltaf vefbiðlara YouTube, sem byrjar hægar og hefur engin sjálfvirk gæði.
@@ -2477,13 +2477,13 @@ Tooltips:
       VP9: jafnvægi milli skilvirkni og samhæfni, yfirleitt í boði upp í hæstu upplausn.
       H.264: auðveldast að afkóða á nánast hvaða tæki sem er, en notar meira gagnamagn og nær yfirleitt aðeins upp í 1080p.
       Breytingar gilda frá næsta myndskeiði. Ef valinn kóðari er ekki í boði er annar notaður.
-    Always Use Backup Media Server: "Streymir myndböndum frá varaþjóninum sem YouTube tilgreinir í stað úthlutaða þjónsins, til dæmis þegar skyndiminni netþjónustunnar þinnar er oft hægt. Annars skiptir OpenTubeX aðeins þegar úthlutaði þjónninn svarar ekki."
+    Always Use Backup Media Server: "Streymir myndböndum frá varaþjóninum sem YouTube tilgreinir í stað úthlutaða þjónsins, til dæmis þegar skyndiminni netþjónustunnar þinnar er oft hægt. Annars skiptir Malik-Tube aðeins þegar úthlutaði þjónninn svarar ekki."
     Automatically switch stream extraction methods: "Prófa yt-dlp ef innbyggð spilun bregst, eða innbyggða spilun ef yt-dlp bregst."
     Enable Tabs: "Heldur núverandi síðu opinni. Aðrir flipar eru geymdir þar til forritið er endurræst; virkjaðu flipa aftur til að endurheimta þá."
     Data Saver Thumbnails: "Nota smámyndir í lægri upplausn til að draga úr gagnanotkun."
     Use AI Translation Completions: Fylla í eyður í þýðingum fólks með texta sem gerður er með gervigreind. Þýðingar fólks ganga alltaf fyrir.
     Stream Extraction Method: |
-      Veldu hvernig OpenTubeX sækir myndbandsstreymi. yt-dlp þarf að vera tiltækt þegar sú aðferð er valin.
+      Veldu hvernig Malik-Tube sækir myndbandsstreymi. yt-dlp þarf að vera tiltækt þegar sú aðferð er valin.
       Myndbönd geta verið lengur að hefja spilun þegar yt-dlp er notað.
     Avoid translation: |
       Slekkur á sjálfvirkri þýðingu YouTube á titli, lýsingu og köflum myndbandsins.
@@ -2492,18 +2492,18 @@ Tooltips:
       dregið úr áreiðanleika forritsins.
     Show Thumbnail Previews: Sýna hreyfimyndaforskoðun þegar bendillinn er yfir smámynd myndbands.
     Startup Behavior: |
-      Veldu hvað OpenTubeX gerir við ræsingu.
+      Veldu hvað Malik-Tube gerir við ræsingu.
       Valkosturinn Hlaða inn öllum flipum endurheimtir alla vistaða flipa samstundis en myndbönd spilast ekki sjálfkrafa í bakgrunnsflipum.
-      Valkosturinn Hlaða inn áður innhlöðnum flipum hleður aftur inn flipunum sem voru í minni þegar OpenTubeX var lokað en hleður hinum ekki inn.
+      Valkosturinn Hlaða inn áður innhlöðnum flipum hleður aftur inn flipunum sem voru í minni þegar Malik-Tube var lokað en hleður hinum ekki inn.
       Valkosturinn Hlaða inn síðasta virka flipa endurheimtir fyrri setu með hina flipana opna en ekki í minni. Þeir hlaðast inn þegar smellt er á þá.
       Valkosturinn Hefja tóma setu sleppir vistuðum flipum og opnar nýjan glugga.
-    Remember Tab Navigation History: Ferill fyrir aftur- og áframflakk hvers flipa er vistaður og endurheimtur þegar OpenTubeX er endurræst.
-    Yattee Server: Tilvik yattee-server sem OpenTubeX sækir myndskeið, rásir, spilunarlista og leitarniðurstöður frá. Notandanafnið og lykilorðið eru aðeins geymd á þessu tæki.
+    Remember Tab Navigation History: Ferill fyrir aftur- og áframflakk hvers flipa er vistaður og endurheimtur þegar Malik-Tube er endurræst.
+    Yattee Server: Tilvik yattee-server sem Malik-Tube sækir myndskeið, rásir, spilunarlista og leitarniðurstöður frá. Notandanafnið og lykilorðið eru aðeins geymd á þessu tæki.
     Proxy Videos Through Yattee Server: Beinir mynd- og hljóðstreymum í gegnum netþjóninn. Hafðu kveikt á þessu nema netþjónninn deili nettengingunni þinni, því YouTube afhendir streymi aðeins því vistfangi sem bað um þau. Smámyndir hlaðast alltaf beint frá YouTube.
-    Notifications: Veldu hvernig OpenTubeX lætur þig vita af beinum útsendingum, nýjum myndskeiðum og sjálfvirkum niðurhölum. Með Kerfi og í forritinu birtast tilkynningar í OpenTubeX á meðan þú notar það og annars sem kerfistilkynningar, og bjallan geymir þær. Slökkt felur einnig tilkynningavalkostina.
+    Notifications: Veldu hvernig Malik-Tube lætur þig vita af beinum útsendingum, nýjum myndskeiðum og sjálfvirkum niðurhölum. Með Kerfi og í forritinu birtast tilkynningar í Malik-Tube á meðan þú notar það og annars sem kerfistilkynningar, og bjallan geymir þær. Slökkt felur einnig tilkynningavalkostina.
     Ignore System Haptics Setting: Titra við langt ýtt og bendingar jafnvel þegar slökkt er á snertisvörun í stillingum Android.
   Proxy Settings:
-    IP Block Recovery Script Path: Slóð að skriftuskrá sem keyra skal þegar vart verður við að IP-tölu hafi verið lokað. OpenTubeX bíður eftir að keyrslu ljúki og endurhleður síðan myndbandinu. Ef varaleið er virk er skriftan aðeins keyrð þegar varaleiðin bregst einnig.
+    IP Block Recovery Script Path: Slóð að skriftuskrá sem keyra skal þegar vart verður við að IP-tölu hafi verið lokað. Malik-Tube bíður eftir að keyrslu ljúki og endurhleður síðan myndbandinu. Ef varaleið er virk er skriftan aðeins keyrð þegar varaleiðin bregst einnig.
   Player Settings:
     Rewind on Resume: "Fer svona margar sekúndur til baka þegar þú heldur áfram með myndskeið í bið, svo þú sjáir síðustu augnablikin aftur. Stilltu á 0 til að slökkva á þessu."
     Minimum Pause Before Rewinding: "Spólar aðeins til baka ef myndskeiðið var í bið að minnsta kosti svona lengi. Stilltu á 0 til að spóla til baka eftir hvert hlé."
@@ -2543,17 +2543,17 @@ Tooltips:
     Concurrent Downloads: Hámarksfjöldi yt-dlp-verka sem mega keyra samtímis.
     Bandwidth Limit: Takmarkar samanlagðan flutningshraða biðraðarinnar með því að skipta þessum mörkum milli verka sem keyra samtímis. Sláðu inn 0 fyrir engin mörk.
   External Software Settings:
-    yt-dlp Source: OpenTubeX getur annaðhvort notað yt-dlp sem er uppsett á kerfinu eða sótt eigið eintak af yt-dlp, haldið því við og geymt það í notandagagnamöppunni.
-    yt-dlp Channel: Veldu hvaða útgáfurás yt-dlp OpenTubeX notar við niðurhal og viðhald. Stöðug útgáfa hentar flestum notendum.
-    FFmpeg Source: OpenTubeX getur annaðhvort notað FFmpeg og FFprobe sem eru uppsett á kerfinu eða sótt eigin kyrrstæðar útgáfur, haldið þeim við og geymt þær í notandagagnamöppunni.
+    yt-dlp Source: Malik-Tube getur annaðhvort notað yt-dlp sem er uppsett á kerfinu eða sótt eigið eintak af yt-dlp, haldið því við og geymt það í notandagagnamöppunni.
+    yt-dlp Channel: Veldu hvaða útgáfurás yt-dlp Malik-Tube notar við niðurhal og viðhald. Stöðug útgáfa hentar flestum notendum.
+    FFmpeg Source: Malik-Tube getur annaðhvort notað FFmpeg og FFprobe sem eru uppsett á kerfinu eða sótt eigin kyrrstæðar útgáfur, haldið þeim við og geymt þær í notandagagnamöppunni.
     Managed Tool Updates: Veldu hvort tól sem forritið sér um eigi að uppfærast sjálfkrafa, biðja um staðfestingu fyrir uppfærslu eða aðeins uppfærast með handvirku hnöppunum. Tól sem vantar eru samt sótt þegar þeirra er þörf.
-    yt-dlp Executable Path: Sjálfgefið gerir OpenTubeX ráð fyrir að yt-dlp finnist með PATH-umhverfisbreytunni. Hér má velja sérsniðna slóð ef þess þarf.
+    yt-dlp Executable Path: Sjálfgefið gerir Malik-Tube ráð fyrir að yt-dlp finnist með PATH-umhverfisbreytunni. Hér má velja sérsniðna slóð ef þess þarf.
     Cookie Source: Veldu hvort yt-dlp eigi að lesa Netscape-vefkökur úr skrá eða vefkökur úr uppsettum vafra til auðkenndrar spilunar.
     Cookie File: Veldu vefkökuskrá á Netscape-sniði fyrir auðkennda spilun.
-    Browser for Cookies: Valda yt-dlp-keyrsluskráin ræður hvaða vafrar eru studdir. OpenTubeX biður yt-dlp um að lesa vefkökur úr þessum vafra þegar beðið er um auðkennda spilun.
+    Browser for Cookies: Valda yt-dlp-keyrsluskráin ræður hvaða vafrar eru studdir. Malik-Tube biður yt-dlp um að lesa vefkökur úr þessum vafra þegar beðið er um auðkennda spilun.
     Browser Profile: Valfrjálst heiti eða mappa vafrasniðs. Skildu reitinn eftir auðan til að nota síðast opnaða sniðið.
     Use Cookies For: Veldu til hvers yt-dlp notar stilltu vafrakökurnar. Spilun notar þær þegar yt-dlp sækir streymi, án þess að skipta yfir í yt-dlp til að draga út streymi. Þegar yt-dlp er valið kunna snið sem krefjast reiknings að verða tiltæk, þar á meðal aukinn bitahraði YouTube Premium ef reikningurinn hefur aðgang að honum. Skjátextar ná einnig yfir sjálfvirkar þýðingar.
-    FFmpeg Executable Path: FFmpeg er nauðsynlegt til að sameina aðskilið mynd- og hljóðstreymi og til að umbreyta hljóði. Sjálfgefið gerir OpenTubeX ráð fyrir að FFmpeg finnist með PATH-umhverfisbreytunni. Hér má velja sérsniðna slóð ef þess þarf.
+    FFmpeg Executable Path: FFmpeg er nauðsynlegt til að sameina aðskilið mynd- og hljóðstreymi og til að umbreyta hljóði. Sjálfgefið gerir Malik-Tube ráð fyrir að FFmpeg finnist með PATH-umhverfisbreytunni. Hér má velja sérsniðna slóð ef þess þarf.
   Distraction Free Settings:
     Hide Watched in Search and Recommendations: "Felur áhorfð myndskeið í leitarniðurstöðum, Næst í spilun á áhorfssíðunni og YouTube-meðmælum á heimasíðunni. Sjálfvirk spilun sleppir þeim líka."
     Hide Playlist Stats: Felur fjölda myndskeiða, fjölda áhorfa, dagsetningu síðustu uppfærslu og heildarlengd á síðum spilunarlista.
@@ -2569,20 +2569,20 @@ Tooltips:
     Blocked Items: Fela fjarlægir myndskeið, spilunarlista og rásir sem passa við listana hér fyrir neðan. Þoka sýnir þau þokukennd þar til þú birtir þau. Sýna hunsar listana.
   Subscription Settings:
     Refresh These Feeds Together: "Þegar þú uppfærir eina af merktu veitunum eru hinar merktu veiturnar uppfærðar strax á eftir. Sjálfvirkar uppfærslur fylgja áfram tímabili hverrar veitu."
-    Fetch Feed on Startup: Þegar þetta er virkt sækir OpenTubeX áskriftarstreymið sjálfkrafa við ræsingu og þegar nýr gluggi er opnaður.
+    Fetch Feed on Startup: Þegar þetta er virkt sækir Malik-Tube áskriftarstreymið sjálfkrafa við ræsingu og þegar nýr gluggi er opnaður.
     Show New Content Feed: Sýnir flipann Nýtt með færslum í áskriftarstreymi sem voru ekki til staðar þegar það var síðast sótt.
     Enable RSS Feeds: Sýnir RSS-flipa á áskriftasíðunni með atriðum úr RSS- eða Atom-straumum, svo þú getir fylgst með höfundum á öðrum kerfum. Atriði hans eru opnuð með yt-dlp.
     Show New Content Indicators: Sýnir lítinn punkt við færslur í áskriftarstreymi sem voru ekki til staðar þegar það var síðast sótt.
     Show Scheduled Live Streams / Premieres First: Heldur væntanlegum beinum útsendingum og frumsýningum efst í áskriftarstreymi. Ef slökkt er á þessu haldast þær á upprunalegum stað í röðinni þar til þær hefjast. Endurnýjaðu áskriftarstreymið einu sinni eftir að slökkt er á þessu til að sækja tilkynningardagsetningar fyrir fyrirliggjandi tímasettar færslur.
-    Auto Refresh Interval: "Hversu oft OpenTubeX endurnýjar áskriftarstreymið sjálfkrafa meðan forritið er opið. Í Android endurnýjar bil sem er ekki núll einnig veituna þegar appið er lokað."
-    Refresh Subscriptions While App Is Closed: "Endurnýjar efnisveitur með völdum stillingum. Á tölvu helst OpenTubeX í kerfisbakkanum þar til þú hættir. Android stjórnar því hvenær bakgrunnsuppfærslur fara fram."
-    Notify About New Uploads: Birtir kerfistilkynningar á þessu tæki fyrir rásir sem þú hefur kveikt á tilkynningum fyrir í áskriftarstillingum þeirra. OpenTubeX athugar hvort nýtt efni sé komið þegar áskriftir eru uppfærðar, svo veldu bil milli sjálfvirkra uppfærslna. Til að fá tilkynningar þegar forritið er lokað skaltu einnig virkja uppfærslu þegar forritið er lokað.
-    RSS Feeds Auto Refresh Interval: Hversu oft OpenTubeX uppfærir RSS-straumana þína sjálfvirkt á meðan forritið er opið.
+    Auto Refresh Interval: "Hversu oft Malik-Tube endurnýjar áskriftarstreymið sjálfkrafa meðan forritið er opið. Í Android endurnýjar bil sem er ekki núll einnig veituna þegar appið er lokað."
+    Refresh Subscriptions While App Is Closed: "Endurnýjar efnisveitur með völdum stillingum. Á tölvu helst Malik-Tube í kerfisbakkanum þar til þú hættir. Android stjórnar því hvenær bakgrunnsuppfærslur fara fram."
+    Notify About New Uploads: Birtir kerfistilkynningar á þessu tæki fyrir rásir sem þú hefur kveikt á tilkynningum fyrir í áskriftarstillingum þeirra. Malik-Tube athugar hvort nýtt efni sé komið þegar áskriftir eru uppfærðar, svo veldu bil milli sjálfvirkra uppfærslna. Til að fá tilkynningar þegar forritið er lokað skaltu einnig virkja uppfærslu þegar forritið er lokað.
+    RSS Feeds Auto Refresh Interval: Hversu oft Malik-Tube uppfærir RSS-straumana þína sjálfvirkt á meðan forritið er opið.
     Faster Subscription Refresh: "Athugar fyrst RSS-straum hverrar rásar og hleður aðeins myndskeiðum, Shorts og beinum útsendingum frá rásum með nýjum upphleðslum. Sjálfvirkar uppfærslur sleppa einnig rásum sem hlaðið var á síðustu 10 mínútum. Fyrir rásir án nýrra upphleðslna uppfærast áhorfstölur, fjarlægð myndskeið og breyttir titlar aðeins á nokkurra klukkustunda fresti, og nýjar upphleðslur geta birst síðar þegar RSS-straumurinn er á eftir. Ekki í boði með Invidious API."
     Show Collaborations From Other Channels: "Sýnir einnig myndskeið sem rásir sem þú ert áskrifandi að gerðu ásamt annarri rás sem hlóð þeim upp. YouTube sýnir þau aðeins á Heim-flipa rásar, svo uppfærsla myndskeiða athugar í mesta lagi nokkrar rásir og nýtt samstarf getur tekið dag eða lengur að birtast. Aðeins nýjasta samstarfið sem sýnt er þar finnst, sumar rásir sýna ekkert og útgáfudagsetningar eru áætlaðar. Ekki í boði með Invidious API."
-    Platforms Auto Refresh Interval: Hversu oft OpenTubeX uppfærir rásirnar sem þú fylgir á öðrum vettvöngum sjálfvirkt á meðan forritið er opið.
+    Platforms Auto Refresh Interval: Hversu oft Malik-Tube uppfærir rásirnar sem þú fylgir á öðrum vettvöngum sjálfvirkt á meðan forritið er opið.
     Enable Twitch Page: Gerir þér kleift að opna Twitch-síðuna úr leiðsögninni og skipanaspjaldinu. Þar geturðu skoðað vinsæla flokka og beinar útsendingar og leitað á Twitch.
-    Twitch Notify When Live: Lætur þig vita þegar ein af Twitch-rásunum sem þú fylgir hefur útsendingu. OpenTubeX athugar á nokkurra mínútna fresti á meðan það er opið, og líka á meðan það er lokað ef það uppfærir áskriftir þá.
+    Twitch Notify When Live: Lætur þig vita þegar ein af Twitch-rásunum sem þú fylgir hefur útsendingu. Malik-Tube athugar á nokkurra mínútna fresti á meðan það er opið, og líka á meðan það er lokað ef það uppfærir áskriftir þá.
   Theme Settings:
     Toggle Playback With Tab Icon: Ef smellt er á tákn flipa með myndskeiði í spilun eða í hléi er gert hlé á því eða það haldið áfram án þess að skipta yfir á þann flipa.
     Only Show Important Notifications: Felur tilkynningar í forritinu sem aðeins staðfesta aðgerð eða greina frá stöðu, þar á meðal þær sem bjóða upp á Afturkalla. Villur, viðvaranir, áminningar sem þú hefur sett upp og tilkynningar sem biðja um ákvörðun, eins og uppfærslubeiðnir, birtast áfram. Framvinda bakgrunnsaðgerða, eins og uppfærsla áskrifta, birtist á almennu framvindustikunni í stað tilkynningar. Kerfistilkynningar verða ekki fyrir áhrifum.
@@ -2832,12 +2832,12 @@ App Icon:
   Title: "Tákn forrits"
   Error: "Ekki tókst að hlaða eða breyta tákni forritsins"
   Running Only Hint: "Á við um opna glugga. Kvíin, spjaldið eða ræsirinn gæti áfram sýnt upprunalega táknið."
-  Windows Hint: "Breytir einnig flýtileiðum OpenTubeX. Fest tákn á verkstiku uppfærast eftir að þú skráir þig út eða endurræsir Windows."
+  Windows Hint: "Breytir einnig flýtileiðum Malik-Tube. Fest tákn á verkstiku uppfærast eftir að þú skráir þig út eða endurræsir Windows."
 
 App Lock:
   Title: "Forritalás"
   Enable: "Krefjast skjálássins"
-  Enable Tooltip: "Biður um fingrafar, andlit, PIN-númer, mynstur eða aðgangsorð þegar þú ferð aftur í OpenTubeX. Í Android 13 og nýrri sýna nýleg forrit heldur ekki forskoðun á forritinu."
+  Enable Tooltip: "Biður um fingrafar, andlit, PIN-númer, mynstur eða aðgangsorð þegar þú ferð aftur í Malik-Tube. Í Android 13 og nýrri sýna nýleg forrit heldur ekki forskoðun á forritinu."
   Lock After: "Læsa eftir"
   Immediately: "Strax"
   1 Minute: "1 mínúta"
@@ -2846,9 +2846,9 @@ App Lock:
   1 Hour: "1 klukkustund"
   Unavailable: "Stilltu skjálás í stillingum Android til að nota forritalás."
   Error: "Ekki tókst að breyta forritalásnum"
-  Locked: "OpenTubeX er læst"
+  Locked: "Malik-Tube er læst"
   Unlock: "Aflæsa"
-  Prompt Title: "Aflæsa OpenTubeX"
+  Prompt Title: "Aflæsa Malik-Tube"
 
 Tray:
   Hide All Windows: "Fela alla glugga"
@@ -2903,11 +2903,11 @@ Search Filters:
 Storage Startup Error:
   Title: "Ekki tókst að hlaða gögnum forritsins"
   Message: "Losaðu geymslupláss í tækinu og reyndu aftur. Samstilling er í bið þar til gögnin þín hafa verið hlaðin."
-  Web Message: "Ef OpenTubeX er opið í öðrum flipa skaltu loka honum og reyna aftur."
-  Insecure Web Message: "OpenTubeX getur aðeins vistað gögnin þín þegar það er opnað yfir HTTPS eða á localhost. Opnaðu þetta vistfang frekar með https://."
+  Web Message: "Ef Malik-Tube er opið í öðrum flipa skaltu loka honum og reyna aftur."
+  Insecure Web Message: "Malik-Tube getur aðeins vistað gögnin þín þegar það er opnað yfir HTTPS eða á localhost. Opnaðu þetta vistfang frekar með https://."
   Retry: "Reyna aftur"
-  In Use Title: "OpenTubeX er opið í öðrum flipa"
-  In Use Message: "Aðeins er hægt að nota OpenTubeX í einum flipa í einu. Ef þú notar það hér lokast það í hinum flipanum."
+  In Use Title: "Malik-Tube er opið í öðrum flipa"
+  In Use Message: "Aðeins er hægt að nota Malik-Tube í einum flipa í einu. Ef þú notar það hér lokast það í hinum flipanum."
   Use Here: "Nota hér"
 Search Bar:
   Use Suggestion: Nota tillögu
@@ -2935,12 +2935,12 @@ Installer:
   Create Desktop Shortcut: Búa til flýtileið á skjáborði
 Older Version Changes:
   Title: "Breytingar úr eldri útgáfu"
-  Message: "Breytingar sem þú gerðir í eldri útgáfu af OpenTubeX hafa verið færðar inn í safnið þitt."
+  Message: "Breytingar sem þú gerðir í eldri útgáfu af Malik-Tube hafa verið færðar inn í safnið þitt."
   Detail: "Ef atriði var breytt í báðum útgáfum var breytingin úr eldri útgáfunni varðveitt. Öryggisafrit af fyrra safni þínu er í notandamöppunni þinni."
 Library Format Changed:
   Title: "Safnið var flutt yfir á nýtt snið"
   Message: "Safnið þitt notar nú nýtt geymslusnið."
-  Detail: "Eldri útgáfur af OpenTubeX geta enn opnað safnið þitt, en þær sýna það eins og það var fyrir þessa uppfærslu. Breytingum sem þú gerir í eldri útgáfu er bætt við þegar þú snýrð aftur í þessa útgáfu."
+  Detail: "Eldri útgáfur af Malik-Tube geta enn opnað safnið þitt, en þær sýna það eins og það var fyrir þessa uppfærslu. Breytingum sem þú gerir í eldri útgáfu er bætt við þegar þú snýrð aftur í þessa útgáfu."
 Invidious Fallback Warning: "Þessi beiðni fer fram hjá Invidious-þjóninum sem þú stilltir og tengist beint við YouTube, sem afhjúpar IP-töluna þína."
 Automatically unloaded to free memory: "Sjálfkrafa losað úr minni"
 Home Widgets:
@@ -2986,7 +2986,7 @@ Yattee Server:
   Errors:
     Invalid credentials: Yattee-netþjónninn hafnaði notandanafninu eða lykilorðinu. Athugaðu þau í Stillingar → Ítarlegt.
     Rate limited: Yattee-netþjónninn lokar á innskráningar eftir of margar misheppnaðar tilraunir. Reyndu aftur síðar.
-    Streams not relayed: Yattee-netþjónninn miðlaði ekki streymum þessa myndskeiðs. Á meðan myndskeiðum er beint í gegnum netþjóninn tengist OpenTubeX ekki beint við YouTube.
+    Streams not relayed: Yattee-netþjónninn miðlaði ekki streymum þessa myndskeiðs. Á meðan myndskeiðum er beint í gegnum netþjóninn tengist Malik-Tube ekki beint við YouTube.
     Not configured: Sláðu inn slóð Yattee-netþjónsins þíns í Stillingar → Ítarlegt.
     HTTPS required: Android getur aðeins spilað myndskeið frá Yattee-netþjónum sem nota HTTPS.
     Streams unavailable: Ekki tókst að hlaða streymum þessa myndskeiðs frá Yattee-netþjóninum. Notaðu „Prófa tengingu“ í Stillingar → Ítarlegt til að athuga netþjóninn.

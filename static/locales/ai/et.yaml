@@ -35,8 +35,8 @@ App Menu:
 Close Confirmation:
   Background Sync Warning: Väljumisel peatub tellimuste taustal värskendamine.
   Hide Window: Peida aken
-  Title: Kas väljuda OpenTubeXist?
-  Message: Kas soovite kindlasti OpenTubeXist väljuda?
+  Title: Kas väljuda Malik-Tubeist?
+  Message: Kas soovite kindlasti Malik-Tubeist väljuda?
   Quit: Välju
   Never Ask Again: Ära enam küsi
 Close Window Confirmation:
@@ -224,7 +224,7 @@ Subscriptions:
     Invalid Feed URL: Sisesta veebiaadress, mis algab http:// või https://.
     Feed Already Followed: Sa juba jälgid seda voogu.
     Feed Could Not Be Loaded: Voogu ei õnnestunud laadida. Kontrolli, kas aadress viitab RSS- või Atom-voole.
-    Feed Requires Browser Check: See sait nõuab brauseri kontrolli, mida OpenTubeX ei suuda läbida. Proovi selle voo jaoks teist aadressi või RSSHubi eksemplari.
+    Feed Requires Browser Check: See sait nõuab brauseri kontrolli, mida Malik-Tube ei suuda läbida. Proovi selle voo jaoks teist aadressi või RSSHubi eksemplari.
     Refresh Errors: 1 voogu ei õnnestunud värskendada. | {count} voogu ei õnnestunud värskendada.
     Description: Lisa RSS- või Atom-voog, et jälgida teiste platvormide sisuloojaid. {rssHub}i eksemplarid pakuvad vooge paljudele saitidele, näiteks Twitchile.
     Empty Items: Sinu voogudes pole praegu ühtegi üksust.
@@ -392,8 +392,8 @@ Settings:
   YouTube Account Settings:
     Watch Posted Comments: "Jälgi minu postitatud kommentaaride vastuseid"
     YouTube Account Settings: "YouTube'i konto"
-    Unofficial App Warning: "OpenTubeX ei ole YouTube'i ametlik rakendus. Sisselogimisel seotakse see, mida siin teed, sinu Google'i kontoga, ja Google võib mitteametlikke rakendusi kasutavaid kontosid piirata või blokeerida. Logi sisse ainult kontoga, mille kaotamist saad endale lubada."
-    Sign In Explanation: "OpenTubeX logib sisse nagu teleri rakendus: kinnitad selle Google'i veebisaidil ja OpenTubeX ei näe kunagi sinu parooli. Sisselogimine jääb sellesse seadmesse ning seda ei sünkroonita ega varundata."
+    Unofficial App Warning: "Malik-Tube ei ole YouTube'i ametlik rakendus. Sisselogimisel seotakse see, mida siin teed, sinu Google'i kontoga, ja Google võib mitteametlikke rakendusi kasutavaid kontosid piirata või blokeerida. Logi sisse ainult kontoga, mille kaotamist saad endale lubada."
+    Sign In Explanation: "Malik-Tube logib sisse nagu teleri rakendus: kinnitad selle Google'i veebisaidil ja Malik-Tube ei näe kunagi sinu parooli. Sisselogimine jääb sellesse seadmesse ning seda ei sünkroonita ega varundata."
     Sign In: "Logi sisse"
     Sign In Anyway: "Logi ikkagi sisse"
     Sign Out: "Logi välja"
@@ -436,7 +436,7 @@ Settings:
     Sync Failed: "YouTube'iga sünkroonimine nurjus: {error}"
   Diagnostics:
     Diagnostics: Diagnostika
-    Description: Kui diagnostikalogi on sisse lülitatud, hoiab OpenTubeX viimaseid logisõnumeid mälus, et saaksid need veateadetele lisada. See ei salvesta ega saada neid kunagi ise ning logi väljalülitamine kustutab need. Aruanded jätavad välja küpsised, märgid, IP-aadressid ja URL-i parameetrid, kuid võivad sisaldada esitatud videote ID-sid, seega kontrolli aruannet enne jagamist.
+    Description: Kui diagnostikalogi on sisse lülitatud, hoiab Malik-Tube viimaseid logisõnumeid mälus, et saaksid need veateadetele lisada. See ei salvesta ega saada neid kunagi ise ning logi väljalülitamine kustutab need. Aruanded jätavad välja küpsised, märgid, IP-aadressid ja URL-i parameetrid, kuid võivad sisaldada esitatud videote ID-sid, seega kontrolli aruannet enne jagamist.
     Enable Logging: Luba diagnostikalogi
     Copy Report: Kopeeri aruanne
     Save Report: Salvesta aruanne
@@ -581,7 +581,7 @@ Settings:
       Built-in: Sisseehitatud
     Confirm Before: Küsi kinnitust enne…
     Confirmation Options:
-      Closing App: OpenTubeXist väljumist
+      Closing App: Malik-Tubeist väljumist
       Closing Window: Mitme vahekaardiga akna sulgemist
       Closing Tabs: Mitme vahekaardi sulgemist
       Loading Tabs: Mitme vahekaardi laadimist
@@ -649,7 +649,7 @@ Settings:
       Auto: Automaatne
     Preferred API Backend:
       Yattee Server: Yattee server
-      Local API Extension Required: Veebirakendus saab kohalikku API-t kasutada ainult brauserilaiendiga OpenTubeX Local API.
+      Local API Extension Required: Veebirakendus saab kohalikku API-t kasutada ainult brauserilaiendiga Malik-Tube Local API.
       Install Local API Extension: Paigalda laiendus
     Yattee Server:
       Server URL: Yattee serveri URL
@@ -835,7 +835,7 @@ Settings:
       Save and Apply: Salvesta ja rakenda
       Discard Changes: Hülga muudatused
       Reset Colors: Lähtesta alusteema värvid
-      Theme File: OpenTubeXi teemafail
+      Theme File: Malik-Tubei teemafail
       Theme Saved: Kohandatud teema on salvestatud ja rakendatud
       Theme Imported: Teema on redaktorisse imporditud
       Theme Exported: Teema on eksporditud
@@ -1136,7 +1136,7 @@ Settings:
     Managed Tools Update Started Template: Üksusele {tools} leiti uuendus. Allalaadimine…
     Managed Tools Update Finished Template: '{tools} on uuendatud'
     Managed Tools Update Available Template: Üksusele {tools} on saadaval uuendus.
-    Managed Tools Update Source Notice: "OpenTubeX laadib selle otse GitHubist, seega F-Droid ega teised rakenduspoed seda ei kontrolli."
+    Managed Tools Update Source Notice: "Malik-Tube laadib selle otse GitHubist, seega F-Droid ega teised rakenduspoed seda ei kontrolli."
     Update Managed Tools: Uuenda
     Managed Tools Download Error Template: 'Hallatavaid tööriistu ei õnnestunud alla laadida: {errors}'
     Download Folder: Allalaadimiskaust
@@ -1182,10 +1182,10 @@ Settings:
     yt-dlp Channel: yt-dlp kanal
     Sources:
       System: Süsteem (PATH või kohandatud asukoht)
-      Managed: OpenTubeXi hallatav
+      Managed: Malik-Tubei hallatav
     Detected Version Template: 'Tuvastatud yt-dlp versioon: {version}'
     Managed Not Downloaded: yt-dlp pole veel alla laaditud. Allalaadimiseks klõpsa allolevat nuppu.
-    System yt-dlp Missing Warning: Sinu süsteemist ei leitud yt-dlp-d. Paigalda see, määra allpool kohandatud asukoht või vali allikaks "OpenTubeXi hallatav".
+    System yt-dlp Missing Warning: Sinu süsteemist ei leitud yt-dlp-d. Paigalda see, määra allpool kohandatud asukoht või vali allikaks "Malik-Tubei hallatav".
     Download yt-dlp: Laadi yt-dlp alla
     Update yt-dlp: Uuenda yt-dlp-d
     Checking yt-dlp: yt-dlp kontrollimine…
@@ -1196,14 +1196,14 @@ Settings:
     Detected FFmpeg Version Template: 'Tuvastatud FFmpegi versioon: {version}'
     Detected FFmpeg and FFprobe Version Template: 'Tuvastatud FFmpegi/FFprobei versioon: {version}'
     FFmpeg Managed Not Downloaded: FFmpeg pole veel alla laaditud. Allalaadimiseks klõpsa allolevat nuppu.
-    System FFmpeg Missing Warning: Sinu süsteemist ei leitud FFmpegi. Seda on vaja video ja heli ühendamiseks ning heli teisendamiseks. Paigalda see, määra allpool kohandatud asukoht või vali allikaks "OpenTubeXi hallatav".
+    System FFmpeg Missing Warning: Sinu süsteemist ei leitud FFmpegi. Seda on vaja video ja heli ühendamiseks ning heli teisendamiseks. Paigalda see, määra allpool kohandatud asukoht või vali allikaks "Malik-Tubei hallatav".
     Download FFmpeg: Laadi FFmpeg alla
     Update FFmpeg: Uuenda FFmpegi
     Checking FFmpeg: FFmpegi kontrollimine…
     Downloading FFmpeg: FFmpegi allalaadimine…
     Detected FFprobe Version Template: 'Tuvastatud FFprobe’i versioon: {version}'
     FFprobe Managed Not Downloaded: FFprobe pole veel alla laaditud. Selle koos FFmpegiga allalaadimiseks klõpsa allolevat nuppu.
-    System FFprobe Missing Warning: Sinu süsteemist ei leitud FFprobe’i. Seda on vaja meedia kontrollimiseks järeltöötluse ajal. Paigalda see FFmpegi kõrvale või vali allikaks "OpenTubeXi hallatav".
+    System FFprobe Missing Warning: Sinu süsteemist ei leitud FFprobe’i. Seda on vaja meedia kontrollimiseks järeltöötluse ajal. Paigalda see FFmpegi kõrvale või vali allikaks "Malik-Tubei hallatav".
     Checking FFprobe: FFprobe’i kontrollimine…
     Download FFmpeg and FFprobe: Laadi FFmpeg ja FFprobe alla
     Update FFmpeg and FFprobe: Uuenda FFmpegi ja FFprobe’i
@@ -1243,7 +1243,7 @@ Settings:
       Playback: Esitus
       Downloads: Allalaadimised
       Subtitles: Subtiitrid
-    Restricted Playback Authentication Hint: Vaikimisi edastab OpenTubeX need küpsised yt-dlp-le alles siis, kui valid vanusepiiranguga või ainult liikmetele mõeldud video juures "Proovi seadistatud küpsistega".
+    Restricted Playback Authentication Hint: Vaikimisi edastab Malik-Tube need küpsised yt-dlp-le alles siis, kui valid vanusepiiranguga või ainult liikmetele mõeldud video juures "Proovi seadistatud küpsistega".
     Restricted Playback Authentication Warning: yt-dlp kasutamine Google’i kontoga võib kaasa tuua ajutised või püsivad kontopiirangud.
   Privacy Settings:
     Internet Connectivity Checks: "Internetiühenduse kontrollid"
@@ -1292,24 +1292,24 @@ Settings:
     Browser Runtime Data: Brauseri käitusandmed
     Browser Runtime Data Hint: Chromiumi seansi- ja kohalik salvestusruum, küpsised, privaatsus- ja võrguolek ning krahhifailid.
     Subscription Feed Cache: Tellimuste ja voo vahemälu
-    Subscription Feed Cache Description: Salvestab hangitud tellimusvideod, lühivideod, otseülekanded ja postitused. OpenTubeX loob selle voo järgmisel värskendamisel uuesti.
+    Subscription Feed Cache Description: Salvestab hangitud tellimusvideod, lühivideod, otseülekanded ja postitused. Malik-Tube loob selle voo järgmisel värskendamisel uuesti.
     Clear Subscription Feed Cache: Tühjenda tellimuste ja voo vahemälu
     Clear Subscription Feed Cache Confirmation: Kas tühjendada tellimuste ja voo vahemälu?
     Subscription Feed Cache Effect: Tellimuste vood võivad olla kuni värskendamiseni tühjad. Teie tellimusi ja profiile ei muudeta.
     Session Search Cache: Seansi otsinguvahemälu
     In Memory: Mälus
-    Session Search Cache Description: '{count} otsing on kiirema tagasiliikumise jaoks mällu puhverdatud. OpenTubeXi sulgemisel see vahemälu kustutatakse. | {count} otsingut on kiirema tagasiliikumise jaoks mällu puhverdatud. OpenTubeXi sulgemisel see vahemälu kustutatakse.'
+    Session Search Cache Description: '{count} otsing on kiirema tagasiliikumise jaoks mällu puhverdatud. Malik-Tubei sulgemisel see vahemälu kustutatakse. | {count} otsingut on kiirema tagasiliikumise jaoks mällu puhverdatud. Malik-Tubei sulgemisel see vahemälu kustutatakse.'
     Clear Session Search Cache: Tühjenda seansi otsinguvahemälu
     Clear Session Search Cache Confirmation: Kas tühjendada seansi otsinguvahemälu?
     Session Search Cache Effect: Vahemällu salvestatud tulemuste lehed eemaldatakse. Salvestatud otsinguajalugu ei muudeta.
     HTTP Cache: HTTP-vahemälu
-    HTTP Cache Description: Electron salvestab võrguvastused kettale, et korduvad päringud saaks laadida samu andmeid uuesti alla laadimata. OpenTubeX loob selle vahemälu vajaduse korral uuesti.
+    HTTP Cache Description: Electron salvestab võrguvastused kettale, et korduvad päringud saaks laadida samu andmeid uuesti alla laadimata. Malik-Tube loob selle vahemälu vajaduse korral uuesti.
     Managed By Electron: Electroni hallatav
     Clear HTTP Cache: Tühjenda HTTP-vahemälu
     Clear HTTP Cache Confirmation: Kas tühjendada Electroni HTTP-vahemälu?
     HTTP Cache Effect: Piltide ja muude võrguressursside laadimine võib vahemälu taasloomise ajal ühe korra kauem aega võtta.
     Tab Image Cache: Vahekaartide pisipildid ja kanalite avatarid
-    Tab Image Cache Description: Salvestab avatud ja taastatud vahekaartide eelvaatepildid ning kanalite avatarid. OpenTubeX loob need vahekaartide kasutamisel uuesti.
+    Tab Image Cache Description: Salvestab avatud ja taastatud vahekaartide eelvaatepildid ning kanalite avatarid. Malik-Tube loob need vahekaartide kasutamisel uuesti.
     Clear Tab Image Cache: Tühjenda vahekaartide pildivahemälu
     Clear Tab Image Cache Confirmation: Kas tühjendada vahekaartide pisipildid ja kanalite avatarid?
     Tab Image Cache Effect: Vahekaartide pildid võivad korraks kaduda ja need luuakse vahekaartide kasutamisel uuesti.
@@ -1337,7 +1337,7 @@ Settings:
     Search History Effect: Teie varasematel otsingutel põhinevad salvestatud otsingusoovitused kaovad. Praeguse seansi vahemälu jääb alles.
     Other User Data: Muud kasutajaandmed
     Other Profile Files: Muud profiilifailid
-    Other Profile Files Hint: Varukoopiad, ajutised failid ja profiilikirjed, mida OpenTubeX veel ei tunne.
+    Other Profile Files Hint: Varukoopiad, ajutised failid ja profiilikirjed, mida Malik-Tube veel ei tunne.
     Subscriptions And Profiles: Tellimused ja profiilid
     Subscriptions And Profiles Description: Salvestab tellitud kanalid, profiilinimed ja profiilikuuluvuse.
     Subscriptions And Profiles Effect: Kõik tellimused ja lisaprofiilid kustutatakse jäädavalt. Tühjendatakse ka voo vahemälu andmed.
@@ -1441,7 +1441,7 @@ Settings:
     Settings could not be imported: "Seadeid ei õnnestunud importida"
     Some settings could not be imported: "Kõiki seadeid ei õnnestunud importida ({total}-st nurjus {failed})"
     Scheduled backups: "Ajastatud varukoopiad"
-    Scheduled backup description: "Salvesta täielikud ZIP-varukoopiad, kui OpenTubeX on avatud. Vahele jäänud koopiad luuakse käivitamisel. Piirang kehtib ainult selle kausta ajastatud koopiatele."
+    Scheduled backup description: "Salvesta täielikud ZIP-varukoopiad, kui Malik-Tube on avatud. Vahele jäänud koopiad luuakse käivitamisel. Piirang kehtib ainult selle kausta ajastatud koopiatele."
     Choose backup folder: "Vali varukoopiate kaust"
     No backup folder selected: "Varukoopiate kausta pole valitud"
     Enable scheduled backups: "Luba ajastatud varukoopiad"
@@ -1483,10 +1483,10 @@ Settings:
     Profile Directory: Profiilikaust
     Open Profile Directory: Ava profiilikaust
     Invalid JSON row, skipping item: Rea {row} JSON on vigane, üksus jäetakse vahele
-    Import subscriptions formats: 'Toetatud vormingud: OpenTubeX / FreeTube (.db), YouTube Takeout (.csv, .json, .opml), NewPipe (.json), LibreTube’i varukoopia või FreeTube’i eksport (.json)'
-    Import history formats: 'Toetatud vormingud: OpenTubeX / FreeTube (.db), YouTube Takeout (.json), LibreTube’i varukoopia (.json)'
-    Import playlists formats: 'Toetatud vormingud: OpenTubeX / FreeTube (.db), YouTube Takeout (.csv)'
-    Import search history formats: 'Toetatud vormingud: OpenTubeX / FreeTube (.db), YouTube Takeout (.json)'
+    Import subscriptions formats: 'Toetatud vormingud: Malik-Tube / FreeTube (.db), YouTube Takeout (.csv, .json, .opml), NewPipe (.json), LibreTube’i varukoopia või FreeTube’i eksport (.json)'
+    Import history formats: 'Toetatud vormingud: Malik-Tube / FreeTube (.db), YouTube Takeout (.json), LibreTube’i varukoopia (.json)'
+    Import playlists formats: 'Toetatud vormingud: Malik-Tube / FreeTube (.db), YouTube Takeout (.csv)'
+    Import search history formats: 'Toetatud vormingud: Malik-Tube / FreeTube (.db), YouTube Takeout (.json)'
     Channel playback speeds: "Kanalite esituskiirused"
     Import channel playback speeds: "Impordi kanalite esituskiirused"
     Channel playback speeds file: "Kanalite esituskiiruste fail"
@@ -1575,7 +1575,7 @@ Settings:
     Privacy Policy: Selle serveri privaatsuspoliitika
     Enhanced Privacy Enabled: Täiustatud privaatsus on lubatud. Server salvestab ainult krüptitud sünkroonimisandmeid.
     Enhanced Privacy Unsupported: Hoiatus — see server ei toeta täiustatud privaatsust. Sünkroonitud andmed on serveri haldajale nähtavad.
-    Description: 'Sünkrooni tellimused, profiilid, esitusloendid, vaatamisajalugu ja toetatud seaded OpenTubeXi või LibreTube’i sünkroonimisserveriga. LibreTube’i serverid ei pruugi kõiki sünkroonimisfunktsioone toetada.'
+    Description: 'Sünkrooni tellimused, profiilid, esitusloendid, vaatamisajalugu ja toetatud seaded Malik-Tubei või LibreTube’i sünkroonimisserveriga. LibreTube’i serverid ei pruugi kõiki sünkroonimisfunktsioone toetada.'
     Server URL: Sünkroonimisserveri URL
     Checking Server: Sünkroonimisserveri kontrollimine…
     Server Unavailable: Selle sünkroonimisserveriga ei saa ühendust luua. Kontrollige URL-i ja proovige uuesti.
@@ -1616,7 +1616,7 @@ Settings:
     Approve Pairing: Kinnita sidumine
     Try Again: Proovi uuesti
     Scan Again: Skanni uuesti
-    Camera Unavailable: OpenTubeX ei pääsenud kaamerale juurde. Kontrollige kaamera kasutamise õigust või sisestage sidumiskood käsitsi.
+    Camera Unavailable: Malik-Tube ei pääsenud kaamerale juurde. Kontrollige kaamera kasutamise õigust või sisestage sidumiskood käsitsi.
     Pairing Unsupported: See sünkroonimisserver ei toeta seadmete turvalist sidumist.
     Pairing Failed: Seadme sidumine nurjus. Proovige uue koodiga uuesti.
     Pairing Request Changed: Sidumistaotlus muutus, aegus või seda on juba kasutatud. Looge uus kood.
@@ -1638,7 +1638,7 @@ Settings:
     Disconnect: Katkesta ühendus
     Delete Account: Kustuta sünkroonimiskonto
     Delete Account Confirmation: Kas kustutada sünkroonimiskonto?
-    Delete Account Warning: See kustutab jäädavalt teie sünkroonimiskonto ja kõik sellesse serverisse salvestatud andmed. Teie kohalikke OpenTubeXi andmeid ei kustutata.
+    Delete Account Warning: See kustutab jäädavalt teie sünkroonimiskonto ja kõik sellesse serverisse salvestatud andmed. Teie kohalikke Malik-Tubei andmeid ei kustutata.
     Confirm Delete Account: Kustuta konto
     Password Required: Parool on nõutav
     Account Deleted: Sünkroonimiskonto on kustutatud
@@ -1680,7 +1680,7 @@ Settings:
     Server Update Required: "Uuenda seda serverit, et toetada krüptitud reaalajas sünkroonimist."
     Log In with Provider: 'Logi sisse teenusega {provider}'
     Log In with Single Sign-On: 'Logi sisse ühekordse sisselogimisega'
-    Continue in Browser: 'Jätka brauseris. OpenTubeX jätkab, kui oled valmis.'
+    Continue in Browser: 'Jätka brauseris. Malik-Tube jätkab, kui oled valmis.'
     Connected with Single Sign-On: 'Ühendatud ühekordse sisselogimisega'
     Delete Single Sign-On Account Hint: 'Brauser avaneb, et saaksid kustutamise oma sisselogimisteenuse pakkuja juures kinnitada.'
   Proxy Settings:
@@ -1743,7 +1743,7 @@ Tutorial:
   Finish: Lõpeta
   Done: Valmis
   Welcome:
-    Title: Tere tulemast rakendusse OpenTubeX
+    Title: Tere tulemast rakendusse Malik-Tube
     Description: Alustage nullist või tooge oma tellimused, ajalugu ja esitusloendid üle teisest rakendusest või varukoopiast.
     Start Fresh: Alusta nullist
     Import Data: Impordi andmed
@@ -1752,7 +1752,7 @@ Tutorial:
     Description: Valige teema, avaleht ja piirkond. Neid ja muud saate igal ajal seadistustes muuta.
   Playback:
     Title: Esitus ja privaatsus
-    Description: Valige, kuidas videoid esitatakse, kas OpenTubeX jätab meelde, mida te vaatate, ja milliseid kogukonna lisasid see kasutab.
+    Description: Valige, kuidas videoid esitatakse, kas Malik-Tube jätab meelde, mida te vaatate, ja milliseid kogukonna lisasid see kasutab.
   Navigation:
     Title: Teie kogu on alati käepärast
     Description: Navigeerimisriba kaudu pääsete tellimuste, esitusloendite, ajaloo ja muu juurde.
@@ -1843,15 +1843,15 @@ Channel:
   All Results: Kõik
   Posts:
     Original post unavailable: "Algne postitus pole saadaval"
-    Members-only video hidden by OpenTubeX: "OpenTubeX peitis ainult liikmetele mõeldud video"
-    Video hidden by OpenTubeX because of its title: "OpenTubeX peitis video, sest selle pealkiri sisaldab peidetud teksti"
+    Members-only video hidden by Malik-Tube: "Malik-Tube peitis ainult liikmetele mõeldud video"
+    Video hidden by Malik-Tube because of its title: "Malik-Tube peitis video, sest selle pealkiri sisaldab peidetud teksti"
     Correct: "Õige"
     Incorrect: "Vale"
   Show refresh errors: "Kuva värskendamise vead"
 Video:
   Play in Background: "Esita taustal"
   Info panel source: 'Allikas: {source}'
-  External DRM Protected: "DRMiga kaitstud videoid ei saa OpenTubeXis esitada, kuna nende jaoks on vaja omanduslikke suletud lähtekoodiga komponente."
+  External DRM Protected: "DRMiga kaitstud videoid ei saa Malik-Tubeis esitada, kuna nende jaoks on vaja omanduslikke suletud lähtekoodiga komponente."
   Invalid Media URL: "Vigane meedia URL"
   Mark As Fully Watched: Märgi täielikult vaadatuks
   AI-generated video summary: "Tehisintellekti loodud video kokkuvõte"
@@ -2452,7 +2452,7 @@ Tooltips:
     Rate Videos: "Näitab videotel ja postitustel meeldimise ja mittemeeldimise nuppe. Sinu hinnangu näitamiseks otsitakse iga avatud video sinu kontoga YouTube'ist üles, nii et YouTube saab teada, milliseid videoid sa avad, isegi kui neid sinu vaatamisajalukku ei lisata. Postituste hinnanguid ei otsita, seega näidatakse ainult neid, mille sa siin annad."
   General Settings:
     Invidious Instance Credentials: 'Vajalik ainult siis, kui instants küsib kasutajanime ja parooli. Need salvestatakse ainult selles seadmes ja saadetakse ainult sellele instantsile.'
-    Reply Notifications: "OpenTubeX kontrollib sinu jälgitavaid kommentaare uute vastuste suhtes. Samuti annab see teada, kui autor annab mõnele sinu kommentaarile südame. Kommentaari jälgitakse seni, kuni möödub 30 päeva ilma uute vastuste, südamete või sinu avamiseta. Korraga saab jälgida kuni 50 kommentaari, nii et uute jälgimisel lõpetatakse kõige kauem tegevuseta olnud kommentaaride jälgimine. Jälgi mis tahes kommentaari selle kõrval oleva kellanupuga."
+    Reply Notifications: "Malik-Tube kontrollib sinu jälgitavaid kommentaare uute vastuste suhtes. Samuti annab see teada, kui autor annab mõnele sinu kommentaarile südame. Kommentaari jälgitakse seni, kuni möödub 30 päeva ilma uute vastuste, südamete või sinu avamiseta. Korraga saab jälgida kuni 50 kommentaari, nii et uute jälgimisel lõpetatakse kõige kauem tegevuseta olnud kommentaaride jälgimine. Jälgi mis tahes kommentaari selle kõrval oleva kellanupuga."
     Built-in Streams: |
       Automaatne esitab enamikku videoid YouTube'i visionOS-i kliendi kaudu, mis käivitub kiiremini ja toetab automaatset kvaliteeti. Otseülekanded ja videod, mida see esitada ei saa, kasutavad SABR-i.
       Ainult SABR kasutab alati YouTube'i veebiklienti, mis käivitub aeglasemalt ja millel pole automaatset kvaliteeti.
@@ -2464,13 +2464,13 @@ Tooltips:
       VP9: tõhususe ja ühilduvuse tasakaal, tavaliselt saadaval kuni kõrgeima eraldusvõimeni.
       H.264: peaaegu igas seadmes kõige kergemini dekodeeritav, kuid kasutab rohkem andmeid ja piirdub tavaliselt 1080p-ga.
       Muudatused rakenduvad järgmisele videole. Kui eelistatud koodek pole saadaval, kasutatakse teist.
-    Always Use Backup Media Server: "Voogedastab videoid YouTube'i nimetatud varuserverist määratud serveri asemel, näiteks kui sinu internetiteenuse pakkuja vahemälu on sageli aeglane. Muidu vahetab OpenTubeX serverit ainult siis, kui määratud server ei vasta."
+    Always Use Backup Media Server: "Voogedastab videoid YouTube'i nimetatud varuserverist määratud serveri asemel, näiteks kui sinu internetiteenuse pakkuja vahemälu on sageli aeglane. Muidu vahetab Malik-Tube serverit ainult siis, kui määratud server ei vasta."
     Automatically switch stream extraction methods: "Proovi yt-dlp-d, kui sisseehitatud taasesitus ebaõnnestub, või sisseehitatud taasesitust, kui yt-dlp ebaõnnestub."
     Enable Tabs: "Praegune leht jääb avatuks. Muud kaardid säilitatakse rakenduse taaskäivitamiseni; nende taastamiseks luba kaardid uuesti."
     Data Saver Thumbnails: "Kasuta väiksema eraldusvõimega pisipilte, et vähendada andmekasutust."
     Use AI Translation Completions: Täida inimeste tehtud tõlgete lüngad tehisaru loodud tekstiga. Inimeste tehtud tõlkeid eelistatakse alati.
     Stream Extraction Method: |
-      Vali, kuidas OpenTubeX videovooge hangib. Valimise korral peab yt-dlp olema saadaval.
+      Vali, kuidas Malik-Tube videovooge hangib. Valimise korral peab yt-dlp olema saadaval.
       yt-dlp kasutamisel võib videote käivitumine kauem aega võtta.
     Avoid translation: |
       Keela YouTube'i video pealkirja, kirjelduse ja peatükkide automaattõlge.
@@ -2479,18 +2479,18 @@ Tooltips:
       vähendada rakenduse töökindlust.
     Show Thumbnail Previews: Kuva videote pisipiltidele kursori viimisel animeeritud eelvaated.
     Startup Behavior: |
-      Vali, mida OpenTubeX käivitumisel teeb.
+      Vali, mida Malik-Tube käivitumisel teeb.
       Kõigi vahelehtede laadimine taastab kohe kõik salvestatud vahelehed, kuid taustal olevatel vahelehtedel ei käivitata videoid automaatselt.
-      Varem laaditud vahelehtede laadimine laadib uuesti vahelehed, mis olid OpenTubeX-i sulgemisel laaditud, ja jätab teised laadimata.
+      Varem laaditud vahelehtede laadimine laadib uuesti vahelehed, mis olid Malik-Tube-i sulgemisel laaditud, ja jätab teised laadimata.
       Viimati aktiivse vahelehe laadimine taastab eelmise seansi nii, et teised vahelehed on avatud, kuid laadimata; need laaditakse klõpsamisel.
       Tühja seansiga alustamine jätab salvestatud vahelehed vahele ja avab uue akna.
-    Remember Tab Navigation History: Iga vahelehe edasi- ja tagasiliikumise ajalugu salvestatakse ning taastatakse OpenTubeX-i taaskäivitamisel.
-    Yattee Server: Server, millel töötab yattee-server ja kust OpenTubeX laadib videoid, kanaleid, esitusloendeid ja otsingutulemusi. Kasutajanimi ja salasõna salvestatakse ainult selles seadmes.
+    Remember Tab Navigation History: Iga vahelehe edasi- ja tagasiliikumise ajalugu salvestatakse ning taastatakse Malik-Tube-i taaskäivitamisel.
+    Yattee Server: Server, millel töötab yattee-server ja kust Malik-Tube laadib videoid, kanaleid, esitusloendeid ja otsingutulemusi. Kasutajanimi ja salasõna salvestatakse ainult selles seadmes.
     Proxy Videos Through Yattee Server: Edastab video- ja helivood serveri kaudu. Jäta see sisse lülitatuks, kui server just ei kasuta sinuga sama internetiühendust, sest YouTube edastab vooge ainult aadressile, mis neid küsis. Pisipildid laaditakse alati otse YouTube'ist.
-    Notifications: Vali, kuidas OpenTubeX sind otseülekannetest, uutest üleslaadimistest ja automaatsetest allalaadimistest teavitab. Valikuga Süsteem ja rakenduses ilmuvad teavitused OpenTubeXis selle kasutamise ajal, muidu süsteemiteavitustena, ja kell hoiab neid alles. Väljas peidab ka teavituste valikud.
+    Notifications: Vali, kuidas Malik-Tube sind otseülekannetest, uutest üleslaadimistest ja automaatsetest allalaadimistest teavitab. Valikuga Süsteem ja rakenduses ilmuvad teavitused Malik-Tubeis selle kasutamise ajal, muidu süsteemiteavitustena, ja kell hoiab neid alles. Väljas peidab ka teavituste valikud.
     Ignore System Haptics Setting: Vibreeri pikkadel vajutustel ja žestidel isegi siis, kui puutetagasiside on Androidi seadetes välja lülitatud.
   Proxy Settings:
-    IP Block Recovery Script Path: Skriptifaili asukoht, mida kasutatakse IP-blokeeringu tuvastamisel. OpenTubeX ootab skripti lõppemist ja laadib seejärel video uuesti. Kui varumeetod on lubatud, käivitatakse skript ainult siis, kui ka varumeetod nurjub.
+    IP Block Recovery Script Path: Skriptifaili asukoht, mida kasutatakse IP-blokeeringu tuvastamisel. Malik-Tube ootab skripti lõppemist ja laadib seejärel video uuesti. Kui varumeetod on lubatud, käivitatakse skript ainult siis, kui ka varumeetod nurjub.
   Player Settings:
     Rewind on Resume: "Hüppab peatatud video jätkamisel nii mitu sekundit tagasi, et saaksid viimaseid hetki uuesti näha. Väljalülitamiseks määra 0."
     Minimum Pause Before Rewinding: "Kerib tagasi ainult siis, kui video oli vähemalt nii kaua peatatud. Iga pausi järel tagasikerimiseks määra 0."
@@ -2530,17 +2530,17 @@ Tooltips:
     Concurrent Downloads: Korraga töötavate yt-dlp tööde suurim arv.
     Bandwidth Limit: Piirab järjekorra kogu edastuskiirust, jagades selle piirangu samaaegsete tööde vahel. Piirangu eemaldamiseks sisesta 0.
   External Software Settings:
-    yt-dlp Source: OpenTubeX võib kasutada süsteemi paigaldatud yt-dlp-d või laadida alla ja hallata oma yt-dlp koopiat, mida hoitakse kasutajaandmete kaustas.
-    yt-dlp Channel: Vali, millise yt-dlp väljalaskekanali OpenTubeX alla laadib ja haldab. Enamikule kasutajatele on soovitatav Stable.
-    FFmpeg Source: OpenTubeX võib kasutada süsteemi paigaldatud FFmpegi ja FFprobe'i või laadida alla ning hallata oma staatilisi järke, mida hoitakse kasutajaandmete kaustas.
+    yt-dlp Source: Malik-Tube võib kasutada süsteemi paigaldatud yt-dlp-d või laadida alla ja hallata oma yt-dlp koopiat, mida hoitakse kasutajaandmete kaustas.
+    yt-dlp Channel: Vali, millise yt-dlp väljalaskekanali Malik-Tube alla laadib ja haldab. Enamikule kasutajatele on soovitatav Stable.
+    FFmpeg Source: Malik-Tube võib kasutada süsteemi paigaldatud FFmpegi ja FFprobe'i või laadida alla ning hallata oma staatilisi järke, mida hoitakse kasutajaandmete kaustas.
     Managed Tool Updates: Vali, kas hallatavaid tööriistu uuendatakse automaatselt, enne uuendamist küsitakse luba või uuendatakse ainult käsitsi uuendamise nuppude kaudu. Puuduvad tööriistad laaditakse vajaduse korral siiski alla.
-    yt-dlp Executable Path: Vaikimisi eeldab OpenTubeX, et yt-dlp leitakse keskkonnamuutuja PATH kaudu. Vajaduse korral saab siin määrata kohandatud asukoha.
+    yt-dlp Executable Path: Vaikimisi eeldab Malik-Tube, et yt-dlp leitakse keskkonnamuutuja PATH kaudu. Vajaduse korral saab siin määrata kohandatud asukoha.
     Cookie Source: Vali, kas yt-dlp loeb autentitud esitamiseks Netscape'i küpsisefaili või paigaldatud brauseri küpsiseid.
     Cookie File: Vali autentitud esitamiseks Netscape'i vormingus küpsisefail.
-    Browser for Cookies: Brauseritugi tuvastatakse valitud yt-dlp täitmisfailist. Autenditud esituse taotlemisel käsib OpenTubeX yt-dlp-l sellest brauserist küpsiseid lugeda.
+    Browser for Cookies: Brauseritugi tuvastatakse valitud yt-dlp täitmisfailist. Autenditud esituse taotlemisel käsib Malik-Tube yt-dlp-l sellest brauserist küpsiseid lugeda.
     Browser Profile: Valikuline brauseriprofiili nimi või kaust. Viimati kasutatud profiili valimiseks jäta väli tühjaks.
     Use Cookies For: Vali, milleks yt-dlp seadistatud küpsiseid kasutab. Esitus kasutab neid alati, kui yt-dlp voogusid hangib, ilma et voo eraldamise meetodiks muutuks yt-dlp. Kui yt-dlp on valitud, võivad saada kättesaadavaks ainult kontoga kasutatavad vormingud, sealhulgas YouTube Premiumi täiustatud bitikiirus, kui kontol on sellele juurdepääs. Subtiitrid hõlmavad ka automaatseid tõlkeid.
-    FFmpeg Executable Path: FFmpeg on vajalik eraldi video- ja helivoogude ühendamiseks ning heli teisendamiseks. Vaikimisi eeldab OpenTubeX, et FFmpeg leitakse keskkonnamuutuja PATH kaudu. Vajaduse korral saab siin määrata kohandatud asukoha.
+    FFmpeg Executable Path: FFmpeg on vajalik eraldi video- ja helivoogude ühendamiseks ning heli teisendamiseks. Vaikimisi eeldab Malik-Tube, et FFmpeg leitakse keskkonnamuutuja PATH kaudu. Vajaduse korral saab siin määrata kohandatud asukoha.
   Distraction Free Settings:
     Hide Watched in Search and Recommendations: "Peidab vaadatud videod otsingutulemustest, vaatamislehe jaotisest Järgmisena ja avalehe YouTube’i soovitustest. Automaatesitus jätab need samuti vahele."
     Hide Playlist Stats: Peidab esitusloendite lehtedel videote arvu, vaatamiste arvu, viimase uuendamise kuupäeva ja kogukestuse.
@@ -2556,20 +2556,20 @@ Tooltips:
     Blocked Items: Peida eemaldab videod, esitusloendid ja kanalid, mis vastavad allolevatele loenditele. Hägusta näitab neid hägusana, kuni sa need avad. Näita eirab loendeid.
   Subscription Settings:
     Refresh These Feeds Together: "Kui värskendad üht märgitud voogu, värskendatakse teisi märgitud vooge kohe pärast seda. Automaatsed värskendused järgivad endiselt iga voo enda intervalli."
-    Fetch Feed on Startup: Kui see on lubatud, hangib OpenTubeX tellimuste voo automaatselt käivitumisel ja uue akna avamisel.
+    Fetch Feed on Startup: Kui see on lubatud, hangib Malik-Tube tellimuste voo automaatselt käivitumisel ja uue akna avamisel.
     Show New Content Feed: Kuvab vahelehe Uus, mis sisaldab tellimuste voo üksusi, mida eelmise hankimise ajal polnud.
     Enable RSS Feeds: Kuvab tellimuste lehel RSS-vahekaardi RSS- või Atom-voogude üksustega, et saaksid jälgida teiste platvormide sisuloojaid. Selle üksused avatakse yt-dlp abil.
     Show New Content Indicators: Kuvab väikese punkti nende tellimuste voo üksuste kõrval, mida eelmise hankimise ajal polnud.
     Show Scheduled Live Streams / Premieres First: Hoiab eelseisvad otseülekanded ja esilinastused tellimuste voo alguses. Kui see on välja lülitatud, jäävad need ülekande alguseni oma väljakuulutamise kohale. Olemasolevate ajastatud kirjete väljakuulutamise kuupäevade hankimiseks värskenda pärast väljalülitamist üks kord tellimuste voogu.
-    Auto Refresh Interval: "Kui tihti OpenTubeX rakenduse töötamise ajal tellimuste voogu automaatselt värskendab. Androidis värskendab nullist erinev intervall voogu ka siis, kui rakendus on suletud."
-    Refresh Subscriptions While App Is Closed: "Värskendab vooge valitud seadistustega. Arvutis jääb OpenTubeX süsteemisalve kuni väljumiseni. Android määrab taustavärskenduste aja."
-    Notify About New Uploads: Kuvab selles seadmes süsteemiteavitusi kanalite kohta, mille teavitused oled nende tellimuse seadetes sisse lülitanud. OpenTubeX kontrollib uut sisu tellimuste värskendamisel, seega vali automaatse värskendamise intervall. Et saada teavitusi ka siis, kui rakendus on suletud, luba ka värskendamine suletud rakenduse korral.
-    RSS Feeds Auto Refresh Interval: Kui sageli OpenTubeX sinu RSS-voogusid automaatselt värskendab, kui rakendus on avatud.
+    Auto Refresh Interval: "Kui tihti Malik-Tube rakenduse töötamise ajal tellimuste voogu automaatselt värskendab. Androidis värskendab nullist erinev intervall voogu ka siis, kui rakendus on suletud."
+    Refresh Subscriptions While App Is Closed: "Värskendab vooge valitud seadistustega. Arvutis jääb Malik-Tube süsteemisalve kuni väljumiseni. Android määrab taustavärskenduste aja."
+    Notify About New Uploads: Kuvab selles seadmes süsteemiteavitusi kanalite kohta, mille teavitused oled nende tellimuse seadetes sisse lülitanud. Malik-Tube kontrollib uut sisu tellimuste värskendamisel, seega vali automaatse värskendamise intervall. Et saada teavitusi ka siis, kui rakendus on suletud, luba ka värskendamine suletud rakenduse korral.
+    RSS Feeds Auto Refresh Interval: Kui sageli Malik-Tube sinu RSS-voogusid automaatselt värskendab, kui rakendus on avatud.
     Faster Subscription Refresh: "Kontrollib esmalt iga kanali RSS-voogu ja laadib videod, Shorts'id ja otseülekanded ainult uute üleslaadimistega kanalitest. Automaatsed värskendused jätavad vahele ka kanalid, mis laaditi viimase 10 minuti jooksul. Uute üleslaadimisteta kanalite puhul uuenevad vaatamiste arvud, eemaldatud videod ja muudetud pealkirjad vaid iga mõne tunni tagant ning uued üleslaadimised võivad ilmuda hiljem, kui RSS-voog jääb maha. Invidiouse API-ga pole saadaval."
     Show Collaborations From Other Channels: "Näitab ka videoid, mille tellitud kanalid tegid koos teise kanaliga, kes need üles laadis. YouTube näitab neid ainult kanali avalehe vahekaardil, seega kontrollib videote värskendus kõige rohkem mõnda kanalit ja uute ilmumine võib võtta päeva või kauem. Leitakse ainult seal näidatud uusimad koostööd, mõned kanalid ei näita ühtegi ja nende avaldamiskuupäevad on ligikaudsed. Pole Invidiouse API-ga saadaval."
-    Platforms Auto Refresh Interval: Kui sageli OpenTubeX kanaleid, mida sa teistel platvormidel jälgid, automaatselt värskendab, kui rakendus on avatud.
+    Platforms Auto Refresh Interval: Kui sageli Malik-Tube kanaleid, mida sa teistel platvormidel jälgid, automaatselt värskendab, kui rakendus on avatud.
     Enable Twitch Page: Võimaldab avada Twitchi lehe navigeerimisest ja käsupaletist. Seal saad sirvida populaarseid kategooriaid ja otsekanaleid ning otsida Twitchist.
-    Twitch Notify When Live: Teavitab sind, kui mõni sinu jälgitavatest Twitchi kanalitest alustab ülekannet. OpenTubeX kontrollib iga paari minuti järel, kui see on avatud, ja ka siis, kui see on suletud, kui see siis tellimusi värskendab.
+    Twitch Notify When Live: Teavitab sind, kui mõni sinu jälgitavatest Twitchi kanalitest alustab ülekannet. Malik-Tube kontrollib iga paari minuti järel, kui see on avatud, ja ka siis, kui see on suletud, kui see siis tellimusi värskendab.
   Theme Settings:
     Toggle Playback With Tab Icon: Klõps esitatava või peatatud videoga vahekaardi ikoonil peatab või jätkab video, ilma et vahekaardile lülitutaks.
     Only Show Important Notifications: Peidab rakendusesisesed teavitused, mis ainult kinnitavad toimingut või teatavad olekust, sealhulgas need, mis pakuvad valikut Võta tagasi. Vead, hoiatused, teie seadistatud meeldetuletused ja otsust nõudvad teavitused, nagu värskendusviibad, kuvatakse endiselt. Taustatoimingute edenemine, näiteks tellimuste värskendamine, kuvatakse teavituse asemel üldisel edenemisribal. Süsteemiteavitusi see ei mõjuta.
@@ -2819,12 +2819,12 @@ App Icon:
   Title: "Rakenduse ikoon"
   Error: "Rakenduse ikooni ei saanud laadida ega muuta"
   Running Only Hint: "Kehtib avatud akende kohta. Dokk, paneel või käivitaja võivad jätkuvalt näidata algset ikooni."
-  Windows Hint: "Muudab ka OpenTubeX-i otseteid. Tegumiribale kinnitatud ikoonid uuenevad pärast väljalogimist või Windowsi taaskäivitamist."
+  Windows Hint: "Muudab ka Malik-Tube-i otseteid. Tegumiribale kinnitatud ikoonid uuenevad pärast väljalogimist või Windowsi taaskäivitamist."
 
 App Lock:
   Title: "Rakenduse lukk"
   Enable: "Nõua ekraanilukku"
-  Enable Tooltip: "Küsib OpenTubeX-i naasmisel sõrmejälge, nägu, PIN-koodi, mustrit või parooli. Androidi versioonis 13 ja uuemas ei näita hiljutiste rakenduste vaade ka rakenduse eelvaadet."
+  Enable Tooltip: "Küsib Malik-Tube-i naasmisel sõrmejälge, nägu, PIN-koodi, mustrit või parooli. Androidi versioonis 13 ja uuemas ei näita hiljutiste rakenduste vaade ka rakenduse eelvaadet."
   Lock After: "Lukusta pärast"
   Immediately: "Kohe"
   1 Minute: "1 minut"
@@ -2833,9 +2833,9 @@ App Lock:
   1 Hour: "1 tund"
   Unavailable: "Rakenduse luku kasutamiseks seadke Androidi seadetes ekraanilukk."
   Error: "Rakenduse lukku ei saanud muuta"
-  Locked: "OpenTubeX on lukus"
+  Locked: "Malik-Tube on lukus"
   Unlock: "Ava lukk"
-  Prompt Title: "OpenTubeX-i avamine"
+  Prompt Title: "Malik-Tube-i avamine"
 
 Tray:
   Hide All Windows: "Peida kõik aknad"
@@ -2890,11 +2890,11 @@ Search Filters:
 Storage Startup Error:
   Title: "Rakenduse andmeid ei saanud laadida"
   Message: "Vabasta seadmes salvestusruumi ja proovi uuesti. Sünkroonimine on peatatud, kuni andmed on laaditud."
-  Web Message: "Kui OpenTubeX on avatud teisel vahekaardil, sulge see ja proovi uuesti."
-  Insecure Web Message: "OpenTubeX saab sinu andmeid salvestada ainult siis, kui see on avatud HTTPS-i kaudu või localhostis. Ava see aadress hoopis https:// abil."
+  Web Message: "Kui Malik-Tube on avatud teisel vahekaardil, sulge see ja proovi uuesti."
+  Insecure Web Message: "Malik-Tube saab sinu andmeid salvestada ainult siis, kui see on avatud HTTPS-i kaudu või localhostis. Ava see aadress hoopis https:// abil."
   Retry: "Proovi uuesti"
-  In Use Title: "OpenTubeX on avatud teisel vahekaardil"
-  In Use Message: "OpenTubeXi saab korraga kasutada ainult ühel vahekaardil. Kui kasutad seda siin, suletakse see teisel vahekaardil."
+  In Use Title: "Malik-Tube on avatud teisel vahekaardil"
+  In Use Message: "Malik-Tubei saab korraga kasutada ainult ühel vahekaardil. Kui kasutad seda siin, suletakse see teisel vahekaardil."
   Use Here: "Kasuta siin"
 Search Bar:
   Use Suggestion: Kasuta soovitust
@@ -2922,12 +2922,12 @@ Installer:
   Create Desktop Shortcut: Loo töölauale otsetee
 Older Version Changes:
   Title: "Muudatused vanemast versioonist"
-  Message: "OpenTubeXi vanemas versioonis tehtud muudatused rakendati sinu kogule."
+  Message: "Malik-Tubei vanemas versioonis tehtud muudatused rakendati sinu kogule."
   Detail: "Kui üksust muudeti mõlemas versioonis, säilitati vanema versiooni muudatus. Sinu varasema kogu varukoopia on sinu profiilikaustas."
 Library Format Changed:
   Title: "Kogu viidi uude vormingusse"
   Message: "Sinu kogu kasutab nüüd uut salvestusvormingut."
-  Detail: "OpenTubeXi vanemad versioonid saavad sinu kogu endiselt avada, kuid näitavad seda sellisena, nagu see oli enne seda uuendust. Vanemas versioonis tehtud muudatused lisatakse, kui naased selle versiooni juurde."
+  Detail: "Malik-Tubei vanemad versioonid saavad sinu kogu endiselt avada, kuid näitavad seda sellisena, nagu see oli enne seda uuendust. Vanemas versioonis tehtud muudatused lisatakse, kui naased selle versiooni juurde."
 Invidious Fallback Warning: "See päring läheb sinu seadistatud Invidiousi serverist mööda ja ühendub otse YouTube’iga, avaldades sinu IP-aadressi."
 Automatically unloaded to free memory: "Mälu vabastamiseks automaatselt maha laaditud"
 Home Widgets:
@@ -2973,7 +2973,7 @@ Yattee Server:
   Errors:
     Invalid credentials: Yattee server lükkas kasutajanime või salasõna tagasi. Kontrolli neid jaotises Seadistused → Täpsemad seaded.
     Rate limited: Liiga paljude ebaõnnestunud katsete tõttu blokeerib Yattee server sisselogimised. Proovi hiljem uuesti.
-    Streams not relayed: Yattee server ei edastanud selle video vooge. Kuni videod puhverdatakse serveri kaudu, ei loo OpenTubeX otseühendust YouTube'iga.
+    Streams not relayed: Yattee server ei edastanud selle video vooge. Kuni videod puhverdatakse serveri kaudu, ei loo Malik-Tube otseühendust YouTube'iga.
     Not configured: Sisesta oma Yattee serveri URL jaotises Seadistused → Täpsemad seaded.
     HTTPS required: Android saab esitada videoid ainult Yattee serveritest, mis kasutavad HTTPS-i.
     Streams unavailable: Selle video vooge ei õnnestunud Yattee serverist laadida. Kontrolli serverit nupuga „Testi ühendust“ jaotises Seadistused → Täpsemad seaded.

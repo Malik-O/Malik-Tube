@@ -317,7 +317,7 @@ Settings:
     Disable Smooth Scrolling: ''
     UI Scale: ''
     Hide Side Bar Labels: ''
-    Hide OpenTubeX Header Logo: ''
+    Hide Malik-Tube Header Logo: ''
     Base Theme:
       Base Theme: ''
       Black: ''
@@ -588,7 +588,7 @@ Settings:
     Search history file: ''
     Settings File: ''
     Export Subscriptions: ''
-    Export OpenTubeX: ''
+    Export Malik-Tube: ''
     Export YouTube: ''
     Export NewPipe: ''
     Import History: ''
@@ -685,7 +685,7 @@ About:
   Downloads / Changelog: ''
   GitHub releases: ''
   Help: ''
-  OpenTubeX Wiki: ''
+  Malik-Tube Wiki: ''
   FAQ: ''
   Discussions: ''
   Report a problem: ''
@@ -698,7 +698,7 @@ About:
   room rules: ''
   Translate: ''
   Credits: ''
-  OpenTubeX is made possible by {creditsPageLink}: ''
+  Malik-Tube is made possible by {creditsPageLink}: ''
   these people and projects: ''
   Donate: ''
 
@@ -754,7 +754,7 @@ Channel:
   Your search results have returned 0 results: ''
   This channel does not exist: ''
   This channel does not allow searching: ''
-  This channel is age-restricted and currently cannot be viewed in OpenTubeX.: ''
+  This channel is age-restricted and currently cannot be viewed in Malik-Tube.: ''
   Channel Tabs: ''
   View All: ''
   Videos:
@@ -804,7 +804,7 @@ Channel:
     View Full Post: ''
     Reveal Answers: ''
     Hide Answers: ''
-    Video hidden by OpenTubeX: ''
+    Video hidden by Malik-Tube: ''
 Video:
   IP block: ''
   MembersOnly: ''

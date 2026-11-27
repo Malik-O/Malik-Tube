@@ -137,7 +137,7 @@ export const SYNC_SETTING_LABELS = {
   hideEndScreenAnnotations: 'Settings.Distraction Free Settings.Hide End-Screen Annotations',
   hideEndScreenRecommendations: 'Settings.Distraction Free Settings.Hide End-Screen Recommendations',
   hideFeaturedChannels: 'Settings.Distraction Free Settings.Hide Featured Channels',
-  hideHeaderLogo: 'Settings.Theme Settings.Hide OpenTubeX Header Logo',
+  hideHeaderLogo: 'Settings.Theme Settings.Hide Malik-Tube Header Logo',
   hideHeaderSyncIndicator: 'Settings.Distraction Free Settings.Hide Header Sync Indicator',
   grayscaleMode: 'Settings.Distraction Free Settings.Digital Wellbeing.Grayscale',
   grayscaleScope: 'Settings.Distraction Free Settings.Digital Wellbeing.Apply Grayscale To',

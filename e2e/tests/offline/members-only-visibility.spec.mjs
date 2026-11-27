@@ -113,7 +113,7 @@ test.describe('community post attachments', () => {
     await page.locator('[data-subscription-feed-tab="posts"]').click()
 
     const post = page.locator('.ft-list-post').filter({ hasText: 'Watch the members video' })
-    await expect(post.locator('.hiddenVideo')).toHaveText('[Members-only video hidden by OpenTubeX]')
+    await expect(post.locator('.hiddenVideo')).toHaveText('[Members-only video hidden by Malik-Tube]')
     await expect(post.getByText('Attached members video')).toHaveCount(0)
 
     await page.evaluate(channelId => window.$store.dispatch('updateChannelSettings', {
@@ -122,7 +122,7 @@ test.describe('community post attachments', () => {
     await expect(post.getByText('Attached members video')).toBeVisible()
 
     await page.evaluate(() => window.$store.dispatch('updateForbiddenTitles', JSON.stringify(['attached'])))
-    await expect(post.locator('.hiddenVideo')).toHaveText('[Video hidden by OpenTubeX because its title contains hidden text]')
+    await expect(post.locator('.hiddenVideo')).toHaveText('[Video hidden by Malik-Tube because its title contains hidden text]')
     await expect(post.getByText('Attached members video')).toHaveCount(0)
   })
 })

@@ -35,8 +35,8 @@ App Menu:
 Close Confirmation:
   Background Sync Warning: Išėjus bus sustabdytas prenumeratų atnaujinimas fone.
   Hide Window: Slėpti langą
-  Title: Išeiti iš OpenTubeX?
-  Message: Ar tikrai norite išeiti iš OpenTubeX?
+  Title: Išeiti iš Malik-Tube?
+  Message: Ar tikrai norite išeiti iš Malik-Tube?
   Quit: Išeiti
   Never Ask Again: Daugiau neklausti
 Close Window Confirmation:
@@ -258,7 +258,7 @@ Subscriptions:
     Invalid Feed URL: Įveskite žiniatinklio adresą, prasidedantį http:// arba https://.
     Feed Already Followed: Jūs jau stebite šį sklaidos kanalą.
     Feed Could Not Be Loaded: Nepavyko įkelti sklaidos kanalo. Patikrinkite, ar adresas nurodo į RSS arba Atom sklaidos kanalą.
-    Feed Requires Browser Check: Ši svetainė reikalauja naršyklės patikros, kurios OpenTubeX negali atlikti. Šiam srautui išbandykite kitą adresą arba kitą RSSHub serverį.
+    Feed Requires Browser Check: Ši svetainė reikalauja naršyklės patikros, kurios Malik-Tube negali atlikti. Šiam srautui išbandykite kitą adresą arba kitą RSSHub serverį.
     Refresh Errors: Nepavyko atnaujinti {count} sklaidos kanalo. | Nepavyko atnaujinti {count} sklaidos kanalų. | Nepavyko atnaujinti {count} sklaidos kanalų.
     Description: Pridėkite RSS arba Atom sklaidos kanalą, kad galėtumėte stebėti kūrėjus kitose platformose. {rssHub} serveriai teikia sklaidos kanalus daugeliui svetainių, pavyzdžiui, Twitch.
     Empty Items: Jūsų sklaidos kanaluose šiuo metu nėra jokių elementų.
@@ -509,8 +509,8 @@ Settings:
   YouTube Account Settings:
     Watch Posted Comments: "Stebėti atsakymus į mano paskelbtus komentarus"
     YouTube Account Settings: "YouTube paskyra"
-    Unofficial App Warning: "OpenTubeX nėra oficiali YouTube programa. Prisijungus tai, ką čia darote, susiejama su jūsų Google paskyra, o Google gali apriboti arba užblokuoti paskyras, kurios naudoja neoficialias programas. Prisijunkite tik su paskyra, kurios netekti jums nebūtų gaila."
-    Sign In Explanation: "OpenTubeX prisijungia kaip TV programėlė: prisijungimą patvirtinate Google svetainėje, o OpenTubeX niekada nemato jūsų slaptažodžio. Prisijungimas lieka šiame įrenginyje ir nėra sinchronizuojamas ar įtraukiamas į atsargines kopijas."
+    Unofficial App Warning: "Malik-Tube nėra oficiali YouTube programa. Prisijungus tai, ką čia darote, susiejama su jūsų Google paskyra, o Google gali apriboti arba užblokuoti paskyras, kurios naudoja neoficialias programas. Prisijunkite tik su paskyra, kurios netekti jums nebūtų gaila."
+    Sign In Explanation: "Malik-Tube prisijungia kaip TV programėlė: prisijungimą patvirtinate Google svetainėje, o Malik-Tube niekada nemato jūsų slaptažodžio. Prisijungimas lieka šiame įrenginyje ir nėra sinchronizuojamas ar įtraukiamas į atsargines kopijas."
     Sign In: "Prisijungti"
     Sign In Anyway: "Vis tiek prisijungti"
     Sign Out: "Atsijungti"
@@ -553,7 +553,7 @@ Settings:
     Sync Failed: "Nepavyko sinchronizuoti su YouTube: {error}"
   Diagnostics:
     Diagnostics: Diagnostika
-    Description: Kol diagnostikos žurnalas įjungtas, OpenTubeX laiko naujausius žurnalo pranešimus atmintyje, kad galėtumėte juos pridėti prie pranešimų apie klaidas. Jis niekada jų neišsaugo ir nesiunčia pats, o išjungus žurnalą jie ištrinami. Ataskaitose nėra slapukų, prieigos raktų, IP adresų ir URL parametrų, tačiau jose gali būti jūsų paleistų vaizdo įrašų ID, todėl prieš dalindamiesi ataskaita ją peržiūrėkite.
+    Description: Kol diagnostikos žurnalas įjungtas, Malik-Tube laiko naujausius žurnalo pranešimus atmintyje, kad galėtumėte juos pridėti prie pranešimų apie klaidas. Jis niekada jų neišsaugo ir nesiunčia pats, o išjungus žurnalą jie ištrinami. Ataskaitose nėra slapukų, prieigos raktų, IP adresų ir URL parametrų, tačiau jose gali būti jūsų paleistų vaizdo įrašų ID, todėl prieš dalindamiesi ataskaita ją peržiūrėkite.
     Enable Logging: Įjungti diagnostikos žurnalą
     Copy Report: Kopijuoti ataskaitą
     Save Report: Išsaugoti ataskaitą
@@ -696,13 +696,13 @@ Settings:
       Built-in: Integruotas
     Confirm Before: Prašyti patvirtinti prieš…
     Confirmation Options:
-      Closing App: Užveriant „OpenTubeX“
+      Closing App: Užveriant „Malik-Tube“
       Closing Window: Užveriant langą su keliais skirtukais
       Closing Tabs: Užveriant kelis skirtukus
       Loading Tabs: Įkeliant kelis skirtukus
       Unloading Tabs: Iškeliant kelis skirtukus
       Refreshing All Feeds: Atnaujinant daug prenumeratų
-    Open Deep Links In New Window: „OpenTubeX“ perduotus URL atverti naujame lange
+    Open Deep Links In New Window: „Malik-Tube“ perduotus URL atverti naujame lange
     Remember Tab Navigation History: Įsiminti naršymo skirtukuose istoriją
     Auto Load Next Page:
       Label: Automatiškai įkelti kitą puslapį
@@ -771,7 +771,7 @@ Settings:
       Auto: Automatiškai
     Preferred API Backend:
       Yattee Server: Yattee serveris
-      Local API Extension Required: Žiniatinklio programa vietinę API gali naudoti tik su naršyklės plėtiniu „OpenTubeX Local API“.
+      Local API Extension Required: Žiniatinklio programa vietinę API gali naudoti tik su naršyklės plėtiniu „Malik-Tube Local API“.
       Install Local API Extension: Įdiegti plėtinį
     Yattee Server:
       Server URL: Yattee serverio URL
@@ -955,7 +955,7 @@ Settings:
       Save and Apply: Išsaugoti ir pritaikyti
       Discard Changes: Atmesti pakeitimus
       Reset Colors: Atkurti pagrindinės temos spalvas
-      Theme File: „OpenTubeX“ temos failas
+      Theme File: „Malik-Tube“ temos failas
       Theme Saved: Pasirinktinė tema išsaugota ir pritaikyta
       Theme Imported: Tema importuota į rengyklę
       Theme Exported: Tema eksportuota
@@ -1337,7 +1337,7 @@ Settings:
     Managed Tools Update Started Template: Rastas {tools} naujinys. Atsisiunčiama…
     Managed Tools Update Finished Template: Baigta atnaujinti {tools}
     Managed Tools Update Available Template: Galimas {tools} naujinys.
-    Managed Tools Update Source Notice: "OpenTubeX jį atsisiunčia tiesiai iš „GitHub“, todėl „F-Droid“ ir kitos programėlių parduotuvės jo netikrina."
+    Managed Tools Update Source Notice: "Malik-Tube jį atsisiunčia tiesiai iš „GitHub“, todėl „F-Droid“ ir kitos programėlių parduotuvės jo netikrina."
     Update Managed Tools: Atnaujinti
     Managed Tools Download Error Template: 'Nepavyko atsisiųsti valdomų įrankių: {errors}'
     Download Folder: Atsisiuntimų aplankas
@@ -1383,10 +1383,10 @@ Settings:
     yt-dlp Channel: yt-dlp kanalas
     Sources:
       System: Sistemos (PATH arba pasirinktinis kelias)
-      Managed: Valdo OpenTubeX
+      Managed: Valdo Malik-Tube
     Detected Version Template: 'Aptikta yt-dlp versija: {version}'
     Managed Not Downloaded: yt-dlp dar neatsisiųsta. Norėdami atsisiųsti, spustelėkite toliau esantį mygtuką.
-    System yt-dlp Missing Warning: Sistemoje nerasta yt-dlp. Įdiekite ją, toliau nurodykite pasirinktinį kelią arba kaip šaltinį pasirinkite „Valdo OpenTubeX“.
+    System yt-dlp Missing Warning: Sistemoje nerasta yt-dlp. Įdiekite ją, toliau nurodykite pasirinktinį kelią arba kaip šaltinį pasirinkite „Valdo Malik-Tube“.
     Download yt-dlp: Atsisiųsti yt-dlp
     Update yt-dlp: Atnaujinti yt-dlp
     Checking yt-dlp: Tikrinama yt-dlp…
@@ -1397,14 +1397,14 @@ Settings:
     Detected FFmpeg Version Template: 'Aptikta FFmpeg versija: {version}'
     Detected FFmpeg and FFprobe Version Template: 'Aptikta FFmpeg/FFprobe versija: {version}'
     FFmpeg Managed Not Downloaded: FFmpeg dar neatsisiųsta. Norėdami atsisiųsti, spustelėkite toliau esantį mygtuką.
-    System FFmpeg Missing Warning: Sistemoje nerasta FFmpeg. Ji būtina vaizdo ir garso failams sujungti bei garsui konvertuoti. Įdiekite ją, toliau nurodykite pasirinktinį kelią arba kaip šaltinį pasirinkite „Valdo OpenTubeX“.
+    System FFmpeg Missing Warning: Sistemoje nerasta FFmpeg. Ji būtina vaizdo ir garso failams sujungti bei garsui konvertuoti. Įdiekite ją, toliau nurodykite pasirinktinį kelią arba kaip šaltinį pasirinkite „Valdo Malik-Tube“.
     Download FFmpeg: Atsisiųsti FFmpeg
     Update FFmpeg: Atnaujinti FFmpeg
     Checking FFmpeg: Tikrinama FFmpeg…
     Downloading FFmpeg: Atsisiunčiama FFmpeg…
     Detected FFprobe Version Template: 'Aptikta FFprobe versija: {version}'
     FFprobe Managed Not Downloaded: FFprobe dar neatsisiųsta. Norėdami ją atsisiųsti kartu su FFmpeg, spustelėkite toliau esantį mygtuką.
-    System FFprobe Missing Warning: Sistemoje nerasta FFprobe. Ji būtina medijos failams tikrinti po apdorojimo. Įdiekite ją šalia FFmpeg arba kaip šaltinį pasirinkite „Valdo OpenTubeX“.
+    System FFprobe Missing Warning: Sistemoje nerasta FFprobe. Ji būtina medijos failams tikrinti po apdorojimo. Įdiekite ją šalia FFmpeg arba kaip šaltinį pasirinkite „Valdo Malik-Tube“.
     Checking FFprobe: Tikrinama FFprobe…
     Download FFmpeg and FFprobe: Atsisiųsti FFmpeg ir FFprobe
     Update FFmpeg and FFprobe: Atnaujinti FFmpeg ir FFprobe
@@ -1444,7 +1444,7 @@ Settings:
       Playback: Atkūrimas
       Downloads: Atsisiuntimai
       Subtitles: Subtitrai
-    Restricted Playback Authentication Hint: Pagal numatytuosius nustatymus OpenTubeX perduoda šiuos slapukus yt-dlp tik tada, kai ribojamo pagal amžių arba tik nariams skirto vaizdo įrašo puslapyje pasirenkate „Bandyti naudojant sukonfigūruotus slapukus“.
+    Restricted Playback Authentication Hint: Pagal numatytuosius nustatymus Malik-Tube perduoda šiuos slapukus yt-dlp tik tada, kai ribojamo pagal amžių arba tik nariams skirto vaizdo įrašo puslapyje pasirenkate „Bandyti naudojant sukonfigūruotus slapukus“.
     Restricted Playback Authentication Warning: Naudojant yt-dlp su Google paskyra, paskyra gali būti laikinai arba visam laikui apribota.
   Privacy Settings:
     Internet Connectivity Checks: "Interneto ryšio tikrinimas"
@@ -1506,24 +1506,24 @@ Settings:
     Browser Runtime Data: Naršyklės vykdymo duomenys
     Browser Runtime Data Hint: Chromium seanso ir vietinė saugykla, slapukai, privatumo bei tinklo būsena ir strigčių failai.
     Subscription Feed Cache: Prenumeratų ir sklaidos kanalų podėlis
-    Subscription Feed Cache Description: Jame saugomi gauti prenumeruojamų kanalų vaizdo įrašai, „Shorts“, tiesioginės transliacijos ir įrašai. OpenTubeX jį atkuria kitą kartą atnaujinus kanalus.
+    Subscription Feed Cache Description: Jame saugomi gauti prenumeruojamų kanalų vaizdo įrašai, „Shorts“, tiesioginės transliacijos ir įrašai. Malik-Tube jį atkuria kitą kartą atnaujinus kanalus.
     Clear Subscription Feed Cache: Išvalyti prenumeratų ir sklaidos kanalų podėlį
     Clear Subscription Feed Cache Confirmation: Išvalyti prenumeratų ir sklaidos kanalų podėlį?
     Subscription Feed Cache Effect: Kol kanalai nebus atnaujinti, prenumeratų sklaidos kanalai gali būti tušti. Prenumeratos ir profiliai nebus pakeisti.
     Session Search Cache: Seanso paieškos podėlis
     In Memory: Atmintyje
-    Session Search Cache Description: '{count} paieška laikoma atmintyje, kad grįžimas atgal būtų spartesnis. Šis podėlis pašalinamas užvėrus OpenTubeX. | {count} paieškos laikomos atmintyje, kad grįžimas atgal būtų spartesnis. Šis podėlis pašalinamas užvėrus OpenTubeX. | {count} paieškų laikoma atmintyje, kad grįžimas atgal būtų spartesnis. Šis podėlis pašalinamas užvėrus OpenTubeX.'
+    Session Search Cache Description: '{count} paieška laikoma atmintyje, kad grįžimas atgal būtų spartesnis. Šis podėlis pašalinamas užvėrus Malik-Tube. | {count} paieškos laikomos atmintyje, kad grįžimas atgal būtų spartesnis. Šis podėlis pašalinamas užvėrus Malik-Tube. | {count} paieškų laikoma atmintyje, kad grįžimas atgal būtų spartesnis. Šis podėlis pašalinamas užvėrus Malik-Tube.'
     Clear Session Search Cache: Išvalyti seanso paieškos podėlį
     Clear Session Search Cache Confirmation: Išvalyti seanso paieškos podėlį?
     Session Search Cache Effect: Podėlyje saugomi rezultatų puslapiai bus pašalinti. Išsaugota paieškos istorija nebus pakeista.
     HTTP Cache: HTTP podėlis
-    HTTP Cache Description: Electron saugo tinklo atsakymus diske, kad kartojamas užklausas būtų galima įkelti iš naujo neatsisiunčiant tų pačių duomenų. OpenTubeX prireikus atkuria šį podėlį.
+    HTTP Cache Description: Electron saugo tinklo atsakymus diske, kad kartojamas užklausas būtų galima įkelti iš naujo neatsisiunčiant tų pačių duomenų. Malik-Tube prireikus atkuria šį podėlį.
     Managed By Electron: Valdo Electron
     Clear HTTP Cache: Išvalyti HTTP podėlį
     Clear HTTP Cache Confirmation: Išvalyti Electron HTTP podėlį?
     HTTP Cache Effect: Kol podėlis bus atkurtas, vaizdai ir kiti tinklo ištekliai vieną kartą gali būti įkeliami lėčiau.
     Tab Image Cache: Skirtukų miniatiūros ir kanalų pseudoportretai
-    Tab Image Cache Description: Jame saugomi atidarytų ir atkurtų skirtukų peržiūros vaizdai bei kanalų pseudoportretai. OpenTubeX juos atkuria naudojant skirtukus.
+    Tab Image Cache Description: Jame saugomi atidarytų ir atkurtų skirtukų peržiūros vaizdai bei kanalų pseudoportretai. Malik-Tube juos atkuria naudojant skirtukus.
     Clear Tab Image Cache: Išvalyti skirtukų vaizdų podėlį
     Clear Tab Image Cache Confirmation: Išvalyti skirtukų miniatiūras ir kanalų pseudoportretus?
     Tab Image Cache Effect: Skirtukų vaizdai gali trumpam dingti ir bus atkurti naudojant atitinkamus skirtukus.
@@ -1551,7 +1551,7 @@ Settings:
     Search History Effect: Išsaugoti ankstesnių paieškų pasiūlymai dings. Dabartinio seanso podėlis liks.
     Other User Data: Kiti naudotojo duomenys
     Other Profile Files: Kiti profilio failai
-    Other Profile Files Hint: Atsarginės kopijos, laikinieji failai ir profilio įrašai, kurių OpenTubeX dar neatpažįsta.
+    Other Profile Files Hint: Atsarginės kopijos, laikinieji failai ir profilio įrašai, kurių Malik-Tube dar neatpažįsta.
     Subscriptions And Profiles: Prenumeratos ir profiliai
     Subscriptions And Profiles Description: Čia saugomi prenumeruojami kanalai, profilių pavadinimai ir kanalų priskyrimas profiliams.
     Subscriptions And Profiles Effect: Visos prenumeratos ir papildomi profiliai bus pašalinti visam laikui. Sklaidos kanalų podėlio duomenys taip pat bus išvalyti.
@@ -1679,7 +1679,7 @@ Settings:
     Settings could not be imported: "Nepavyko importuoti nustatymų"
     Some settings could not be imported: "Nepavyko importuoti visų nustatymų (nepavyko: {failed} iš {total})"
     Scheduled backups: "Suplanuotos atsarginės kopijos"
-    Scheduled backup description: "Išsaugokite visas ZIP kopijas, kol OpenTubeX atidaryta. Praleistos kopijos kuriamos paleidžiant. Riba taikoma tik suplanuotoms kopijoms šiame aplanke."
+    Scheduled backup description: "Išsaugokite visas ZIP kopijas, kol Malik-Tube atidaryta. Praleistos kopijos kuriamos paleidžiant. Riba taikoma tik suplanuotoms kopijoms šiame aplanke."
     Choose backup folder: "Pasirinkti kopijų aplanką"
     No backup folder selected: "Nepasirinktas atsarginių kopijų aplankas"
     Enable scheduled backups: "Įjungti suplanuotas atsargines kopijas"
@@ -1736,10 +1736,10 @@ Settings:
     Setting object has insufficient data, skipping item: Nustatymo objekte nepakanka duomenų, elementas praleidžiamas
     Unknown setting key: 'Nežinomas nustatymo raktas: {key}'
     Non-transferable setting key: 'Neperkeliamas nustatymo raktas: {key}'
-    Import subscriptions formats: 'Palaikomi formatai: OpenTubeX / FreeTube (.db), YouTube Takeout (.csv, .json, .opml), NewPipe (.json), LibreTube atsarginė kopija arba FreeTube eksportas (.json)'
-    Import history formats: 'Palaikomi formatai: OpenTubeX / FreeTube (.db), YouTube Takeout (.json), LibreTube atsarginė kopija (.json)'
-    Import playlists formats: 'Palaikomi formatai: OpenTubeX / FreeTube (.db), YouTube Takeout (.csv)'
-    Import search history formats: 'Palaikomi formatai: OpenTubeX / FreeTube (.db), YouTube Takeout (.json)'
+    Import subscriptions formats: 'Palaikomi formatai: Malik-Tube / FreeTube (.db), YouTube Takeout (.csv, .json, .opml), NewPipe (.json), LibreTube atsarginė kopija arba FreeTube eksportas (.json)'
+    Import history formats: 'Palaikomi formatai: Malik-Tube / FreeTube (.db), YouTube Takeout (.json), LibreTube atsarginė kopija (.json)'
+    Import playlists formats: 'Palaikomi formatai: Malik-Tube / FreeTube (.db), YouTube Takeout (.csv)'
+    Import search history formats: 'Palaikomi formatai: Malik-Tube / FreeTube (.db), YouTube Takeout (.json)'
     Channel playback speeds: "Kanalų atkūrimo greičiai"
     Import channel playback speeds: "Importuoti kanalų atkūrimo greičius"
     Channel playback speeds file: "Kanalų atkūrimo greičių failas"
@@ -1829,7 +1829,7 @@ Settings:
     Privacy Policy: Šio serverio privatumo politika
     Enhanced Privacy Enabled: Sustiprintas privatumas įjungtas. Serveryje saugomi tik užšifruoti sinchronizavimo duomenys.
     Enhanced Privacy Unsupported: Įspėjimas — šis serveris nepalaiko sustiprinto privatumo. Sinchronizuojamus duomenis gali matyti jo operatorius.
-    Description: 'Sinchronizuokite prenumeratas, profilius, grojaraščius, žiūrėjimo istoriją ir palaikomus nustatymus su „OpenTubeX“ arba „LibreTube“ sinchronizavimo serveriu. „LibreTube“ serveriai gali nepalaikyti visų sinchronizavimo funkcijų.'
+    Description: 'Sinchronizuokite prenumeratas, profilius, grojaraščius, žiūrėjimo istoriją ir palaikomus nustatymus su „Malik-Tube“ arba „LibreTube“ sinchronizavimo serveriu. „LibreTube“ serveriai gali nepalaikyti visų sinchronizavimo funkcijų.'
     Server URL: Sinchronizavimo serverio URL
     Checking Server: Tikrinamas sinchronizavimo serveris…
     Server Unavailable: Nepavyko prisijungti prie šio sinchronizavimo serverio. Patikrinkite URL ir bandykite dar kartą.
@@ -1870,7 +1870,7 @@ Settings:
     Approve Pairing: Patvirtinti susiejimą
     Try Again: Bandyti dar kartą
     Scan Again: Nuskaityti dar kartą
-    Camera Unavailable: OpenTubeX nepavyko pasiekti kameros. Patikrinkite kameros leidimą arba įveskite susiejimo kodą rankiniu būdu.
+    Camera Unavailable: Malik-Tube nepavyko pasiekti kameros. Patikrinkite kameros leidimą arba įveskite susiejimo kodą rankiniu būdu.
     Pairing Unsupported: Šis sinchronizavimo serveris nepalaiko saugaus įrenginių susiejimo.
     Pairing Failed: Įrenginio susieti nepavyko. Bandykite dar kartą su nauju kodu.
     Pairing Request Changed: Susiejimo prašymas pasikeitė, nebegalioja arba jau buvo panaudotas. Sukurkite naują kodą.
@@ -1892,7 +1892,7 @@ Settings:
     Disconnect: Atsijungti
     Delete Account: Ištrinti sinchronizavimo paskyrą
     Delete Account Confirmation: Ištrinti sinchronizavimo paskyrą?
-    Delete Account Warning: Taip visam laikui ištrinsite sinchronizavimo paskyrą ir visus šiame serveryje saugomus duomenis. Vietiniai OpenTubeX duomenys nebus ištrinti.
+    Delete Account Warning: Taip visam laikui ištrinsite sinchronizavimo paskyrą ir visus šiame serveryje saugomus duomenis. Vietiniai Malik-Tube duomenys nebus ištrinti.
     Confirm Delete Account: Ištrinti paskyrą
     Password Required: Būtinas slaptažodis
     Account Deleted: Sinchronizavimo paskyra ištrinta
@@ -1934,11 +1934,11 @@ Settings:
     Server Update Required: "Atnaujinkite šį serverį, kad jis palaikytų šifruotą sinchronizavimą realiuoju laiku."
     Log In with Provider: 'Prisijungti per {provider}'
     Log In with Single Sign-On: 'Prisijungti vieningu prisijungimu'
-    Continue in Browser: 'Tęskite naršyklėje. OpenTubeX tęs, kai baigsite.'
+    Continue in Browser: 'Tęskite naršyklėje. Malik-Tube tęs, kai baigsite.'
     Connected with Single Sign-On: 'Prisijungta vieningu prisijungimu'
     Delete Single Sign-On Account Hint: 'Atsidarys naršyklė, kad galėtumėte patvirtinti ištrynimą savo prisijungimo teikėjo svetainėje.'
   Proxy Settings:
-    Proxy Warning: OpenTubeX neturi integruoto įgaliotojo serverio, tačiau gali prisijungti prie išorinio, pavyzdžiui, šiame kompiuteryje veikiančio Tor arba kai kurių VPN teikiamo SOCKS5 įgaliotojo serverio. Įjungę įsitikinkite, kad įgaliotasis serveris arba Tor tinkamai sukonfigūruotas, kitaip OpenTubeX negalės gauti duomenų.
+    Proxy Warning: Malik-Tube neturi integruoto įgaliotojo serverio, tačiau gali prisijungti prie išorinio, pavyzdžiui, šiame kompiuteryje veikiančio Tor arba kai kurių VPN teikiamo SOCKS5 įgaliotojo serverio. Įjungę įsitikinkite, kad įgaliotasis serveris arba Tor tinkamai sukonfigūruotas, kitaip Malik-Tube negalės gauti duomenų.
     Proxy Username: Įgaliotojo serverio naudotojo vardas
     Proxy Password: Įgaliotojo serverio slaptažodis
     IP Block Recovery Script Path: IP blokavimo atkūrimo scenarijus
@@ -2020,7 +2020,7 @@ Tutorial:
   Finish: Baigti
   Done: Atlikta
   Welcome:
-    Title: Sveiki prisijungę prie OpenTubeX
+    Title: Sveiki prisijungę prie Malik-Tube
     Description: Pradėkite nuo nulio arba perkelkite prenumeratas, istoriją ir grojaraščius iš kitos programėlės ar atsarginės kopijos.
     Start Fresh: Pradėti nuo nulio
     Import Data: Importuoti duomenis
@@ -2029,7 +2029,7 @@ Tutorial:
     Description: Pasirinkite temą, pradinį puslapį ir regioną. Šiuos ir kitus dalykus bet kada galite pakeisti nustatymuose.
   Playback:
     Title: Atkūrimas ir privatumas
-    Description: Pasirinkite, kaip atkuriami vaizdo įrašai, ar OpenTubeX įsimins, ką žiūrite, ir kokius bendruomenės priedus naudos.
+    Description: Pasirinkite, kaip atkuriami vaizdo įrašai, ar Malik-Tube įsimins, ką žiūrite, ir kokius bendruomenės priedus naudos.
   Navigation:
     Title: Jūsų mediateka visada pasiekiama
     Description: Naršymo meniu rasite prenumeratas, grojaraščius, istoriją ir daugiau.
@@ -2057,7 +2057,7 @@ About:
   Matrix: Matrix
   Email: El. paštas
   Please read the {roomRulesLink}: Susipažinkite su {roomRulesLink}
-  OpenTubeX is made possible by {creditsPageLink}: OpenTubeX sukurti padėjo {creditsPageLink}
+  Malik-Tube is made possible by {creditsPageLink}: Malik-Tube sukurti padėjo {creditsPageLink}
   Show tutorial: Rodyti mokomąjį vadovą
 Profile:
   Keep Data Separate: "Laikyti duomenis atskirai"
@@ -2132,7 +2132,7 @@ Channel:
   All Results: Visi
   This channel does not exist: Šio kanalo nėra
   This channel does not allow searching: Šiame kanale ieškoti neleidžiama
-  This channel is age-restricted and currently cannot be viewed in OpenTubeX.: Šiam kanalui taikomas amžiaus apribojimas, todėl šiuo metu jo negalima peržiūrėti per OpenTubeX.
+  This channel is age-restricted and currently cannot be viewed in Malik-Tube.: Šiam kanalui taikomas amžiaus apribojimas, todėl šiuo metu jo negalima peržiūrėti per Malik-Tube.
   Channel Tabs: Kanalo kortelės
   View All: Rodyti viską
   Shorts:
@@ -2167,8 +2167,8 @@ Channel:
     Reveal Answers: Rodyti atsakymus
     Hide Answers: Slėpti atsakymus
     Original post unavailable: "Originalus įrašas nepasiekiamas"
-    Members-only video hidden by OpenTubeX: "OpenTubeX paslėpė tik nariams skirtą vaizdo įrašą"
-    Video hidden by OpenTubeX because of its title: "OpenTubeX paslėpė vaizdo įrašą, nes jo pavadinime yra paslėpto teksto"
+    Members-only video hidden by Malik-Tube: "Malik-Tube paslėpė tik nariams skirtą vaizdo įrašą"
+    Video hidden by Malik-Tube because of its title: "Malik-Tube paslėpė vaizdo įrašą, nes jo pavadinime yra paslėpto teksto"
     Correct: "Teisingai"
     Incorrect: "Neteisingai"
   Videos:
@@ -2180,7 +2180,7 @@ Channel:
 Video:
   Play in Background: "Leisti fone"
   Info panel source: 'Šaltinis: {source}'
-  External DRM Protected: "DRM apsaugotų vaizdo įrašų negalima leisti naudojant OpenTubeX, nes jiems reikia nuosavybinių uždarojo kodo komponentų."
+  External DRM Protected: "DRM apsaugotų vaizdo įrašų negalima leisti naudojant Malik-Tube, nes jiems reikia nuosavybinių uždarojo kodo komponentų."
   Invalid Media URL: "Neteisingas medijos URL"
   Mark As Fully Watched: Pažymėti kaip visiškai peržiūrėtą
   AI-generated video summary: "DI sukurta vaizdo įrašo santrauka"
@@ -2239,8 +2239,8 @@ Video:
   Configure Restricted Playback Cookies Hint: "Nustatykite slapukus skiltyje Nustatymai → Išplėstiniai → Išorinė programinė įranga → yt-dlp slapukai."
   Try With Configured Cookies: Bandyti su nustatytais slapukais
   Restricted Playback Authentication Failed Template: 'yt-dlp nepavyko pasiekti šio vaizdo įrašo su nustatytais slapukais: {error}'
-  DRMProtected: DRM apsaugotų vaizdo įrašų negalima leisti naudojant OpenTubeX, nes jiems reikia nuosavybinių uždarojo kodo komponentų. Jei norite peržiūrėti šį vaizdo įrašą, atverkite jį oficialioje YouTube svetainėje, DRM palaikančioje žiniatinklio naršyklėje.
-  Private: Privačių vaizdo įrašų negalima žiūrėti naudojant OpenTubeX, nes reikia prisijungti prie Google paskyros ir būti vaizdo įrašo savininku.
+  DRMProtected: DRM apsaugotų vaizdo įrašų negalima leisti naudojant Malik-Tube, nes jiems reikia nuosavybinių uždarojo kodo komponentų. Jei norite peržiūrėti šį vaizdo įrašą, atverkite jį oficialioje YouTube svetainėje, DRM palaikančioje žiniatinklio naršyklėje.
+  Private: Privačių vaizdo įrašų negalima žiūrėti naudojant Malik-Tube, nes reikia prisijungti prie Google paskyros ir būti vaizdo įrašo savininku.
   Collapse Playlist: Suskleisti grojaraštį
   Expand Playlist: Išskleisti grojaraštį
   More Options: Daugiau parinkčių
@@ -2872,7 +2872,7 @@ Tooltips:
     Sync Playlists: "Jūsų YouTube grojaraščiai, „Žiūrėti vėliau“ ir „Patikę vaizdo įrašai“ rodomi skiltyje „Tavo grojaraščiai“, o čia juose atlikti pakeitimai atliekami ir YouTube. Jie nesinchronizuojami su kitais jūsų įrenginiais ir neįtraukiami, kai eksportuojate visus grojaraščius ar kuriate atsarginę duomenų kopiją. Tai išjungę arba atsijungę, galite juos palikti šiame įrenginyje kaip įprastus grojaraščius. Bet kuriuo atveju jie lieka YouTube."
   General Settings:
     Invidious Instance Credentials: 'Reikia tik tada, jei egzempliorius prašo naudotojo vardo ir slaptažodžio. Jie saugomi tik šiame įrenginyje ir siunčiami tik šiam egzemplioriui.'
-    Reply Notifications: "OpenTubeX tikrina, ar į jūsų stebimus komentarus yra naujų atsakymų. Taip pat praneša, kai autorius uždeda širdelę kuriam nors iš jūsų komentarų. Komentaras lieka stebimas, kol praeina 30 dienų be naujų atsakymų, širdelių ar jūsų atidarymo. Vienu metu galima stebėti iki 50 komentarų, todėl pradėjus stebėti daugiau, nustojama stebėti tuos, kurie ilgiausiai buvo neaktyvūs. Stebėkite bet kurį komentarą naudodami šalia jo esantį varpelio mygtuką."
+    Reply Notifications: "Malik-Tube tikrina, ar į jūsų stebimus komentarus yra naujų atsakymų. Taip pat praneša, kai autorius uždeda širdelę kuriam nors iš jūsų komentarų. Komentaras lieka stebimas, kol praeina 30 dienų be naujų atsakymų, širdelių ar jūsų atidarymo. Vienu metu galima stebėti iki 50 komentarų, todėl pradėjus stebėti daugiau, nustojama stebėti tuos, kurie ilgiausiai buvo neaktyvūs. Stebėkite bet kurį komentarą naudodami šalia jo esantį varpelio mygtuką."
     Built-in Streams: |
       Automatinis režimas daugumą vaizdo įrašų leidžia per YouTube visionOS klientą, kuris paleidžia greičiau ir palaiko automatinę kokybę. Tiesioginės transliacijos ir vaizdo įrašai, kurių jis negali paleisti, naudoja SABR.
       Tik SABR visada naudoja YouTube žiniatinklio klientą, kuris paleidžia lėčiau ir neturi automatinės kokybės.
@@ -2884,13 +2884,13 @@ Tooltips:
       VP9: efektyvumo ir suderinamumo pusiausvyra, paprastai prieinamas iki didžiausios raiškos.
       H.264: lengviausiai dekoduojamas beveik bet kuriame įrenginyje, bet naudoja daugiau duomenų ir paprastai baigiasi ties 1080p.
       Pakeitimai taikomi kitam vaizdo įrašui. Jei pageidaujamas kodekas nepasiekiamas, naudojamas kitas.
-    Always Use Backup Media Server: "Transliuoja vaizdo įrašus iš YouTube nurodyto atsarginio serverio vietoje priskirto, pavyzdžiui, kai jūsų interneto tiekėjo podėlis dažnai būna lėtas. Kitu atveju OpenTubeX persijungia tik tada, kai priskirtas serveris neatsako."
+    Always Use Backup Media Server: "Transliuoja vaizdo įrašus iš YouTube nurodyto atsarginio serverio vietoje priskirto, pavyzdžiui, kai jūsų interneto tiekėjo podėlis dažnai būna lėtas. Kitu atveju Malik-Tube persijungia tik tada, kai priskirtas serveris neatsako."
     Automatically switch stream extraction methods: "Bandyti yt-dlp, jei integruotas atkūrimas nepavyksta, arba integruotą atkūrimą, jei yt-dlp nepavyksta."
     Enable Tabs: "Dabartinis puslapis lieka atvertas. Kitos kortelės išsaugomos iki programos paleidimo iš naujo; vėl įjunkite korteles, kad jas atkurtumėte."
     Data Saver Thumbnails: "Naudoti mažesnės raiškos miniatiūras, kad sumažėtų duomenų naudojimas."
     Use AI Translation Completions: Užpildyti žmonių vertimų spragas DI sugeneruotu tekstu. Žmonių vertimams visada teikiama pirmenybė.
     Stream Extraction Method: |
-      Pasirinkite, kaip OpenTubeX gauna vaizdo srautus. Pasirinkus yt-dlp, jis turi būti pasiekiamas.
+      Pasirinkite, kaip Malik-Tube gauna vaizdo srautus. Pasirinkus yt-dlp, jis turi būti pasiekiamas.
       Naudojant yt-dlp vaizdo įrašai gali būti pradedami atkurti lėčiau.
     Avoid translation: |
       Išjungti YouTube automatinį vaizdo įrašo pavadinimo, aprašo ir skyrių vertimą.
@@ -2899,19 +2899,19 @@ Tooltips:
       sutrikdyti programos veikimą.
     Show Thumbnail Previews: Užvedus pelės žymeklį ant vaizdo įrašų miniatiūrų rodyti animuotas peržiūras.
     Startup Behavior: |
-      Pasirinkite OpenTubeX paleidimo veiksmą.
+      Pasirinkite Malik-Tube paleidimo veiksmą.
       Įkelti visas korteles iš karto atkuria visas išsaugotas korteles, bet foninėse kortelėse vaizdo įrašai automatiškai nepaleidžiami.
-      Įkelti anksčiau įkeltas korteles vėl įkelia korteles, kurios buvo įkeltos uždarant OpenTubeX, o kitas palieka iškeltas.
+      Įkelti anksčiau įkeltas korteles vėl įkelia korteles, kurios buvo įkeltos uždarant Malik-Tube, o kitas palieka iškeltas.
       Įkelti paskutinę aktyvią kortelę atkuria ankstesnį seansą, o kitas korteles atveria, bet palieka iškeltas; jos įkeliamos jas spustelėjus.
       Pradėti tuščią seansą neatkuria išsaugotų kortelių ir atveria naują langą.
-    Open Deep Links In New Window: OpenTubeX perduoti URL, pavyzdžiui, iš naršyklės peradresavimo plėtinių ar komandų eilutės argumentų, atveriami naujame lange.
-    Remember Tab Navigation History: Kiekvienos kortelės naršymo pirmyn ir atgal istorija išsaugoma ir atkuriama iš naujo paleidus OpenTubeX.
-    Yattee Server: Tai yattee-server egzempliorius, iš kurio OpenTubeX įkelia vaizdo įrašus, kanalus, grojaraščius ir paieškos rezultatus. Naudotojo vardas ir slaptažodis saugomi tik šiame įrenginyje.
+    Open Deep Links In New Window: Malik-Tube perduoti URL, pavyzdžiui, iš naršyklės peradresavimo plėtinių ar komandų eilutės argumentų, atveriami naujame lange.
+    Remember Tab Navigation History: Kiekvienos kortelės naršymo pirmyn ir atgal istorija išsaugoma ir atkuriama iš naujo paleidus Malik-Tube.
+    Yattee Server: Tai yattee-server egzempliorius, iš kurio Malik-Tube įkelia vaizdo įrašus, kanalus, grojaraščius ir paieškos rezultatus. Naudotojo vardas ir slaptažodis saugomi tik šiame įrenginyje.
     Proxy Videos Through Yattee Server: Perduoda vaizdo ir garso srautus per serverį. Palikite įjungtą, nebent serveris naudoja tą patį interneto ryšį kaip jūs, nes YouTube srautus teikia tik tam adresui, iš kurio jų buvo užklausta. Miniatiūros visada įkeliamos tiesiai iš YouTube.
-    Notifications: Pasirinkite, kaip OpenTubeX praneš apie tiesiogines transliacijas, naujus įkėlimus ir automatinius atsisiuntimus. Pasirinkus Sistemos ir programoje, pranešimai rodomi OpenTubeX, kol juo naudojatės, kitu atveju – kaip sistemos pranešimai, o varpelis juos išsaugo. Išjungta taip pat paslepia pranešimų parinktis.
+    Notifications: Pasirinkite, kaip Malik-Tube praneš apie tiesiogines transliacijas, naujus įkėlimus ir automatinius atsisiuntimus. Pasirinkus Sistemos ir programoje, pranešimai rodomi Malik-Tube, kol juo naudojatės, kitu atveju – kaip sistemos pranešimai, o varpelis juos išsaugo. Išjungta taip pat paslepia pranešimų parinktis.
     Ignore System Haptics Setting: Vibruoti ilgai paspaudus ir atliekant gestus, net kai lietimo atsakas išjungtas Android nustatymuose.
   Proxy Settings:
-    IP Block Recovery Script Path: Scenarijaus failo, paleidžiamo aptikus IP blokavimą, kelias. OpenTubeX laukia, kol jis bus baigtas, tada iš naujo įkelia vaizdo įrašą. Jei įjungtas atsarginis būdas, scenarijus paleidžiamas tik tada, kai nepavyksta ir atsarginis būdas.
+    IP Block Recovery Script Path: Scenarijaus failo, paleidžiamo aptikus IP blokavimą, kelias. Malik-Tube laukia, kol jis bus baigtas, tada iš naujo įkelia vaizdo įrašą. Jei įjungtas atsarginis būdas, scenarijus paleidžiamas tik tada, kai nepavyksta ir atsarginis būdas.
   Player Settings:
     Rewind on Resume: "Tęsiant pristabdytą vaizdo įrašą grįžtama tiek sekundžių atgal, kad vėl pamatytumėte paskutines akimirkas. Nustatykite 0, kad išjungtumėte."
     Minimum Pause Before Rewinding: "Atsuka atgal tik tada, kai vaizdo įrašas buvo pristabdytas bent tiek laiko. Nustatykite 0, kad atsuktų po kiekvienos pauzės."
@@ -2954,17 +2954,17 @@ Tooltips:
     Concurrent Downloads: Didžiausias vienu metu vykdomų yt-dlp užduočių skaičius.
     Bandwidth Limit: Apriboja bendrą eilės perdavimo spartą, paskirstant šį limitą vienu metu vykdomoms užduotims. Jei apribojimo nereikia, įveskite 0.
   External Software Settings:
-    yt-dlp Source: OpenTubeX gali naudoti sistemoje įdiegtą yt-dlp arba atsisiųsti ir tvarkyti savo yt-dlp kopiją, saugomą naudotojo duomenų kataloge.
-    yt-dlp Channel: Pasirinkite, kurį yt-dlp leidimų kanalą OpenTubeX atsisiųs ir tvarkys. Daugumai naudotojų rekomenduojamas stabilus kanalas.
-    FFmpeg Source: OpenTubeX gali naudoti sistemoje įdiegtus FFmpeg ir FFprobe arba atsisiųsti ir tvarkyti savo statines versijas, saugomas naudotojo duomenų kataloge.
+    yt-dlp Source: Malik-Tube gali naudoti sistemoje įdiegtą yt-dlp arba atsisiųsti ir tvarkyti savo yt-dlp kopiją, saugomą naudotojo duomenų kataloge.
+    yt-dlp Channel: Pasirinkite, kurį yt-dlp leidimų kanalą Malik-Tube atsisiųs ir tvarkys. Daugumai naudotojų rekomenduojamas stabilus kanalas.
+    FFmpeg Source: Malik-Tube gali naudoti sistemoje įdiegtus FFmpeg ir FFprobe arba atsisiųsti ir tvarkyti savo statines versijas, saugomas naudotojo duomenų kataloge.
     Managed Tool Updates: Pasirinkite, ar programos tvarkomi įrankiai bus atnaujinami automatiškai, prieš atnaujinant bus klausiama, ar jie bus atnaujinami tik rankiniais mygtukais. Trūkstami įrankiai prireikus vis tiek atsisiunčiami.
-    yt-dlp Executable Path: Pagal numatymą OpenTubeX laikys, kad yt-dlp galima rasti naudojant PATH aplinkos kintamąjį. Jei reikia, čia galima nurodyti pasirinktinį kelią.
+    yt-dlp Executable Path: Pagal numatymą Malik-Tube laikys, kad yt-dlp galima rasti naudojant PATH aplinkos kintamąjį. Jei reikia, čia galima nurodyti pasirinktinį kelią.
     Cookie Source: Pasirinkite, ar autentifikuotam atkūrimui yt-dlp turi skaityti Netscape slapukų failą, ar įdiegtos naršyklės slapukus.
     Cookie File: Pasirinkite Netscape formato slapukų failą autentifikuotam atkūrimui.
-    Browser for Cookies: Naršyklių palaikymo informacija gaunama iš pasirinkto yt-dlp vykdomojo failo. Paprašius autentifikuoto atkūrimo, OpenTubeX nurodo yt-dlp nuskaityti šią naršyklę.
+    Browser for Cookies: Naršyklių palaikymo informacija gaunama iš pasirinkto yt-dlp vykdomojo failo. Paprašius autentifikuoto atkūrimo, Malik-Tube nurodo yt-dlp nuskaityti šią naršyklę.
     Browser Profile: Pasirinktinis naršyklės profilio pavadinimas arba aplankas. Palikite tuščią, jei norite naudoti paskutinį atvertą profilį.
     Use Cookies For: Pasirinkite, kam yt-dlp naudoja nustatytus slapukus. Atkūrimas juos naudoja kaskart, kai yt-dlp išgauna srautus, nepakeisdamas srautų išgavimo būdo į yt-dlp. Pasirinkus yt-dlp gali tapti pasiekiami tik paskyrai skirti formatai, įskaitant didesnę YouTube Premium spartą, jei paskyra turi prieigą. Subtitrai apima ir automatinius vertimus.
-    FFmpeg Executable Path: FFmpeg reikalingas atskiriems vaizdo ir garso srautams sujungti bei garsui konvertuoti. Pagal numatymą OpenTubeX laikys, kad FFmpeg galima rasti naudojant PATH aplinkos kintamąjį. Jei reikia, čia galima nurodyti pasirinktinį kelią.
+    FFmpeg Executable Path: FFmpeg reikalingas atskiriems vaizdo ir garso srautams sujungti bei garsui konvertuoti. Pagal numatymą Malik-Tube laikys, kad FFmpeg galima rasti naudojant PATH aplinkos kintamąjį. Jei reikia, čia galima nurodyti pasirinktinį kelią.
   Distraction Free Settings:
     Hide Watched in Search and Recommendations: "Slepia peržiūrėtus vaizdo įrašus paieškos rezultatuose, peržiūros puslapio skiltyje „Sekantis“ ir YouTube rekomendacijose pagrindiniame puslapyje. Automatinis paleidimas juos taip pat praleidžia."
     Hide Playlist Stats: Grojaraščių puslapiuose paslepia vaizdo įrašų skaičių, peržiūrų skaičių, paskutinio atnaujinimo datą ir bendrą trukmę.
@@ -2980,24 +2980,24 @@ Tooltips:
     Blocked Items: Slėpti pašalina vaizdo įrašus, grojaraščius ir kanalus, atitinkančius toliau pateiktus sąrašus. Sulieti rodo juos suliestus, kol juos atskleisite. Rodyti nepaiso sąrašų.
     Hide Channels: Įveskite kanalo ID, kad visi vaizdo įrašai, grojaraščiai ir pats kanalas nebūtų rodomi paieškoje, tarp populiarėjančių, populiariausių ir rekomenduojamų elementų. Įvestas kanalo ID turi tiksliai sutapti, taip pat skiriamos didžiosios ir mažosios raidės.
     Hide Subscriptions Live: Šį nustatymą pakeičia visai programai taikomas nustatymas „{appWideSetting}“, esantis „{settingsSection}“ skiltyje „{subsection}“
-    Hide Videos, Playlists and Channels Containing Text: Įveskite žodį, žodžio dalį arba frazę (didžiosios ir mažosios raidės neskiriamos), kad visoje OpenTubeX nebūtų rodomi vaizdo įrašai, grojaraščiai ir kanalai, kurių originaliuose pavadinimuose yra šis tekstas. Filtras netaikomas tik istorijai, jūsų grojaraščiams ir grojaraščiuose esantiems vaizdo įrašams.
+    Hide Videos, Playlists and Channels Containing Text: Įveskite žodį, žodžio dalį arba frazę (didžiosios ir mažosios raidės neskiriamos), kad visoje Malik-Tube nebūtų rodomi vaizdo įrašai, grojaraščiai ir kanalai, kurių originaliuose pavadinimuose yra šis tekstas. Filtras netaikomas tik istorijai, jūsų grojaraščiams ir grojaraščiuose esantiems vaizdo įrašams.
     Hide Videos on Watch: Prenumeratų ir kanalų puslapių kortelėse Vaizdo įrašai, Shorts ir Tiesiogiai slepia peržiūrėtus vaizdo įrašus. Tai neturi įtakos kanalų puslapių kortelei Pradžia
   Subscription Settings:
     Refresh These Feeds Together: "Kai atnaujinate vieną iš pažymėtų kanalų, kiti pažymėti kanalai atnaujinami iškart po jo. Automatiniai atnaujinimai ir toliau vyksta pagal kiekvieno kanalo intervalą."
-    Fetch Feed on Startup: Įjungus OpenTubeX automatiškai gaus prenumeratų sklaidos kanalą paleidžiant programą ir atvėrus naują langą.
+    Fetch Feed on Startup: Įjungus Malik-Tube automatiškai gaus prenumeratų sklaidos kanalą paleidžiant programą ir atvėrus naują langą.
     Show New Content Feed: Rodo kortelę Nauja su prenumeratų sklaidos kanalo elementais, kurių nebuvo gaunant ankstesnį kartą.
     Enable RSS Feeds: Prenumeratų puslapyje rodo RSS kortelę su RSS arba Atom sklaidos kanalų elementais, kad galėtumėte stebėti kūrėjus kitose platformose. Jos elementai atidaromi naudojant yt-dlp.
     Show New Content Indicators: Šalia prenumeratų sklaidos kanalo elementų, kurių nebuvo gaunant ankstesnį kartą, rodo mažą tašką.
     Show Scheduled Live Streams / Premieres First: Būsimas tiesiogines transliacijas ir premjeras rodo prenumeratų sklaidos kanalo viršuje. Išjungus iki pradžios jos lieka ten, kur buvo paskelbtos. Išjungę vieną kartą atnaujinkite prenumeratų sklaidos kanalą, kad gautumėte esamų suplanuotų elementų paskelbimo datas.
-    Auto Refresh Interval: "Kaip dažnai OpenTubeX automatiškai atnaujina prenumeratų sklaidos kanalą, kol programa atverta. „Android“ sistemoje nenulinis intervalas atnaujina sklaidos kanalą ir tada, kai programa uždaryta."
-    Refresh Subscriptions While App Is Closed: "Atnaujina srautus pagal pasirinktus nustatymus. Kompiuteryje OpenTubeX lieka sistemos dėkle, kol išeinate. Android nustato foninių atnaujinimų laiką."
-    Notify About New Uploads: Šiame įrenginyje rodo sistemos pranešimus apie kanalus, kurių pranešimus įjungėte jų prenumeratos nustatymuose. OpenTubeX naujo turinio ieško atnaujindama prenumeratas, todėl pasirinkite automatinio atnaujinimo intervalą. Kad gautumėte pranešimus, kai programa uždaryta, taip pat įjunkite atnaujinimą, kai programa uždaryta.
-    RSS Feeds Auto Refresh Interval: Kaip dažnai OpenTubeX automatiškai atnaujina jūsų RSS sklaidos kanalus, kol programa atidaryta.
+    Auto Refresh Interval: "Kaip dažnai Malik-Tube automatiškai atnaujina prenumeratų sklaidos kanalą, kol programa atverta. „Android“ sistemoje nenulinis intervalas atnaujina sklaidos kanalą ir tada, kai programa uždaryta."
+    Refresh Subscriptions While App Is Closed: "Atnaujina srautus pagal pasirinktus nustatymus. Kompiuteryje Malik-Tube lieka sistemos dėkle, kol išeinate. Android nustato foninių atnaujinimų laiką."
+    Notify About New Uploads: Šiame įrenginyje rodo sistemos pranešimus apie kanalus, kurių pranešimus įjungėte jų prenumeratos nustatymuose. Malik-Tube naujo turinio ieško atnaujindama prenumeratas, todėl pasirinkite automatinio atnaujinimo intervalą. Kad gautumėte pranešimus, kai programa uždaryta, taip pat įjunkite atnaujinimą, kai programa uždaryta.
+    RSS Feeds Auto Refresh Interval: Kaip dažnai Malik-Tube automatiškai atnaujina jūsų RSS sklaidos kanalus, kol programa atidaryta.
     Faster Subscription Refresh: "Pirmiausia patikrina kiekvieno kanalo RSS sklaidos kanalą ir įkelia vaizdo įrašus, Shorts ir tiesiogines transliacijas tik iš kanalų su naujais įkėlimais. Automatiniai atnaujinimai taip pat praleidžia kanalus, įkeltus per pastarąsias 10 minučių. Kanaluose be naujų įkėlimų peržiūrų skaičiai, pašalinti vaizdo įrašai ir pakeisti pavadinimai atnaujinami tik kas kelias valandas, o nauji įkėlimai gali pasirodyti vėliau, kai RSS sklaidos kanalas vėluoja. Nepasiekiama naudojant Invidious API."
     Show Collaborations From Other Channels: "Taip pat rodo vaizdo įrašus, kuriuos prenumeruojami kanalai sukūrė kartu su kitu juos įkėlusiu kanalu. „YouTube“ juos rodo tik kanalo skirtuke „Pagrindinis“, todėl vaizdo įrašų atnaujinimas patikrina daugiausia kelis kanalus, o nauji gali pasirodyti tik po dienos ar vėliau. Randami tik ten rodomi naujausi bendradarbiavimai, kai kurie kanalai jų visai nerodo, o jų paskelbimo datos yra apytikslės. Nepasiekiama su „Invidious“ API."
-    Platforms Auto Refresh Interval: Kaip dažnai OpenTubeX automatiškai atnaujina kanalus, kuriuos sekate kitose platformose, kol programa atidaryta.
+    Platforms Auto Refresh Interval: Kaip dažnai Malik-Tube automatiškai atnaujina kanalus, kuriuos sekate kitose platformose, kol programa atidaryta.
     Enable Twitch Page: Leidžia atidaryti Twitch puslapį iš naršymo ir komandų paletės. Ten galite naršyti populiarias kategorijas ir tiesioginius kanalus bei ieškoti Twitch.
-    Twitch Notify When Live: Praneša, kai vienas iš jūsų sekamų Twitch kanalų pradeda transliaciją. OpenTubeX tikrina kas kelias minutes, kol yra atidaryta, ir taip pat, kai yra uždaryta, jei tuo metu atnaujina prenumeratas.
+    Twitch Notify When Live: Praneša, kai vienas iš jūsų sekamų Twitch kanalų pradeda transliaciją. Malik-Tube tikrina kas kelias minutes, kol yra atidaryta, ir taip pat, kai yra uždaryta, jei tuo metu atnaujina prenumeratas.
   Theme Settings:
     Toggle Playback With Tab Icon: Spustelėjus kortelės su leidžiamu ar pristabdytu vaizdo įrašu piktogramą, jis pristabdomas arba tęsiamas neperjungiant į tą kortelę.
     Only Show Important Notifications: Paslepia programos pranešimus, kurie tik patvirtina veiksmą arba praneša būseną, įskaitant tuos, kuriuose siūloma Anuliuoti. Klaidos, įspėjimai, jūsų nustatyti priminimai ir pranešimai, prašantys priimti sprendimą, pavyzdžiui, raginimai atnaujinti, vis tiek rodomi. Foninių operacijų, pavyzdžiui, prenumeratų atnaujinimo, eiga rodoma bendrojoje eigos juostoje, o ne pranešime. Sistemos pranešimams tai neturi įtakos.
@@ -3333,12 +3333,12 @@ App Icon:
   Title: "Programėlės piktograma"
   Error: "Nepavyko įkelti ar pakeisti programėlės piktogramos"
   Running Only Hint: "Taikoma atidarytiems langams. Dokas, skydelis ar paleidiklis gali ir toliau rodyti pradinę piktogramą."
-  Windows Hint: "Taip pat pakeičia OpenTubeX nuorodas. Prie užduočių juostos prisegtos piktogramos atsinaujina atsijungus arba iš naujo paleidus Windows."
+  Windows Hint: "Taip pat pakeičia Malik-Tube nuorodas. Prie užduočių juostos prisegtos piktogramos atsinaujina atsijungus arba iš naujo paleidus Windows."
 
 App Lock:
   Title: "Programėlės užraktas"
   Enable: "Reikalauti ekrano užrakto"
-  Enable Tooltip: "Grįžus į „OpenTubeX“ paprašoma piršto antspaudo, veido, PIN kodo, atrakinimo piešinio arba slaptažodžio. „Android 13“ ir naujesnėje versijoje paskutinių programėlių rodinyje taip pat neberodoma programėlės peržiūra."
+  Enable Tooltip: "Grįžus į „Malik-Tube“ paprašoma piršto antspaudo, veido, PIN kodo, atrakinimo piešinio arba slaptažodžio. „Android 13“ ir naujesnėje versijoje paskutinių programėlių rodinyje taip pat neberodoma programėlės peržiūra."
   Lock After: "Užrakinti po"
   Immediately: "Iš karto"
   1 Minute: "1 minutės"
@@ -3347,9 +3347,9 @@ App Lock:
   1 Hour: "1 valandos"
   Unavailable: "Norėdami naudoti programėlės užraktą, nustatykite ekrano užraktą „Android“ nustatymuose."
   Error: "Nepavyko pakeisti programėlės užrakto"
-  Locked: "„OpenTubeX“ užrakinta"
+  Locked: "„Malik-Tube“ užrakinta"
   Unlock: "Atrakinti"
-  Prompt Title: "Atrakinti „OpenTubeX“"
+  Prompt Title: "Atrakinti „Malik-Tube“"
 
 Tray:
   Hide All Windows: "Slėpti visus langus"
@@ -3395,11 +3395,11 @@ Form Inputs:
 Storage Startup Error:
   Title: "Nepavyko įkelti programėlės duomenų"
   Message: "Atlaisvinkite vietos įrenginyje ir bandykite dar kartą. Sinchronizavimas pristabdytas, kol bus įkelti jūsų duomenys."
-  Web Message: "Jei OpenTubeX atidaryta kitame skirtuke, uždarykite jį ir bandykite dar kartą."
-  Insecure Web Message: "OpenTubeX gali saugoti jūsų duomenis tik atidaryta per HTTPS arba per localhost. Verčiau atidarykite šį adresą su https://."
+  Web Message: "Jei Malik-Tube atidaryta kitame skirtuke, uždarykite jį ir bandykite dar kartą."
+  Insecure Web Message: "Malik-Tube gali saugoti jūsų duomenis tik atidaryta per HTTPS arba per localhost. Verčiau atidarykite šį adresą su https://."
   Retry: "Bandyti dar kartą"
-  In Use Title: "OpenTubeX atidaryta kitame skirtuke"
-  In Use Message: "OpenTubeX vienu metu galima naudoti tik viename skirtuke. Jei naudosite jį čia, kitame skirtuke jis bus uždarytas."
+  In Use Title: "Malik-Tube atidaryta kitame skirtuke"
+  In Use Message: "Malik-Tube vienu metu galima naudoti tik viename skirtuke. Jei naudosite jį čia, kitame skirtuke jis bus uždarytas."
   Use Here: "Naudoti čia"
 Native Permissions:
   Local Network Denied: "Leidimas pasiekti netoliese esančius įrenginius atmestas."
@@ -3422,12 +3422,12 @@ Installer:
   Create Desktop Shortcut: Sukurti darbalaukio nuorodą
 Older Version Changes:
   Title: "Pakeitimai iš senesnės versijos"
-  Message: "Senesnėje OpenTubeX versijoje atlikti pakeitimai pritaikyti jūsų bibliotekai."
+  Message: "Senesnėje Malik-Tube versijoje atlikti pakeitimai pritaikyti jūsų bibliotekai."
   Detail: "Jei elementas buvo pakeistas abiejose versijose, išsaugotas senesnės versijos pakeitimas. Ankstesnės bibliotekos atsarginė kopija yra jūsų profilio aplanke."
 Library Format Changed:
   Title: "Biblioteka perkelta į naują formatą"
   Message: "Jūsų biblioteka dabar naudoja naują saugojimo formatą."
-  Detail: "Senesnės OpenTubeX versijos vis dar gali atidaryti jūsų biblioteką, tačiau rodo ją tokią, kokia ji buvo prieš šį atnaujinimą. Senesnėje versijoje atlikti pakeitimai pridedami, kai grįžtate į šią versiją."
+  Detail: "Senesnės Malik-Tube versijos vis dar gali atidaryti jūsų biblioteką, tačiau rodo ją tokią, kokia ji buvo prieš šį atnaujinimą. Senesnėje versijoje atlikti pakeitimai pridedami, kai grįžtate į šią versiją."
 Invidious Fallback Warning: "Ši užklausa apeina jūsų sukonfigūruotą „Invidious“ egzempliorių ir jungiasi tiesiogiai prie „YouTube“, atskleisdama jūsų IP adresą."
 Automatically unloaded to free memory: "Automatiškai iškrauta atminčiai atlaisvinti"
 Home Widgets:
@@ -3473,7 +3473,7 @@ Yattee Server:
   Errors:
     Invalid credentials: Yattee serveris atmetė naudotojo vardą arba slaptažodį. Patikrinkite juos dalyje Nustatymai → Išplėstiniai.
     Rate limited: Yattee serveris blokuoja prisijungimus po per daug nesėkmingų bandymų. Bandykite vėliau.
-    Streams not relayed: Yattee serveris neperdavė šio vaizdo įrašo srautų. Kol vaizdo įrašai perduodami per serverį, OpenTubeX tiesiogiai neprisijungia prie YouTube.
+    Streams not relayed: Yattee serveris neperdavė šio vaizdo įrašo srautų. Kol vaizdo įrašai perduodami per serverį, Malik-Tube tiesiogiai neprisijungia prie YouTube.
     Not configured: Įveskite savo Yattee serverio URL dalyje Nustatymai → Išplėstiniai.
     HTTPS required: Android gali leisti vaizdo įrašus tik iš Yattee serverių, kurie naudoja HTTPS.
     Streams unavailable: Nepavyko įkelti šio vaizdo įrašo srautų iš Yattee serverio. Patikrinkite serverį mygtuku „Tikrinti ryšį“ dalyje Nustatymai → Išplėstiniai.

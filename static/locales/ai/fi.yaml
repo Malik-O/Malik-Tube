@@ -35,8 +35,8 @@ App Menu:
 Close Confirmation:
   Background Sync Warning: Lopettaminen pysäyttää tilausten päivittämisen taustalla.
   Hide Window: Piilota ikkuna
-  Title: Lopetetaanko OpenTubeX?
-  Message: Haluatko varmasti lopettaa OpenTubeX-sovelluksen?
+  Title: Lopetetaanko Malik-Tube?
+  Message: Haluatko varmasti lopettaa Malik-Tube-sovelluksen?
   Quit: Lopeta
   Never Ask Again: Älä kysy uudelleen
 Close Window Confirmation:
@@ -224,7 +224,7 @@ Subscriptions:
     Invalid Feed URL: Anna verkko-osoite, joka alkaa http:// tai https://.
     Feed Already Followed: Seuraat jo tätä syötettä.
     Feed Could Not Be Loaded: Syötettä ei voitu ladata. Tarkista, että osoite osoittaa RSS- tai Atom-syötteeseen.
-    Feed Requires Browser Check: Tämä sivusto vaatii selaintarkistuksen, jota OpenTubeX ei pysty suorittamaan. Kokeile tälle syötteelle toista osoitetta tai RSSHub-instanssia.
+    Feed Requires Browser Check: Tämä sivusto vaatii selaintarkistuksen, jota Malik-Tube ei pysty suorittamaan. Kokeile tälle syötteelle toista osoitetta tai RSSHub-instanssia.
     Refresh Errors: 1 syötettä ei voitu päivittää. | {count} syötettä ei voitu päivittää.
     Description: Lisää RSS- tai Atom-syöte seurataksesi sisällöntuottajia muilla alustoilla. {rssHub}-instanssit tarjoavat syötteitä monille sivustoille, kuten Twitchille.
     Empty Items: Syötteissäsi ei ole tällä hetkellä kohteita.
@@ -392,8 +392,8 @@ Settings:
   YouTube Account Settings:
     Watch Posted Comments: "Seuraa julkaisemieni kommenttien vastauksia"
     YouTube Account Settings: "YouTube-tili"
-    Unofficial App Warning: "OpenTubeX ei ole YouTuben virallinen sovellus. Kun kirjaudut sisään, täällä tekemäsi asiat yhdistetään Google-tiliisi, ja Google voi rajoittaa tai estää tilejä, jotka käyttävät epävirallisia sovelluksia. Kirjaudu sisään vain tilillä, jonka olet valmis menettämään."
-    Sign In Explanation: "OpenTubeX kirjautuu sisään kuten TV-sovellus: hyväksyt kirjautumisen Googlen verkkosivustolla, eikä OpenTubeX koskaan näe salasanaasi. Kirjautuminen säilyy tällä laitteella, eikä sitä synkronoida tai varmuuskopioida."
+    Unofficial App Warning: "Malik-Tube ei ole YouTuben virallinen sovellus. Kun kirjaudut sisään, täällä tekemäsi asiat yhdistetään Google-tiliisi, ja Google voi rajoittaa tai estää tilejä, jotka käyttävät epävirallisia sovelluksia. Kirjaudu sisään vain tilillä, jonka olet valmis menettämään."
+    Sign In Explanation: "Malik-Tube kirjautuu sisään kuten TV-sovellus: hyväksyt kirjautumisen Googlen verkkosivustolla, eikä Malik-Tube koskaan näe salasanaasi. Kirjautuminen säilyy tällä laitteella, eikä sitä synkronoida tai varmuuskopioida."
     Sign In: "Kirjaudu sisään"
     Sign In Anyway: "Kirjaudu silti"
     Sign Out: "Kirjaudu ulos"
@@ -436,7 +436,7 @@ Settings:
     Sync Failed: "Synkronointi YouTuben kanssa epäonnistui: {error}"
   Diagnostics:
     Diagnostics: Vianmääritys
-    Description: Kun vianmääritysloki on käytössä, OpenTubeX säilyttää viimeisimmät lokiviestit muistissa, jotta voit liittää ne virheraportteihin. Se ei koskaan tallenna tai lähetä niitä itsestään, ja lokin poistaminen käytöstä poistaa ne. Raportit jättävät pois evästeet, tunnukset, IP-osoitteet ja URL-parametrit, mutta ne voivat sisältää toistamiesi videoiden tunnuksia, joten tarkista raportti ennen kuin jaat sen.
+    Description: Kun vianmääritysloki on käytössä, Malik-Tube säilyttää viimeisimmät lokiviestit muistissa, jotta voit liittää ne virheraportteihin. Se ei koskaan tallenna tai lähetä niitä itsestään, ja lokin poistaminen käytöstä poistaa ne. Raportit jättävät pois evästeet, tunnukset, IP-osoitteet ja URL-parametrit, mutta ne voivat sisältää toistamiesi videoiden tunnuksia, joten tarkista raportti ennen kuin jaat sen.
     Enable Logging: Ota vianmääritysloki käyttöön
     Copy Report: Kopioi raportti
     Save Report: Tallenna raportti
@@ -581,7 +581,7 @@ Settings:
       Built-in: Sisäänrakennettu
     Confirm Before: Vahvista ennen…
     Confirmation Options:
-      Closing App: OpenTubeX-sovelluksen sulkemista
+      Closing App: Malik-Tube-sovelluksen sulkemista
       Closing Window: Useita välilehtiä sisältävän ikkunan sulkemista
       Closing Tabs: Useiden välilehtien sulkemista
       Loading Tabs: Useiden välilehtien lataamista
@@ -649,7 +649,7 @@ Settings:
       Auto: Automaattinen
     Preferred API Backend:
       Yattee Server: Yattee-palvelin
-      Local API Extension Required: Verkkosovellus voi käyttää paikallista API:a vain OpenTubeX Local API -selainlaajennuksen kanssa.
+      Local API Extension Required: Verkkosovellus voi käyttää paikallista API:a vain Malik-Tube Local API -selainlaajennuksen kanssa.
       Install Local API Extension: Asenna laajennus
     Yattee Server:
       Server URL: Yattee-palvelimen URL
@@ -835,7 +835,7 @@ Settings:
       Save and Apply: Tallenna ja ota käyttöön
       Discard Changes: Hylkää muutokset
       Reset Colors: Palauta pohjateeman värit
-      Theme File: OpenTubeX-teematiedosto
+      Theme File: Malik-Tube-teematiedosto
       Theme Saved: Mukautettu teema tallennettiin ja otettiin käyttöön
       Theme Imported: Teema tuotiin muokkaimeen
       Theme Exported: Teema vietiin
@@ -1136,7 +1136,7 @@ Settings:
     Managed Tools Update Started Template: Kohteelle {tools} löytyi päivitys. Ladataan…
     Managed Tools Update Finished Template: Kohteen {tools} päivitys valmis
     Managed Tools Update Available Template: Kohteelle {tools} on saatavilla päivitys.
-    Managed Tools Update Source Notice: "OpenTubeX lataa sen suoraan GitHubista, joten F-Droid ja muut sovelluskaupat eivät tarkista sitä."
+    Managed Tools Update Source Notice: "Malik-Tube lataa sen suoraan GitHubista, joten F-Droid ja muut sovelluskaupat eivät tarkista sitä."
     Update Managed Tools: Päivitä
     Managed Tools Download Error Template: 'Hallittuja työkaluja ei voitu ladata: {errors}'
     Download Folder: Latauskansio
@@ -1182,10 +1182,10 @@ Settings:
     yt-dlp Channel: yt-dlp:n julkaisukanava
     Sources:
       System: Järjestelmästä (PATH tai mukautettu polku)
-      Managed: OpenTubeX:n hallitsema
+      Managed: Malik-Tube:n hallitsema
     Detected Version Template: 'Havaittu yt-dlp:n versio: {version}'
     Managed Not Downloaded: yt-dlp:tä ei ole vielä ladattu. Lataa se napsauttamalla alla olevaa painiketta.
-    System yt-dlp Missing Warning: yt-dlp:tä ei löytynyt järjestelmästä. Asenna se, määritä mukautettu polku alla tai vaihda lähteeksi "OpenTubeX:n hallitsema".
+    System yt-dlp Missing Warning: yt-dlp:tä ei löytynyt järjestelmästä. Asenna se, määritä mukautettu polku alla tai vaihda lähteeksi "Malik-Tube:n hallitsema".
     Download yt-dlp: Lataa yt-dlp
     Update yt-dlp: Päivitä yt-dlp
     Checking yt-dlp: Tarkistetaan yt-dlp:tä…
@@ -1196,14 +1196,14 @@ Settings:
     Detected FFmpeg Version Template: 'Havaittu FFmpeg-versio: {version}'
     Detected FFmpeg and FFprobe Version Template: 'Havaittu FFmpeg-/FFprobe-versio: {version}'
     FFmpeg Managed Not Downloaded: FFmpeg-ohjelmaa ei ole vielä ladattu. Lataa se napsauttamalla alla olevaa painiketta.
-    System FFmpeg Missing Warning: FFmpeg-ohjelmaa ei löytynyt järjestelmästä. Sitä tarvitaan videon ja äänen yhdistämiseen sekä äänen muuntamiseen. Asenna se, määritä mukautettu polku alla tai vaihda lähteeksi "OpenTubeX:n hallitsema".
+    System FFmpeg Missing Warning: FFmpeg-ohjelmaa ei löytynyt järjestelmästä. Sitä tarvitaan videon ja äänen yhdistämiseen sekä äänen muuntamiseen. Asenna se, määritä mukautettu polku alla tai vaihda lähteeksi "Malik-Tube:n hallitsema".
     Download FFmpeg: Lataa FFmpeg
     Update FFmpeg: Päivitä FFmpeg
     Checking FFmpeg: Tarkistetaan FFmpeg-ohjelmaa…
     Downloading FFmpeg: Ladataan FFmpeg-ohjelmaa…
     Detected FFprobe Version Template: 'Havaittu FFprobe-versio: {version}'
     FFprobe Managed Not Downloaded: FFprobe-ohjelmaa ei ole vielä ladattu. Lataa se FFmpeg-ohjelman kanssa napsauttamalla alla olevaa painiketta.
-    System FFprobe Missing Warning: FFprobe-ohjelmaa ei löytynyt järjestelmästä. Sitä tarvitaan mediatiedostojen tutkimiseen jälkikäsittelyn aikana. Asenna se FFmpeg-ohjelman viereen tai vaihda lähteeksi "OpenTubeX:n hallitsema".
+    System FFprobe Missing Warning: FFprobe-ohjelmaa ei löytynyt järjestelmästä. Sitä tarvitaan mediatiedostojen tutkimiseen jälkikäsittelyn aikana. Asenna se FFmpeg-ohjelman viereen tai vaihda lähteeksi "Malik-Tube:n hallitsema".
     Checking FFprobe: Tarkistetaan FFprobe-ohjelmaa…
     Download FFmpeg and FFprobe: Lataa FFmpeg ja FFprobe
     Update FFmpeg and FFprobe: Päivitä FFmpeg ja FFprobe
@@ -1243,7 +1243,7 @@ Settings:
       Playback: Toisto
       Downloads: Lataukset
       Subtitles: Tekstitykset
-    Restricted Playback Authentication Hint: OpenTubeX välittää nämä evästeet oletuksena yt-dlp:lle vasta, kun valitset ikärajoitetun tai vain jäsenille tarkoitetun videon kohdalla "Yritä määritetyillä evästeillä".
+    Restricted Playback Authentication Hint: Malik-Tube välittää nämä evästeet oletuksena yt-dlp:lle vasta, kun valitset ikärajoitetun tai vain jäsenille tarkoitetun videon kohdalla "Yritä määritetyillä evästeillä".
     Restricted Playback Authentication Warning: yt-dlp:n käyttäminen Google-tilillä voi johtaa tilin tilapäisiin tai pysyviin rajoituksiin.
   Privacy Settings:
     Internet Connectivity Checks: "Internet-yhteyden tarkistukset"
@@ -1292,24 +1292,24 @@ Settings:
     Browser Runtime Data: Selaimen ajonaikaiset tiedot
     Browser Runtime Data Hint: Chromiumin istunto- ja paikallinen tallennustila, evästeet, tietosuoja- ja verkkotila sekä kaatumistiedostot.
     Subscription Feed Cache: Tilausten ja syötteiden välimuisti
-    Subscription Feed Cache Description: Tallentaa haetut tilausvideot, Shorts-videot, suorat lähetykset ja julkaisut. OpenTubeX luo välimuistin uudelleen, kun syöte päivitetään seuraavan kerran.
+    Subscription Feed Cache Description: Tallentaa haetut tilausvideot, Shorts-videot, suorat lähetykset ja julkaisut. Malik-Tube luo välimuistin uudelleen, kun syöte päivitetään seuraavan kerran.
     Clear Subscription Feed Cache: Tyhjennä tilausten ja syötteiden välimuisti
     Clear Subscription Feed Cache Confirmation: Tyhjennetäänkö tilausten ja syötteiden välimuisti?
     Subscription Feed Cache Effect: Tilaussyötteet saattavat näyttää tyhjiltä seuraavaan päivitykseen asti. Tilaukset ja profiilit eivät muutu.
     Session Search Cache: Istunnon hakuvälimuisti
     In Memory: Muistissa
-    Session Search Cache Description: '{count} haku on tallennettu muistiin, jotta takaisin siirtyminen olisi nopeampaa. Välimuisti tyhjennetään, kun OpenTubeX suljetaan. | {count} hakua on tallennettu muistiin, jotta takaisin siirtyminen olisi nopeampaa. Välimuisti tyhjennetään, kun OpenTubeX suljetaan.'
+    Session Search Cache Description: '{count} haku on tallennettu muistiin, jotta takaisin siirtyminen olisi nopeampaa. Välimuisti tyhjennetään, kun Malik-Tube suljetaan. | {count} hakua on tallennettu muistiin, jotta takaisin siirtyminen olisi nopeampaa. Välimuisti tyhjennetään, kun Malik-Tube suljetaan.'
     Clear Session Search Cache: Tyhjennä istunnon hakuvälimuisti
     Clear Session Search Cache Confirmation: Tyhjennetäänkö istunnon hakuvälimuisti?
     Session Search Cache Effect: Välimuistissa olevat tulossivut poistetaan. Tallennettu hakuhistoria säilyy ennallaan.
     HTTP Cache: HTTP-välimuisti
-    HTTP Cache Description: Electron tallentaa verkkovastaukset levylle, jotta toistuvat pyynnöt voidaan ladata lataamatta samoja tietoja uudelleen. OpenTubeX luo välimuistin tarvittaessa uudelleen.
+    HTTP Cache Description: Electron tallentaa verkkovastaukset levylle, jotta toistuvat pyynnöt voidaan ladata lataamatta samoja tietoja uudelleen. Malik-Tube luo välimuistin tarvittaessa uudelleen.
     Managed By Electron: Electronin hallinnoima
     Clear HTTP Cache: Tyhjennä HTTP-välimuisti
     Clear HTTP Cache Confirmation: Tyhjennetäänkö Electronin HTTP-välimuisti?
     HTTP Cache Effect: Kuvat ja muut verkkoresurssit saattavat latautua kerran tavallista hitaammin, kun välimuisti luodaan uudelleen.
     Tab Image Cache: Välilehtien pikkukuvat ja kanavien profiilikuvat
-    Tab Image Cache Description: Tallentaa avointen ja palautettujen välilehtien esikatselukuvat ja kanavien profiilikuvat. OpenTubeX luo ne uudelleen välilehtiä käytettäessä.
+    Tab Image Cache Description: Tallentaa avointen ja palautettujen välilehtien esikatselukuvat ja kanavien profiilikuvat. Malik-Tube luo ne uudelleen välilehtiä käytettäessä.
     Clear Tab Image Cache: Tyhjennä välilehtien kuvavälimuisti
     Clear Tab Image Cache Confirmation: Tyhjennetäänkö välilehtien pikkukuvat ja kanavien profiilikuvat?
     Tab Image Cache Effect: Välilehtien kuvat saattavat kadota hetkeksi. Ne luodaan uudelleen, kun välilehtiä käytetään.
@@ -1337,7 +1337,7 @@ Settings:
     Search History Effect: Aiempien hakujesi tallennetut hakuehdotukset katoavat. Nykyisen istunnon välimuisti säilyy.
     Other User Data: Muut käyttäjätiedot
     Other Profile Files: Muut profiilitiedostot
-    Other Profile Files Hint: Varmuuskopiot, tilapäiset tiedostot ja profiilikohteet, joita OpenTubeX ei vielä tunnista.
+    Other Profile Files Hint: Varmuuskopiot, tilapäiset tiedostot ja profiilikohteet, joita Malik-Tube ei vielä tunnista.
     Subscriptions And Profiles: Tilaukset ja profiilit
     Subscriptions And Profiles Description: Tallentaa tilatut kanavat, profiilien nimet ja profiilien jäsenyydet.
     Subscriptions And Profiles Effect: Kaikki tilaukset ja lisäprofiilit poistetaan pysyvästi. Myös syötteen välimuisti tyhjennetään.
@@ -1442,7 +1442,7 @@ Settings:
     Settings could not be imported: "Asetuksia ei voitu tuoda"
     Some settings could not be imported: "Kaikkia asetuksia ei voitu tuoda ({failed}/{total} epäonnistui)"
     Scheduled backups: "Ajastetut varmuuskopiot"
-    Scheduled backup description: "Tallenna täydellisiä ZIP-varmuuskopioita, kun OpenTubeX on auki. Väliin jääneet kopiot luodaan käynnistyessä. Raja koskee vain tämän kansion ajastettuja kopioita."
+    Scheduled backup description: "Tallenna täydellisiä ZIP-varmuuskopioita, kun Malik-Tube on auki. Väliin jääneet kopiot luodaan käynnistyessä. Raja koskee vain tämän kansion ajastettuja kopioita."
     Choose backup folder: "Valitse varmuuskopioiden kansio"
     No backup folder selected: "Varmuuskopioiden kansiota ei ole valittu"
     Enable scheduled backups: "Ota ajastetut varmuuskopiot käyttöön"
@@ -1484,10 +1484,10 @@ Settings:
     Profile Directory: Profiilikansio
     Open Profile Directory: Avaa profiilikansio
     Invalid JSON row, skipping item: Virheellinen JSON rivillä {row}, ohitetaan kohde
-    Import subscriptions formats: 'Tuetut muodot: OpenTubeX / FreeTube (.db), YouTube Takeout (.csv, .json, .opml), NewPipe (.json), LibreTube-varmuuskopio tai FreeTube-vienti (.json)'
-    Import history formats: 'Tuetut muodot: OpenTubeX / FreeTube (.db), YouTube Takeout (.json), LibreTube-varmuuskopio (.json)'
-    Import playlists formats: 'Tuetut muodot: OpenTubeX / FreeTube (.db), YouTube Takeout (.csv)'
-    Import search history formats: 'Tuetut muodot: OpenTubeX / FreeTube (.db), YouTube Takeout (.json)'
+    Import subscriptions formats: 'Tuetut muodot: Malik-Tube / FreeTube (.db), YouTube Takeout (.csv, .json, .opml), NewPipe (.json), LibreTube-varmuuskopio tai FreeTube-vienti (.json)'
+    Import history formats: 'Tuetut muodot: Malik-Tube / FreeTube (.db), YouTube Takeout (.json), LibreTube-varmuuskopio (.json)'
+    Import playlists formats: 'Tuetut muodot: Malik-Tube / FreeTube (.db), YouTube Takeout (.csv)'
+    Import search history formats: 'Tuetut muodot: Malik-Tube / FreeTube (.db), YouTube Takeout (.json)'
     Channel playback speeds: "Kanavien toistonopeudet"
     Import channel playback speeds: "Tuo kanavien toistonopeudet"
     Channel playback speeds file: "Kanavien toistonopeustiedosto"
@@ -1577,7 +1577,7 @@ Settings:
     Privacy Policy: Tämän palvelimen tietosuojakäytäntö
     Enhanced Privacy Enabled: Parannettu tietosuoja on käytössä. Palvelin säilyttää vain salattuja synkronointitietoja.
     Enhanced Privacy Unsupported: Varoitus — tämä palvelin ei tue parannettua tietosuojaa. Palvelimen ylläpitäjä voi nähdä synkronoidut tiedot.
-    Description: 'Synkronoi tilaukset, profiilit, soittolistat, katseluhistoria ja tuetut asetukset OpenTubeX- tai LibreTube-synkronointipalvelimen kanssa. LibreTube-palvelimet eivät välttämättä tue kaikkia synkronointiominaisuuksia.'
+    Description: 'Synkronoi tilaukset, profiilit, soittolistat, katseluhistoria ja tuetut asetukset Malik-Tube- tai LibreTube-synkronointipalvelimen kanssa. LibreTube-palvelimet eivät välttämättä tue kaikkia synkronointiominaisuuksia.'
     Server URL: Synkronointipalvelimen URL
     Checking Server: Tarkistetaan synkronointipalvelinta…
     Server Unavailable: Synkronointipalvelimeen ei saatu yhteyttä. Tarkista URL-osoite ja yritä uudelleen.
@@ -1618,7 +1618,7 @@ Settings:
     Approve Pairing: Hyväksy paritus
     Try Again: Yritä uudelleen
     Scan Again: Skannaa uudelleen
-    Camera Unavailable: OpenTubeX ei voinut käyttää kameraa. Tarkista kameran käyttöoikeus tai anna parituskoodi käsin.
+    Camera Unavailable: Malik-Tube ei voinut käyttää kameraa. Tarkista kameran käyttöoikeus tai anna parituskoodi käsin.
     Pairing Unsupported: Tämä synkronointipalvelin ei tue suojattua laiteparitusta.
     Pairing Failed: Laitteen paritus epäonnistui. Yritä uudelleen uudella koodilla.
     Pairing Request Changed: Parituspyyntö muuttui, vanheni tai oli jo käytetty. Luo uusi koodi.
@@ -1640,7 +1640,7 @@ Settings:
     Disconnect: Katkaise yhteys
     Delete Account: Poista synkronointitili
     Delete Account Confirmation: Poistetaanko synkronointitili?
-    Delete Account Warning: Tämä poistaa synkronointitilisi ja kaikki tälle palvelimelle tallennetut tiedot pysyvästi. Paikallisia OpenTubeX-tietojasi ei poisteta.
+    Delete Account Warning: Tämä poistaa synkronointitilisi ja kaikki tälle palvelimelle tallennetut tiedot pysyvästi. Paikallisia Malik-Tube-tietojasi ei poisteta.
     Confirm Delete Account: Poista tili
     Password Required: Salasana vaaditaan
     Account Deleted: Synkronointitili poistettu
@@ -1682,7 +1682,7 @@ Settings:
     Server Update Required: "Päivitä tämä palvelin tukemaan salattua reaaliaikaista synkronointia."
     Log In with Provider: 'Kirjaudu palvelulla {provider}'
     Log In with Single Sign-On: 'Kirjaudu kertakirjautumisella'
-    Continue in Browser: 'Jatka selaimessa. OpenTubeX jatkaa, kun olet valmis.'
+    Continue in Browser: 'Jatka selaimessa. Malik-Tube jatkaa, kun olet valmis.'
     Connected with Single Sign-On: 'Yhdistetty kertakirjautumisella'
     Delete Single Sign-On Account Hint: 'Selain avautuu, jotta voit vahvistaa poiston kirjautumispalvelussasi.'
   Proxy Settings:
@@ -1746,7 +1746,7 @@ Tutorial:
   Finish: Valmis
   Done: Valmis
   Welcome:
-    Title: Tervetuloa OpenTubeX-sovellukseen
+    Title: Tervetuloa Malik-Tube-sovellukseen
     Description: Aloita alusta tai tuo tilauksesi, historiasi ja soittolistasi toisesta sovelluksesta tai varmuuskopiosta.
     Start Fresh: Aloita alusta
     Import Data: Tuo tiedot
@@ -1755,7 +1755,7 @@ Tutorial:
     Description: Valitse teema, aloitussivu ja alue. Voit muuttaa näitä ja muita asetuksia milloin tahansa Asetuksissa.
   Playback:
     Title: Toisto ja yksityisyys
-    Description: Valitse, miten videot toistetaan, muistaako OpenTubeX, mitä katsot, ja mitä yhteisön lisäosia se käyttää.
+    Description: Valitse, miten videot toistetaan, muistaako Malik-Tube, mitä katsot, ja mitä yhteisön lisäosia se käyttää.
   Navigation:
     Title: Kirjastosi on aina lähellä
     Description: Siirry siirtymisvalikosta tilauksiin, soittolistoihin, historiaan ja muihin näkymiin.
@@ -1846,8 +1846,8 @@ Channel:
   All Results: Kaikki
   Posts:
     Original post unavailable: "Alkuperäinen julkaisu ei ole saatavilla"
-    Members-only video hidden by OpenTubeX: "OpenTubeX piilotti vain jäsenille tarkoitetun videon"
-    Video hidden by OpenTubeX because of its title: "OpenTubeX piilotti videon, koska sen otsikko sisältää piilotettua tekstiä"
+    Members-only video hidden by Malik-Tube: "Malik-Tube piilotti vain jäsenille tarkoitetun videon"
+    Video hidden by Malik-Tube because of its title: "Malik-Tube piilotti videon, koska sen otsikko sisältää piilotettua tekstiä"
     Correct: "Oikein"
     Incorrect: "Väärin"
   Shows:
@@ -1857,7 +1857,7 @@ Channel:
 Video:
   Play in Background: "Toista taustalla"
   Info panel source: 'Lähde: {source}'
-  External DRM Protected: "DRM-suojattuja videoita ei voida katsoa OpenTubeXissä, koska ne vaativat ei-vapaita, suljetun koodin osia."
+  External DRM Protected: "DRM-suojattuja videoita ei voida katsoa Malik-Tubeissä, koska ne vaativat ei-vapaita, suljetun koodin osia."
   Invalid Media URL: "Virheellinen median URL-osoite"
   Mark As Fully Watched: Merkitse kokonaan katsotuksi
   AI-generated video summary: "Tekoälyn luoma videoyhteenveto"
@@ -2458,7 +2458,7 @@ Tooltips:
     Sync Playlists: "YouTube-soittolistasi, ”Katso myöhemmin” ja ”Tykätyt videot” näkyvät kohdassa ”Omat soittolistat”, ja niihin täällä tekemäsi muutokset tehdään myös YouTubessa. Niitä ei synkronoida muille laitteillesi, eikä niitä sisällytetä, kun viet kaikki soittolistat tai varmuuskopioit tietosi. Kun poistat tämän käytöstä tai kirjaudut ulos, voit säilyttää ne tällä laitteella tavallisina soittolistoina. Ne säilyvät YouTubessa joka tapauksessa."
   General Settings:
     Invidious Instance Credentials: 'Tarvitaan vain, jos instanssi pyytää käyttäjänimeä ja salasanaa. Ne tallennetaan vain tälle laitteelle ja lähetetään vain tälle instanssille.'
-    Reply Notifications: "OpenTubeX tarkistaa seuraamiesi kommenttien uudet vastaukset. Se kertoo myös, kun sisällöntuottaja antaa sydämen jollekin kommentillesi. Kommentti pysyy seurattavana, kunnes 30 päivää on kulunut ilman uusia vastauksia, sydämiä tai sitä, että avaat sen. Enintään 50 kommenttia pysyy seurattavana, joten useamman seuraaminen lopettaa pisimpään passiivisina olleiden seuraamisen. Seuraa mitä tahansa kommenttia sen vieressä olevalla kellopainikkeella."
+    Reply Notifications: "Malik-Tube tarkistaa seuraamiesi kommenttien uudet vastaukset. Se kertoo myös, kun sisällöntuottaja antaa sydämen jollekin kommentillesi. Kommentti pysyy seurattavana, kunnes 30 päivää on kulunut ilman uusia vastauksia, sydämiä tai sitä, että avaat sen. Enintään 50 kommenttia pysyy seurattavana, joten useamman seuraaminen lopettaa pisimpään passiivisina olleiden seuraamisen. Seuraa mitä tahansa kommenttia sen vieressä olevalla kellopainikkeella."
     Built-in Streams: |
       Automaattinen toistaa useimmat videot YouTuben visionOS-asiakasohjelman kautta, joka käynnistyy nopeammin ja tukee automaattista laatua. Suorat lähetykset ja videot, joita se ei voi toistaa, käyttävät SABRia.
       Vain SABR käyttää aina YouTuben verkkoasiakasohjelmaa, joka käynnistyy hitaammin eikä tue automaattista laatua.
@@ -2470,13 +2470,13 @@ Tooltips:
       VP9: tasapaino tehokkuuden ja yhteensopivuuden välillä, yleensä saatavilla korkeimpaan resoluutioon asti.
       H.264: helpoin purkaa lähes millä tahansa laitteella, mutta kuluttaa enemmän dataa ja jää yleensä 1080p:hen.
       Muutokset koskevat seuraavaa videota. Jos ensisijainen koodekki ei ole saatavilla, käytetään toista.
-    Always Use Backup Media Server: "Toistaa videot YouTuben ilmoittamalta varapalvelimelta määritetyn palvelimen sijaan, esimerkiksi kun internetpalveluntarjoajasi välimuisti on usein hidas. Muuten OpenTubeX vaihtaa palvelinta vain, kun määritetty palvelin ei vastaa."
+    Always Use Backup Media Server: "Toistaa videot YouTuben ilmoittamalta varapalvelimelta määritetyn palvelimen sijaan, esimerkiksi kun internetpalveluntarjoajasi välimuisti on usein hidas. Muuten Malik-Tube vaihtaa palvelinta vain, kun määritetty palvelin ei vastaa."
     Automatically switch stream extraction methods: "Kokeile yt-dlp:tä, jos sisäänrakennettu toisto epäonnistuu, tai sisäänrakennettua toistoa, jos yt-dlp epäonnistuu."
     Enable Tabs: "Pitää nykyisen sivun auki. Muut välilehdet säilyvät sovelluksen uudelleenkäynnistykseen asti; ota välilehdet uudelleen käyttöön palauttaaksesi ne."
     Data Saver Thumbnails: "Käytä pienemmän tarkkuuden pikkukuvia datankäytön vähentämiseksi."
     Use AI Translation Completions: Täydennä ihmiskäännösten puuttuvat kohdat tekoälyn luomalla tekstillä. Ihmisten tekemät käännökset ovat aina etusijalla.
     Stream Extraction Method: |
-      Valitse, miten OpenTubeX hakee videovirrat. Jos yt-dlp valitaan, sen on oltava käytettävissä.
+      Valitse, miten Malik-Tube hakee videovirrat. Jos yt-dlp valitaan, sen on oltava käytettävissä.
       Videoiden toiston alkaminen voi kestää kauemmin yt-dlp:tä käytettäessä.
     Avoid translation: |
       Estä YouTubea kääntämästä automaattisesti videon nimeä, kuvausta ja lukuja.
@@ -2485,18 +2485,18 @@ Tooltips:
       heikentää sovelluksen toimintavarmuutta.
     Show Thumbnail Previews: Näytä animoitu esikatselu, kun osoitin viedään videon pikkukuvan päälle.
     Startup Behavior: |
-      Valitse, mitä OpenTubeX tekee käynnistyessään.
+      Valitse, mitä Malik-Tube tekee käynnistyessään.
       Kaikkien välilehtien lataaminen palauttaa kaikki tallennetut välilehdet heti, mutta taustavälilehtien videoita ei toisteta automaattisesti.
-      Aiemmin ladattujen välilehtien lataaminen lataa uudelleen välilehdet, jotka olivat ladattuina OpenTubeX:n sulkeutuessa, ja jättää muut lataamatta.
+      Aiemmin ladattujen välilehtien lataaminen lataa uudelleen välilehdet, jotka olivat ladattuina Malik-Tube:n sulkeutuessa, ja jättää muut lataamatta.
       Viimeksi aktiivisen välilehden lataaminen palauttaa edellisen istunnon niin, että muut välilehdet avataan mutta jätetään lataamatta. Ne latautuvat, kun niitä napsautetaan.
       Tyhjän istunnon aloittaminen ohittaa tallennetut välilehdet ja avaa uuden ikkunan.
-    Remember Tab Navigation History: Kunkin välilehden taakse- ja eteenpäin siirtymisen historia tallennetaan ja palautetaan, kun OpenTubeX käynnistyy uudelleen.
-    Yattee Server: yattee-server-instanssi, josta OpenTubeX lataa videot, kanavat, soittolistat ja hakutulokset. Käyttäjänimi ja salasana tallennetaan vain tälle laitteelle.
+    Remember Tab Navigation History: Kunkin välilehden taakse- ja eteenpäin siirtymisen historia tallennetaan ja palautetaan, kun Malik-Tube käynnistyy uudelleen.
+    Yattee Server: yattee-server-instanssi, josta Malik-Tube lataa videot, kanavat, soittolistat ja hakutulokset. Käyttäjänimi ja salasana tallennetaan vain tälle laitteelle.
     Proxy Videos Through Yattee Server: Välittää video- ja äänivirrat palvelimen kautta. Pidä tämä päällä, ellei palvelin käytä samaa internetyhteyttä kuin sinä, sillä YouTube toimittaa mediavirrat vain osoitteeseen, joka pyysi niitä. Pikkukuvat ladataan aina suoraan YouTubesta.
-    Notifications: Valitse, miten OpenTubeX ilmoittaa suoratoistoista, uusista latauksista ja automaattisista latauksista. Asetuksella Järjestelmä ja sovelluksessa ilmoitukset näkyvät OpenTubeXissa, kun käytät sitä, ja muuten järjestelmäilmoituksina, ja kello säilyttää ne. Pois piilottaa myös ilmoitusasetukset.
+    Notifications: Valitse, miten Malik-Tube ilmoittaa suoratoistoista, uusista latauksista ja automaattisista latauksista. Asetuksella Järjestelmä ja sovelluksessa ilmoitukset näkyvät Malik-Tubeissa, kun käytät sitä, ja muuten järjestelmäilmoituksina, ja kello säilyttää ne. Pois piilottaa myös ilmoitusasetukset.
     Ignore System Haptics Setting: Värise pitkillä painalluksilla ja eleillä, vaikka kosketuspalaute olisi poistettu käytöstä Androidin asetuksista.
   Proxy Settings:
-    IP Block Recovery Script Path: Komentosarjatiedosto, joka suoritetaan IP-eston havaitsemisen jälkeen. OpenTubeX odottaa suorituksen päättymistä ja lataa sitten videon uudelleen. Jos varamenetelmä on käytössä, komentosarja suoritetaan vain, jos myös varamenetelmä epäonnistuu.
+    IP Block Recovery Script Path: Komentosarjatiedosto, joka suoritetaan IP-eston havaitsemisen jälkeen. Malik-Tube odottaa suorituksen päättymistä ja lataa sitten videon uudelleen. Jos varamenetelmä on käytössä, komentosarja suoritetaan vain, jos myös varamenetelmä epäonnistuu.
   Player Settings:
     Rewind on Resume: "Hyppää näin monta sekuntia taaksepäin, kun jatkat keskeytettyä videota, jotta näet viimeiset hetket uudelleen. Poista käytöstä asettamalla arvoksi 0."
     Minimum Pause Before Rewinding: "Kelaa taaksepäin vain, jos video oli keskeytettynä vähintään näin kauan. Aseta arvoksi 0, jos haluat kelata jokaisen tauon jälkeen."
@@ -2536,17 +2536,17 @@ Tooltips:
     Concurrent Downloads: Samanaikaisesti suoritettavien yt-dlp-töiden enimmäismäärä.
     Bandwidth Limit: Rajoittaa jonon yhteenlaskettua siirtonopeutta jakamalla tämän rajan samanaikaisten töiden kesken. Arvo 0 poistaa rajoituksen.
   External Software Settings:
-    yt-dlp Source: OpenTubeX voi käyttää järjestelmään asennettua yt-dlp:tä tai ladata ja ylläpitää omaa yt-dlp-kopiotaan, joka tallennetaan käyttäjätietokansioon.
-    yt-dlp Channel: Valitse OpenTubeX:n lataaman ja ylläpitämän yt-dlp-julkaisun kanava. Stable sopii useimmille käyttäjille.
-    FFmpeg Source: OpenTubeX voi käyttää järjestelmään asennettuja FFmpeg- ja FFprobe-ohjelmia tai ladata ja ylläpitää omia staattisia koontiversioitaan, jotka tallennetaan käyttäjätietokansioon.
+    yt-dlp Source: Malik-Tube voi käyttää järjestelmään asennettua yt-dlp:tä tai ladata ja ylläpitää omaa yt-dlp-kopiotaan, joka tallennetaan käyttäjätietokansioon.
+    yt-dlp Channel: Valitse Malik-Tube:n lataaman ja ylläpitämän yt-dlp-julkaisun kanava. Stable sopii useimmille käyttäjille.
+    FFmpeg Source: Malik-Tube voi käyttää järjestelmään asennettuja FFmpeg- ja FFprobe-ohjelmia tai ladata ja ylläpitää omia staattisia koontiversioitaan, jotka tallennetaan käyttäjätietokansioon.
     Managed Tool Updates: Valitse, päivitetäänkö ylläpidetyt työkalut automaattisesti, kysytäänkö lupa ennen päivitystä vai päivitetäänkö ne vain manuaalisilla painikkeilla. Puuttuvat työkalut ladataan silti tarvittaessa.
-    yt-dlp Executable Path: OpenTubeX olettaa oletusarvoisesti, että yt-dlp löytyy PATH-ympäristömuuttujan avulla. Tarvittaessa voit määrittää oman polun tässä.
+    yt-dlp Executable Path: Malik-Tube olettaa oletusarvoisesti, että yt-dlp löytyy PATH-ympäristömuuttujan avulla. Tarvittaessa voit määrittää oman polun tässä.
     Cookie Source: Valitse, lukeeko yt-dlp Netscape-evästetiedostoa vai asennetun selaimen evästeitä tunnistautumista vaativaa toistoa varten.
     Cookie File: Valitse Netscape-muotoinen evästetiedosto tunnistautumista vaativaa toistoa varten.
-    Browser for Cookies: Selaintuki luetaan valitusta yt-dlp-ohjelmatiedostosta. OpenTubeX pyytää yt-dlp:tä lukemaan tämän selaimen evästeet, kun tunnistautumista vaativaa toistoa pyydetään.
+    Browser for Cookies: Selaintuki luetaan valitusta yt-dlp-ohjelmatiedostosta. Malik-Tube pyytää yt-dlp:tä lukemaan tämän selaimen evästeet, kun tunnistautumista vaativaa toistoa pyydetään.
     Browser Profile: Valinnainen selainprofiilin nimi tai kansio. Jos kenttä jätetään tyhjäksi, käytetään viimeksi avattua profiilia.
     Use Cookies For: Valitse, mihin yt-dlp käyttää määritettyjä evästeitä. Toisto käyttää niitä aina, kun yt-dlp hakee suoratoistoja, vaihtamatta suoratoistovirtojen hakumenetelmäksi yt-dlp:tä. Kun yt-dlp on valittu, vain tilille tarkoitetut muodot voivat tulla saataville. Niihin kuuluu YouTube Premiumin parannettu bittinopeus, jos tilillä on sen käyttöoikeus. Tekstitykset kattavat myös automaattiset käännökset.
-    FFmpeg Executable Path: FFmpeg tarvitaan erillisten video- ja äänivirtojen yhdistämiseen sekä äänen muuntamiseen. OpenTubeX olettaa oletusarvoisesti, että FFmpeg löytyy PATH-ympäristömuuttujan avulla. Tarvittaessa voit määrittää oman polun tässä.
+    FFmpeg Executable Path: FFmpeg tarvitaan erillisten video- ja äänivirtojen yhdistämiseen sekä äänen muuntamiseen. Malik-Tube olettaa oletusarvoisesti, että FFmpeg löytyy PATH-ympäristömuuttujan avulla. Tarvittaessa voit määrittää oman polun tässä.
   Distraction Free Settings:
     Hide Watched in Search and Recommendations: "Piilottaa katsotut videot hakutuloksista, toistosivun Seuraavaksi-osiosta ja etusivun YouTube-suosituksista. Automaattinen toisto ohittaa ne myös."
     Hide Playlist Stats: Piilottaa videoiden määrän, katselukerrat, viimeisimmän päivityksen päivämäärän ja kokonaiskeston soittolistasivuilla.
@@ -2562,20 +2562,20 @@ Tooltips:
     Blocked Items: Piilota poistaa alla olevia listoja vastaavat videot, soittolistat ja kanavat. Sumenna näyttää ne sumennettuina, kunnes paljastat ne. Näytä ohittaa listat.
   Subscription Settings:
     Refresh These Feeds Together: "Kun päivität yhden valituista syötteistä, muut valitut syötteet päivittyvät heti sen jälkeen. Automaattiset päivitykset noudattavat edelleen kunkin syötteen omaa väliä."
-    Fetch Feed on Startup: Kun asetus on käytössä, OpenTubeX hakee tilausnäkymän automaattisesti käynnistyessään ja uuden ikkunan avautuessa.
+    Fetch Feed on Startup: Kun asetus on käytössä, Malik-Tube hakee tilausnäkymän automaattisesti käynnistyessään ja uuden ikkunan avautuessa.
     Show New Content Feed: Näyttää Uudet-välilehden, joka sisältää tilausnäkymän kohteet, joita ei ollut edellisellä hakukerralla.
     Enable RSS Feeds: Näyttää Tilaukset-sivulla RSS-välilehden, jossa on RSS- tai Atom-syötteiden kohteet, jotta voit seurata sisällöntuottajia muilla alustoilla. Sen kohteet avataan yt-dlp:llä.
     Show New Content Indicators: Näyttää pienen pisteen niiden tilausnäkymän kohteiden vieressä, joita ei ollut edellisellä hakukerralla.
     Show Scheduled Live Streams / Premieres First: Pitää tulevat suorat lähetykset ja ensi-illat tilausnäkymän alussa. Kun asetus on poistettu käytöstä, ne pysyvät ilmoitusajankohdan mukaisella paikallaan alkamiseensa asti. Päivitä tilausnäkymä kerran asetuksen poistamisen jälkeen, jotta olemassa olevien ajastettujen kohteiden ilmoituspäivät haetaan.
-    Auto Refresh Interval: "Kuinka usein OpenTubeX päivittää tilausnäkymän automaattisesti sovelluksen ollessa avoinna. Androidissa nollasta poikkeava aikaväli päivittää syötteen myös sovelluksen ollessa suljettuna."
-    Refresh Subscriptions While App Is Closed: "Päivittää syötteet valitsemillasi asetuksilla. Tietokoneella OpenTubeX pysyy ilmoitusalueella lopettamiseen asti. Android päättää taustapäivitysten ajankohdan."
-    Notify About New Uploads: Näyttää tällä laitteella järjestelmäilmoituksia kanavista, joiden ilmoitukset olet ottanut käyttöön niiden tilausasetuksissa. OpenTubeX tarkistaa uuden sisällön tilauksia päivitettäessä, joten valitse automaattisen päivityksen aikaväli. Jos haluat ilmoituksia myös sovelluksen ollessa suljettuna, ota käyttöön myös päivitys sovelluksen ollessa suljettuna.
-    RSS Feeds Auto Refresh Interval: Kuinka usein OpenTubeX päivittää RSS-syötteesi automaattisesti, kun sovellus on auki.
+    Auto Refresh Interval: "Kuinka usein Malik-Tube päivittää tilausnäkymän automaattisesti sovelluksen ollessa avoinna. Androidissa nollasta poikkeava aikaväli päivittää syötteen myös sovelluksen ollessa suljettuna."
+    Refresh Subscriptions While App Is Closed: "Päivittää syötteet valitsemillasi asetuksilla. Tietokoneella Malik-Tube pysyy ilmoitusalueella lopettamiseen asti. Android päättää taustapäivitysten ajankohdan."
+    Notify About New Uploads: Näyttää tällä laitteella järjestelmäilmoituksia kanavista, joiden ilmoitukset olet ottanut käyttöön niiden tilausasetuksissa. Malik-Tube tarkistaa uuden sisällön tilauksia päivitettäessä, joten valitse automaattisen päivityksen aikaväli. Jos haluat ilmoituksia myös sovelluksen ollessa suljettuna, ota käyttöön myös päivitys sovelluksen ollessa suljettuna.
+    RSS Feeds Auto Refresh Interval: Kuinka usein Malik-Tube päivittää RSS-syötteesi automaattisesti, kun sovellus on auki.
     Faster Subscription Refresh: "Tarkistaa ensin jokaisen kanavan RSS-syötteen ja lataa videot, Shorts-videot ja suoratoistot vain kanavilta, joilla on uusia latauksia. Automaattiset päivitykset ohittavat myös kanavat, jotka on ladattu viimeisen 10 minuutin aikana. Kanavilla, joilla ei ole uusia latauksia, katselukerrat, poistetut videot ja muuttuneet otsikot päivittyvät vain muutaman tunnin välein, ja uudet lataukset voivat näkyä myöhemmin, kun RSS-syöte on jäljessä. Ei käytettävissä Invidious-rajapinnan kanssa."
     Show Collaborations From Other Channels: "Näyttää myös videot, jotka tilaamasi kanavat ovat tehneet yhdessä toisen, ne ladanneen kanavan kanssa. YouTube näyttää ne vain kanavan Etusivu-välilehdellä, joten videoiden päivitys tarkistaa enintään muutaman kanavan, ja uusien näkyminen voi kestää päivän tai kauemmin. Vain siellä näkyvät uusimmat yhteistyöt löytyvät, jotkin kanavat eivät näytä niitä lainkaan, ja niiden julkaisupäivät ovat likimääräisiä. Ei käytettävissä Invidious-rajapinnan kanssa."
-    Platforms Auto Refresh Interval: Kuinka usein OpenTubeX päivittää muilla alustoilla seuraamasi kanavat automaattisesti, kun sovellus on auki.
+    Platforms Auto Refresh Interval: Kuinka usein Malik-Tube päivittää muilla alustoilla seuraamasi kanavat automaattisesti, kun sovellus on auki.
     Enable Twitch Page: Voit avata Twitch-sivun navigoinnista ja komentopaletista. Siellä voit selata suosittuja luokkia ja suorassa lähetyksessä olevia kanavia sekä hakea Twitchistä.
-    Twitch Notify When Live: Ilmoittaa, kun jokin seuraamistasi Twitch-kanavista aloittaa lähetyksen. OpenTubeX tarkistaa muutaman minuutin välein ollessaan auki, ja myös ollessaan suljettuna, jos se silloin päivittää tilaukset.
+    Twitch Notify When Live: Ilmoittaa, kun jokin seuraamistasi Twitch-kanavista aloittaa lähetyksen. Malik-Tube tarkistaa muutaman minuutin välein ollessaan auki, ja myös ollessaan suljettuna, jos se silloin päivittää tilaukset.
   Theme Settings:
     Toggle Playback With Tab Icon: Toistuvan tai keskeytetyn videon sisältävän välilehden kuvakkeen napsauttaminen keskeyttää tai jatkaa videota vaihtamatta kyseiseen välilehteen.
     Only Show Important Notifications: Piilottaa sovelluksen sisäiset ilmoitukset, jotka vain vahvistavat toiminnon tai kertovat tilasta, mukaan lukien ilmoitukset, joissa on Kumoa-vaihtoehto. Virheet, varoitukset, asettamasi muistutukset ja päätöstä vaativat ilmoitukset, kuten päivityskehotteet, näytetään edelleen. Taustatoimintojen edistyminen, kuten tilausten päivitys, näytetään ilmoituksen sijaan yleisessä edistymispalkissa. Järjestelmäilmoituksiin tämä ei vaikuta.
@@ -2830,12 +2830,12 @@ App Icon:
   Title: "Sovelluskuvake"
   Error: "Sovelluskuvaketta ei voitu ladata tai vaihtaa"
   Running Only Hint: "Koskee avoimia ikkunoita. Telakka, paneeli tai käynnistin voi edelleen näyttää alkuperäisen kuvakkeen."
-  Windows Hint: "Muuttaa myös OpenTubeX-pikakuvakkeet. Tehtäväpalkkiin kiinnitetyt kuvakkeet päivittyvät, kun kirjaudut ulos tai käynnistät Windowsin uudelleen."
+  Windows Hint: "Muuttaa myös Malik-Tube-pikakuvakkeet. Tehtäväpalkkiin kiinnitetyt kuvakkeet päivittyvät, kun kirjaudut ulos tai käynnistät Windowsin uudelleen."
 
 App Lock:
   Title: "Sovelluslukitus"
   Enable: "Vaadi näytön lukitus"
-  Enable Tooltip: "Kysyy sormenjälkeä, kasvoja, PIN-koodia, kuviota tai salasanaa, kun palaat OpenTubeXiin. Android 13:ssa ja uudemmissa viimeisimpien sovellusten näkymä ei myöskään näytä sovelluksen esikatselua."
+  Enable Tooltip: "Kysyy sormenjälkeä, kasvoja, PIN-koodia, kuviota tai salasanaa, kun palaat Malik-Tubeiin. Android 13:ssa ja uudemmissa viimeisimpien sovellusten näkymä ei myöskään näytä sovelluksen esikatselua."
   Lock After: "Lukitse viiveellä"
   Immediately: "Heti"
   1 Minute: "1 minuutti"
@@ -2844,9 +2844,9 @@ App Lock:
   1 Hour: "1 tunti"
   Unavailable: "Aseta näytön lukitus Androidin asetuksissa, jotta voit käyttää sovelluslukitusta."
   Error: "Sovelluslukitusta ei voitu muuttaa"
-  Locked: "OpenTubeX on lukittu"
+  Locked: "Malik-Tube on lukittu"
   Unlock: "Avaa lukitus"
-  Prompt Title: "Avaa OpenTubeXin lukitus"
+  Prompt Title: "Avaa Malik-Tubein lukitus"
 
 Tray:
   Hide All Windows: "Piilota kaikki ikkunat"
@@ -2901,11 +2901,11 @@ Search Filters:
 Storage Startup Error:
   Title: "Sovelluksen tietoja ei voitu ladata"
   Message: "Vapauta laitteen tallennustilaa ja yritä uudelleen. Synkronointi on keskeytetty, kunnes tietosi on ladattu."
-  Web Message: "Jos OpenTubeX on auki toisessa välilehdessä, sulje se ja yritä uudelleen."
-  Insecure Web Message: "OpenTubeX voi tallentaa tietosi vain, kun se avataan HTTPS-yhteydellä tai localhostissa. Avaa tämä osoite sen sijaan https://-alkuisena."
+  Web Message: "Jos Malik-Tube on auki toisessa välilehdessä, sulje se ja yritä uudelleen."
+  Insecure Web Message: "Malik-Tube voi tallentaa tietosi vain, kun se avataan HTTPS-yhteydellä tai localhostissa. Avaa tämä osoite sen sijaan https://-alkuisena."
   Retry: "Yritä uudelleen"
-  In Use Title: "OpenTubeX on auki toisessa välilehdessä"
-  In Use Message: "OpenTubeXia voi käyttää vain yhdessä välilehdessä kerrallaan. Jos käytät sitä tässä, se suljetaan toisessa välilehdessä."
+  In Use Title: "Malik-Tube on auki toisessa välilehdessä"
+  In Use Message: "Malik-Tubeia voi käyttää vain yhdessä välilehdessä kerrallaan. Jos käytät sitä tässä, se suljetaan toisessa välilehdessä."
   Use Here: "Käytä tässä"
 Native Permissions:
   Local Network Denied: "Lähellä olevien laitteiden käyttöoikeus evättiin."
@@ -2928,12 +2928,12 @@ Installer:
   Create Desktop Shortcut: Luo työpöydälle pikakuvake
 Older Version Changes:
   Title: "Muutokset vanhemmasta versiosta"
-  Message: "OpenTubeX:n vanhemmassa versiossa tekemäsi muutokset otettiin käyttöön kirjastossasi."
+  Message: "Malik-Tube:n vanhemmassa versiossa tekemäsi muutokset otettiin käyttöön kirjastossasi."
   Detail: "Jos kohdetta muutettiin molemmissa versioissa, vanhemman version muutos säilytettiin. Varmuuskopio aiemmasta kirjastostasi on profiilikansiossasi."
 Library Format Changed:
   Title: "Kirjasto siirrettiin uuteen muotoon"
   Message: "Kirjastosi käyttää nyt uutta tallennusmuotoa."
-  Detail: "OpenTubeX:n vanhemmat versiot voivat yhä avata kirjastosi, mutta ne näyttävät sen sellaisena kuin se oli ennen tätä päivitystä. Vanhemmassa versiossa tekemäsi muutokset lisätään, kun palaat tähän versioon."
+  Detail: "Malik-Tube:n vanhemmat versiot voivat yhä avata kirjastosi, mutta ne näyttävät sen sellaisena kuin se oli ennen tätä päivitystä. Vanhemmassa versiossa tekemäsi muutokset lisätään, kun palaat tähän versioon."
 Invidious Fallback Warning: "Tämä pyyntö ohittaa määrittämäsi Invidious-instanssin ja muodostaa yhteyden suoraan YouTubeen paljastaen IP-osoitteesi."
 Automatically unloaded to free memory: "Poistettu muistista automaattisesti muistin vapauttamiseksi"
 Home Widgets:
@@ -2979,7 +2979,7 @@ Yattee Server:
   Errors:
     Invalid credentials: Yattee-palvelin hylkäsi käyttäjänimen tai salasanan. Tarkista ne kohdassa Asetukset → Lisäasetukset.
     Rate limited: Yattee-palvelin estää kirjautumiset liian monen epäonnistuneen yrityksen vuoksi. Yritä myöhemmin uudelleen.
-    Streams not relayed: Yattee-palvelin ei välittänyt tämän videon mediavirtoja. Kun videot välitetään palvelimen kautta, OpenTubeX ei muodosta suoraa yhteyttä YouTubeen.
+    Streams not relayed: Yattee-palvelin ei välittänyt tämän videon mediavirtoja. Kun videot välitetään palvelimen kautta, Malik-Tube ei muodosta suoraa yhteyttä YouTubeen.
     Not configured: Anna Yattee-palvelimesi URL-osoite kohdassa Asetukset → Lisäasetukset.
     HTTPS required: Android voi toistaa videoita vain Yattee-palvelimilta, jotka käyttävät HTTPS:ää.
     Streams unavailable: Tämän videon striimejä ei voitu ladata Yattee-palvelimelta. Tarkista palvelin toiminnolla ”Testaa yhteys” kohdassa Asetukset → Lisäasetukset.

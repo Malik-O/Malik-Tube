@@ -35,8 +35,8 @@ App Menu:
 Close Confirmation:
   Background Sync Warning: יציאה תפסיק את רענון המינויים ברקע.
   Hide Window: הסתרת החלון
-  Title: לצאת מ־OpenTubeX?
-  Message: האם ברצונך לצאת מ־OpenTubeX?
+  Title: לצאת מ־Malik-Tube?
+  Message: האם ברצונך לצאת מ־Malik-Tube?
   Quit: יציאה
   Never Ask Again: לא לשאול שוב
 Close Window Confirmation:
@@ -226,7 +226,7 @@ Subscriptions:
     Invalid Feed URL: יש להזין כתובת אינטרנט שמתחילה ב־http:// או ב־https://.
     Feed Already Followed: כבר עוקבים אחרי הפיד הזה.
     Feed Could Not Be Loaded: לא ניתן היה לטעון את הפיד. כדאי לוודא שהכתובת מפנה לפיד RSS או Atom.
-    Feed Requires Browser Check: האתר הזה דורש בדיקת דפדפן ש־OpenTubeX לא יכול להשלים. נסו כתובת אחרת או מופע RSSHub אחר עבור ההזנה הזו.
+    Feed Requires Browser Check: האתר הזה דורש בדיקת דפדפן ש־Malik-Tube לא יכול להשלים. נסו כתובת אחרת או מופע RSSHub אחר עבור ההזנה הזו.
     Refresh Errors: לא ניתן היה לרענן פיד אחד. | לא ניתן היה לרענן {count} פידים. | לא ניתן היה לרענן {count} פידים.
     Description: אפשר להוסיף פיד RSS או Atom כדי לעקוב אחרי יוצרים מפלטפורמות אחרות. מופעי {rssHub} מספקים פידים לאתרים רבים, כמו Twitch.
     Empty Items: אין כרגע פריטים בפידים שלך.
@@ -397,8 +397,8 @@ Settings:
   YouTube Account Settings:
     Watch Posted Comments: "מעקב אחר תשובות לתגובות שאני מפרסם"
     YouTube Account Settings: "חשבון YouTube"
-    Unofficial App Warning: "OpenTubeX אינה אפליקציה רשמית של YouTube. הכניסה לחשבון מקשרת את מה שנעשה כאן לחשבון Google, ו־Google עלולה להגביל או לחסום חשבונות שמשתמשים באפליקציות לא רשמיות. יש להיכנס רק עם חשבון שאין בעיה לאבד."
-    Sign In Explanation: "OpenTubeX נכנס לחשבון כמו אפליקציית טלוויזיה: האישור מתבצע באתר של Google, ו־OpenTubeX אף פעם לא רואה את הסיסמה שלך. הכניסה נשמרת במכשיר הזה בלבד ואינה מסונכרנת או מגובה."
+    Unofficial App Warning: "Malik-Tube אינה אפליקציה רשמית של YouTube. הכניסה לחשבון מקשרת את מה שנעשה כאן לחשבון Google, ו־Google עלולה להגביל או לחסום חשבונות שמשתמשים באפליקציות לא רשמיות. יש להיכנס רק עם חשבון שאין בעיה לאבד."
+    Sign In Explanation: "Malik-Tube נכנס לחשבון כמו אפליקציית טלוויזיה: האישור מתבצע באתר של Google, ו־Malik-Tube אף פעם לא רואה את הסיסמה שלך. הכניסה נשמרת במכשיר הזה בלבד ואינה מסונכרנת או מגובה."
     Sign In: "כניסה"
     Sign In Anyway: "כניסה בכל זאת"
     Sign Out: "יציאה"
@@ -441,7 +441,7 @@ Settings:
     Sync Failed: "לא ניתן לסנכרן עם YouTube: {error}"
   Diagnostics:
     Diagnostics: אבחון
-    Description: כל עוד יומן האבחון פועל, OpenTubeX שומר הודעות יומן אחרונות בזיכרון כדי שתוכלו לצרף אותן לדיווחי באגים. הוא אף פעם לא שומר או שולח אותן מעצמו, וכיבוי היומן מוחק אותן. הדוחות אינם כוללים קובצי Cookie, אסימונים, כתובות IP ופרמטרים של כתובות URL, אך הם עשויים לכלול מזהים של סרטונים שניגנתם, לכן בדקו דוח לפני שתשתפו אותו.
+    Description: כל עוד יומן האבחון פועל, Malik-Tube שומר הודעות יומן אחרונות בזיכרון כדי שתוכלו לצרף אותן לדיווחי באגים. הוא אף פעם לא שומר או שולח אותן מעצמו, וכיבוי היומן מוחק אותן. הדוחות אינם כוללים קובצי Cookie, אסימונים, כתובות IP ופרמטרים של כתובות URL, אך הם עשויים לכלול מזהים של סרטונים שניגנתם, לכן בדקו דוח לפני שתשתפו אותו.
     Enable Logging: הפעלת יומן אבחון
     Copy Report: העתקת הדוח
     Save Report: שמירת הדוח
@@ -586,7 +586,7 @@ Settings:
       Built-in: מובנית
     Confirm Before: לבקש אישור לפני…
     Confirmation Options:
-      Closing App: סגירת OpenTubeX
+      Closing App: סגירת Malik-Tube
       Closing Window: סגירת חלון עם כמה כרטיסיות
       Closing Tabs: סגירת כמה כרטיסיות
       Loading Tabs: טעינת כמה כרטיסיות
@@ -654,7 +654,7 @@ Settings:
       Auto: אוטומטי
     Preferred API Backend:
       Yattee Server: שרת Yattee
-      Local API Extension Required: אפליקציית הרשת יכולה להשתמש ב־API המקומי רק עם תוסף הדפדפן OpenTubeX Local API.
+      Local API Extension Required: אפליקציית הרשת יכולה להשתמש ב־API המקומי רק עם תוסף הדפדפן Malik-Tube Local API.
       Install Local API Extension: התקנת התוסף
     Yattee Server:
       Server URL: כתובת שרת Yattee
@@ -840,7 +840,7 @@ Settings:
       Save and Apply: שמירה והחלה
       Discard Changes: ביטול השינויים
       Reset Colors: איפוס לערכת הנושא הבסיסית
-      Theme File: קובץ ערכת נושא של OpenTubeX
+      Theme File: קובץ ערכת נושא של Malik-Tube
       Theme Saved: ערכת הנושא המותאמת אישית נשמרה והוחלה
       Theme Imported: ערכת הנושא יובאה לעורך
       Theme Exported: ערכת הנושא יוצאה
@@ -1151,7 +1151,7 @@ Settings:
     Managed Tools Update Started Template: נמצא עדכון עבור {tools}. מתבצעת הורדה…
     Managed Tools Update Finished Template: העדכון של {tools} הסתיים
     Managed Tools Update Available Template: קיים עדכון עבור {tools}.
-    Managed Tools Update Source Notice: "OpenTubeX מוריד אותו ישירות מ-GitHub, ולכן F-Droid וחנויות אפליקציות אחרות לא בודקות אותו."
+    Managed Tools Update Source Notice: "Malik-Tube מוריד אותו ישירות מ-GitHub, ולכן F-Droid וחנויות אפליקציות אחרות לא בודקות אותו."
     Update Managed Tools: עדכון
     Managed Tools Download Error Template: 'לא ניתן להוריד את הכלים המנוהלים: {errors}'
     Download Folder: תיקיית הורדות
@@ -1197,10 +1197,10 @@ Settings:
     yt-dlp Channel: ערוץ yt-dlp
     Sources:
       System: מערכת (PATH או נתיב מותאם אישית)
-      Managed: מנוהל בידי OpenTubeX
+      Managed: מנוהל בידי Malik-Tube
     Detected Version Template: 'גרסת yt-dlp שזוהתה: {version}'
     Managed Not Downloaded: yt-dlp עדיין לא הורד. לחצו על הכפתור למטה כדי להוריד אותו.
-    System yt-dlp Missing Warning: yt-dlp לא נמצא במערכת. התקינו אותו, הגדירו נתיב מותאם אישית למטה או החליפו את המקור ל"מנוהל בידי OpenTubeX".
+    System yt-dlp Missing Warning: yt-dlp לא נמצא במערכת. התקינו אותו, הגדירו נתיב מותאם אישית למטה או החליפו את המקור ל"מנוהל בידי Malik-Tube".
     Download yt-dlp: הורדת yt-dlp
     Update yt-dlp: עדכון yt-dlp
     Checking yt-dlp: yt-dlp נבדק…
@@ -1211,14 +1211,14 @@ Settings:
     Detected FFmpeg Version Template: 'גרסת FFmpeg שזוהתה: {version}'
     Detected FFmpeg and FFprobe Version Template: 'גרסת FFmpeg/FFprobe שזוהתה: {version}'
     FFmpeg Managed Not Downloaded: FFmpeg עדיין לא הורד. לחצו על הכפתור למטה כדי להוריד אותו.
-    System FFmpeg Missing Warning: FFmpeg לא נמצא במערכת. הוא דרוש למיזוג וידאו ושמע ולהמרת שמע. התקינו אותו, הגדירו נתיב מותאם אישית למטה או החליפו את המקור ל"מנוהל בידי OpenTubeX".
+    System FFmpeg Missing Warning: FFmpeg לא נמצא במערכת. הוא דרוש למיזוג וידאו ושמע ולהמרת שמע. התקינו אותו, הגדירו נתיב מותאם אישית למטה או החליפו את המקור ל"מנוהל בידי Malik-Tube".
     Download FFmpeg: הורדת FFmpeg
     Update FFmpeg: עדכון FFmpeg
     Checking FFmpeg: FFmpeg נבדק…
     Downloading FFmpeg: FFmpeg בהורדה…
     Detected FFprobe Version Template: 'גרסת FFprobe שזוהתה: {version}'
     FFprobe Managed Not Downloaded: FFprobe עדיין לא הורד. לחצו על הכפתור למטה כדי להוריד אותו עם FFmpeg.
-    System FFprobe Missing Warning: FFprobe לא נמצא במערכת. הוא דרוש לבדיקת מדיה במהלך עיבוד סופי. התקינו אותו לצד FFmpeg או החליפו את המקור ל"מנוהל בידי OpenTubeX".
+    System FFprobe Missing Warning: FFprobe לא נמצא במערכת. הוא דרוש לבדיקת מדיה במהלך עיבוד סופי. התקינו אותו לצד FFmpeg או החליפו את המקור ל"מנוהל בידי Malik-Tube".
     Checking FFprobe: FFprobe נבדק…
     Download FFmpeg and FFprobe: הורדת FFmpeg ו-FFprobe
     Update FFmpeg and FFprobe: עדכון FFmpeg ו-FFprobe
@@ -1258,7 +1258,7 @@ Settings:
       Playback: הפעלה
       Downloads: הורדות
       Subtitles: כתוביות
-    Restricted Playback Authentication Hint: כברירת מחדל, OpenTubeX מעביר את העוגיות האלה ל-yt-dlp רק לאחר בחירה באפשרות "לנסות עם העוגיות שהוגדרו" בסרטון שמוגבל לפי גיל או לחברים בלבד.
+    Restricted Playback Authentication Hint: כברירת מחדל, Malik-Tube מעביר את העוגיות האלה ל-yt-dlp רק לאחר בחירה באפשרות "לנסות עם העוגיות שהוגדרו" בסרטון שמוגבל לפי גיל או לחברים בלבד.
     Restricted Playback Authentication Warning: שימוש ב-yt-dlp עם חשבון Google עלול להוביל להגבלות זמניות או קבועות על החשבון.
   Privacy Settings:
     Internet Connectivity Checks: "בדיקות חיבור לאינטרנט"
@@ -1307,24 +1307,24 @@ Settings:
     Browser Runtime Data: נתוני זמן הריצה של הדפדפן
     Browser Runtime Data Hint: אחסון הפעלה ואחסון מקומי, עוגיות, מצב פרטיות ורשת וקובצי קריסה של Chromium.
     Subscription Feed Cache: מטמון מינויים ועדכונים
-    Subscription Feed Cache Description: שומר סרטונים, Shorts, שידורים חיים ופוסטים שהתקבלו מעדכוני המינויים. OpenTubeX ייצור אותו מחדש בריענון הבא.
+    Subscription Feed Cache Description: שומר סרטונים, Shorts, שידורים חיים ופוסטים שהתקבלו מעדכוני המינויים. Malik-Tube ייצור אותו מחדש בריענון הבא.
     Clear Subscription Feed Cache: ניקוי מטמון המינויים והעדכונים
     Clear Subscription Feed Cache Confirmation: לנקות את מטמון המינויים והעדכונים?
     Subscription Feed Cache Effect: עדכוני המינויים עשויים להיראות ריקים עד לריענון. המינויים והפרופילים לא ישתנו.
     Session Search Cache: מטמון החיפוש להפעלה הנוכחית
     In Memory: בזיכרון
-    Session Search Cache Description: '{count} חיפוש נשמר בזיכרון לניווט מהיר יותר אחורה. המטמון נמחק בסגירת OpenTubeX. | {count} חיפושים נשמרים בזיכרון לניווט מהיר יותר אחורה. המטמון נמחק בסגירת OpenTubeX. | {count} חיפושים נשמרים בזיכרון לניווט מהיר יותר אחורה. המטמון נמחק בסגירת OpenTubeX.'
+    Session Search Cache Description: '{count} חיפוש נשמר בזיכרון לניווט מהיר יותר אחורה. המטמון נמחק בסגירת Malik-Tube. | {count} חיפושים נשמרים בזיכרון לניווט מהיר יותר אחורה. המטמון נמחק בסגירת Malik-Tube. | {count} חיפושים נשמרים בזיכרון לניווט מהיר יותר אחורה. המטמון נמחק בסגירת Malik-Tube.'
     Clear Session Search Cache: ניקוי מטמון החיפוש להפעלה הנוכחית
     Clear Session Search Cache Confirmation: לנקות את מטמון החיפוש להפעלה הנוכחית?
     Session Search Cache Effect: דפי תוצאות שנשמרו במטמון יימחקו. היסטוריית החיפוש השמורה לא תשתנה.
     HTTP Cache: מטמון HTTP
-    HTTP Cache Description: Electron שומר תגובות רשת בדיסק כדי שבקשות חוזרות ייטענו בלי להוריד שוב את אותם נתונים. OpenTubeX יוצר את המטמון מחדש לפי הצורך.
+    HTTP Cache Description: Electron שומר תגובות רשת בדיסק כדי שבקשות חוזרות ייטענו בלי להוריד שוב את אותם נתונים. Malik-Tube יוצר את המטמון מחדש לפי הצורך.
     Managed By Electron: מנוהל בידי Electron
     Clear HTTP Cache: ניקוי מטמון HTTP
     Clear HTTP Cache Confirmation: לנקות את מטמון ה-HTTP של Electron?
     HTTP Cache Effect: תמונות ומשאבי רשת אחרים עשויים להיטען לאט יותר פעם אחת בזמן בניית המטמון מחדש.
     Tab Image Cache: תמונות ממוזערות של כרטיסיות ותמונות ערוצים
-    Tab Image Cache Description: שומר תמונות תצוגה מקדימה ותמונות ערוצים של כרטיסיות פתוחות ומשוחזרות. OpenTubeX יוצר אותן מחדש במהלך השימוש בכרטיסיות.
+    Tab Image Cache Description: שומר תמונות תצוגה מקדימה ותמונות ערוצים של כרטיסיות פתוחות ומשוחזרות. Malik-Tube יוצר אותן מחדש במהלך השימוש בכרטיסיות.
     Clear Tab Image Cache: ניקוי מטמון תמונות הכרטיסיות
     Clear Tab Image Cache Confirmation: לנקות תמונות ממוזערות של כרטיסיות ותמונות ערוצים?
     Tab Image Cache Effect: תמונות הכרטיסיות עשויות להיעלם לזמן קצר וייווצרו מחדש במהלך השימוש בהן.
@@ -1352,7 +1352,7 @@ Settings:
     Search History Effect: הצעות חיפוש שמורות מחיפושים קודמים ייעלמו. מטמון ההפעלה הנוכחית יישאר.
     Other User Data: נתוני משתמש אחרים
     Other Profile Files: קובצי פרופיל אחרים
-    Other Profile Files Hint: גיבויים, קבצים זמניים ורשומות פרופיל ש-OpenTubeX עדיין לא מזהה.
+    Other Profile Files Hint: גיבויים, קבצים זמניים ורשומות פרופיל ש-Malik-Tube עדיין לא מזהה.
     Subscriptions And Profiles: מינויים ופרופילים
     Subscriptions And Profiles Description: שומר ערוצים שנרשמתם אליהם, שמות פרופילים ושיוך לפרופילים.
     Subscriptions And Profiles Effect: כל המינויים והפרופילים הנוספים יימחקו לצמיתות. גם מטמון העדכונים ינוקה.
@@ -1459,7 +1459,7 @@ Settings:
     Settings could not be imported: "לא ניתן היה לייבא את ההגדרות"
     Some settings could not be imported: "לא ניתן היה לייבא את כל ההגדרות ({failed} מתוך {total} נכשלו)"
     Scheduled backups: "גיבויים מתוזמנים"
-    Scheduled backup description: "שמירת גיבויי ZIP מלאים כאשר OpenTubeX פתוח. גיבויים שהוחמצו מתבצעים בהפעלה. המגבלה חלה רק על גיבויים מתוזמנים בתיקייה זו."
+    Scheduled backup description: "שמירת גיבויי ZIP מלאים כאשר Malik-Tube פתוח. גיבויים שהוחמצו מתבצעים בהפעלה. המגבלה חלה רק על גיבויים מתוזמנים בתיקייה זו."
     Choose backup folder: "בחירת תיקיית גיבוי"
     No backup folder selected: "לא נבחרה תיקיית גיבוי"
     Enable scheduled backups: "הפעלת גיבויים מתוזמנים"
@@ -1510,10 +1510,10 @@ Settings:
     Setting object has insufficient data, skipping item: אין מספיק נתונים באובייקט ההגדרה, הפריט ידולג
     Unknown setting key: 'מפתח הגדרה לא מוכר: {key}'
     Non-transferable setting key: 'מפתח הגדרה שאינו ניתן להעברה: {key}'
-    Import subscriptions formats: 'תבניות נתמכות: OpenTubeX / FreeTube (.db), YouTube Takeout (.csv, .json, .opml), NewPipe (.json), גיבוי LibreTube או ייצוא FreeTube (.json)'
-    Import history formats: 'תבניות נתמכות: OpenTubeX / FreeTube (.db), YouTube Takeout (.json), גיבוי LibreTube (.json)'
-    Import playlists formats: 'תבניות נתמכות: OpenTubeX / FreeTube (.db), YouTube Takeout (.csv)'
-    Import search history formats: 'תבניות נתמכות: OpenTubeX / FreeTube (.db), YouTube Takeout (.json)'
+    Import subscriptions formats: 'תבניות נתמכות: Malik-Tube / FreeTube (.db), YouTube Takeout (.csv, .json, .opml), NewPipe (.json), גיבוי LibreTube או ייצוא FreeTube (.json)'
+    Import history formats: 'תבניות נתמכות: Malik-Tube / FreeTube (.db), YouTube Takeout (.json), גיבוי LibreTube (.json)'
+    Import playlists formats: 'תבניות נתמכות: Malik-Tube / FreeTube (.db), YouTube Takeout (.csv)'
+    Import search history formats: 'תבניות נתמכות: Malik-Tube / FreeTube (.db), YouTube Takeout (.json)'
     Channel playback speeds: "מהירויות הפעלה של ערוצים"
     Import channel playback speeds: "ייבוא מהירויות הפעלה של ערוצים"
     Channel playback speeds file: "קובץ מהירויות הפעלה של ערוצים"
@@ -1603,7 +1603,7 @@ Settings:
     Privacy Policy: מדיניות הפרטיות של השרת
     Enhanced Privacy Enabled: פרטיות מוגברת מופעלת. השרת שומר רק נתוני סנכרון מוצפנים.
     Enhanced Privacy Unsupported: אזהרה — השרת הזה אינו תומך בפרטיות מוגברת. מפעיל השרת יכול לראות את הנתונים המסונכרנים.
-    Description: 'סנכרון מינויים, פרופילים, רשימות השמעה, היסטוריית צפייה והגדרות נתמכות עם שרת סנכרון של OpenTubeX או LibreTube. ייתכן ששרתי LibreTube לא יתמכו בכל תכונות הסנכרון.'
+    Description: 'סנכרון מינויים, פרופילים, רשימות השמעה, היסטוריית צפייה והגדרות נתמכות עם שרת סנכרון של Malik-Tube או LibreTube. ייתכן ששרתי LibreTube לא יתמכו בכל תכונות הסנכרון.'
     Server URL: כתובת שרת הסנכרון
     Checking Server: שרת הסנכרון נבדק…
     Server Unavailable: לא ניתן להתחבר לשרת הסנכרון. בדקו את כתובת ה-URL ונסו שוב.
@@ -1644,7 +1644,7 @@ Settings:
     Approve Pairing: אישור הצימוד
     Try Again: ניסיון חוזר
     Scan Again: סריקה מחדש
-    Camera Unavailable: ל-OpenTubeX לא הייתה גישה למצלמה. בדקו את הרשאת המצלמה או הזינו את קוד הצימוד ידנית.
+    Camera Unavailable: ל-Malik-Tube לא הייתה גישה למצלמה. בדקו את הרשאת המצלמה או הזינו את קוד הצימוד ידנית.
     Pairing Unsupported: שרת הסנכרון הזה אינו תומך בצימוד מאובטח של מכשירים.
     Pairing Failed: צימוד המכשיר נכשל. נסו שוב עם קוד חדש.
     Pairing Request Changed: בקשת הצימוד השתנתה, פג תוקפה או שכבר נעשה בה שימוש. צרו קוד חדש.
@@ -1666,7 +1666,7 @@ Settings:
     Disconnect: ניתוק
     Delete Account: מחיקת חשבון הסנכרון
     Delete Account Confirmation: למחוק את חשבון הסנכרון?
-    Delete Account Warning: פעולה זו תמחק לצמיתות את חשבון הסנכרון ואת כל הנתונים השמורים בשרת הזה. הנתונים המקומיים של OpenTubeX לא יימחקו.
+    Delete Account Warning: פעולה זו תמחק לצמיתות את חשבון הסנכרון ואת כל הנתונים השמורים בשרת הזה. הנתונים המקומיים של Malik-Tube לא יימחקו.
     Confirm Delete Account: מחיקת החשבון
     Password Required: נדרשת סיסמה
     Account Deleted: חשבון הסנכרון נמחק
@@ -1708,7 +1708,7 @@ Settings:
     Server Update Required: "יש לעדכן שרת זה כדי לתמוך בסנכרון מוצפן בזמן אמת."
     Log In with Provider: 'התחברות עם {provider}'
     Log In with Single Sign-On: 'התחברות עם כניסה אחידה'
-    Continue in Browser: 'יש להמשיך בדפדפן. OpenTubeX ימשיך כשתסיימו.'
+    Continue in Browser: 'יש להמשיך בדפדפן. Malik-Tube ימשיך כשתסיימו.'
     Connected with Single Sign-On: 'מחובר עם כניסה אחידה'
     Delete Single Sign-On Account Hint: 'הדפדפן ייפתח כדי שתוכלו לאשר את המחיקה אצל ספק ההתחברות שלכם.'
   Proxy Settings:
@@ -1779,7 +1779,7 @@ Tutorial:
   Finish: סיום
   Done: סיום
   Welcome:
-    Title: ברוכים הבאים ל-OpenTubeX
+    Title: ברוכים הבאים ל-Malik-Tube
     Description: התחילו מאפס, או הביאו את המינויים, ההיסטוריה והפלייליסטים שלכם מאפליקציה אחרת או מגיבוי.
     Start Fresh: התחלה מאפס
     Import Data: ייבוא נתונים
@@ -1788,7 +1788,7 @@ Tutorial:
     Description: בחרו ערכת עיצוב, דף פתיחה ואזור. אפשר לשנות את אלה ועוד בכל עת בהגדרות.
   Playback:
     Title: הפעלה ופרטיות
-    Description: בחרו איך סרטונים יופעלו, אם OpenTubeX יזכור במה אתם צופים, ובאילו תוספים של הקהילה הוא ישתמש.
+    Description: בחרו איך סרטונים יופעלו, אם Malik-Tube יזכור במה אתם צופים, ובאילו תוספים של הקהילה הוא ישתמש.
   Navigation:
     Title: הספרייה שלכם תמיד בהישג יד
     Description: השתמשו בניווט כדי להגיע למינויים, לפלייליסטים, להיסטוריה ועוד.
@@ -1885,8 +1885,8 @@ Channel:
     This channel has videos but none could be displayed, try fetching more: "בערוץ הזה יש סרטונים, אך לא ניתן היה להציג אף אחד מהם. נסו לטעון עוד"
   Posts:
     Original post unavailable: "הפוסט המקורי אינו זמין"
-    Members-only video hidden by OpenTubeX: "OpenTubeX הסתיר סרטון לחברי ערוץ בלבד"
-    Video hidden by OpenTubeX because of its title: "OpenTubeX הסתיר את הסרטון כי הכותרת שלו מכילה טקסט מוסתר"
+    Members-only video hidden by Malik-Tube: "Malik-Tube הסתיר סרטון לחברי ערוץ בלבד"
+    Video hidden by Malik-Tube because of its title: "Malik-Tube הסתיר את הסרטון כי הכותרת שלו מכילה טקסט מוסתר"
     Correct: "נכון"
     Incorrect: "לא נכון"
   Shows:
@@ -1896,7 +1896,7 @@ Channel:
 Video:
   Play in Background: "הפעלה ברקע"
   Info panel source: 'מקור: {source}'
-  External DRM Protected: "סרטונים המוגנים ב-DRM אינם יכולים להתנגן ב-OpenTubeX, מכיוון שהם דורשים רכיבים קנייניים בקוד סגור."
+  External DRM Protected: "סרטונים המוגנים ב-DRM אינם יכולים להתנגן ב-Malik-Tube, מכיוון שהם דורשים רכיבים קנייניים בקוד סגור."
   Invalid Media URL: "כתובת URL של מדיה אינה תקינה"
   Mark As Fully Watched: סימון כנצפה במלואו
   AI-generated video summary: "סיכום סרטון שנוצר באמצעות בינה מלאכותית"
@@ -1952,7 +1952,7 @@ Video:
   Configure Restricted Playback Cookies Hint: "הגדירו עוגיות בהגדרות → מתקדם → תוכנות חיצוניות → עוגיות yt-dlp."
   Try With Configured Cookies: ניסיון עם העוגיות שהוגדרו
   Restricted Playback Authentication Failed Template: 'ל-yt-dlp לא הייתה גישה לסרטון באמצעות העוגיות שהוגדרו: {error}'
-  Private: אי אפשר לצפות בסרטונים פרטיים ב-OpenTubeX כי הם דורשים התחברות ל-Google ובעלות על הסרטון.
+  Private: אי אפשר לצפות בסרטונים פרטיים ב-Malik-Tube כי הם דורשים התחברות ל-Google ובעלות על הסרטון.
   Collapse Playlist: כיווץ רשימת ההשמעה
   Expand Playlist: הרחבת רשימת ההשמעה
   Unmark As Watched: ביטול הסימון כנצפה
@@ -2508,7 +2508,7 @@ Tooltips:
     Sync Playlists: "רשימות הנגינה שלך ב־YouTube, „לצפייה בהמשך” ו„סרטונים שאהבתי” מופיעים ב„רשימות הנגינה שלך”, ושינויים שנעשים בהם כאן מתבצעים גם ב־YouTube. הם לא מסונכרנים למכשירים האחרים שלך ולא נכללים כשמייצאים את כל רשימות הנגינה או מגבים את הנתונים שלך. כשמכבים את האפשרות או יוצאים מהחשבון, אפשר לשמור אותם במכשיר הזה כרשימות נגינה רגילות. בכל מקרה, הם נשארים ב־YouTube."
   General Settings:
     Invidious Instance Credentials: 'נחוץ רק אם המופע מבקש שם משתמש וסיסמה. הם נשמרים רק במכשיר הזה ונשלחים רק למופע הזה.'
-    Reply Notifications: "OpenTubeX בודק אם יש תשובות חדשות לתגובות שאתה עוקב אחריהן. הוא גם מודיע לך כשיוצר נותן לב לאחת מהתגובות שלך. תגובה נשארת במעקב עד שחולפים 30 יום בלי תשובות חדשות, לבבות חדשים או פתיחה שלה על ידיך. עד 50 תגובות נשארות במעקב, ולכן מעקב אחר תגובות נוספות מפסיק את המעקב אחר אלה שלא הייתה בהן פעילות הכי הרבה זמן. עקוב אחר כל תגובה באמצעות כפתור הפעמון שלידה."
+    Reply Notifications: "Malik-Tube בודק אם יש תשובות חדשות לתגובות שאתה עוקב אחריהן. הוא גם מודיע לך כשיוצר נותן לב לאחת מהתגובות שלך. תגובה נשארת במעקב עד שחולפים 30 יום בלי תשובות חדשות, לבבות חדשים או פתיחה שלה על ידיך. עד 50 תגובות נשארות במעקב, ולכן מעקב אחר תגובות נוספות מפסיק את המעקב אחר אלה שלא הייתה בהן פעילות הכי הרבה זמן. עקוב אחר כל תגובה באמצעות כפתור הפעמון שלידה."
     Built-in Streams: |
       מצב אוטומטי מנגן את רוב הסרטונים דרך לקוח visionOS של YouTube, שמתחיל מהר יותר ותומך באיכות אוטומטית. שידורים חיים וסרטונים שהוא לא יכול לנגן משתמשים ב־SABR.
       ‏SABR בלבד משתמש תמיד בלקוח האינטרנט של YouTube, שמתחיל לאט יותר ואין בו איכות אוטומטית.
@@ -2520,13 +2520,13 @@ Tooltips:
       VP9: איזון בין יעילות לתאימות, זמין בדרך כלל עד הרזולוציה הגבוהה ביותר.
       H.264: הקל ביותר לפענוח כמעט בכל מכשיר, אך צורך יותר נתונים ובדרך כלל מגיע עד 1080p.
       השינויים חלים על הסרטון הבא. אם המקודד המועדף אינו זמין, נעשה שימוש באחר.
-    Always Use Backup Media Server: "מזרים סרטונים מהשרת החלופי ש-YouTube מציין במקום מהשרת שהוקצה, למשל כשהמטמון של ספק האינטרנט שלך איטי לעיתים קרובות. אחרת OpenTubeX עובר אליו רק כשהשרת שהוקצה לא מגיב."
+    Always Use Backup Media Server: "מזרים סרטונים מהשרת החלופי ש-YouTube מציין במקום מהשרת שהוקצה, למשל כשהמטמון של ספק האינטרנט שלך איטי לעיתים קרובות. אחרת Malik-Tube עובר אליו רק כשהשרת שהוקצה לא מגיב."
     Automatically switch stream extraction methods: "לנסות את yt-dlp אם הניגון המובנה נכשל, או את הניגון המובנה אם yt-dlp נכשל."
     Enable Tabs: "העמוד הנוכחי נשאר פתוח. הלשוניות האחרות נשמרות עד להפעלה מחדש של היישום; יש להפעיל שוב לשוניות כדי לשחזר אותן."
     Data Saver Thumbnails: "שימוש בתמונות ממוזערות ברזולוציה נמוכה יותר להפחתת השימוש בנתונים."
     Use AI Translation Completions: השלמת פערים בתרגומים אנושיים באמצעות טקסט שנוצר בבינה מלאכותית. תרגומים אנושיים תמיד מקבלים עדיפות.
     Stream Extraction Method: |
-      בחירת הדרך שבה OpenTubeX משיג סטרימים של וידאו. בעת בחירה ב-yt-dlp, הוא חייב להיות זמין.
+      בחירת הדרך שבה Malik-Tube משיג סטרימים של וידאו. בעת בחירה ב-yt-dlp, הוא חייב להיות זמין.
       השימוש ב-yt-dlp עשוי לעכב את תחילת הסרטונים.
     Avoid translation: |
       השבתת התרגום האוטומטי של YouTube לכותרת, לתיאור ולפרקי הסרטון.
@@ -2535,18 +2535,18 @@ Tooltips:
       באמינות היישום.
     Show Thumbnail Previews: הצגת תצוגה מקדימה מונפשת בעת ריחוף מעל תמונות ממוזערות של סרטונים.
     Startup Behavior: |
-      בחירת הפעולה של OpenTubeX בעת ההפעלה.
+      בחירת הפעולה של Malik-Tube בעת ההפעלה.
       טעינת כל הכרטיסיות משחזרת מיד כל כרטיסייה שנשמרה, אך סרטונים בכרטיסיות רקע לא יופעלו אוטומטית.
-      טעינת הכרטיסיות שנטענו בעבר טוענת מחדש את הכרטיסיות שהיו טעונות כש-OpenTubeX נסגר, ומשאירה את האחרות לא טעונות.
+      טעינת הכרטיסיות שנטענו בעבר טוענת מחדש את הכרטיסיות שהיו טעונות כש-Malik-Tube נסגר, ומשאירה את האחרות לא טעונות.
       טעינת הכרטיסייה הפעילה האחרונה משחזרת את ההפעלה הקודמת כשהכרטיסיות האחרות פתוחות אך לא טעונות; לחיצה עליהן תטען אותן.
       התחלה בהפעלה ריקה מדלגת על הכרטיסיות השמורות ופותחת חלון חדש.
-    Remember Tab Navigation History: היסטוריית הניווט קדימה ואחורה של כל כרטיסייה נשמרת ומשוחזרת בעת הפעלה מחדש של OpenTubeX.
-    Yattee Server: עותק yattee-server שממנו OpenTubeX טוען סרטונים, ערוצים, רשימות נגינה ותוצאות חיפוש. שם המשתמש והסיסמה נשמרים במכשיר זה בלבד.
+    Remember Tab Navigation History: היסטוריית הניווט קדימה ואחורה של כל כרטיסייה נשמרת ומשוחזרת בעת הפעלה מחדש של Malik-Tube.
+    Yattee Server: עותק yattee-server שממנו Malik-Tube טוען סרטונים, ערוצים, רשימות נגינה ותוצאות חיפוש. שם המשתמש והסיסמה נשמרים במכשיר זה בלבד.
     Proxy Videos Through Yattee Server: מעביר את סטרימי הווידאו והשמע דרך השרת. מומלץ להשאיר אפשרות זו פעילה, אלא אם השרת חולק את חיבור האינטרנט שלך, כי YouTube מגיש סטרימים רק לכתובת שביקשה אותם. תמונות ממוזערות נטענות תמיד ישירות מ־YouTube.
-    Notifications: בחירה איך OpenTubeX יודיע לך על שידורים חיים, העלאות חדשות והורדות אוטומטיות. באפשרות מערכת ובתוך האפליקציה, ההתראות מופיעות בתוך OpenTubeX בזמן השימוש בו, ואחרת כהתראות מערכת, והפעמון שומר אותן. כבויות מסתיר גם את אפשרויות ההתראות.
+    Notifications: בחירה איך Malik-Tube יודיע לך על שידורים חיים, העלאות חדשות והורדות אוטומטיות. באפשרות מערכת ובתוך האפליקציה, ההתראות מופיעות בתוך Malik-Tube בזמן השימוש בו, ואחרת כהתראות מערכת, והפעמון שומר אותן. כבויות מסתיר גם את אפשרויות ההתראות.
     Ignore System Haptics Setting: רטט בלחיצה ארוכה ובמחוות גם כאשר משוב המגע כבוי בהגדרות Android.
   Proxy Settings:
-    IP Block Recovery Script Path: נתיב לקובץ סקריפט שיופעל כשמזוהה חסימה של כתובת IP. OpenTubeX ממתין לסיום הסקריפט ואז טוען מחדש את הסרטון. אם החלופה מופעלת, הסקריפט יופעל רק אם גם החלופה נכשלת.
+    IP Block Recovery Script Path: נתיב לקובץ סקריפט שיופעל כשמזוהה חסימה של כתובת IP. Malik-Tube ממתין לסיום הסקריפט ואז טוען מחדש את הסרטון. אם החלופה מופעלת, הסקריפט יופעל רק אם גם החלופה נכשלת.
   Player Settings:
     Rewind on Resume: "חוזר אחורה במספר שניות זה כשממשיכים סרטון מושהה, כדי שתוכלו לראות שוב את הרגעים האחרונים. הגדירו ל־0 כדי לכבות."
     Minimum Pause Before Rewinding: "חוזר אחורה רק אם הסרטון היה מושהה לפחות זמן זה. הגדירו ל־0 כדי לחזור אחורה אחרי כל השהיה."
@@ -2586,17 +2586,17 @@ Tooltips:
     Concurrent Downloads: המספר המרבי של משימות yt-dlp שיכולות לפעול במקביל.
     Bandwidth Limit: מגביל את קצב ההעברה הכולל של התור ומחלק את המכסה בין משימות מקבילות. הזינו 0 ללא הגבלה.
   External Software Settings:
-    yt-dlp Source: OpenTubeX יכולה להשתמש ב-yt-dlp המותקן במערכת, או להוריד ולנהל עותק משלה בתיקיית נתוני המשתמש.
-    yt-dlp Channel: בחרו איזה ערוץ הפצה של yt-dlp יורד וינוהל בידי OpenTubeX. הערוץ היציב מומלץ לרוב המשתמשים.
-    FFmpeg Source: OpenTubeX יכולה להשתמש ב-FFmpeg וב-FFprobe המותקנים במערכת, או להוריד ולנהל גרסאות סטטיות משלה בתיקיית נתוני המשתמש.
+    yt-dlp Source: Malik-Tube יכולה להשתמש ב-yt-dlp המותקן במערכת, או להוריד ולנהל עותק משלה בתיקיית נתוני המשתמש.
+    yt-dlp Channel: בחרו איזה ערוץ הפצה של yt-dlp יורד וינוהל בידי Malik-Tube. הערוץ היציב מומלץ לרוב המשתמשים.
+    FFmpeg Source: Malik-Tube יכולה להשתמש ב-FFmpeg וב-FFprobe המותקנים במערכת, או להוריד ולנהל גרסאות סטטיות משלה בתיקיית נתוני המשתמש.
     Managed Tool Updates: בחרו אם הכלים המנוהלים יתעדכנו אוטומטית, יבקשו אישור לפני עדכון, או יתעדכנו רק דרך הכפתורים הידניים. כלים חסרים עדיין יורדו בעת הצורך.
-    yt-dlp Executable Path: כברירת מחדל, OpenTubeX מניחה שאפשר למצוא את yt-dlp דרך משתנה הסביבה PATH. במידת הצורך אפשר להגדיר כאן נתיב מותאם אישית.
+    yt-dlp Executable Path: כברירת מחדל, Malik-Tube מניחה שאפשר למצוא את yt-dlp דרך משתנה הסביבה PATH. במידת הצורך אפשר להגדיר כאן נתיב מותאם אישית.
     Cookie Source: בחרו אם yt-dlp יקרא קובץ עוגיות בתבנית Netscape או עוגיות מדפדפן מותקן לצורך הפעלה מאומתת.
     Cookie File: בחרו קובץ עוגיות בתבנית Netscape לצורך הפעלה מאומתת.
-    Browser for Cookies: רשימת הדפדפנים הנתמכים מתקבלת מקובץ ההפעלה הנבחר של yt-dlp. כשנדרשת הפעלה מאומתת, OpenTubeX מורה ל-yt-dlp לקרוא את העוגיות מדפדפן זה.
+    Browser for Cookies: רשימת הדפדפנים הנתמכים מתקבלת מקובץ ההפעלה הנבחר של yt-dlp. כשנדרשת הפעלה מאומתת, Malik-Tube מורה ל-yt-dlp לקרוא את העוגיות מדפדפן זה.
     Browser Profile: שם או תיקייה אופציונליים של פרופיל דפדפן. השאירו ריק כדי להשתמש בפרופיל שנפתח לאחרונה.
     Use Cookies For: יש לבחור לאילו מטרות yt-dlp ישתמש בעוגיות שהוגדרו. ההפעלה משתמשת בהן בכל פעם ש־yt-dlp מחלץ זרמים, בלי לשנות את שיטת חילוץ הזרמים ל-yt-dlp. כש-yt-dlp נבחר, ייתכן שיופיעו פורמטים הזמינים לחשבון בלבד, כולל קצב הסיביות המשופר של YouTube Premium אם החשבון זכאי לכך. הכתוביות כוללות גם תרגומים אוטומטיים.
-    FFmpeg Executable Path: FFmpeg נדרש למיזוג זרמי וידאו ושמע נפרדים ולהמרת שמע. כברירת מחדל, OpenTubeX מניחה שאפשר למצוא את FFmpeg דרך משתנה הסביבה PATH. במידת הצורך אפשר להגדיר כאן נתיב מותאם אישית.
+    FFmpeg Executable Path: FFmpeg נדרש למיזוג זרמי וידאו ושמע נפרדים ולהמרת שמע. כברירת מחדל, Malik-Tube מניחה שאפשר למצוא את FFmpeg דרך משתנה הסביבה PATH. במידת הצורך אפשר להגדיר כאן נתיב מותאם אישית.
   Distraction Free Settings:
     Hide Watched in Search and Recommendations: "מסתיר סרטונים שנצפו מתוצאות החיפוש, מ„הסרטון הבא” בדף הצפייה ומהמלצות YouTube בדף הבית. גם ההפעלה האוטומטית מדלגת עליהם."
     Hide Playlist Stats: מסתיר את מספר הסרטונים, מספר הצפיות, תאריך העדכון האחרון ומשך הזמן הכולל בדפי הפלייליסטים.
@@ -2612,20 +2612,20 @@ Tooltips:
     Blocked Items: הסתרה מסירה סרטונים, רשימות השמעה וערוצים שתואמים לרשימות שלהלן. טשטוש מציג אותם מטושטשים עד שחושפים אותם. הצגה מתעלמת מהרשימות.
   Subscription Settings:
     Refresh These Feeds Together: "כשמרעננים אחד מהפידים המסומנים, שאר הפידים המסומנים מתרעננים מיד אחריו. רענונים אוטומטיים עדיין פועלים לפי המרווח של כל פיד."
-    Fetch Feed on Startup: כשהאפשרות מופעלת, OpenTubeX תטען אוטומטית את פיד המינויים עם ההפעלה ובפתיחת חלון חדש.
+    Fetch Feed on Startup: כשהאפשרות מופעלת, Malik-Tube תטען אוטומטית את פיד המינויים עם ההפעלה ובפתיחת חלון חדש.
     Show New Content Feed: מציג לשונית בשם חדש ובה פריטים מפיד המינויים שלא היו בטעינה הקודמת.
     Enable RSS Feeds: מציג לשונית RSS בעמוד המינויים עם הפריטים של פידי RSS או Atom, כדי לאפשר מעקב אחרי יוצרים בפלטפורמות אחרות. הפריטים שלה נפתחים באמצעות yt-dlp.
     Show New Content Indicators: מציג נקודה קטנה לצד פריטים מפיד המינויים שלא היו בטעינה הקודמת.
     Show Scheduled Live Streams / Premieres First: משאיר שידורים חיים והקרנות בכורה עתידיים בראש פיד המינויים. כשהאפשרות מושבתת, הם נשארים במיקום ההכרזה עד שיתחילו. לאחר ההשבתה, רעננו את פיד המינויים פעם אחת כדי לאחזר את תאריכי ההכרזה של פריטים מתוזמנים קיימים.
-    Auto Refresh Interval: "התדירות שבה OpenTubeX מרעננת אוטומטית את פיד המינויים כשהיישום פתוח. ב-Android, מרווח שאינו אפס מרענן את הפיד גם כשהיישום סגור."
-    Refresh Subscriptions While App Is Closed: "מרענן את העדכונים בהתאם להגדרות שבחרת. במחשב, OpenTubeX נשאר במגש המערכת עד ליציאה. Android קובע מתי יבוצעו רענונים ברקע."
-    Notify About New Uploads: מציג התראות מערכת במכשיר זה עבור ערוצים שהפעלת את ההתראות שלהם בהגדרות המינוי שלהם. OpenTubeX בודק אם יש תוכן חדש בעת רענון המינויים, לכן יש לבחור מרווח ריענון אוטומטי. כדי לקבל התראות כשהיישום סגור, יש להפעיל גם ריענון כשהיישום סגור.
-    RSS Feeds Auto Refresh Interval: באיזו תדירות OpenTubeX מרענן אוטומטית את פידי ה-RSS שלך כשהיישום פתוח.
+    Auto Refresh Interval: "התדירות שבה Malik-Tube מרעננת אוטומטית את פיד המינויים כשהיישום פתוח. ב-Android, מרווח שאינו אפס מרענן את הפיד גם כשהיישום סגור."
+    Refresh Subscriptions While App Is Closed: "מרענן את העדכונים בהתאם להגדרות שבחרת. במחשב, Malik-Tube נשאר במגש המערכת עד ליציאה. Android קובע מתי יבוצעו רענונים ברקע."
+    Notify About New Uploads: מציג התראות מערכת במכשיר זה עבור ערוצים שהפעלת את ההתראות שלהם בהגדרות המינוי שלהם. Malik-Tube בודק אם יש תוכן חדש בעת רענון המינויים, לכן יש לבחור מרווח ריענון אוטומטי. כדי לקבל התראות כשהיישום סגור, יש להפעיל גם ריענון כשהיישום סגור.
+    RSS Feeds Auto Refresh Interval: באיזו תדירות Malik-Tube מרענן אוטומטית את פידי ה-RSS שלך כשהיישום פתוח.
     Faster Subscription Refresh: "בודק תחילה את הזנת ה־RSS של כל ערוץ וטוען סרטונים, Shorts ושידורים חיים רק מערוצים עם העלאות חדשות. רענונים אוטומטיים גם מדלגים על ערוצים שנטענו ב־10 הדקות האחרונות. בערוצים ללא העלאות חדשות, מספר הצפיות, סרטונים שהוסרו וכותרות ששונו מתעדכנים רק כל כמה שעות, והעלאות חדשות עשויות להופיע מאוחר יותר כשהזנת ה־RSS מפגרת. לא זמין עם ה־API של Invidious."
     Show Collaborations From Other Channels: "מציג גם סרטונים שערוצים שאתם רשומים אליהם יצרו יחד עם ערוץ אחר שהעלה אותם. YouTube מציג אותם רק בכרטיסיית דף הבית של הערוץ, ולכן רענון סרטונים בודק לכל היותר כמה ערוצים, וייתכן שחדשים יופיעו רק אחרי יום או יותר. נמצאים רק שיתופי הפעולה האחרונים שמוצגים שם, חלק מהערוצים לא מציגים אף אחד, ותאריכי הפרסום שלהם משוערים. לא זמין עם ה־API של Invidious."
-    Platforms Auto Refresh Interval: באיזו תדירות OpenTubeX מרענן אוטומטית את הערוצים שבמעקב בפלטפורמות אחרות כשהיישום פתוח.
+    Platforms Auto Refresh Interval: באיזו תדירות Malik-Tube מרענן אוטומטית את הערוצים שבמעקב בפלטפורמות אחרות כשהיישום פתוח.
     Enable Twitch Page: מאפשר לפתוח את דף Twitch מהניווט ומלוח הפקודות. שם אפשר לעיין בקטגוריות פופולריות ובערוצים בשידור חי ולחפש ב-Twitch.
-    Twitch Notify When Live: מודיע כשאחד מערוצי ה־Twitch שבמעקב מתחיל לשדר. OpenTubeX בודק כל כמה דקות כל עוד הוא פתוח, וגם כשהוא סגור אם הוא מרענן אז את המינויים.
+    Twitch Notify When Live: מודיע כשאחד מערוצי ה־Twitch שבמעקב מתחיל לשדר. Malik-Tube בודק כל כמה דקות כל עוד הוא פתוח, וגם כשהוא סגור אם הוא מרענן אז את המינויים.
   Theme Settings:
     Toggle Playback With Tab Icon: לחיצה על הסמל של כרטיסייה עם סרטון שמתנגן או מושהה משהה אותו או ממשיכה אותו בלי לעבור לכרטיסייה זו.
     Only Show Important Notifications: מסתיר התראות בתוך היישום שרק מאשרות פעולה או מדווחות על מצב, כולל כאלה שמציעות הסגה. שגיאות, אזהרות, תזכורות שהגדרת והתראות שמבקשות ממך להחליט, כמו הצעות לעדכון, ממשיכות להופיע. התקדמות פעולות ברקע, כמו רענון המינויים, מוצגת בסרגל ההתקדמות הכללי במקום כהתראה. התראות המערכת אינן מושפעות.
@@ -2885,12 +2885,12 @@ App Icon:
   Title: "סמל היישום"
   Error: "לא ניתן לטעון או לשנות את סמל היישום"
   Running Only Hint: "חל על חלונות פתוחים. המעגן, הלוח או המשגר עשויים להמשיך להציג את הסמל המקורי."
-  Windows Hint: "משנה גם את קיצורי הדרך של OpenTubeX. סמלים מוצמדים בשורת המשימות יתעדכנו לאחר התנתקות או הפעלה מחדש של Windows."
+  Windows Hint: "משנה גם את קיצורי הדרך של Malik-Tube. סמלים מוצמדים בשורת המשימות יתעדכנו לאחר התנתקות או הפעלה מחדש של Windows."
 
 App Lock:
   Title: "נעילת אפליקציה"
   Enable: "דרישת נעילת מסך"
-  Enable Tooltip: "מבקש טביעת אצבע, זיהוי פנים, קוד PIN, קו ביטול נעילה או סיסמה כשחוזרים אל OpenTubeX. ב-Android 13 ואילך, גם רשימת האפליקציות האחרונות מפסיקה להציג תצוגה מקדימה של האפליקציה."
+  Enable Tooltip: "מבקש טביעת אצבע, זיהוי פנים, קוד PIN, קו ביטול נעילה או סיסמה כשחוזרים אל Malik-Tube. ב-Android 13 ואילך, גם רשימת האפליקציות האחרונות מפסיקה להציג תצוגה מקדימה של האפליקציה."
   Lock After: "נעילה לאחר"
   Immediately: "מיד"
   1 Minute: "דקה אחת"
@@ -2899,9 +2899,9 @@ App Lock:
   1 Hour: "שעה אחת"
   Unavailable: "הגדירו נעילת מסך בהגדרות Android כדי להשתמש בנעילת אפליקציה."
   Error: "לא ניתן לשנות את נעילת האפליקציה"
-  Locked: "OpenTubeX נעול"
+  Locked: "Malik-Tube נעול"
   Unlock: "ביטול נעילה"
-  Prompt Title: "ביטול הנעילה של OpenTubeX"
+  Prompt Title: "ביטול הנעילה של Malik-Tube"
 
 Tray:
   Hide All Windows: "הסתרת כל החלונות"
@@ -2956,11 +2956,11 @@ Search Filters:
 Storage Startup Error:
   Title: "לא ניתן לטעון את נתוני האפליקציה"
   Message: "יש לפנות שטח אחסון במכשיר ולנסות שוב. הסנכרון מושהה עד לטעינת הנתונים שלך."
-  Web Message: "אם OpenTubeX פתוח בכרטיסייה אחרת, יש לסגור אותה ולנסות שוב."
-  Insecure Web Message: "OpenTubeX יכול לשמור את הנתונים שלך רק כשהוא נפתח דרך HTTPS או ב־localhost. יש לפתוח את הכתובת הזו עם https:// במקום."
+  Web Message: "אם Malik-Tube פתוח בכרטיסייה אחרת, יש לסגור אותה ולנסות שוב."
+  Insecure Web Message: "Malik-Tube יכול לשמור את הנתונים שלך רק כשהוא נפתח דרך HTTPS או ב־localhost. יש לפתוח את הכתובת הזו עם https:// במקום."
   Retry: "ניסיון חוזר"
-  In Use Title: "OpenTubeX פתוח בכרטיסייה אחרת"
-  In Use Message: "אפשר להשתמש ב־OpenTubeX רק בכרטיסייה אחת בכל פעם. שימוש בו כאן יסגור אותו בכרטיסייה האחרת."
+  In Use Title: "Malik-Tube פתוח בכרטיסייה אחרת"
+  In Use Message: "אפשר להשתמש ב־Malik-Tube רק בכרטיסייה אחת בכל פעם. שימוש בו כאן יסגור אותו בכרטיסייה האחרת."
   Use Here: "שימוש כאן"
 Native Permissions:
   Local Network Denied: "ההרשאה למכשירים בקרבת מקום נדחתה."
@@ -2983,12 +2983,12 @@ Installer:
   Create Desktop Shortcut: יצירת קיצור דרך בשולחן העבודה
 Older Version Changes:
   Title: "שינויים מגרסה ישנה יותר"
-  Message: "שינויים שביצעת בגרסה ישנה יותר של OpenTubeX הוחלו על הספרייה שלך."
+  Message: "שינויים שביצעת בגרסה ישנה יותר של Malik-Tube הוחלו על הספרייה שלך."
   Detail: "אם פריט שונה בשתי הגרסאות, נשמר השינוי מהגרסה הישנה. גיבוי של הספרייה הקודמת שלך נמצא בתיקיית הפרופיל."
 Library Format Changed:
   Title: "הספרייה הועברה לפורמט חדש"
   Message: "הספרייה שלך משתמשת כעת בפורמט אחסון חדש."
-  Detail: "גרסאות ישנות יותר של OpenTubeX עדיין יכולות לפתוח את הספרייה שלך, אבל הן מציגות אותה כפי שהייתה לפני העדכון הזה. שינויים שתבצע בגרסה ישנה יותר יתווספו כשתחזור לגרסה זו."
+  Detail: "גרסאות ישנות יותר של Malik-Tube עדיין יכולות לפתוח את הספרייה שלך, אבל הן מציגות אותה כפי שהייתה לפני העדכון הזה. שינויים שתבצע בגרסה ישנה יותר יתווספו כשתחזור לגרסה זו."
 Invidious Fallback Warning: "בקשה זו עוקפת את שרת Invidious שהגדרת ומתחברת ישירות ל־YouTube, תוך חשיפת כתובת ה־IP שלך."
 Automatically unloaded to free memory: "נפרקה אוטומטית כדי לפנות זיכרון"
 Home Widgets:
@@ -3034,7 +3034,7 @@ Yattee Server:
   Errors:
     Invalid credentials: שרת Yattee דחה את שם המשתמש או את הסיסמה. יש לבדוק אותם בהגדרות → מתקדם.
     Rate limited: שרת Yattee חוסם כניסות לאחר יותר מדי ניסיונות כושלים. יש לנסות שוב מאוחר יותר.
-    Streams not relayed: שרת Yattee לא העביר את הסטרימים של הסרטון הזה. כל עוד הסרטונים מועברים דרך השרת, OpenTubeX לא מתחבר ישירות ל־YouTube.
+    Streams not relayed: שרת Yattee לא העביר את הסטרימים של הסרטון הזה. כל עוד הסרטונים מועברים דרך השרת, Malik-Tube לא מתחבר ישירות ל־YouTube.
     Not configured: יש להזין את כתובת שרת Yattee שלך בהגדרות → מתקדם.
     HTTPS required: Android יכול להפעיל רק סרטונים משרתי Yattee שמשתמשים ב־HTTPS.
     Streams unavailable: לא ניתן לטעון את הזרמים של הסרטון הזה משרת Yattee. יש להשתמש ב„בדיקת החיבור” בהגדרות → מתקדם כדי לבדוק את השרת.

@@ -299,7 +299,7 @@ Settings:
     Disable Smooth Scrolling: ''
     UI Scale: ''
     Hide Side Bar Labels: ''
-    Hide OpenTubeX Header Logo: ''
+    Hide Malik-Tube Header Logo: ''
     Base Theme:
       Base Theme: ''
       Black: ''
@@ -529,14 +529,14 @@ Settings:
     History File: ''
     Playlist File: ''
     Export Subscriptions: ''
-    Export OpenTubeX: ''
+    Export Malik-Tube: ''
     Export YouTube: ''
     Export NewPipe: ''
     Import History: ''
     Export History: ''
     Import Playlists: ''
     Export Playlists: ''
-    Export Playlists For Older OpenTubeX Versions:
+    Export Playlists For Older Malik-Tube Versions:
       Label: ''
       # |- = Keep newlines, No newline at end
       Tooltip: |
@@ -612,7 +612,7 @@ About:
   Downloads / Changelog: ''
   GitHub releases: ''
   Help: ''
-  OpenTubeX Wiki: ''
+  Malik-Tube Wiki: ''
   FAQ: ''
   Discussions: ''
   Report a problem: ''
@@ -679,7 +679,7 @@ Channel:
   Your search results have returned 0 results: ''
   This channel does not exist: ''
   This channel does not allow searching: ''
-  This channel is age-restricted and currently cannot be viewed in OpenTubeX.: ''
+  This channel is age-restricted and currently cannot be viewed in Malik-Tube.: ''
   Channel Tabs: ''
   Videos:
     Videos: 'वीडियोज'
@@ -725,7 +725,7 @@ Channel:
     View Full Post: ''
     Reveal Answers: ''
     Hide Answers: ''
-    Video hidden by OpenTubeX: ''
+    Video hidden by Malik-Tube: ''
     Viewing Posts Only Supported By Invidious: ''
 Video:
   IP block: ''

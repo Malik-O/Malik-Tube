@@ -231,7 +231,7 @@ Settings:
     Select Export Type: 'Selecciona tipus d''exportació'
     Import Subscriptions: 'Importa les subscripcions'
     Export Subscriptions: 'Exporta subscripcions'
-    Export OpenTubeX: 'Exporta OpenTubeX'
+    Export Malik-Tube: 'Exporta Malik-Tube'
     Export YouTube: 'Exporta YouTube'
     Export NewPipe: 'Exporta NewPipe'
     Import History: 'Importa l''historial'
@@ -315,7 +315,7 @@ About:
   Donate: Dona
   Translate: Tradueix
   GitHub releases: Llançaments del GitHub
-  OpenTubeX Wiki: OpenTubeX Wiki
+  Malik-Tube Wiki: Malik-Tube Wiki
 Profile:
   Profile Select: 'Selecciona perfil'
   All Channels: 'Tots els canals'

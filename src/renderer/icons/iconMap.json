@@ -207,6 +207,10 @@
     "ri": "line-height",
     "material": "density-medium-rounded"
   },
+  "delete-left": {
+    "ri": "delete-back-2-line",
+    "material": "backspace-outline"
+  },
   "display": {
     "ri": "computer-line",
     "material": "desktop-windows-outline"
@@ -762,6 +766,10 @@
   "user-secret": {
     "ri": "spy-line",
     "material": "domino-mask-outline-rounded"
+  },
+  "user-shield": {
+    "ri": "shield-user-line",
+    "material": "admin-panel-settings-outline"
   },
   "users": {
     "ri": "group-line",

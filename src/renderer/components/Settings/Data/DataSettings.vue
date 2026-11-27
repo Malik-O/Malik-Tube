@@ -813,7 +813,7 @@ function isJsonObject(value) {
 }
 
 const subscriptionsExportOptions = computed(() => {
-  const exportFreeTube = t('Settings.Data Settings.Export OpenTubeX')
+  const exportFreeTube = t('Settings.Data Settings.Export Malik-Tube')
   const exportYouTube = t('Settings.Data Settings.Export YouTube')
 
   return [
@@ -1399,7 +1399,7 @@ async function exportNewPipeSubscriptions() {
 // #endregion subscriptions export
 
 const historyExportOptions = computed(() => [
-  { label: `${t('Settings.Data Settings.Export OpenTubeX')} (.db)`, value: 'freetube', icon: ['fas', 'database'] },
+  { label: `${t('Settings.Data Settings.Export Malik-Tube')} (.db)`, value: 'freetube', icon: ['fas', 'database'] },
   { label: `${t('Settings.Data Settings.Export YouTube')} (.json)`, value: 'youtube', icon: ['fab', 'youtube'] }
 ])
 

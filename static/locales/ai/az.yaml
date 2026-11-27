@@ -35,8 +35,8 @@ App Menu:
 Close Confirmation:
   Background Sync Warning: Tətbiqdən çıxmaq abunəliklərin fonda yenilənməsini dayandıracaq.
   Hide Window: Pəncərəni gizlət
-  Title: OpenTubeX-dən çıxılsın?
-  Message: OpenTubeX-dən çıxmaq istədiyinizə əminsiniz?
+  Title: Malik-Tube-dən çıxılsın?
+  Message: Malik-Tube-dən çıxmaq istədiyinizə əminsiniz?
   Quit: Çıx
   Never Ask Again: Bir daha soruşma
 Close Window Confirmation:
@@ -224,7 +224,7 @@ Subscriptions:
     Invalid Feed URL: http:// və ya https:// ilə başlayan veb ünvan daxil edin.
     Feed Already Followed: Bu axını artıq izləyirsiniz.
     Feed Could Not Be Loaded: Axın yüklənə bilmədi. Ünvanın RSS və ya Atom axınına yönləndiyini yoxlayın.
-    Feed Requires Browser Check: Bu sayt OpenTubeX-in tamamlaya bilmədiyi brauzer yoxlaması tələb edir. Bu lent üçün başqa ünvan və ya RSSHub serveri sınayın.
+    Feed Requires Browser Check: Bu sayt Malik-Tube-in tamamlaya bilmədiyi brauzer yoxlaması tələb edir. Bu lent üçün başqa ünvan və ya RSSHub serveri sınayın.
     Refresh Errors: 1 axın yenilənə bilmədi. | {count} axın yenilənə bilmədi.
     Description: Digər platformalardakı müəllifləri izləmək üçün RSS və ya Atom axını əlavə edin. {rssHub} serverləri bir çox sayt, məsələn Twitch üçün axınlar təqdim edir.
     Empty Items: Axınlarınızda hazırda heç bir element yoxdur.
@@ -394,8 +394,8 @@ Settings:
   YouTube Account Settings:
     Watch Posted Comments: "Yazdığım şərhləri cavablar üçün izlə"
     YouTube Account Settings: "YouTube hesabı"
-    Unofficial App Warning: "OpenTubeX rəsmi YouTube tətbiqi deyil. Daxil olduqda burada etdikləriniz Google hesabınızla əlaqələndirilir və Google qeyri-rəsmi tətbiqlərdən istifadə edən hesabları məhdudlaşdıra və ya bloklaya bilər. Yalnız itirməyə razı olduğunuz hesabla daxil olun."
-    Sign In Explanation: "OpenTubeX TV tətbiqi kimi daxil olur: girişi Google-un saytında təsdiqləyirsiniz və OpenTubeX parolunuzu heç vaxt görmür. Giriş bu cihazda qalır, sinxronlaşdırılmır və ehtiyat nüsxəyə daxil edilmir."
+    Unofficial App Warning: "Malik-Tube rəsmi YouTube tətbiqi deyil. Daxil olduqda burada etdikləriniz Google hesabınızla əlaqələndirilir və Google qeyri-rəsmi tətbiqlərdən istifadə edən hesabları məhdudlaşdıra və ya bloklaya bilər. Yalnız itirməyə razı olduğunuz hesabla daxil olun."
+    Sign In Explanation: "Malik-Tube TV tətbiqi kimi daxil olur: girişi Google-un saytında təsdiqləyirsiniz və Malik-Tube parolunuzu heç vaxt görmür. Giriş bu cihazda qalır, sinxronlaşdırılmır və ehtiyat nüsxəyə daxil edilmir."
     Sign In: "Daxil ol"
     Sign In Anyway: "Yenə də daxil ol"
     Sign Out: "Çıxış et"
@@ -438,7 +438,7 @@ Settings:
     Sync Failed: "YouTube ilə sinxronlaşdırmaq mümkün olmadı: {error}"
   Diagnostics:
     Diagnostics: Diaqnostika
-    Description: Diaqnostika jurnalı aktiv olduqda OpenTubeX son jurnal mesajlarını yaddaşda saxlayır ki, onları xəta hesabatlarına əlavə edə biləsiniz. Onları heç vaxt özbaşına saxlamır və ya göndərmir, jurnalı söndürdükdə isə onlar silinir. Hesabatlara kukilər, tokenlər, IP ünvanları və URL parametrləri daxil edilmir, lakin oynatdığınız videoların ID-ləri ola bilər, ona görə də hesabatı paylaşmazdan əvvəl yoxlayın.
+    Description: Diaqnostika jurnalı aktiv olduqda Malik-Tube son jurnal mesajlarını yaddaşda saxlayır ki, onları xəta hesabatlarına əlavə edə biləsiniz. Onları heç vaxt özbaşına saxlamır və ya göndərmir, jurnalı söndürdükdə isə onlar silinir. Hesabatlara kukilər, tokenlər, IP ünvanları və URL parametrləri daxil edilmir, lakin oynatdığınız videoların ID-ləri ola bilər, ona görə də hesabatı paylaşmazdan əvvəl yoxlayın.
     Enable Logging: Diaqnostika jurnalını aktivləşdir
     Copy Report: Hesabatı kopyala
     Save Report: Hesabatı saxla
@@ -585,7 +585,7 @@ Settings:
       Built-in: Daxili
     Confirm Before: Əvvəlcə təsdiqlə…
     Confirmation Options:
-      Closing App: OpenTubeX bağlanarkən
+      Closing App: Malik-Tube bağlanarkən
       Closing Window: Bir neçə vərəqli pəncərə bağlanarkən
       Closing Tabs: Bir neçə vərəq bağlanarkən
       Loading Tabs: Bir neçə vərəq yüklənərkən
@@ -651,7 +651,7 @@ Settings:
       Auto: Avtomatik
     Preferred API Backend:
       Yattee Server: Yattee Serveri
-      Local API Extension Required: Veb tətbiqi yerli API-dən yalnız OpenTubeX Local API brauzer genişləndirməsi ilə istifadə edə bilər.
+      Local API Extension Required: Veb tətbiqi yerli API-dən yalnız Malik-Tube Local API brauzer genişləndirməsi ilə istifadə edə bilər.
       Install Local API Extension: Genişləndirməni quraşdır
     Yattee Server:
       Server URL: Yattee server URL-i
@@ -837,7 +837,7 @@ Settings:
       Save and Apply: Saxla və tətbiq et
       Discard Changes: Dəyişiklikləri ləğv et
       Reset Colors: Əsas mövzuya qaytar
-      Theme File: OpenTubeX mövzu faylı
+      Theme File: Malik-Tube mövzu faylı
       Theme Saved: Fərdi mövzu saxlanıldı və tətbiq edildi
       Theme Imported: Mövzu redaktora idxal edildi
       Theme Exported: Mövzu ixrac edildi
@@ -1138,7 +1138,7 @@ Settings:
     Managed Tools Update Started Template: "{tools} üçün yeniləmə tapıldı. Endirilir…"
     Managed Tools Update Finished Template: "{tools} yeniləndi"
     Managed Tools Update Available Template: "{tools} üçün yeniləmə mövcuddur."
-    Managed Tools Update Source Notice: "OpenTubeX onu birbaşa GitHub-dan endirir, buna görə F-Droid və digər tətbiq mağazaları onu yoxlamır."
+    Managed Tools Update Source Notice: "Malik-Tube onu birbaşa GitHub-dan endirir, buna görə F-Droid və digər tətbiq mağazaları onu yoxlamır."
     Update Managed Tools: Yenilə
     Managed Tools Download Error Template: 'İdarə olunan vasitələri endirmək mümkün olmadı: {errors}'
     Download Folder: Endirmə qovluğu
@@ -1184,10 +1184,10 @@ Settings:
     yt-dlp Channel: yt-dlp kanalı
     Sources:
       System: Sistem (PATH və ya fərdi yol)
-      Managed: OpenTubeX tərəfindən idarə olunur
+      Managed: Malik-Tube tərəfindən idarə olunur
     Detected Version Template: 'Aşkarlanan yt-dlp versiyası: {version}'
     Managed Not Downloaded: yt-dlp hələ endirilməyib. Endirmək üçün aşağıdakı düyməni klikləyin.
-    System yt-dlp Missing Warning: Sisteminizdə yt-dlp tapılmadı. Onu quraşdırın, aşağıda fərdi yol təyin edin və ya mənbəni “OpenTubeX tərəfindən idarə olunur” seçiminə dəyişin.
+    System yt-dlp Missing Warning: Sisteminizdə yt-dlp tapılmadı. Onu quraşdırın, aşağıda fərdi yol təyin edin və ya mənbəni “Malik-Tube tərəfindən idarə olunur” seçiminə dəyişin.
     Download yt-dlp: yt-dlp endir
     Update yt-dlp: yt-dlp yenilə
     Checking yt-dlp: yt-dlp yoxlanılır…
@@ -1198,14 +1198,14 @@ Settings:
     Detected FFmpeg Version Template: 'Aşkarlanan FFmpeg versiyası: {version}'
     Detected FFmpeg and FFprobe Version Template: 'Aşkarlanan FFmpeg/FFprobe versiyası: {version}'
     FFmpeg Managed Not Downloaded: FFmpeg hələ endirilməyib. Endirmək üçün aşağıdakı düyməni klikləyin.
-    System FFmpeg Missing Warning: Sisteminizdə FFmpeg tapılmadı. O, video və səsi birləşdirmək və səsi çevirmək üçün lazımdır. Onu quraşdırın, aşağıda fərdi yol təyin edin və ya mənbəni “OpenTubeX tərəfindən idarə olunur” seçiminə dəyişin.
+    System FFmpeg Missing Warning: Sisteminizdə FFmpeg tapılmadı. O, video və səsi birləşdirmək və səsi çevirmək üçün lazımdır. Onu quraşdırın, aşağıda fərdi yol təyin edin və ya mənbəni “Malik-Tube tərəfindən idarə olunur” seçiminə dəyişin.
     Download FFmpeg: FFmpeg endir
     Update FFmpeg: FFmpeg yenilə
     Checking FFmpeg: FFmpeg yoxlanılır…
     Downloading FFmpeg: FFmpeg endirilir…
     Detected FFprobe Version Template: 'Aşkarlanan FFprobe versiyası: {version}'
     FFprobe Managed Not Downloaded: FFprobe hələ endirilməyib. Onu FFmpeg ilə birlikdə endirmək üçün aşağıdakı düyməni klikləyin.
-    System FFprobe Missing Warning: Sisteminizdə FFprobe tapılmadı. O, sonrakı emal zamanı media fayllarını yoxlamaq üçün lazımdır. Onu FFmpeg ilə eyni yerə quraşdırın və ya mənbəni “OpenTubeX tərəfindən idarə olunur” seçiminə dəyişin.
+    System FFprobe Missing Warning: Sisteminizdə FFprobe tapılmadı. O, sonrakı emal zamanı media fayllarını yoxlamaq üçün lazımdır. Onu FFmpeg ilə eyni yerə quraşdırın və ya mənbəni “Malik-Tube tərəfindən idarə olunur” seçiminə dəyişin.
     Checking FFprobe: FFprobe yoxlanılır…
     Download FFmpeg and FFprobe: FFmpeg və FFprobe endir
     Update FFmpeg and FFprobe: FFmpeg və FFprobe yenilə
@@ -1245,7 +1245,7 @@ Settings:
       Playback: Oynatma
       Downloads: Endirmələr
       Subtitles: Subtitrlər
-    Restricted Playback Authentication Hint: Varsayılan olaraq, OpenTubeX bu kukiləri yalnız yaş məhdudiyyətli və ya üzvlərə məxsus videoda “Tənzimlənmiş kukilərlə sına” seçdikdən sonra yt-dlp proqramına ötürür.
+    Restricted Playback Authentication Hint: Varsayılan olaraq, Malik-Tube bu kukiləri yalnız yaş məhdudiyyətli və ya üzvlərə məxsus videoda “Tənzimlənmiş kukilərlə sına” seçdikdən sonra yt-dlp proqramına ötürür.
     Restricted Playback Authentication Warning: yt-dlp proqramını Google hesabı ilə istifadə etmək hesabın müvəqqəti və ya daimi məhdudlaşdırılmasına səbəb ola bilər.
   Privacy Settings:
     Internet Connectivity Checks: "İnternet bağlantısının yoxlanılması"
@@ -1294,24 +1294,24 @@ Settings:
     Browser Runtime Data: Brauzerin işləmə məlumatları
     Browser Runtime Data Hint: Chromium sessiya və yerli yaddaşı, kukiləri, məxfilik və şəbəkə vəziyyəti və qəza faylları.
     Subscription Feed Cache: Abunəlik və lent keşi
-    Subscription Feed Cache Description: Alınmış abunəlik videolarını, Shorts videolarını, canlı yayımları və paylaşımları saxlayır. OpenTubeX növbəti lent yeniləməsində onları yenidən yaradır.
+    Subscription Feed Cache Description: Alınmış abunəlik videolarını, Shorts videolarını, canlı yayımları və paylaşımları saxlayır. Malik-Tube növbəti lent yeniləməsində onları yenidən yaradır.
     Clear Subscription Feed Cache: Abunəlik və lent keşini təmizlə
     Clear Subscription Feed Cache Confirmation: Abunəlik və lent keşi təmizlənsin?
     Subscription Feed Cache Effect: Abunəlik lentləri yenilənənədək boş görünə bilər. Abunəlikləriniz və profilləriniz dəyişməyəcək.
     Session Search Cache: Sessiya axtarış keşi
     In Memory: Əməli yaddaşda
-    Session Search Cache Description: 'Geri qayıtmağı sürətləndirmək üçün {count} axtarış əməli yaddaşda keşlənib. OpenTubeX bağlandıqda bu keş silinir. | Geri qayıtmağı sürətləndirmək üçün {count} axtarış əməli yaddaşda keşlənib. OpenTubeX bağlandıqda bu keş silinir.'
+    Session Search Cache Description: 'Geri qayıtmağı sürətləndirmək üçün {count} axtarış əməli yaddaşda keşlənib. Malik-Tube bağlandıqda bu keş silinir. | Geri qayıtmağı sürətləndirmək üçün {count} axtarış əməli yaddaşda keşlənib. Malik-Tube bağlandıqda bu keş silinir.'
     Clear Session Search Cache: Sessiya axtarış keşini təmizlə
     Clear Session Search Cache Confirmation: Sessiya axtarış keşi təmizlənsin?
     Session Search Cache Effect: Keşlənmiş nəticə səhifələri silinəcək. Saxlanmış axtarış tarixçəsi dəyişməyəcək.
     HTTP Cache: HTTP keşi
-    HTTP Cache Description: Electron şəbəkə cavablarını diskdə saxlayır ki, təkrar sorğular eyni məlumatı yenidən endirmədən yüklənə bilsin. OpenTubeX bu keşi lazım olduqda yenidən yaradır.
+    HTTP Cache Description: Electron şəbəkə cavablarını diskdə saxlayır ki, təkrar sorğular eyni məlumatı yenidən endirmədən yüklənə bilsin. Malik-Tube bu keşi lazım olduqda yenidən yaradır.
     Managed By Electron: Electron tərəfindən idarə olunur
     Clear HTTP Cache: HTTP keşini təmizlə
     Clear HTTP Cache Confirmation: Electron HTTP keşi təmizlənsin?
     HTTP Cache Effect: Keş yenidən yaradılarkən şəkillər və digər şəbəkə resursları ilk dəfə daha yavaş yüklənə bilər.
     Tab Image Cache: Vərəq miniatürləri və kanal avatarları
-    Tab Image Cache Description: Açıq və bərpa edilmiş vərəqlərin önbaxış şəkillərini və kanal avatarlarını saxlayır. Vərəqlər istifadə olunduqca OpenTubeX onları yenidən yaradır.
+    Tab Image Cache Description: Açıq və bərpa edilmiş vərəqlərin önbaxış şəkillərini və kanal avatarlarını saxlayır. Vərəqlər istifadə olunduqca Malik-Tube onları yenidən yaradır.
     Clear Tab Image Cache: Vərəq şəkilləri keşini təmizlə
     Clear Tab Image Cache Confirmation: Vərəq miniatürləri və kanal avatarları təmizlənsin?
     Tab Image Cache Effect: Vərəq şəkilləri qısa müddətə yox ola bilər və vərəqlər istifadə olunduqca yenidən yaradılacaq.
@@ -1339,7 +1339,7 @@ Settings:
     Search History Effect: Əvvəlki axtarışlarınızdan saxlanmış axtarış təklifləri yox olacaq. Cari sessiyanın keşi qalacaq.
     Other User Data: Digər istifadəçi məlumatları
     Other Profile Files: Digər profil faylları
-    Other Profile Files Hint: Ehtiyat nüsxələr, müvəqqəti fayllar və OpenTubeX tərəfindən hələ tanınmayan profil qeydləri.
+    Other Profile Files Hint: Ehtiyat nüsxələr, müvəqqəti fayllar və Malik-Tube tərəfindən hələ tanınmayan profil qeydləri.
     Subscriptions And Profiles: Abunəliklər və profillər
     Subscriptions And Profiles Description: Abunə olunan kanalları, profil adlarını və kanalların profillərə aidliyini saxlayır.
     Subscriptions And Profiles Effect: Bütün abunəliklər və əlavə profillər həmişəlik silinəcək. Lent keşi məlumatları da təmizlənəcək.
@@ -1443,7 +1443,7 @@ Settings:
     Settings could not be imported: "Parametrləri idxal etmək mümkün olmadı"
     Some settings could not be imported: "Bütün parametrləri idxal etmək mümkün olmadı ({total} parametrdən {failed} uğursuz oldu)"
     Scheduled backups: "Planlaşdırılmış ehtiyat nüsxələr"
-    Scheduled backup description: "OpenTubeX açıq olduqda tam ZIP ehtiyat nüsxələri saxlanılır. Buraxılmış nüsxələr açılışda yaradılır. Limit yalnız bu qovluqdakı planlaşdırılmış nüsxələrə aiddir."
+    Scheduled backup description: "Malik-Tube açıq olduqda tam ZIP ehtiyat nüsxələri saxlanılır. Buraxılmış nüsxələr açılışda yaradılır. Limit yalnız bu qovluqdakı planlaşdırılmış nüsxələrə aiddir."
     Choose backup folder: "Ehtiyat nüsxə qovluğunu seç"
     No backup folder selected: "Ehtiyat nüsxə qovluğu seçilməyib"
     Enable scheduled backups: "Planlaşdırılmış ehtiyat nüsxələri aktivləşdir"
@@ -1484,12 +1484,12 @@ Settings:
     Data And Storage: Məlumat və yaddaş
     Profile Directory: Profil qovluğu
     Open Profile Directory: Profil qovluğunu aç
-    Export OpenTubeX: OpenTubeX məlumatlarını ixrac et
+    Export Malik-Tube: Malik-Tube məlumatlarını ixrac et
     Invalid JSON row, skipping item: "{row} sətrində etibarsız JSON var, element ötürülür"
-    Import subscriptions formats: 'Dəstəklənən formatlar: OpenTubeX (.db), YouTube Takeout (.csv, .json, .opml), NewPipe (.json), LibreTube ehtiyat nüsxəsi və ya OpenTubeX ixracı (.json)'
-    Import history formats: 'Dəstəklənən formatlar: OpenTubeX (.db), YouTube Takeout (.json), LibreTube ehtiyat nüsxəsi (.json)'
-    Import playlists formats: 'Dəstəklənən formatlar: OpenTubeX (.db), YouTube Takeout (.csv)'
-    Import search history formats: 'Dəstəklənən formatlar: OpenTubeX (.db), YouTube Takeout (.json)'
+    Import subscriptions formats: 'Dəstəklənən formatlar: Malik-Tube (.db), YouTube Takeout (.csv, .json, .opml), NewPipe (.json), LibreTube ehtiyat nüsxəsi və ya Malik-Tube ixracı (.json)'
+    Import history formats: 'Dəstəklənən formatlar: Malik-Tube (.db), YouTube Takeout (.json), LibreTube ehtiyat nüsxəsi (.json)'
+    Import playlists formats: 'Dəstəklənən formatlar: Malik-Tube (.db), YouTube Takeout (.csv)'
+    Import search history formats: 'Dəstəklənən formatlar: Malik-Tube (.db), YouTube Takeout (.json)'
     Channel playback speeds: "Kanal oynatma sürətləri"
     Import channel playback speeds: "Kanal oynatma sürətlərini idxal et"
     Channel playback speeds file: "Kanal oynatma sürətləri faylı"
@@ -1548,7 +1548,7 @@ Settings:
     Privacy Policy: Bu serverin məxfilik siyasəti
     Enhanced Privacy Enabled: Təkmilləşdirilmiş məxfilik aktivdir. Server yalnız şifrələnmiş sinxronizasiya məlumatlarını saxlayır.
     Enhanced Privacy Unsupported: Xəbərdarlıq — bu server təkmilləşdirilmiş məxfiliyi dəstəkləmir. Sinxronlaşdırılan məlumatlar serverin operatoruna görünür.
-    Description: 'Abunəlikləri, profilləri, pleylistləri, baxış tarixçəsini və dəstəklənən tənzimləmələri OpenTubeX və ya LibreTube sinxronizasiya serveri ilə sinxronlaşdırın. LibreTube serverləri bütün sinxronizasiya funksiyalarını dəstəkləməyə bilər.'
+    Description: 'Abunəlikləri, profilləri, pleylistləri, baxış tarixçəsini və dəstəklənən tənzimləmələri Malik-Tube və ya LibreTube sinxronizasiya serveri ilə sinxronlaşdırın. LibreTube serverləri bütün sinxronizasiya funksiyalarını dəstəkləməyə bilər.'
     Server URL: Sinxronizasiya serverinin URL-si
     Checking Server: Sinxronizasiya serveri yoxlanılır…
     Server Unavailable: Bu sinxronizasiya serverinə qoşulmaq mümkün olmadı. URL-i yoxlayıb yenidən cəhd edin.
@@ -1589,7 +1589,7 @@ Settings:
     Approve Pairing: Qoşalaşdırmanı təsdiqlə
     Try Again: Yenidən cəhd et
     Scan Again: Yenidən skan et
-    Camera Unavailable: OpenTubeX kameraya giriş əldə edə bilmədi. Kamera icazəsini yoxlayın və ya qoşalaşdırma kodunu əl ilə daxil edin.
+    Camera Unavailable: Malik-Tube kameraya giriş əldə edə bilmədi. Kamera icazəsini yoxlayın və ya qoşalaşdırma kodunu əl ilə daxil edin.
     Pairing Unsupported: Bu sinxronizasiya serveri təhlükəsiz cihaz qoşalaşdırmasını dəstəkləmir.
     Pairing Failed: Cihazları qoşalaşdırmaq alınmadı. Yeni kodla yenidən cəhd edin.
     Pairing Request Changed: Qoşalaşdırma sorğusu dəyişib, vaxtı bitib və ya artıq istifadə olunub. Yeni kod yaradın.
@@ -1611,7 +1611,7 @@ Settings:
     Disconnect: Bağlantını kəs
     Delete Account: Sinxronizasiya hesabını sil
     Delete Account Confirmation: Sinxronizasiya hesabı silinsin?
-    Delete Account Warning: Bu, sinxronizasiya hesabınızı və bu serverdə saxlanmış bütün məlumatları həmişəlik silir. Yerli OpenTubeX məlumatlarınız silinməyəcək.
+    Delete Account Warning: Bu, sinxronizasiya hesabınızı və bu serverdə saxlanmış bütün məlumatları həmişəlik silir. Yerli Malik-Tube məlumatlarınız silinməyəcək.
     Confirm Delete Account: Hesabı sil
     Password Required: Parol tələb olunur
     Account Deleted: Sinxronizasiya hesabı silindi
@@ -1683,7 +1683,7 @@ Settings:
     Server Update Required: "Şifrələnmiş canlı sinxronizasiyanı dəstəkləmək üçün bu serveri yeniləyin."
     Log In with Provider: '{provider} ilə daxil ol'
     Log In with Single Sign-On: 'Vahid girişlə daxil ol'
-    Continue in Browser: 'Brauzerinizdə davam edin. Bitirdikdən sonra OpenTubeX davam edəcək.'
+    Continue in Browser: 'Brauzerinizdə davam edin. Bitirdikdən sonra Malik-Tube davam edəcək.'
     Connected with Single Sign-On: 'Vahid girişlə qoşulub'
     Delete Single Sign-On Account Hint: 'Brauzeriniz açılacaq ki, silinməni giriş provayderinizdə təsdiqləyəsiniz.'
   Proxy Settings:
@@ -1746,7 +1746,7 @@ Tutorial:
   Finish: Bitir
   Done: Hazırdır
   Welcome:
-    Title: OpenTubeX-ə xoş gəlmisiniz
+    Title: Malik-Tube-ə xoş gəlmisiniz
     Description: Sıfırdan başlayın və ya abunəliklərinizi, tarixçənizi və pleylistlərinizi başqa tətbiqdən və ya ehtiyat nüsxədən gətirin.
     Start Fresh: Sıfırdan başla
     Import Data: Məlumatları idxal et
@@ -1755,7 +1755,7 @@ Tutorial:
     Description: Temanızı, başlanğıc səhifənizi və bölgənizi seçin. Bunları və daha çoxunu istənilən vaxt Tənzimləmələrdə dəyişə bilərsiniz.
   Playback:
     Title: Oynatma və məxfilik
-    Description: Videoların necə oynadılacağını, OpenTubeX-in nəyə baxdığınızı yadda saxlayıb-saxlamayacağını və hansı icma əlavələrindən istifadə edəcəyini seçin.
+    Description: Videoların necə oynadılacağını, Malik-Tube-in nəyə baxdığınızı yadda saxlayıb-saxlamayacağını və hansı icma əlavələrindən istifadə edəcəyini seçin.
   Navigation:
     Title: Kitabxananız həmişə yaxındadır
     Description: Abunəliklərə, pleylistlərə, tarixçəyə və digər bölmələrə keçmək üçün naviqasiyadan istifadə edin.
@@ -1846,15 +1846,15 @@ Channel:
   All Results: Hamısı
   Posts:
     Original post unavailable: "Orijinal paylaşım əlçatan deyil"
-    Members-only video hidden by OpenTubeX: "Yalnız üzvlər üçün video OpenTubeX tərəfindən gizlədildi"
-    Video hidden by OpenTubeX because of its title: "Başlığında gizlədilmiş mətn olduğu üçün video OpenTubeX tərəfindən gizlədildi"
+    Members-only video hidden by Malik-Tube: "Yalnız üzvlər üçün video Malik-Tube tərəfindən gizlədildi"
+    Video hidden by Malik-Tube because of its title: "Başlığında gizlədilmiş mətn olduğu üçün video Malik-Tube tərəfindən gizlədildi"
     Correct: "Düzgün"
     Incorrect: "Səhv"
   Show refresh errors: "Yeniləmə xətalarını göstər"
 Video:
   Play in Background: "Arxa planda oynat"
   Info panel source: 'Mənbə: {source}'
-  External DRM Protected: "DRM ilə qorunan videolar xüsusi, qapalı mənbəli komponentlər tələb etdiyindən OpenTubeX vasitəsilə oynadıla bilmir."
+  External DRM Protected: "DRM ilə qorunan videolar xüsusi, qapalı mənbəli komponentlər tələb etdiyindən Malik-Tube vasitəsilə oynadıla bilmir."
   Invalid Media URL: "Yanlış media URL-si"
   Mark As Fully Watched: Tam baxılmış kimi işarələ
   AI-generated video summary: "Süni intellektlə yaradılmış video xülasəsi"
@@ -2462,7 +2462,7 @@ Tooltips:
     Rate Videos: "Videolarda və paylaşımlarda bəyən və bəyənmə düymələrini göstərir. Qiymətləndirmənizi göstərmək üçün açdığınız hər video hesabınızla YouTube-da yoxlanılır, buna görə YouTube hansı videoları açdığınızı öyrənir, hətta onlar baxış tarixçənizə əlavə edilməsə belə. Paylaşımların qiymətləndirmələri yoxlanılmır, ona görə yalnız burada verdikləriniz göstərilir."
   General Settings:
     Invidious Instance Credentials: 'Yalnız nümunə istifadəçi adı və parol tələb etdikdə lazımdır. Onlar yalnız bu cihazda saxlanılır və yalnız bu nümunəyə göndərilir.'
-    Reply Notifications: "OpenTubeX izlədiyiniz şərhləri yeni cavablar üçün yoxlayır. Müəllif şərhlərinizdən birinə ürək verdikdə də sizə bildirir. Şərh, yeni cavab, ürək olmadan və ya siz onu açmadan 30 gün keçənə qədər izlənilməyə davam edir. Eyni anda ən çoxu 50 şərh izlənilə bilər, ona görə də daha çoxunu izləsəniz, ən uzun müddət aktiv olmayanların izlənməsi dayandırılır. İstənilən şərhi yanındakı zəng düyməsi ilə izləyin."
+    Reply Notifications: "Malik-Tube izlədiyiniz şərhləri yeni cavablar üçün yoxlayır. Müəllif şərhlərinizdən birinə ürək verdikdə də sizə bildirir. Şərh, yeni cavab, ürək olmadan və ya siz onu açmadan 30 gün keçənə qədər izlənilməyə davam edir. Eyni anda ən çoxu 50 şərh izlənilə bilər, ona görə də daha çoxunu izləsəniz, ən uzun müddət aktiv olmayanların izlənməsi dayandırılır. İstənilən şərhi yanındakı zəng düyməsi ilə izləyin."
     Built-in Streams: |
       Avtomatik rejim əksər videoları YouTube-un visionOS müştərisi ilə oynadır; o, daha tez başlayır və avtomatik keyfiyyəti dəstəkləyir. Canlı yayımlar və onun oynada bilmədiyi videolar SABR istifadə edir.
       Yalnız SABR həmişə YouTube-un veb müştərisindən istifadə edir; o, daha gec başlayır və avtomatik keyfiyyət yoxdur.
@@ -2474,13 +2474,13 @@ Tooltips:
       VP9: səmərəlilik və uyğunluq arasında balans, adətən ən yüksək ölçüyədək mövcuddur.
       H.264: demək olar ki, hər cihazda ən asan deşifrə olunur, lakin daha çox data işlədir və adətən 1080p-də dayanır.
       Dəyişikliklər növbəti videoya tətbiq olunur. Üstün tutulan kodek mövcud deyilsə, başqası istifadə olunur.
-    Always Use Backup Media Server: "Videoları təyin edilmiş server əvəzinə YouTube-un göstərdiyi ehtiyat serverdən yayımlayır, məsələn, internet provayderinizin keşi tez-tez yavaş olduqda. Əks halda OpenTubeX yalnız təyin edilmiş server cavab vermədikdə keçid edir."
+    Always Use Backup Media Server: "Videoları təyin edilmiş server əvəzinə YouTube-un göstərdiyi ehtiyat serverdən yayımlayır, məsələn, internet provayderinizin keşi tez-tez yavaş olduqda. Əks halda Malik-Tube yalnız təyin edilmiş server cavab vermədikdə keçid edir."
     Automatically switch stream extraction methods: "Daxili oxutma uğursuz olarsa yt-dlp-ni, yt-dlp uğursuz olarsa daxili oxutmanı sınayın."
     Enable Tabs: "Cari səhifə açıq qalır. Digər vərəqlər tətbiq yenidən başladılana qədər saxlanılır; onları bərpa etmək üçün vərəqləri yenidən aktivləşdirin."
     Data Saver Thumbnails: "Verilən istifadəsini azaltmaq üçün daha aşağı keyfiyyətli miniatürlərdən istifadə edin."
     Use AI Translation Completions: İnsan tərcümələrindəki boşluqları süni intellektin yaratdığı mətnlə doldur. İnsan tərcümələrinə həmişə üstünlük verilir.
     Stream Extraction Method: |
-      OpenTubeX-in video axınlarını necə əldə etdiyini seçin. yt-dlp seçildikdə əlçatan olmalıdır.
+      Malik-Tube-in video axınlarını necə əldə etdiyini seçin. yt-dlp seçildikdə əlçatan olmalıdır.
       yt-dlp istifadə edildikdə videoların başlaması daha uzun çəkə bilər.
     Avoid translation: |
       YouTube-un videonun başlığını, açıqlamasını və bölümlərini avtomatik tərcümə etməsini bağla.
@@ -2489,18 +2489,18 @@ Tooltips:
       etibarlılığına müvəqqəti təsir edə bilər.
     Show Thumbnail Previews: Video miniatürlərinin üzərinə gəldikdə hərəkətli önbaxışları göstər.
     Startup Behavior: |
-      OpenTubeX başladıqda nə edəcəyini seçin.
+      Malik-Tube başladıqda nə edəcəyini seçin.
       Bütün vərəqləri yüklə seçimi saxlanmış bütün vərəqləri dərhal bərpa edir, lakin arxa plandakı vərəqlərdə videolar avtomatik oynadılmır.
-      Əvvəllər yüklənmiş vərəqləri yüklə seçimi OpenTubeX bağlanarkən yüklənmiş vərəqləri yenidən yükləyir və digərlərini yaddaşdan boşaldılmış saxlayır.
+      Əvvəllər yüklənmiş vərəqləri yüklə seçimi Malik-Tube bağlanarkən yüklənmiş vərəqləri yenidən yükləyir və digərlərini yaddaşdan boşaldılmış saxlayır.
       Son aktiv vərəqni yüklə seçimi əvvəlki sessiyanı bərpa edir, digər vərəqlər açıq, lakin yaddaşdan boşaldılmış qalır; onların üzərinə kliklədikdə yüklənirlər.
       Boş sessiya ilə başla seçimi saxlanmış vərəqləri keçərək yeni pəncərə açır.
-    Remember Tab Navigation History: Hər vərəqnin geri və irəli keçid tarixçəsi saxlanır və OpenTubeX yenidən başladıqda bərpa olunur.
-    Yattee Server: OpenTubeX-un videoları, kanalları, pleylistləri və axtarış nəticələrini yüklədiyi yattee-server instansiyası. İstifadəçi adı və parol yalnız bu cihazda saxlanılır.
+    Remember Tab Navigation History: Hər vərəqnin geri və irəli keçid tarixçəsi saxlanır və Malik-Tube yenidən başladıqda bərpa olunur.
+    Yattee Server: Malik-Tube-un videoları, kanalları, pleylistləri və axtarış nəticələrini yüklədiyi yattee-server instansiyası. İstifadəçi adı və parol yalnız bu cihazda saxlanılır.
     Proxy Videos Through Yattee Server: Video və audio axınlarını server vasitəsilə ötürür. Server sizinlə eyni internet bağlantısından istifadə etmirsə, bunu aktiv saxlayın, çünki YouTube axınları yalnız onları sorğulayan ünvana təqdim edir. Miniatürlər həmişə birbaşa YouTube-dan yüklənir.
-    Notifications: OpenTubeX-in sizi canlı yayımlar, yeni yükləmələr və avtomatik endirmələr barədə necə xəbərdar edəcəyini seçin. Sistem və tətbiqdaxili seçimində bildirişlər OpenTubeX-dən istifadə edərkən tətbiqin içində, əks halda sistem bildirişi kimi görünür və zəng onları saxlayır. Söndürülüb seçimi bildiriş seçimlərini də gizlədir.
+    Notifications: Malik-Tube-in sizi canlı yayımlar, yeni yükləmələr və avtomatik endirmələr barədə necə xəbərdar edəcəyini seçin. Sistem və tətbiqdaxili seçimində bildirişlər Malik-Tube-dən istifadə edərkən tətbiqin içində, əks halda sistem bildirişi kimi görünür və zəng onları saxlayır. Söndürülüb seçimi bildiriş seçimlərini də gizlədir.
     Ignore System Haptics Setting: Android ayarlarında toxunma rəyi söndürülsə belə, uzun basma və jestlərdə titrə.
   Proxy Settings:
-    IP Block Recovery Script Path: IP bloklanması aşkarlandıqda icra ediləcək skript faylının yolu. OpenTubeX onun bitməsini gözləyir, sonra videonu yenidən yükləyir. Ehtiyat mənbəyə keçid aktivdirsə, skript yalnız həmin keçid də uğursuz olduqda icra edilir.
+    IP Block Recovery Script Path: IP bloklanması aşkarlandıqda icra ediləcək skript faylının yolu. Malik-Tube onun bitməsini gözləyir, sonra videonu yenidən yükləyir. Ehtiyat mənbəyə keçid aktivdirsə, skript yalnız həmin keçid də uğursuz olduqda icra edilir.
   Player Settings:
     Rewind on Resume: "Fasilə verilmiş videonu davam etdirdikdə bu qədər saniyə geri qayıdır ki, son anları yenidən görə biləsiniz. Söndürmək üçün 0 təyin edin."
     Minimum Pause Before Rewinding: "Yalnız video ən azı bu qədər fasilədə olduqda geri çəkir. Hər fasilədən sonra geri çəkmək üçün 0 təyin edin."
@@ -2540,17 +2540,17 @@ Tooltips:
     Concurrent Downloads: Eyni anda icra edilə bilən yt-dlp tapşırıqlarının maksimum sayı.
     Bandwidth Limit: Bu həddi eyni vaxtda işləyən tapşırıqlar arasında bölərək növbənin ümumi ötürmə sürətini məhdudlaşdırır. Məhdudiyyət qoymamaq üçün 0 daxil edin.
   External Software Settings:
-    yt-dlp Source: OpenTubeX sisteminizdə quraşdırılmış yt-dlp-dən istifadə edə və ya istifadəçi məlumatları qovluğunda saxlanacaq öz yt-dlp nüsxəsini endirib idarə edə bilər.
-    yt-dlp Channel: OpenTubeX-in endirib idarə edəcəyi yt-dlp buraxılış kanalını seçin. Əksər istifadəçilərə sabit kanal tövsiyə olunur.
-    FFmpeg Source: OpenTubeX sisteminizdə quraşdırılmış FFmpeg və FFprobe-dan istifadə edə və ya istifadəçi məlumatları qovluğunda saxlanacaq öz statik quruluşlarını endirib idarə edə bilər.
+    yt-dlp Source: Malik-Tube sisteminizdə quraşdırılmış yt-dlp-dən istifadə edə və ya istifadəçi məlumatları qovluğunda saxlanacaq öz yt-dlp nüsxəsini endirib idarə edə bilər.
+    yt-dlp Channel: Malik-Tube-in endirib idarə edəcəyi yt-dlp buraxılış kanalını seçin. Əksər istifadəçilərə sabit kanal tövsiyə olunur.
+    FFmpeg Source: Malik-Tube sisteminizdə quraşdırılmış FFmpeg və FFprobe-dan istifadə edə və ya istifadəçi məlumatları qovluğunda saxlanacaq öz statik quruluşlarını endirib idarə edə bilər.
     Managed Tool Updates: İdarə olunan vasitələrin avtomatik yenilənəcəyini, yeniləmədən əvvəl soruşulacağını və ya yalnız əl ilə düymələr vasitəsilə yenilənəcəyini seçin. Çatışmayan vasitələr lazım olduqda yenə də endirilir.
-    yt-dlp Executable Path: İlkin olaraq OpenTubeX yt-dlp-nin PATH mühit dəyişəni vasitəsilə tapıla biləcəyini qəbul edir. Lazım gələrsə, burada xüsusi yol təyin etmək olar.
+    yt-dlp Executable Path: İlkin olaraq Malik-Tube yt-dlp-nin PATH mühit dəyişəni vasitəsilə tapıla biləcəyini qəbul edir. Lazım gələrsə, burada xüsusi yol təyin etmək olar.
     Cookie Source: Hesabla oynatma üçün yt-dlp-nin Netscape kuki faylını, yoxsa quraşdırılmış brauzerdən kukiləri oxuyacağını seçin.
     Cookie File: Hesabla oynatma üçün Netscape formatında kuki faylı seçin.
-    Browser for Cookies: Brauzer dəstəyi seçilmiş yt-dlp icra faylından oxunur. Hesabla oynatma tələb olunduqda OpenTubeX yt-dlp-dən bu brauzeri oxumağı istəyir.
+    Browser for Cookies: Brauzer dəstəyi seçilmiş yt-dlp icra faylından oxunur. Hesabla oynatma tələb olunduqda Malik-Tube yt-dlp-dən bu brauzeri oxumağı istəyir.
     Browser Profile: İstəyə bağlı brauzer profilinin adı və ya qovluğu. Son istifadə olunmuş profili istifadə etmək üçün boş buraxın.
     Use Cookies For: yt-dlp-nin təyin edilmiş kukiləri nə üçün istifadə edəcəyini seçin. Oynatma onları yt-dlp axınları əldə etdikdə, axın əldə etmə üsulunu yt-dlp-yə dəyişmədən istifadə edir. yt-dlp seçildikdə, hesabın giriş icazəsi varsa YouTube Premium-un artırılmış bitreytli formatı da daxil olmaqla yalnız hesablar üçün formatlar əlçatan ola bilər. Subtitrlər avtomatik tərcümələri də əhatə edir.
-    FFmpeg Executable Path: Ayrı video və səs axınlarını birləşdirmək və səs çevirməsi üçün FFmpeg tələb olunur. İlkin olaraq OpenTubeX FFmpeg-in PATH mühit dəyişəni vasitəsilə tapıla biləcəyini qəbul edir. Lazım gələrsə, burada xüsusi yol təyin etmək olar.
+    FFmpeg Executable Path: Ayrı video və səs axınlarını birləşdirmək və səs çevirməsi üçün FFmpeg tələb olunur. İlkin olaraq Malik-Tube FFmpeg-in PATH mühit dəyişəni vasitəsilə tapıla biləcəyini qəbul edir. Lazım gələrsə, burada xüsusi yol təyin etmək olar.
   Distraction Free Settings:
     Hide Watched in Search and Recommendations: "Baxılmış videoları axtarış nəticələrindən, baxış səhifəsindəki Növbəti bölməsindən və Ana səhifədəki YouTube tövsiyələrindən gizlədir. Avtomatik oxutma da onları ötürür."
     Hide Playlist Stats: Pleylist səhifələrində video sayını, baxış sayını, son yenilənmə tarixini və ümumi müddəti gizlədir.
@@ -2566,20 +2566,20 @@ Tooltips:
     Blocked Items: Gizlət aşağıdakı siyahılara uyğun gələn videoları, pleylistləri və kanalları silir. Bulanıqlaşdır onları siz açana qədər bulanıq göstərir. Göstər siyahılara məhəl qoymur.
   Subscription Settings:
     Refresh These Feeds Together: "Seçilmiş axınlardan birini yenilədikdə, digər seçilmiş axınlar dərhal ondan sonra yenilənir. Avtomatik yeniləmələr hər axının öz intervalına uyğun davam edir."
-    Fetch Feed on Startup: Aktivləşdirildikdə OpenTubeX başlanğıcda və yeni pəncərə açıldıqda abunəlik axınınızı avtomatik alır.
+    Fetch Feed on Startup: Aktivləşdirildikdə Malik-Tube başlanğıcda və yeni pəncərə açıldıqda abunəlik axınınızı avtomatik alır.
     Show New Content Feed: Əvvəlki alınma zamanı olmayan abunəlik axını elementlərini ehtiva edən Yeni səhifəsini göstərir.
     Enable RSS Feeds: Abunəliklər səhifəsində RSS və ya Atom axınlarının elementlərini göstərən RSS panelini göstərir ki, digər platformalardakı müəllifləri izləyə biləsiniz. Onun elementləri yt-dlp ilə açılır.
     Show New Content Indicators: Əvvəlki alınma zamanı olmayan abunəlik axını elementlərinin yanında kiçik nöqtə göstərir.
     Show Scheduled Live Streams / Premieres First: Gələcək canlı yayımları və premyeraları abunəlik axınının yuxarısında saxlayır. Bağlandıqda, onlar başlayana qədər elan edildikləri mövqedə qalırlar. Mövcud planlaşdırılmış elementlərin elan tarixlərini almaq üçün bağladıqdan sonra abunəlik axınını bir dəfə yeniləyin.
-    Auto Refresh Interval: Tətbiq açıq olduqda OpenTubeX-in abunəlik axınınızı hansı tezliklə avtomatik yeniləyəcəyi. Android-də sıfırdan fərqli aralıq tətbiq bağlı olduqda da axını yeniləyir.
-    Refresh Subscriptions While App Is Closed: "Lentləri seçdiyiniz parametrlərlə yeniləyir. Masaüstündə OpenTubeX çıxana qədər sistem treyində qalır. Android arxa plan yeniləmələrinin vaxtını müəyyən edir."
-    Notify About New Uploads: Abunəlik ayarlarında bildirişlərini aktiv etdiyiniz kanallar üçün bu cihazda sistem bildirişləri göstərir. OpenTubeX yeni məzmunu abunəliklər yeniləndikdə yoxlayır, buna görə avtomatik yeniləmə aralığı seçin. Tətbiq bağlı olarkən bildiriş almaq üçün tətbiq bağlı olarkən yeniləməni də aktiv edin.
-    RSS Feeds Auto Refresh Interval: Tətbiq açıq olarkən OpenTubeX-in RSS axınlarınızı nə qədər tez-tez avtomatik yenilədiyi.
+    Auto Refresh Interval: Tətbiq açıq olduqda Malik-Tube-in abunəlik axınınızı hansı tezliklə avtomatik yeniləyəcəyi. Android-də sıfırdan fərqli aralıq tətbiq bağlı olduqda da axını yeniləyir.
+    Refresh Subscriptions While App Is Closed: "Lentləri seçdiyiniz parametrlərlə yeniləyir. Masaüstündə Malik-Tube çıxana qədər sistem treyində qalır. Android arxa plan yeniləmələrinin vaxtını müəyyən edir."
+    Notify About New Uploads: Abunəlik ayarlarında bildirişlərini aktiv etdiyiniz kanallar üçün bu cihazda sistem bildirişləri göstərir. Malik-Tube yeni məzmunu abunəliklər yeniləndikdə yoxlayır, buna görə avtomatik yeniləmə aralığı seçin. Tətbiq bağlı olarkən bildiriş almaq üçün tətbiq bağlı olarkən yeniləməni də aktiv edin.
+    RSS Feeds Auto Refresh Interval: Tətbiq açıq olarkən Malik-Tube-in RSS axınlarınızı nə qədər tez-tez avtomatik yenilədiyi.
     Faster Subscription Refresh: "Əvvəlcə hər kanalın RSS lentini yoxlayır və yalnız yeni yükləmələri olan kanalların videolarını, Shorts-larını və canlı yayımlarını yükləyir. Avtomatik yeniləmələr son 10 dəqiqədə yüklənmiş kanalları da ötürür. Yeni yükləməsi olmayan kanallarda baxış sayları, silinmiş videolar və dəyişdirilmiş başlıqlar yalnız bir neçə saatdan bir yenilənir və RSS lenti geri qaldıqda yeni yükləmələr daha gec görünə bilər. Invidious API ilə əlçatan deyil."
     Show Collaborations From Other Channels: "Abunə olduğunuz kanalların onları yükləyən başqa kanalla birlikdə hazırladığı videoları da göstərir. YouTube bunları yalnız kanalın Əsas səhifə tabında göstərir, buna görə video yeniləməsi ən çoxu bir neçə kanalı yoxlayır və yeniləri görünmək üçün bir gün və ya daha çox çəkə bilər. Yalnız orada göstərilən ən son əməkdaşlıqlar tapılır, bəzi kanallar heç birini göstərmir və onların dərc tarixləri təxminidir. Invidious API ilə mövcud deyil."
-    Platforms Auto Refresh Interval: Tətbiq açıq olarkən OpenTubeX-in digər platformalarda izlədiyiniz kanalları nə qədər tez-tez avtomatik yenilədiyi.
+    Platforms Auto Refresh Interval: Tətbiq açıq olarkən Malik-Tube-in digər platformalarda izlədiyiniz kanalları nə qədər tez-tez avtomatik yenilədiyi.
     Enable Twitch Page: Twitch səhifəsini naviqasiyadan və əmr palitrasından açmağa imkan verir. Orada məşhur kateqoriyalara və canlı kanallara baxa, Twitch-də axtarış edə bilərsiniz.
-    Twitch Notify When Live: İzlədiyiniz Twitch kanallarından biri yayına başlayanda sizə bildiriş göndərir. OpenTubeX açıq olarkən hər bir neçə dəqiqədən bir yoxlayır, bağlı olarkən isə abunəlikləri yeniləyirsə, onda da yoxlayır.
+    Twitch Notify When Live: İzlədiyiniz Twitch kanallarından biri yayına başlayanda sizə bildiriş göndərir. Malik-Tube açıq olarkən hər bir neçə dəqiqədən bir yoxlayır, bağlı olarkən isə abunəlikləri yeniləyirsə, onda da yoxlayır.
   Theme Settings:
     Toggle Playback With Tab Icon: Oxudulan və ya fasilə verilmiş videosu olan vərəqin ikonuna klikləmək, həmin vərəqə keçmədən videonu fasiləyə verir və ya davam etdirir.
     Only Show Important Notifications: Yalnız əməliyyatı təsdiqləyən və ya vəziyyət bildirən tətbiqdaxili bildirişləri, o cümlədən Geri al təklif edənləri gizlədir. Xətalar, xəbərdarlıqlar, qurduğunuz xatırlatmalar və yeniləmə təklifləri kimi qərar tələb edən bildirişlər yenə də görünür. Abunəliklərin yenilənməsi kimi arxa fon əməliyyatlarının gedişatı bildiriş əvəzinə ümumi irəliləyiş zolağında göstərilir. Sistem bildirişlərinə təsir etmir.
@@ -2826,12 +2826,12 @@ App Icon:
   Title: "Tətbiq nişanı"
   Error: "Tətbiq nişanını yükləmək və ya dəyişmək mümkün olmadı"
   Running Only Hint: "Açıq pəncərələrə tətbiq olunur. Dok, panel və ya başladıcı əvvəlki nişanı göstərməyə davam edə bilər."
-  Windows Hint: "OpenTubeX qısayollarını da dəyişir. Tapşırıq panelinə bərkidilmiş nişanlar hesabdan çıxdıqdan və ya Windows-u yenidən başlatdıqdan sonra yenilənir."
+  Windows Hint: "Malik-Tube qısayollarını da dəyişir. Tapşırıq panelinə bərkidilmiş nişanlar hesabdan çıxdıqdan və ya Windows-u yenidən başlatdıqdan sonra yenilənir."
 
 App Lock:
   Title: "Tətbiq kilidi"
   Enable: "Ekran kilidi tələb et"
-  Enable Tooltip: "OpenTubeX-ə qayıtdıqda barmaq izi, üz, PIN, qrafik açar və ya parol istəyir. Android 13 və sonrakı versiyalarda son tətbiqlər də tətbiqin önizləməsini göstərmir."
+  Enable Tooltip: "Malik-Tube-ə qayıtdıqda barmaq izi, üz, PIN, qrafik açar və ya parol istəyir. Android 13 və sonrakı versiyalarda son tətbiqlər də tətbiqin önizləməsini göstərmir."
   Lock After: "Bundan sonra kilidlə"
   Immediately: "Dərhal"
   1 Minute: "1 dəqiqə"
@@ -2840,9 +2840,9 @@ App Lock:
   1 Hour: "1 saat"
   Unavailable: "Tətbiq kilidindən istifadə etmək üçün Android parametrlərində ekran kilidi quraşdırın."
   Error: "Tətbiq kilidini dəyişmək mümkün olmadı"
-  Locked: "OpenTubeX kilidlidir"
+  Locked: "Malik-Tube kilidlidir"
   Unlock: "Kilidi aç"
-  Prompt Title: "OpenTubeX kilidini aç"
+  Prompt Title: "Malik-Tube kilidini aç"
 
 Tray:
   Hide All Windows: "Bütün pəncərələri gizlət"
@@ -2897,11 +2897,11 @@ Search Filters:
 Storage Startup Error:
   Title: "Tətbiq məlumatları yüklənmədi"
   Message: "Cihazda yaddaş sahəsi boşaldın və yenidən cəhd edin. Məlumatlarınız yüklənənədək sinxronizasiya dayandırılıb."
-  Web Message: "OpenTubeX başqa vərəqdə açıqdırsa, onu bağlayın və yenidən cəhd edin."
-  Insecure Web Message: "OpenTubeX məlumatlarınızı yalnız HTTPS üzərindən və ya localhost-da açıldıqda saxlaya bilər. Bu ünvanı əvəzinə https:// ilə açın."
+  Web Message: "Malik-Tube başqa vərəqdə açıqdırsa, onu bağlayın və yenidən cəhd edin."
+  Insecure Web Message: "Malik-Tube məlumatlarınızı yalnız HTTPS üzərindən və ya localhost-da açıldıqda saxlaya bilər. Bu ünvanı əvəzinə https:// ilə açın."
   Retry: "Yenidən cəhd et"
-  In Use Title: "OpenTubeX başqa vərəqdə açıqdır"
-  In Use Message: "OpenTubeX eyni anda yalnız bir vərəqdə istifadə oluna bilər. Onu burada istifadə etsəniz, digər vərəqdə bağlanacaq."
+  In Use Title: "Malik-Tube başqa vərəqdə açıqdır"
+  In Use Message: "Malik-Tube eyni anda yalnız bir vərəqdə istifadə oluna bilər. Onu burada istifadə etsəniz, digər vərəqdə bağlanacaq."
   Use Here: "Burada istifadə et"
 Search Bar:
   Use Suggestion: Təklifi istifadə et
@@ -2929,12 +2929,12 @@ Installer:
   Create Desktop Shortcut: İş masasında qısayol yarat
 Older Version Changes:
   Title: "Köhnə versiyadan dəyişikliklər"
-  Message: "OpenTubeX-in köhnə versiyasında etdiyiniz dəyişikliklər kitabxananıza tətbiq edildi."
+  Message: "Malik-Tube-in köhnə versiyasında etdiyiniz dəyişikliklər kitabxananıza tətbiq edildi."
   Detail: "Element hər iki versiyada dəyişdirilibsə, köhnə versiyadakı dəyişiklik saxlanıldı. Əvvəlki kitabxananızın ehtiyat nüsxəsi profil qovluğunuzdadır."
 Library Format Changed:
   Title: "Kitabxana yeni formata köçürüldü"
   Message: "Kitabxananız artıq yeni saxlama formatından istifadə edir."
-  Detail: "OpenTubeX-in köhnə versiyaları kitabxananızı hələ də aça bilər, lakin onu bu yeniləmədən əvvəlki kimi göstərir. Köhnə versiyada etdiyiniz dəyişikliklər bu versiyaya qayıtdığınız zaman əlavə edilir."
+  Detail: "Malik-Tube-in köhnə versiyaları kitabxananızı hələ də aça bilər, lakin onu bu yeniləmədən əvvəlki kimi göstərir. Köhnə versiyada etdiyiniz dəyişikliklər bu versiyaya qayıtdığınız zaman əlavə edilir."
 Invidious Fallback Warning: "Bu sorğu konfiqurasiya etdiyiniz Invidious instansiyasından yan keçərək birbaşa YouTube-a qoşulur və IP ünvanınızı açıqlayır."
 Automatically unloaded to free memory: "Yaddaşı boşaltmaq üçün avtomatik çıxarıldı"
 Home Widgets:
@@ -2980,7 +2980,7 @@ Yattee Server:
   Errors:
     Invalid credentials: Yattee serveri istifadəçi adını və ya parolu rədd etdi. Onları Tənzimləmələr → Qabaqcıl bölməsində yoxlayın.
     Rate limited: Çoxlu uğursuz cəhddən sonra Yattee serveri girişləri bloklayır. Bir az sonra yenidən cəhd edin.
-    Streams not relayed: Yattee serveri bu videonun axınlarını ötürmədi. Videolar server vasitəsilə proksiləndikdə OpenTubeX YouTube-a birbaşa qoşulmur.
+    Streams not relayed: Yattee serveri bu videonun axınlarını ötürmədi. Videolar server vasitəsilə proksiləndikdə Malik-Tube YouTube-a birbaşa qoşulmur.
     Not configured: Yattee serverinizin URL-ini Tənzimləmələr → Qabaqcıl bölməsində daxil edin.
     HTTPS required: Android yalnız HTTPS istifadə edən Yattee serverlərindəki videoları oynada bilər.
     Streams unavailable: Bu videonun axınları Yattee serverindən yüklənə bilmədi. Serveri yoxlamaq üçün Tənzimləmələr → Qabaqcıl bölməsində “Bağlantını yoxla” düyməsindən istifadə edin.

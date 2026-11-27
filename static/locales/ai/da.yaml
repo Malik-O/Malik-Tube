@@ -35,8 +35,8 @@ App Menu:
 Close Confirmation:
   Background Sync Warning: Hvis du afslutter, stopper opdatering af abonnementer i baggrunden.
   Hide Window: Skjul vindue
-  Title: Afslut OpenTubeX?
-  Message: Er du sikker på, at du vil afslutte OpenTubeX?
+  Title: Afslut Malik-Tube?
+  Message: Er du sikker på, at du vil afslutte Malik-Tube?
   Quit: Afslut
   Never Ask Again: Spørg ikke igen
 Close Window Confirmation:
@@ -228,7 +228,7 @@ Subscriptions:
     Invalid Feed URL: Indtast en webadresse, der starter med http:// eller https://.
     Feed Already Followed: Du følger allerede dette feed.
     Feed Could Not Be Loaded: Feedet kunne ikke indlæses. Kontrollér, at adressen peger på et RSS- eller Atom-feed.
-    Feed Requires Browser Check: Dette websted kræver et browsertjek, som OpenTubeX ikke kan gennemføre. Prøv en anden adresse eller RSSHub-instans til dette feed.
+    Feed Requires Browser Check: Dette websted kræver et browsertjek, som Malik-Tube ikke kan gennemføre. Prøv en anden adresse eller RSSHub-instans til dette feed.
     Refresh Errors: 1 feed kunne ikke opdateres. | {count} feeds kunne ikke opdateres.
     Description: Tilføj et RSS- eller Atom-feed for at følge skabere fra andre platforme. {rssHub}-instanser leverer feeds til mange websteder, f.eks. Twitch.
     Empty Items: Dine feeds har i øjeblikket ingen elementer.
@@ -403,8 +403,8 @@ Settings:
   YouTube Account Settings:
     Watch Posted Comments: "Overvåg mine kommentarer for svar"
     YouTube Account Settings: "YouTube-konto"
-    Unofficial App Warning: "OpenTubeX er ikke en officiel YouTube-app. Når du logger ind, knyttes det, du gør her, til din Google-konto, og Google kan begrænse eller udelukke konti, der bruger uofficielle apps. Log kun ind med en konto, du har råd til at miste."
-    Sign In Explanation: "OpenTubeX logger ind som en tv-app: Du godkender det på Googles websted, og OpenTubeX ser aldrig din adgangskode. Login forbliver på denne enhed og bliver ikke synkroniseret eller sikkerhedskopieret."
+    Unofficial App Warning: "Malik-Tube er ikke en officiel YouTube-app. Når du logger ind, knyttes det, du gør her, til din Google-konto, og Google kan begrænse eller udelukke konti, der bruger uofficielle apps. Log kun ind med en konto, du har råd til at miste."
+    Sign In Explanation: "Malik-Tube logger ind som en tv-app: Du godkender det på Googles websted, og Malik-Tube ser aldrig din adgangskode. Login forbliver på denne enhed og bliver ikke synkroniseret eller sikkerhedskopieret."
     Sign In: "Log ind"
     Sign In Anyway: "Log ind alligevel"
     Sign Out: "Log ud"
@@ -447,7 +447,7 @@ Settings:
     Sync Failed: "Kunne ikke synkronisere med YouTube: {error}"
   Diagnostics:
     Diagnostics: Diagnostik
-    Description: Mens diagnosticeringsloggen er slået til, gemmer OpenTubeX de seneste logbeskeder i hukommelsen, så du kan vedhæfte dem til fejlrapporter. Det gemmer eller sender dem aldrig af sig selv, og når du slår loggen fra, slettes de. Rapporter udelader cookies, tokens, IP-adresser og URL-parametre, men de kan indeholde id'er for videoer, du har afspillet, så tjek en rapport, før du deler den.
+    Description: Mens diagnosticeringsloggen er slået til, gemmer Malik-Tube de seneste logbeskeder i hukommelsen, så du kan vedhæfte dem til fejlrapporter. Det gemmer eller sender dem aldrig af sig selv, og når du slår loggen fra, slettes de. Rapporter udelader cookies, tokens, IP-adresser og URL-parametre, men de kan indeholde id'er for videoer, du har afspillet, så tjek en rapport, før du deler den.
     Enable Logging: Aktivér diagnosticeringslog
     Copy Report: Kopiér rapport
     Save Report: Gem rapport
@@ -592,7 +592,7 @@ Settings:
       Built-in: Indbygget
     Confirm Before: Bekræft før…
     Confirmation Options:
-      Closing App: OpenTubeX afsluttes
+      Closing App: Malik-Tube afsluttes
       Closing Window: Et vindue med flere faner lukkes
       Closing Tabs: Flere faner lukkes
       Loading Tabs: Flere faner indlæses
@@ -660,7 +660,7 @@ Settings:
       Auto: Automatisk
     Preferred API Backend:
       Yattee Server: Yattee-server
-      Local API Extension Required: Webappen kan kun bruge den lokale API med browserudvidelsen OpenTubeX Local API.
+      Local API Extension Required: Webappen kan kun bruge den lokale API med browserudvidelsen Malik-Tube Local API.
       Install Local API Extension: Installer udvidelsen
     Yattee Server:
       Server URL: URL til Yattee-serveren
@@ -832,7 +832,7 @@ Settings:
       Save and Apply: Gem og anvend
       Discard Changes: Kassér ændringer
       Reset Colors: Nulstil til grundtemaet
-      Theme File: OpenTubeX-temafil
+      Theme File: Malik-Tube-temafil
       Theme Saved: Det brugerdefinerede tema er gemt og anvendt
       Theme Imported: Temaet er importeret i editoren
       Theme Exported: Temaet er eksporteret
@@ -1160,7 +1160,7 @@ Settings:
     Managed Tools Update Started Template: Der blev fundet en opdatering til {tools}. Downloader…
     Managed Tools Update Finished Template: Opdatering af {tools} er færdig
     Managed Tools Update Available Template: Der findes en opdatering til {tools}.
-    Managed Tools Update Source Notice: "OpenTubeX henter den direkte fra GitHub, så F-Droid og andre appbutikker kontrollerer den ikke."
+    Managed Tools Update Source Notice: "Malik-Tube henter den direkte fra GitHub, så F-Droid og andre appbutikker kontrollerer den ikke."
     Update Managed Tools: Opdater
     Managed Tools Download Error Template: 'De administrerede værktøjer kunne ikke downloades: {errors}'
     Download Folder: Downloadmappe
@@ -1206,10 +1206,10 @@ Settings:
     yt-dlp Channel: Kanal for yt-dlp
     Sources:
       System: System (PATH eller brugerdefineret sti)
-      Managed: Administreret af OpenTubeX
+      Managed: Administreret af Malik-Tube
     Detected Version Template: 'Registreret yt-dlp-version: {version}'
     Managed Not Downloaded: yt-dlp er ikke downloadet endnu. Klik på knappen nedenfor for at downloade det.
-    System yt-dlp Missing Warning: yt-dlp blev ikke fundet på dit system. Installer det, angiv en brugerdefineret sti nedenfor, eller skift kilden til "Administreret af OpenTubeX".
+    System yt-dlp Missing Warning: yt-dlp blev ikke fundet på dit system. Installer det, angiv en brugerdefineret sti nedenfor, eller skift kilden til "Administreret af Malik-Tube".
     Download yt-dlp: Download yt-dlp
     Update yt-dlp: Opdater yt-dlp
     Checking yt-dlp: Kontrollerer yt-dlp…
@@ -1220,14 +1220,14 @@ Settings:
     Detected FFmpeg Version Template: 'Registreret FFmpeg-version: {version}'
     Detected FFmpeg and FFprobe Version Template: 'Registreret FFmpeg/FFprobe-version: {version}'
     FFmpeg Managed Not Downloaded: FFmpeg er ikke downloadet endnu. Klik på knappen nedenfor for at downloade det.
-    System FFmpeg Missing Warning: FFmpeg blev ikke fundet på dit system. Det kræves for at flette video og lyd og konvertere lyd. Installer det, angiv en brugerdefineret sti nedenfor, eller skift kilden til "Administreret af OpenTubeX".
+    System FFmpeg Missing Warning: FFmpeg blev ikke fundet på dit system. Det kræves for at flette video og lyd og konvertere lyd. Installer det, angiv en brugerdefineret sti nedenfor, eller skift kilden til "Administreret af Malik-Tube".
     Download FFmpeg: Download FFmpeg
     Update FFmpeg: Opdater FFmpeg
     Checking FFmpeg: Kontrollerer FFmpeg…
     Downloading FFmpeg: Downloader FFmpeg…
     Detected FFprobe Version Template: 'Registreret FFprobe-version: {version}'
     FFprobe Managed Not Downloaded: FFprobe er ikke downloadet endnu. Klik på knappen nedenfor for at downloade det sammen med FFmpeg.
-    System FFprobe Missing Warning: FFprobe blev ikke fundet på dit system. Det kræves for at undersøge medier under efterbehandling. Installer det ved siden af FFmpeg, eller skift kilden til "Administreret af OpenTubeX".
+    System FFprobe Missing Warning: FFprobe blev ikke fundet på dit system. Det kræves for at undersøge medier under efterbehandling. Installer det ved siden af FFmpeg, eller skift kilden til "Administreret af Malik-Tube".
     Checking FFprobe: Kontrollerer FFprobe…
     Download FFmpeg and FFprobe: Download FFmpeg og FFprobe
     Update FFmpeg and FFprobe: Opdater FFmpeg og FFprobe
@@ -1267,7 +1267,7 @@ Settings:
       Playback: Afspilning
       Downloads: Downloads
       Subtitles: Undertekster
-    Restricted Playback Authentication Hint: Som standard sender OpenTubeX først disse cookies til yt-dlp, når du vælger "Prøv med konfigurerede cookies" på en aldersbegrænset video eller en video kun for medlemmer.
+    Restricted Playback Authentication Hint: Som standard sender Malik-Tube først disse cookies til yt-dlp, når du vælger "Prøv med konfigurerede cookies" på en aldersbegrænset video eller en video kun for medlemmer.
     Restricted Playback Authentication Warning: Brug af yt-dlp med en Google-konto kan medføre midlertidige eller permanente begrænsninger af kontoen.
   Privacy Settings:
     Internet Connectivity Checks: "Kontrol af internetforbindelse"
@@ -1316,24 +1316,24 @@ Settings:
     Browser Runtime Data: Browserens kørselsdata
     Browser Runtime Data Hint: Chromiums sessionslager og lokale lager, cookies, privatlivs- og netværkstilstand samt nedbrudsfiler.
     Subscription Feed Cache: Cache til abonnementer og feeds
-    Subscription Feed Cache Description: Gemmer hentede videoer, Shorts, livestreams og opslag fra abonnementer. OpenTubeX gendanner cachen ved næste opdatering af feeds.
+    Subscription Feed Cache Description: Gemmer hentede videoer, Shorts, livestreams og opslag fra abonnementer. Malik-Tube gendanner cachen ved næste opdatering af feeds.
     Clear Subscription Feed Cache: Ryd cache til abonnementer og feeds
     Clear Subscription Feed Cache Confirmation: Ryd cachen til abonnementer og feeds?
     Subscription Feed Cache Effect: Abonnementsfeeds kan se tomme ud, indtil de opdateres. Dine abonnementer og profiler ændres ikke.
     Session Search Cache: Søgecache for sessionen
     In Memory: I hukommelsen
-    Session Search Cache Description: '{count} søgning er cachelagret i hukommelsen for hurtigere tilbagenavigation. Cachen kasseres, når OpenTubeX lukkes. | {count} søgninger er cachelagret i hukommelsen for hurtigere tilbagenavigation. Cachen kasseres, når OpenTubeX lukkes.'
+    Session Search Cache Description: '{count} søgning er cachelagret i hukommelsen for hurtigere tilbagenavigation. Cachen kasseres, når Malik-Tube lukkes. | {count} søgninger er cachelagret i hukommelsen for hurtigere tilbagenavigation. Cachen kasseres, når Malik-Tube lukkes.'
     Clear Session Search Cache: Ryd sessionens søgecache
     Clear Session Search Cache Confirmation: Ryd sessionens søgecache?
     Session Search Cache Effect: Cachelagrede resultatsider kasseres. Den gemte søgehistorik ændres ikke.
     HTTP Cache: HTTP-cache
-    HTTP Cache Description: Electron gemmer netværkssvar på disken, så gentagne anmodninger kan indlæses uden at downloade de samme data igen. OpenTubeX gendanner cachen efter behov.
+    HTTP Cache Description: Electron gemmer netværkssvar på disken, så gentagne anmodninger kan indlæses uden at downloade de samme data igen. Malik-Tube gendanner cachen efter behov.
     Managed By Electron: Administreret af Electron
     Clear HTTP Cache: Ryd HTTP-cache
     Clear HTTP Cache Confirmation: Ryd Electrons HTTP-cache?
     HTTP Cache Effect: Billeder og andre netværksressourcer kan indlæses langsommere én gang, mens cachen gendannes.
     Tab Image Cache: Miniaturebilleder for faner og kanalavatarer
-    Tab Image Cache Description: Gemmer forhåndsvisninger og kanalavatarer for åbne og gendannede faner. OpenTubeX gendanner dem, når fanerne bruges.
+    Tab Image Cache Description: Gemmer forhåndsvisninger og kanalavatarer for åbne og gendannede faner. Malik-Tube gendanner dem, når fanerne bruges.
     Clear Tab Image Cache: Ryd billedcache for faner
     Clear Tab Image Cache Confirmation: Ryd miniaturebilleder for faner og kanalavatarer?
     Tab Image Cache Effect: Fanebilleder kan forsvinde kortvarigt og gendannes, når fanerne bruges.
@@ -1361,7 +1361,7 @@ Settings:
     Search History Effect: Gemte søgeforslag fra dine tidligere søgninger forsvinder. Cachen for den aktuelle session bevares.
     Other User Data: Andre brugerdata
     Other Profile Files: Andre profilfiler
-    Other Profile Files Hint: Sikkerhedskopier, midlertidige filer og profilposter, som OpenTubeX endnu ikke genkender.
+    Other Profile Files Hint: Sikkerhedskopier, midlertidige filer og profilposter, som Malik-Tube endnu ikke genkender.
     Subscriptions And Profiles: Abonnementer og profiler
     Subscriptions And Profiles Description: Gemmer kanaler, du abonnerer på, profilnavne og profiltilknytning.
     Subscriptions And Profiles Effect: Alle abonnementer og ekstra profiler slettes permanent. Data i feedcachen ryddes også.
@@ -1469,7 +1469,7 @@ Settings:
     Settings could not be imported: "Indstillingerne kunne ikke importeres"
     Some settings could not be imported: "Ikke alle indstillinger kunne importeres ({failed} af {total} mislykkedes)"
     Scheduled backups: "Planlagte sikkerhedskopier"
-    Scheduled backup description: "Gem komplette ZIP-sikkerhedskopier, mens OpenTubeX er åbent. Manglende kopier oprettes ved opstart. Grænsen gælder kun planlagte kopier i denne mappe."
+    Scheduled backup description: "Gem komplette ZIP-sikkerhedskopier, mens Malik-Tube er åbent. Manglende kopier oprettes ved opstart. Grænsen gælder kun planlagte kopier i denne mappe."
     Choose backup folder: "Vælg mappe til sikkerhedskopier"
     No backup folder selected: "Ingen mappe til sikkerhedskopier valgt"
     Enable scheduled backups: "Aktivér planlagte sikkerhedskopier"
@@ -1526,10 +1526,10 @@ Settings:
     Setting object has insufficient data, skipping item: Indstillingsobjektet indeholder ikke nok data. Elementet springes over
     Unknown setting key: 'Ukendt indstillingsnøgle: {key}'
     Non-transferable setting key: 'Indstillingsnøglen kan ikke overføres: {key}'
-    Import subscriptions formats: 'Understøttede formater: OpenTubeX / FreeTube (.db), YouTube Takeout (.csv, .json, .opml), NewPipe (.json), LibreTube-sikkerhedskopi eller FreeTube-eksport (.json)'
-    Import history formats: 'Understøttede formater: OpenTubeX / FreeTube (.db), YouTube Takeout (.json), LibreTube-sikkerhedskopi (.json)'
-    Import playlists formats: 'Understøttede formater: OpenTubeX / FreeTube (.db), YouTube Takeout (.csv)'
-    Import search history formats: 'Understøttede formater: OpenTubeX / FreeTube (.db), YouTube Takeout (.json)'
+    Import subscriptions formats: 'Understøttede formater: Malik-Tube / FreeTube (.db), YouTube Takeout (.csv, .json, .opml), NewPipe (.json), LibreTube-sikkerhedskopi eller FreeTube-eksport (.json)'
+    Import history formats: 'Understøttede formater: Malik-Tube / FreeTube (.db), YouTube Takeout (.json), LibreTube-sikkerhedskopi (.json)'
+    Import playlists formats: 'Understøttede formater: Malik-Tube / FreeTube (.db), YouTube Takeout (.csv)'
+    Import search history formats: 'Understøttede formater: Malik-Tube / FreeTube (.db), YouTube Takeout (.json)'
     Channel playback speeds: "Afspilningshastigheder for kanaler"
     Import channel playback speeds: "Importér afspilningshastigheder for kanaler"
     Channel playback speeds file: "Fil med afspilningshastigheder for kanaler"
@@ -1619,7 +1619,7 @@ Settings:
     Privacy Policy: Privatlivspolitik for denne server
     Enhanced Privacy Enabled: Udvidet beskyttelse af personlige oplysninger er slået til. Serveren gemmer kun krypterede synkroniseringsdata.
     Enhanced Privacy Unsupported: Advarsel. Denne server understøtter ikke udvidet beskyttelse af personlige oplysninger. De synkroniserede data er synlige for serverens operatør.
-    Description: 'Synkroniser abonnementer, profiler, afspilningslister, afspilningshistorik og understøttede indstillinger med en OpenTubeX- eller LibreTube-synkroniseringsserver. LibreTube-servere understøtter muligvis ikke alle synkroniseringsfunktioner.'
+    Description: 'Synkroniser abonnementer, profiler, afspilningslister, afspilningshistorik og understøttede indstillinger med en Malik-Tube- eller LibreTube-synkroniseringsserver. LibreTube-servere understøtter muligvis ikke alle synkroniseringsfunktioner.'
     Server URL: Synkroniseringsserverens URL
     Checking Server: Kontrollerer synkroniseringsserver…
     Server Unavailable: Der kunne ikke oprettes forbindelse til denne synkroniseringsserver. Kontrollér URL'en, og prøv igen.
@@ -1660,7 +1660,7 @@ Settings:
     Approve Pairing: Godkend parring
     Try Again: Prøv igen
     Scan Again: Scan igen
-    Camera Unavailable: OpenTubeX kunne ikke få adgang til et kamera. Kontrollér kameratilladelsen, eller indtast parringskoden manuelt.
+    Camera Unavailable: Malik-Tube kunne ikke få adgang til et kamera. Kontrollér kameratilladelsen, eller indtast parringskoden manuelt.
     Pairing Unsupported: Denne synkroniseringsserver understøtter ikke sikker parring af enheder.
     Pairing Failed: Parringen af enheden mislykkedes. Prøv igen med en ny kode.
     Pairing Request Changed: Parringsanmodningen blev ændret, udløb eller var allerede brugt. Opret en ny kode.
@@ -1682,7 +1682,7 @@ Settings:
     Disconnect: Afbryd forbindelsen
     Delete Account: Slet synkroniseringskonto
     Delete Account Confirmation: Slet synkroniseringskontoen?
-    Delete Account Warning: Dette sletter din synkroniseringskonto og alle data, der er gemt på denne server, permanent. Dine lokale OpenTubeX-data slettes ikke.
+    Delete Account Warning: Dette sletter din synkroniseringskonto og alle data, der er gemt på denne server, permanent. Dine lokale Malik-Tube-data slettes ikke.
     Confirm Delete Account: Slet konto
     Password Required: Adgangskode er påkrævet
     Account Deleted: Synkroniseringskontoen er slettet
@@ -1724,7 +1724,7 @@ Settings:
     Server Update Required: "Opdater denne server for at understøtte krypteret synkronisering i realtid."
     Log In with Provider: 'Log ind med {provider}'
     Log In with Single Sign-On: 'Log ind med single sign-on'
-    Continue in Browser: 'Fortsæt i din browser. OpenTubeX fortsætter, når du er færdig.'
+    Continue in Browser: 'Fortsæt i din browser. Malik-Tube fortsætter, når du er færdig.'
     Connected with Single Sign-On: 'Forbundet med single sign-on'
     Delete Single Sign-On Account Hint: 'Din browser åbnes, så du kan bekræfte sletningen hos din login-udbyder.'
   Proxy Settings:
@@ -1798,7 +1798,7 @@ Tutorial:
   Finish: Afslut
   Done: Færdig
   Welcome:
-    Title: Velkommen til OpenTubeX
+    Title: Velkommen til Malik-Tube
     Description: Start på en frisk, eller hent dine abonnementer, din historik og dine playlister fra en anden app eller en sikkerhedskopi.
     Start Fresh: Start på en frisk
     Import Data: Importér data
@@ -1807,7 +1807,7 @@ Tutorial:
     Description: Vælg dit tema, din startside og din region. Du kan til enhver tid ændre disse og meget mere i Indstillinger.
   Playback:
     Title: Afspilning og privatliv
-    Description: Vælg, hvordan videoer afspilles, om OpenTubeX skal huske, hvad du ser, og hvilke tilføjelser fra fællesskabet den bruger.
+    Description: Vælg, hvordan videoer afspilles, om Malik-Tube skal huske, hvad du ser, og hvilke tilføjelser fra fællesskabet den bruger.
   Navigation:
     Title: Dit bibliotek er altid lige ved hånden
     Description: Brug navigationen til at åbne abonnementer, playlister, historik og meget mere.
@@ -1833,7 +1833,7 @@ About:
   Matrix: Matrix
   Email: E-mail
   Please read the {roomRulesLink}: Læs venligst {roomRulesLink}
-  OpenTubeX is made possible by {creditsPageLink}: OpenTubeX er gjort muligt af {creditsPageLink}
+  Malik-Tube is made possible by {creditsPageLink}: Malik-Tube er gjort muligt af {creditsPageLink}
   Show tutorial: Vis vejledning
 Profile:
   Keep Data Separate: "Hold data adskilt"
@@ -1907,8 +1907,8 @@ Channel:
     This channel has videos but none could be displayed, try fetching more: "Denne kanal har videoer, men ingen kunne vises. Prøv at hente flere"
   Posts:
     Original post unavailable: "Det oprindelige opslag er ikke tilgængeligt"
-    Members-only video hidden by OpenTubeX: "Video kun for medlemmer skjult af OpenTubeX"
-    Video hidden by OpenTubeX because of its title: "Video skjult af OpenTubeX, fordi titlen indeholder skjult tekst"
+    Members-only video hidden by Malik-Tube: "Video kun for medlemmer skjult af Malik-Tube"
+    Video hidden by Malik-Tube because of its title: "Video skjult af Malik-Tube, fordi titlen indeholder skjult tekst"
     Correct: "Korrekt"
     Incorrect: "Forkert"
   Shows:
@@ -1918,7 +1918,7 @@ Channel:
 Video:
   Play in Background: "Afspil i baggrunden"
   Info panel source: 'Kilde: {source}'
-  External DRM Protected: "DRM-beskyttede videoer kan ikke afspilles i OpenTubeX, da de kræver proprietære komponenter med lukket kilde."
+  External DRM Protected: "DRM-beskyttede videoer kan ikke afspilles i Malik-Tube, da de kræver proprietære komponenter med lukket kilde."
   Invalid Media URL: "Ugyldig medie-URL"
   Mark As Fully Watched: Markér som set til ende
   AI-generated video summary: "AI-genereret videoresumé"
@@ -1976,7 +1976,7 @@ Video:
   Configure Restricted Playback Cookies Hint: "Konfigurer cookies under Indstillinger → Avanceret → Ekstern software → Cookies til yt-dlp."
   Try With Configured Cookies: Prøv med konfigurerede cookies
   Restricted Playback Authentication Failed Template: 'yt-dlp kunne ikke få adgang til denne video med de konfigurerede cookies: {error}'
-  Private: Private videoer kan ikke ses i OpenTubeX, da de kræver Google-login og ejerskab af videoen.
+  Private: Private videoer kan ikke ses i Malik-Tube, da de kræver Google-login og ejerskab af videoen.
   Unmark As Watched: Fjern markering som set
   Video has been unmarked as watched: Videoens markering som set er fjernet
   Save Channel Playback Speed: Gem afspilningshastighed for kanalen
@@ -2538,7 +2538,7 @@ Tooltips:
     Rate Videos: "Viser knapperne Synes godt om og Synes ikke om på videoer og opslag. For at vise din bedømmelse slås hver video, du åbner, op på YouTube med din konto, så YouTube får at vide, hvilke videoer du åbner, også når de ikke føjes til din visningshistorik. Bedømmelser af opslag slås ikke op, så kun dem, du giver her, vises."
   General Settings:
     Invidious Instance Credentials: 'Kun nødvendigt, hvis instansen beder om et brugernavn og en adgangskode. De gemmes kun på denne enhed og sendes kun til denne instans.'
-    Reply Notifications: "OpenTubeX tjekker de kommentarer, du overvåger, for nye svar. Den giver dig også besked, når en skaber giver en af dine kommentarer et hjerte. En kommentar forbliver overvåget, indtil der er gået 30 dage uden nye svar, hjerter eller at du åbner den. Op til 50 kommentarer forbliver overvåget, så hvis du overvåger flere, stopper overvågningen af dem, der har været inaktive længst. Overvåg en kommentar med klokkeknappen ved siden af den."
+    Reply Notifications: "Malik-Tube tjekker de kommentarer, du overvåger, for nye svar. Den giver dig også besked, når en skaber giver en af dine kommentarer et hjerte. En kommentar forbliver overvåget, indtil der er gået 30 dage uden nye svar, hjerter eller at du åbner den. Op til 50 kommentarer forbliver overvåget, så hvis du overvåger flere, stopper overvågningen af dem, der har været inaktive længst. Overvåg en kommentar med klokkeknappen ved siden af den."
     Built-in Streams: |
       Automatisk afspiller de fleste videoer via YouTubes visionOS-klient, som starter hurtigere og understøtter automatisk kvalitet. Livestreams og videoer, den ikke kan afspille, bruger SABR.
       Kun SABR bruger altid YouTubes webklient, som starter langsommere og ikke har automatisk kvalitet.
@@ -2550,13 +2550,13 @@ Tooltips:
       VP9: en balance mellem effektivitet og kompatibilitet, som regel tilgængelig op til den højeste opløsning.
       H.264: det letteste at afkode på næsten alle enheder, men det bruger mere data og stopper som regel ved 1080p.
       Ændringer gælder fra næste video. Hvis det foretrukne codec ikke er tilgængeligt, bruges et andet.
-    Always Use Backup Media Server: "Streamer videoer fra den backupserver, YouTube angiver, i stedet for den tildelte, for eksempel når din internetudbyders cache ofte er langsom. Ellers skifter OpenTubeX kun, når den tildelte server ikke svarer."
+    Always Use Backup Media Server: "Streamer videoer fra den backupserver, YouTube angiver, i stedet for den tildelte, for eksempel når din internetudbyders cache ofte er langsom. Ellers skifter Malik-Tube kun, når den tildelte server ikke svarer."
     Automatically switch stream extraction methods: "Prøv yt-dlp, hvis den indbyggede afspilning fejler, eller indbygget afspilning, hvis yt-dlp fejler."
     Enable Tabs: "Holder den aktuelle side åben. Andre faner bevares, indtil appen genstartes; aktivér faner igen for at gendanne dem."
     Data Saver Thumbnails: "Brug miniaturebilleder med lavere opløsning for at reducere dataforbruget."
     Use AI Translation Completions: Udfyld huller i menneskelige oversættelser med AI-genereret tekst. Menneskelige oversættelser har altid forrang.
     Stream Extraction Method: |
-      Vælg, hvordan OpenTubeX henter videostreams. yt-dlp skal være tilgængeligt, hvis det vælges.
+      Vælg, hvordan Malik-Tube henter videostreams. yt-dlp skal være tilgængeligt, hvis det vælges.
       Det kan tage længere tid at starte videoer med yt-dlp.
     Avoid translation: |
       Slå YouTubes automatiske oversættelse af videoens titel, beskrivelse og kapitler fra.
@@ -2565,18 +2565,18 @@ Tooltips:
       påvirke appens stabilitet.
     Show Thumbnail Previews: Vis animerede forhåndsvisninger, når markøren holdes over videoers miniaturebilleder.
     Startup Behavior: |
-      Vælg, hvad OpenTubeX skal gøre ved opstart.
+      Vælg, hvad Malik-Tube skal gøre ved opstart.
       Indlæs alle faner gendanner straks alle gemte faner, men faner i baggrunden afspiller ikke videoer automatisk.
-      Indlæs tidligere indlæste faner genindlæser de faner, der var indlæst, da OpenTubeX blev lukket, og lader de andre være frigjort.
+      Indlæs tidligere indlæste faner genindlæser de faner, der var indlæst, da Malik-Tube blev lukket, og lader de andre være frigjort.
       Indlæs den senest aktive fane gendanner den forrige session med de andre faner åbne, men frigjorte. De indlæses, når du klikker på dem.
       Start med en tom session springer de gemte faner over og åbner et nyt vindue.
-    Remember Tab Navigation History: Hver fanes navigationshistorik frem og tilbage gemmes og gendannes, når OpenTubeX genstartes.
-    Yattee Server: Den yattee-server-instans, som OpenTubeX henter videoer, kanaler, playlister og søgeresultater fra. Brugernavn og adgangskode gemmes kun på denne enhed.
+    Remember Tab Navigation History: Hver fanes navigationshistorik frem og tilbage gemmes og gendannes, når Malik-Tube genstartes.
+    Yattee Server: Den yattee-server-instans, som Malik-Tube henter videoer, kanaler, playlister og søgeresultater fra. Brugernavn og adgangskode gemmes kun på denne enhed.
     Proxy Videos Through Yattee Server: Videresender video- og lydstreams gennem serveren. Lad den være slået til, medmindre serveren deler din internetforbindelse, da YouTube kun leverer streams til den adresse, der anmodede om dem. Miniaturebilleder indlæses altid direkte fra YouTube.
-    Notifications: Vælg, hvordan OpenTubeX giver dig besked om livestreams, nye uploads og automatiske downloads. Med System og i appen vises notifikationer i OpenTubeX, mens du bruger det, og ellers som systemnotifikationer, og klokken gemmer dem. Fra skjuler også notifikationsindstillingerne.
+    Notifications: Vælg, hvordan Malik-Tube giver dig besked om livestreams, nye uploads og automatiske downloads. Med System og i appen vises notifikationer i Malik-Tube, mens du bruger det, og ellers som systemnotifikationer, og klokken gemmer dem. Fra skjuler også notifikationsindstillingerne.
     Ignore System Haptics Setting: Vibrer ved lange tryk og bevægelser, selv når berøringsfeedback er slået fra i Androids indstillinger.
   Proxy Settings:
-    IP Block Recovery Script Path: Stien til den scriptfil, der skal køres, når der registreres en IP-blokering. OpenTubeX venter på, at den bliver færdig, og genindlæser derefter videoen. Hvis reservekilden er slået til, køres scriptet kun, når den også mislykkes.
+    IP Block Recovery Script Path: Stien til den scriptfil, der skal køres, når der registreres en IP-blokering. Malik-Tube venter på, at den bliver færdig, og genindlæser derefter videoen. Hvis reservekilden er slået til, køres scriptet kun, når den også mislykkes.
   Player Settings:
     Rewind on Resume: "Springer så mange sekunder tilbage, når du genoptager en video, der er sat på pause, så du kan se de sidste øjeblikke igen. Sæt til 0 for at slå det fra."
     Minimum Pause Before Rewinding: "Spoler kun tilbage, når videoen har været sat på pause i mindst så lang tid. Sæt til 0 for at spole tilbage efter hver pause."
@@ -2616,17 +2616,17 @@ Tooltips:
     Concurrent Downloads: Det højeste antal yt-dlp-job, der må køre samtidig.
     Bandwidth Limit: Begrænser køens samlede overførselshastighed ved at fordele grænsen mellem samtidige job. Angiv 0 for ingen grænse.
   External Software Settings:
-    yt-dlp Source: OpenTubeX kan enten bruge den yt-dlp-version, der er installeret på dit system, eller downloade og administrere sin egen kopi, som gemmes i mappen med brugerdata.
-    yt-dlp Channel: Vælg, hvilken udgivelseskanal for yt-dlp OpenTubeX skal downloade og administrere. Stable anbefales til de fleste brugere.
-    FFmpeg Source: OpenTubeX kan enten bruge FFmpeg og FFprobe, der er installeret på dit system, eller downloade og administrere sine egne statiske builds, som gemmes i mappen med brugerdata.
+    yt-dlp Source: Malik-Tube kan enten bruge den yt-dlp-version, der er installeret på dit system, eller downloade og administrere sin egen kopi, som gemmes i mappen med brugerdata.
+    yt-dlp Channel: Vælg, hvilken udgivelseskanal for yt-dlp Malik-Tube skal downloade og administrere. Stable anbefales til de fleste brugere.
+    FFmpeg Source: Malik-Tube kan enten bruge FFmpeg og FFprobe, der er installeret på dit system, eller downloade og administrere sine egne statiske builds, som gemmes i mappen med brugerdata.
     Managed Tool Updates: Vælg, om administrerede værktøjer skal opdateres automatisk, om der skal spørges først, eller om de kun skal opdateres via de manuelle knapper. Manglende værktøjer downloades stadig, når de er nødvendige.
-    yt-dlp Executable Path: OpenTubeX antager som standard, at yt-dlp kan findes via miljøvariablen PATH. Du kan om nødvendigt angive en brugerdefineret sti her.
+    yt-dlp Executable Path: Malik-Tube antager som standard, at yt-dlp kan findes via miljøvariablen PATH. Du kan om nødvendigt angive en brugerdefineret sti her.
     Cookie Source: Vælg, om yt-dlp skal læse en Netscape-cookiefil eller cookies fra en installeret browser til godkendt afspilning.
     Cookie File: Vælg en cookiefil i Netscape-format til godkendt afspilning.
-    Browser for Cookies: Browserunderstøttelse aflæses fra den valgte eksekverbare yt-dlp-fil. OpenTubeX beder yt-dlp om at læse denne browser, når der anmodes om godkendt afspilning.
+    Browser for Cookies: Browserunderstøttelse aflæses fra den valgte eksekverbare yt-dlp-fil. Malik-Tube beder yt-dlp om at læse denne browser, når der anmodes om godkendt afspilning.
     Browser Profile: Valgfrit browserprofilnavn eller mappe. Lad feltet stå tomt for at bruge den senest åbnede profil.
     Use Cookies For: Vælg, hvad yt-dlp bruger de konfigurerede cookies til. Afspilning bruger dem, hver gang yt-dlp henter streams, uden at metoden til udtræk af streams skiftes til yt-dlp. Når yt-dlp er valgt, kan formater, der kræver en konto, blive tilgængelige, herunder YouTube Premiums forbedrede bithastighed, hvis kontoen har adgang. Undertekster omfatter også automatiske oversættelser.
-    FFmpeg Executable Path: FFmpeg kræves for at flette separate video- og lydstreams og konvertere lyd. OpenTubeX antager som standard, at FFmpeg kan findes via miljøvariablen PATH. Du kan om nødvendigt angive en brugerdefineret sti her.
+    FFmpeg Executable Path: FFmpeg kræves for at flette separate video- og lydstreams og konvertere lyd. Malik-Tube antager som standard, at FFmpeg kan findes via miljøvariablen PATH. Du kan om nødvendigt angive en brugerdefineret sti her.
   Distraction Free Settings:
     Hide Watched in Search and Recommendations: "Skjuler sete videoer fra søgeresultater, Næste på afspilningssiden og YouTube-anbefalinger på Start. Automatisk afspilning springer dem også over."
     Hide Playlist Stats: Skjuler antallet af videoer, antallet af visninger, datoen for seneste opdatering og den samlede varighed på playlistesider.
@@ -2643,20 +2643,20 @@ Tooltips:
     Hide Videos on Watch: Skjuler sete videoer fra fanerne Videoer, Shorts og Live på abonnements- og kanalsiderne. Dette påvirker ikke fanen Start på kanalsider
   Subscription Settings:
     Refresh These Feeds Together: "Når du opdaterer et af de markerede feeds, opdateres de andre markerede feeds lige efter. Automatiske opdateringer følger stadig hvert feeds eget interval."
-    Fetch Feed on Startup: Når funktionen er slået til, henter OpenTubeX automatisk dit abonnementsfeed ved opstart, og når et nyt vindue åbnes.
+    Fetch Feed on Startup: Når funktionen er slået til, henter Malik-Tube automatisk dit abonnementsfeed ved opstart, og når et nyt vindue åbnes.
     Show New Content Feed: Viser fanen Ny med elementer fra abonnementsfeedet, som ikke var til stede ved den forrige hentning.
     Enable RSS Feeds: Viser en RSS-fane på siden Abonnementer med elementerne fra RSS- eller Atom-feeds, så du kan følge skabere på andre platforme. Dens elementer åbnes med yt-dlp.
     Show New Content Indicators: Viser en lille prik ud for elementer i abonnementsfeedet, som ikke var til stede ved den forrige hentning.
     Show Scheduled Live Streams / Premieres First: Beholder kommende livestreams og premierer øverst i abonnementsfeedet. Når funktionen er slået fra, bliver de på deres annoncerede placering, indtil de starter. Opdater abonnementsfeedet én gang efter deaktivering for at hente annonceringsdatoer for eksisterende planlagte elementer.
-    Auto Refresh Interval: "Hvor ofte OpenTubeX automatisk opdaterer dit abonnementsfeed, mens appen er åben. På Android opdaterer et interval over nul også feedet, mens appen er lukket."
-    Refresh Subscriptions While App Is Closed: "Opdaterer feeds med dine valgte indstillinger. På computeren forbliver OpenTubeX i systembakken, indtil du afslutter. Android styrer, hvornår baggrundsopdateringer kører."
-    Notify About New Uploads: Viser systemmeddelelser på denne enhed for kanaler, hvor du har slået meddelelser til i deres abonnementsindstillinger. OpenTubeX søger efter nyt indhold, når abonnementer opdateres, så vælg et interval for automatisk opdatering. Hvis du vil have besked, mens appen er lukket, skal du også aktivere opdatering, mens appen er lukket.
-    RSS Feeds Auto Refresh Interval: Hvor ofte OpenTubeX automatisk opdaterer dine RSS-feeds, mens appen er åben.
+    Auto Refresh Interval: "Hvor ofte Malik-Tube automatisk opdaterer dit abonnementsfeed, mens appen er åben. På Android opdaterer et interval over nul også feedet, mens appen er lukket."
+    Refresh Subscriptions While App Is Closed: "Opdaterer feeds med dine valgte indstillinger. På computeren forbliver Malik-Tube i systembakken, indtil du afslutter. Android styrer, hvornår baggrundsopdateringer kører."
+    Notify About New Uploads: Viser systemmeddelelser på denne enhed for kanaler, hvor du har slået meddelelser til i deres abonnementsindstillinger. Malik-Tube søger efter nyt indhold, når abonnementer opdateres, så vælg et interval for automatisk opdatering. Hvis du vil have besked, mens appen er lukket, skal du også aktivere opdatering, mens appen er lukket.
+    RSS Feeds Auto Refresh Interval: Hvor ofte Malik-Tube automatisk opdaterer dine RSS-feeds, mens appen er åben.
     Faster Subscription Refresh: "Tjekker først hver kanals RSS-feed og indlæser kun videoer, Shorts og livestreams fra kanaler med nye uploads. Automatiske opdateringer springer også kanaler over, der er indlæst inden for de sidste 10 minutter. For kanaler uden nye uploads opdateres visningstal, fjernede videoer og ændrede titler kun med nogle timers mellemrum, og nye uploads kan dukke op senere, når RSS-feedet halter bagefter. Ikke tilgængelig med Invidious API."
     Show Collaborations From Other Channels: "Viser også videoer, som kanaler, du abonnerer på, har lavet sammen med en anden kanal, der har uploadet dem. YouTube viser dem kun på en kanals Hjem-fane, så en opdatering af videoer tjekker højst nogle få kanaler, og nye kan tage en dag eller mere om at dukke op. Kun de nyeste samarbejder, der vises der, findes, nogle kanaler viser ingen, og deres udgivelsesdatoer er omtrentlige. Ikke tilgængelig med Invidious-API'et."
-    Platforms Auto Refresh Interval: Hvor ofte OpenTubeX automatisk opdaterer de kanaler, du følger på andre platforme, mens appen er åben.
+    Platforms Auto Refresh Interval: Hvor ofte Malik-Tube automatisk opdaterer de kanaler, du følger på andre platforme, mens appen er åben.
     Enable Twitch Page: Lader dig åbne Twitch-siden fra navigationen og kommandopaletten. Her kan du gennemse populære kategorier og live kanaler og søge på Twitch.
-    Twitch Notify When Live: Giver dig besked, når en af dine fulgte Twitch-kanaler begynder at streame. OpenTubeX tjekker hvert par minutter, mens den er åben, og også mens den er lukket, hvis den opdaterer abonnementer da.
+    Twitch Notify When Live: Giver dig besked, når en af dine fulgte Twitch-kanaler begynder at streame. Malik-Tube tjekker hvert par minutter, mens den er åben, og også mens den er lukket, hvis den opdaterer abonnementer da.
   Theme Settings:
     Toggle Playback With Tab Icon: Et klik på ikonet for en fane med en video, der afspilles eller er sat på pause, sætter den på pause eller genoptager den uden at skifte til fanen.
     Only Show Important Notifications: Skjuler notifikationer i appen, der kun bekræfter en handling eller oplyser en status, herunder dem, der tilbyder Fortryd. Fejl, advarsler, påmindelser, du har oprettet, og notifikationer, der beder dig træffe et valg, såsom opdateringsforespørgsler, vises stadig. Fremskridt for baggrundshandlinger, såsom opdatering af abonnementer, vises i den globale statuslinje i stedet for som en notifikation. Systemnotifikationer påvirkes ikke.
@@ -2918,12 +2918,12 @@ App Icon:
   Title: "Appikon"
   Error: "Kunne ikke indlæse eller ændre appikonet"
   Running Only Hint: "Gælder for åbne vinduer. Din dock, dit panel eller din starter viser muligvis stadig det oprindelige ikon."
-  Windows Hint: "Ændrer også genveje til OpenTubeX. Fastgjorte ikoner på proceslinjen opdateres, når du logger af eller genstarter Windows."
+  Windows Hint: "Ændrer også genveje til Malik-Tube. Fastgjorte ikoner på proceslinjen opdateres, når du logger af eller genstarter Windows."
 
 App Lock:
   Title: "Applås"
   Enable: "Kræv skærmlås"
-  Enable Tooltip: "Beder om dit fingeraftryk, ansigt, din pinkode, dit mønster eller din adgangskode, når du vender tilbage til OpenTubeX. På Android 13 og nyere viser seneste apps heller ikke længere et eksempel på appen."
+  Enable Tooltip: "Beder om dit fingeraftryk, ansigt, din pinkode, dit mønster eller din adgangskode, når du vender tilbage til Malik-Tube. På Android 13 og nyere viser seneste apps heller ikke længere et eksempel på appen."
   Lock After: "Lås efter"
   Immediately: "Med det samme"
   1 Minute: "1 minut"
@@ -2932,9 +2932,9 @@ App Lock:
   1 Hour: "1 time"
   Unavailable: "Indstil en skærmlås i Android-indstillingerne for at bruge applås."
   Error: "Applåsen kunne ikke ændres"
-  Locked: "OpenTubeX er låst"
+  Locked: "Malik-Tube er låst"
   Unlock: "Lås op"
-  Prompt Title: "Lås OpenTubeX op"
+  Prompt Title: "Lås Malik-Tube op"
 
 Tray:
   Hide All Windows: "Skjul alle vinduer"
@@ -2989,11 +2989,11 @@ Search Filters:
 Storage Startup Error:
   Title: "Appdata kunne ikke indlæses"
   Message: "Frigør lagerplads på enheden, og prøv igen. Synkronisering er sat på pause, indtil dine data er indlæst."
-  Web Message: "Hvis OpenTubeX er åben i en anden fane, så luk den og prøv igen."
-  Insecure Web Message: "OpenTubeX kan kun gemme dine data, når den åbnes via HTTPS eller på localhost. Åbn i stedet denne adresse med https://."
+  Web Message: "Hvis Malik-Tube er åben i en anden fane, så luk den og prøv igen."
+  Insecure Web Message: "Malik-Tube kan kun gemme dine data, når den åbnes via HTTPS eller på localhost. Åbn i stedet denne adresse med https://."
   Retry: "Prøv igen"
-  In Use Title: "OpenTubeX er åben i en anden fane"
-  In Use Message: "OpenTubeX kan kun bruges i én fane ad gangen. Hvis du bruger det her, lukkes det i den anden fane."
+  In Use Title: "Malik-Tube er åben i en anden fane"
+  In Use Message: "Malik-Tube kan kun bruges i én fane ad gangen. Hvis du bruger det her, lukkes det i den anden fane."
   Use Here: "Brug her"
 Native Permissions:
   Local Network Denied: "Tilladelse til enheder i nærheden blev afvist."
@@ -3016,12 +3016,12 @@ Installer:
   Create Desktop Shortcut: Opret en genvej på skrivebordet
 Older Version Changes:
   Title: "Ændringer fra en ældre version"
-  Message: "Ændringer, du har foretaget i en ældre version af OpenTubeX, er overført til dit bibliotek."
+  Message: "Ændringer, du har foretaget i en ældre version af Malik-Tube, er overført til dit bibliotek."
   Detail: "Hvis et element blev ændret i begge versioner, er ændringen fra den ældre version bevaret. En sikkerhedskopi af dit tidligere bibliotek ligger i din profilmappe."
 Library Format Changed:
   Title: "Biblioteket er flyttet til et nyt format"
   Message: "Dit bibliotek bruger nu et nyt lagringsformat."
-  Detail: "Ældre versioner af OpenTubeX kan stadig åbne dit bibliotek, men de viser det, som det var før denne opdatering. Ændringer, du foretager i en ældre version, tilføjes, når du vender tilbage til denne version."
+  Detail: "Ældre versioner af Malik-Tube kan stadig åbne dit bibliotek, men de viser det, som det var før denne opdatering. Ændringer, du foretager i en ældre version, tilføjes, når du vender tilbage til denne version."
 Invidious Fallback Warning: "Denne anmodning omgår din konfigurerede Invidious-instans og opretter forbindelse direkte til YouTube, hvilket afslører din IP-adresse."
 Automatically unloaded to free memory: "Automatisk aflæsset for at frigøre hukommelse"
 Home Widgets:
@@ -3067,7 +3067,7 @@ Yattee Server:
   Errors:
     Invalid credentials: Yattee-serveren afviste brugernavnet eller adgangskoden. Kontrollér dem under Indstillinger → Avanceret.
     Rate limited: Yattee-serveren blokerer login efter for mange mislykkede forsøg. Prøv igen senere.
-    Streams not relayed: Yattee-serveren videresendte ikke streams for denne video. Når videoer køres gennem serveren, opretter OpenTubeX ikke direkte forbindelse til YouTube.
+    Streams not relayed: Yattee-serveren videresendte ikke streams for denne video. Når videoer køres gennem serveren, opretter Malik-Tube ikke direkte forbindelse til YouTube.
     Not configured: Angiv URL'en til din Yattee-server under Indstillinger → Avanceret.
     HTTPS required: Android kan kun afspille videoer fra Yattee-servere, der bruger HTTPS.
     Streams unavailable: Streams til denne video kunne ikke indlæses fra Yattee-serveren. Brug »Test forbindelse« under Indstillinger → Avanceret for at kontrollere serveren.

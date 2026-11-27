@@ -273,6 +273,32 @@ Stats:
   Hours: '{hours} hr'
   Hours and minutes: '{hours} hr {minutes} min'
 
+Admin:
+  Admin: Admin
+  Enter PIN: Enter the admin PIN
+  Unlock: Unlock
+  Unlocking: Unlocking…
+  Incorrect PIN: Incorrect PIN
+  Backspace: Backspace
+  Not configured: The admin page is not configured for this build.
+  Lock: Lock
+  This device: This device
+  Device name: Device name
+  Device ID: Device ID
+  Platform: Platform
+  App version: App version
+  Browser: Browser
+  Language: Language
+  Time zone: Time zone
+  Watch statistics: Watch statistics
+  Last 7 days: Last 7 days
+  Videos watched: Videos watched
+  Devices: Devices
+  Last active: Last active
+  Video history: Video history
+  Search history: Search history
+  No history entries: No history entries found
+
 Home Page:
   Keep disabled and hide this section: "Keep disabled and hide this section"
   Familiar description: "Favor unwatched videos from channels you already enjoy."

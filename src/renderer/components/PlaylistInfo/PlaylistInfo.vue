@@ -1147,7 +1147,7 @@ function enterEditMode() {
 }
 
 const exportOptions = computed(() => [
-  { label: `${t('Settings.Data Settings.Export OpenTubeX')} (.db)`, value: 'database', icon: ['fas', 'database'] },
+  { label: `${t('Settings.Data Settings.Export Malik-Tube')} (.db)`, value: 'database', icon: ['fas', 'database'] },
   { label: `${t('Settings.Data Settings.Export YouTube')} (.csv)`, value: 'youtube', icon: ['fab', 'youtube'] },
   { label: `${t('User Playlists.Export list of URLs')} (.txt)`, value: 'urls', icon: ['fas', 'link'] }
 ])

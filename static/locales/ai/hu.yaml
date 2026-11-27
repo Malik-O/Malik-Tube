@@ -35,8 +35,8 @@ App Menu:
 Close Confirmation:
   Background Sync Warning: A kilépés leállítja a feliratkozások háttérben történő frissítését.
   Hide Window: Ablak elrejtése
-  Title: Kilép az OpenTubeX alkalmazásból?
-  Message: Biztosan kilép az OpenTubeX alkalmazásból?
+  Title: Kilép az Malik-Tube alkalmazásból?
+  Message: Biztosan kilép az Malik-Tube alkalmazásból?
   Quit: Kilépés
   Never Ask Again: Ne kérdezze újra
 Close Window Confirmation:
@@ -224,7 +224,7 @@ Subscriptions:
     Invalid Feed URL: Adjon meg egy http:// vagy https:// kezdetű webcímet.
     Feed Already Followed: Már követi ezt a hírcsatornát.
     Feed Could Not Be Loaded: A hírcsatornát nem sikerült betölteni. Ellenőrizze, hogy a cím RSS- vagy Atom-hírcsatornára mutat-e.
-    Feed Requires Browser Check: Ez a webhely böngészőellenőrzést kér, amelyet az OpenTubeX nem tud teljesíteni. Próbáljon másik címet vagy másik RSSHub-példányt ehhez a hírcsatornához.
+    Feed Requires Browser Check: Ez a webhely böngészőellenőrzést kér, amelyet az Malik-Tube nem tud teljesíteni. Próbáljon másik címet vagy másik RSSHub-példányt ehhez a hírcsatornához.
     Refresh Errors: 1 hírcsatornát nem sikerült frissíteni. | {count} hírcsatornát nem sikerült frissíteni.
     Description: Adjon hozzá egy RSS- vagy Atom-hírcsatornát, hogy más platformok alkotóit kövesse. Az {rssHub}-példányok számos webhelyhez biztosítanak hírcsatornákat, például a Twitchhez.
     Empty Items: A hírcsatornáiban jelenleg nincsenek elemek.
@@ -392,8 +392,8 @@ Settings:
   YouTube Account Settings:
     Watch Posted Comments: "Az általam közzétett hozzászólások válaszainak figyelése"
     YouTube Account Settings: "YouTube-fiók"
-    Unofficial App Warning: "Az OpenTubeX nem hivatalos YouTube-alkalmazás. Bejelentkezéskor az itt végzett tevékenysége a Google-fiókjához kapcsolódik, és a Google korlátozhatja vagy letilthatja a nem hivatalos alkalmazásokat használó fiókokat. Csak olyan fiókkal jelentkezzen be, amelynek elvesztését megengedheti magának."
-    Sign In Explanation: "Az OpenTubeX úgy jelentkezik be, mint egy tévéalkalmazás: a bejelentkezést a Google webhelyén hagyja jóvá, és az OpenTubeX soha nem látja a jelszavát. A bejelentkezés ezen az eszközön marad, és nem kerül szinkronizálásra vagy biztonsági mentésre."
+    Unofficial App Warning: "Az Malik-Tube nem hivatalos YouTube-alkalmazás. Bejelentkezéskor az itt végzett tevékenysége a Google-fiókjához kapcsolódik, és a Google korlátozhatja vagy letilthatja a nem hivatalos alkalmazásokat használó fiókokat. Csak olyan fiókkal jelentkezzen be, amelynek elvesztését megengedheti magának."
+    Sign In Explanation: "Az Malik-Tube úgy jelentkezik be, mint egy tévéalkalmazás: a bejelentkezést a Google webhelyén hagyja jóvá, és az Malik-Tube soha nem látja a jelszavát. A bejelentkezés ezen az eszközön marad, és nem kerül szinkronizálásra vagy biztonsági mentésre."
     Sign In: "Bejelentkezés"
     Sign In Anyway: "Bejelentkezés ennek ellenére"
     Sign Out: "Kijelentkezés"
@@ -436,7 +436,7 @@ Settings:
     Sync Failed: "Nem sikerült szinkronizálni a YouTube-bal: {error}"
   Diagnostics:
     Diagnostics: Diagnosztika
-    Description: Amíg a diagnosztikai naplózás be van kapcsolva, az OpenTubeX a legutóbbi naplóüzeneteket a memóriában tartja, hogy hibajelentésekhez csatolhasd őket. Soha nem menti és nem küldi el őket magától, a naplózás kikapcsolása pedig törli őket. A jelentések nem tartalmaznak sütiket, tokeneket, IP-címeket és URL-paramétereket, de tartalmazhatják a lejátszott videók azonosítóit, ezért megosztás előtt ellenőrizd a jelentést.
+    Description: Amíg a diagnosztikai naplózás be van kapcsolva, az Malik-Tube a legutóbbi naplóüzeneteket a memóriában tartja, hogy hibajelentésekhez csatolhasd őket. Soha nem menti és nem küldi el őket magától, a naplózás kikapcsolása pedig törli őket. A jelentések nem tartalmaznak sütiket, tokeneket, IP-címeket és URL-paramétereket, de tartalmazhatják a lejátszott videók azonosítóit, ezért megosztás előtt ellenőrizd a jelentést.
     Enable Logging: Diagnosztikai naplózás bekapcsolása
     Copy Report: Jelentés másolása
     Save Report: Jelentés mentése
@@ -581,7 +581,7 @@ Settings:
       Built-in: Beépített
     Confirm Before: Megerősítés a következők előtt…
     Confirmation Options:
-      Closing App: Kilépés az OpenTubeX alkalmazásból
+      Closing App: Kilépés az Malik-Tube alkalmazásból
       Closing Window: Több lapot tartalmazó ablak bezárása
       Closing Tabs: Több lap bezárása
       Loading Tabs: Több lap betöltése
@@ -649,7 +649,7 @@ Settings:
       Auto: Automatikus
     Preferred API Backend:
       Yattee Server: Yattee-kiszolgáló
-      Local API Extension Required: A webalkalmazás csak az OpenTubeX Local API böngészőbővítménnyel tudja használni a helyi API-t.
+      Local API Extension Required: A webalkalmazás csak az Malik-Tube Local API böngészőbővítménnyel tudja használni a helyi API-t.
       Install Local API Extension: Bővítmény telepítése
     Yattee Server:
       Server URL: Yattee-kiszolgáló URL-je
@@ -835,7 +835,7 @@ Settings:
       Save and Apply: Mentés és alkalmazás
       Discard Changes: Módosítások elvetése
       Reset Colors: Visszaállítás az alaptémára
-      Theme File: OpenTubeX-témafájl
+      Theme File: Malik-Tube-témafájl
       Theme Saved: Az egyéni téma mentve és alkalmazva
       Theme Imported: A téma importálva a szerkesztőbe
       Theme Exported: A téma exportálva
@@ -1136,7 +1136,7 @@ Settings:
     Managed Tools Update Started Template: Frissítés érhető el a(z) {tools} eszközhöz. Letöltés…
     Managed Tools Update Finished Template: A(z) {tools} frissítése befejeződött
     Managed Tools Update Available Template: Frissítés érhető el a(z) {tools} eszközhöz.
-    Managed Tools Update Source Notice: "Az OpenTubeX közvetlenül a GitHubról tölti le, ezért az F-Droid és más alkalmazásboltok nem ellenőrzik."
+    Managed Tools Update Source Notice: "Az Malik-Tube közvetlenül a GitHubról tölti le, ezért az F-Droid és más alkalmazásboltok nem ellenőrzik."
     Update Managed Tools: Frissítés
     Managed Tools Download Error Template: 'Nem sikerült letölteni a felügyelt eszközöket: {errors}'
     Download Folder: Letöltési mappa
@@ -1182,10 +1182,10 @@ Settings:
     yt-dlp Channel: yt-dlp csatornája
     Sources:
       System: Rendszer (PATH vagy egyéni elérési út)
-      Managed: Az OpenTubeX felügyeletével
+      Managed: Az Malik-Tube felügyeletével
     Detected Version Template: 'Észlelt yt-dlp-verzió: {version}'
     Managed Not Downloaded: Az yt-dlp még nincs letöltve. A letöltéshez kattintson az alábbi gombra.
-    System yt-dlp Missing Warning: Az yt-dlp nem található a rendszeren. Telepítse, adjon meg alább egy egyéni elérési utat, vagy váltson „Az OpenTubeX felügyeletével” forrásra.
+    System yt-dlp Missing Warning: Az yt-dlp nem található a rendszeren. Telepítse, adjon meg alább egy egyéni elérési utat, vagy váltson „Az Malik-Tube felügyeletével” forrásra.
     Download yt-dlp: yt-dlp letöltése
     Update yt-dlp: yt-dlp frissítése
     Checking yt-dlp: yt-dlp ellenőrzése…
@@ -1196,14 +1196,14 @@ Settings:
     Detected FFmpeg Version Template: 'Észlelt FFmpeg-verzió: {version}'
     Detected FFmpeg and FFprobe Version Template: 'Észlelt FFmpeg/FFprobe-verzió: {version}'
     FFmpeg Managed Not Downloaded: Az FFmpeg még nincs letöltve. A letöltéshez kattintson az alábbi gombra.
-    System FFmpeg Missing Warning: Az FFmpeg nem található a rendszeren. A videó és a hang egyesítéséhez, valamint a hang átalakításához szükséges. Telepítse, adjon meg alább egy egyéni elérési utat, vagy váltson „Az OpenTubeX felügyeletével” forrásra.
+    System FFmpeg Missing Warning: Az FFmpeg nem található a rendszeren. A videó és a hang egyesítéséhez, valamint a hang átalakításához szükséges. Telepítse, adjon meg alább egy egyéni elérési utat, vagy váltson „Az Malik-Tube felügyeletével” forrásra.
     Download FFmpeg: FFmpeg letöltése
     Update FFmpeg: FFmpeg frissítése
     Checking FFmpeg: FFmpeg ellenőrzése…
     Downloading FFmpeg: FFmpeg letöltése…
     Detected FFprobe Version Template: 'Észlelt FFprobe-verzió: {version}'
     FFprobe Managed Not Downloaded: Az FFprobe még nincs letöltve. Az FFmpeg programmal együtt az alábbi gombra kattintva töltheti le.
-    System FFprobe Missing Warning: Az FFprobe nem található a rendszeren. Az utófeldolgozás során a média vizsgálatához szükséges. Telepítse az FFmpeg mellé, vagy váltson „Az OpenTubeX felügyeletével” forrásra.
+    System FFprobe Missing Warning: Az FFprobe nem található a rendszeren. Az utófeldolgozás során a média vizsgálatához szükséges. Telepítse az FFmpeg mellé, vagy váltson „Az Malik-Tube felügyeletével” forrásra.
     Checking FFprobe: FFprobe ellenőrzése…
     Download FFmpeg and FFprobe: FFmpeg és FFprobe letöltése
     Update FFmpeg and FFprobe: FFmpeg és FFprobe frissítése
@@ -1243,7 +1243,7 @@ Settings:
       Playback: Lejátszás
       Downloads: Letöltések
       Subtitles: Feliratok
-    Restricted Playback Authentication Hint: Az OpenTubeX alapértelmezés szerint csak akkor adja át ezeket a sütiket az yt-dlp programnak, ha egy korhatáros vagy csak tagoknak szóló videónál a „Próbálkozás a beállított sütikkel” lehetőséget választja.
+    Restricted Playback Authentication Hint: Az Malik-Tube alapértelmezés szerint csak akkor adja át ezeket a sütiket az yt-dlp programnak, ha egy korhatáros vagy csak tagoknak szóló videónál a „Próbálkozás a beállított sütikkel” lehetőséget választja.
     Restricted Playback Authentication Warning: Ha az yt-dlp programot Google-fiókkal használja, a fiókot ideiglenesen vagy véglegesen korlátozhatják.
   Privacy Settings:
     Internet Connectivity Checks: "Internetkapcsolat ellenőrzése"
@@ -1292,24 +1292,24 @@ Settings:
     Browser Runtime Data: Böngésző futásidejű adatai
     Browser Runtime Data Hint: A Chromium munkamenet- és helyi tárhelye, sütijei, adatvédelmi és hálózati állapota, valamint összeomlási fájljai.
     Subscription Feed Cache: Feliratkozások és hírfolyam gyorsítótára
-    Subscription Feed Cache Description: A lekért feliratkozási videókat, Shorts-videókat, élő közvetítéseket és bejegyzéseket tárolja. Az OpenTubeX a hírfolyam következő frissítésekor újra létrehozza.
+    Subscription Feed Cache Description: A lekért feliratkozási videókat, Shorts-videókat, élő közvetítéseket és bejegyzéseket tárolja. Az Malik-Tube a hírfolyam következő frissítésekor újra létrehozza.
     Clear Subscription Feed Cache: Feliratkozások és hírfolyam gyorsítótárának törlése
     Clear Subscription Feed Cache Confirmation: Törli a feliratkozások és a hírfolyam gyorsítótárát?
     Subscription Feed Cache Effect: A feliratkozási hírfolyamok a frissítésükig üresnek tűnhetnek. A feliratkozások és a profilok nem változnak.
     Session Search Cache: Munkamenet keresési gyorsítótára
     In Memory: Memóriában
-    Session Search Cache Description: '{count} keresés van a memóriában gyorsítótárazva a gyorsabb visszalépéshez. Ez a gyorsítótár az OpenTubeX bezárásakor törlődik. | {count} keresés van a memóriában gyorsítótárazva a gyorsabb visszalépéshez. Ez a gyorsítótár az OpenTubeX bezárásakor törlődik.'
+    Session Search Cache Description: '{count} keresés van a memóriában gyorsítótárazva a gyorsabb visszalépéshez. Ez a gyorsítótár az Malik-Tube bezárásakor törlődik. | {count} keresés van a memóriában gyorsítótárazva a gyorsabb visszalépéshez. Ez a gyorsítótár az Malik-Tube bezárásakor törlődik.'
     Clear Session Search Cache: Munkamenet keresési gyorsítótárának törlése
     Clear Session Search Cache Confirmation: Törli a munkamenet keresési gyorsítótárát?
     Session Search Cache Effect: A gyorsítótárazott találati oldalak törlődnek. A mentett keresési előzmények nem változnak.
     HTTP Cache: HTTP-gyorsítótár
-    HTTP Cache Description: Az Electron a hálózati válaszokat lemezen tárolja, így ismételt kéréskor nem kell újra letölteni ugyanazokat az adatokat. Az OpenTubeX szükség szerint újra létrehozza ezt a gyorsítótárat.
+    HTTP Cache Description: Az Electron a hálózati válaszokat lemezen tárolja, így ismételt kéréskor nem kell újra letölteni ugyanazokat az adatokat. Az Malik-Tube szükség szerint újra létrehozza ezt a gyorsítótárat.
     Managed By Electron: Az Electron kezeli
     Clear HTTP Cache: HTTP-gyorsítótár törlése
     Clear HTTP Cache Confirmation: Törli az Electron HTTP-gyorsítótárát?
     HTTP Cache Effect: A képek és más hálózati erőforrások egyszer lassabban tölthetnek be a gyorsítótár újbóli felépítése közben.
     Tab Image Cache: Lapok bélyegképei és csatornaavatarok
-    Tab Image Cache Description: A megnyitott és visszaállított lapok előnézeti képeit és csatornaavatarjait tárolja. Az OpenTubeX a lapok használata közben újra létrehozza őket.
+    Tab Image Cache Description: A megnyitott és visszaállított lapok előnézeti képeit és csatornaavatarjait tárolja. Az Malik-Tube a lapok használata közben újra létrehozza őket.
     Clear Tab Image Cache: Lapképek gyorsítótárának törlése
     Clear Tab Image Cache Confirmation: Törli a lapok bélyegképeit és a csatornaavatarokat?
     Tab Image Cache Effect: A lapok képei rövid időre eltűnhetnek, majd a lapok használatakor újra létrejönnek.
@@ -1337,7 +1337,7 @@ Settings:
     Search History Effect: Eltűnnek a korábbi keresések alapján mentett keresési javaslatok. A jelenlegi munkamenet gyorsítótára megmarad.
     Other User Data: Egyéb felhasználói adatok
     Other Profile Files: Egyéb profilfájlok
-    Other Profile Files Hint: Biztonsági másolatok, ideiglenes fájlok és az OpenTubeX által még nem felismert profilbejegyzések.
+    Other Profile Files Hint: Biztonsági másolatok, ideiglenes fájlok és az Malik-Tube által még nem felismert profilbejegyzések.
     Subscriptions And Profiles: Feliratkozások és profilok
     Subscriptions And Profiles Description: A feliratkozott csatornákat, a profilneveket és a profilok tagságát tárolja.
     Subscriptions And Profiles Effect: Minden feliratkozás és további profil véglegesen törlődik. A hírfolyam gyorsítótárának adatai is törlődnek.
@@ -1441,7 +1441,7 @@ Settings:
     Settings could not be imported: "A beállításokat nem sikerült importálni"
     Some settings could not be imported: "Nem minden beállítást sikerült importálni ({total} beállításból {failed} sikertelen)"
     Scheduled backups: "Ütemezett biztonsági mentések"
-    Scheduled backup description: "Teljes ZIP-mentések készítése, amíg az OpenTubeX nyitva van. A kimaradt mentések indításkor készülnek el. A korlát csak az ebben a mappában lévő ütemezett mentésekre vonatkozik."
+    Scheduled backup description: "Teljes ZIP-mentések készítése, amíg az Malik-Tube nyitva van. A kimaradt mentések indításkor készülnek el. A korlát csak az ebben a mappában lévő ütemezett mentésekre vonatkozik."
     Choose backup folder: "Mentési mappa kiválasztása"
     No backup folder selected: "Nincs kiválasztva mentési mappa"
     Enable scheduled backups: "Ütemezett mentések engedélyezése"
@@ -1483,10 +1483,10 @@ Settings:
     Profile Directory: Profilmappa
     Open Profile Directory: Profilmappa megnyitása
     Invalid JSON row, skipping item: Érvénytelen JSON a(z) {row}. sorban, az elem kihagyva
-    Import subscriptions formats: 'Támogatott formátumok: OpenTubeX / FreeTube (.db), YouTube Takeout (.csv, .json, .opml), NewPipe (.json), LibreTube biztonsági másolat vagy FreeTube exportálás (.json)'
-    Import history formats: 'Támogatott formátumok: OpenTubeX / FreeTube (.db), YouTube Takeout (.json), LibreTube biztonsági másolat (.json)'
-    Import playlists formats: 'Támogatott formátumok: OpenTubeX / FreeTube (.db), YouTube Takeout (.csv)'
-    Import search history formats: 'Támogatott formátumok: OpenTubeX / FreeTube (.db), YouTube Takeout (.json)'
+    Import subscriptions formats: 'Támogatott formátumok: Malik-Tube / FreeTube (.db), YouTube Takeout (.csv, .json, .opml), NewPipe (.json), LibreTube biztonsági másolat vagy FreeTube exportálás (.json)'
+    Import history formats: 'Támogatott formátumok: Malik-Tube / FreeTube (.db), YouTube Takeout (.json), LibreTube biztonsági másolat (.json)'
+    Import playlists formats: 'Támogatott formátumok: Malik-Tube / FreeTube (.db), YouTube Takeout (.csv)'
+    Import search history formats: 'Támogatott formátumok: Malik-Tube / FreeTube (.db), YouTube Takeout (.json)'
     Channel playback speeds: "Csatornák lejátszási sebességei"
     Import channel playback speeds: "Csatornák lejátszási sebességeinek importálása"
     Channel playback speeds file: "Csatornák lejátszási sebességeit tartalmazó fájl"
@@ -1575,7 +1575,7 @@ Settings:
     Privacy Policy: A kiszolgáló adatvédelmi irányelvei
     Enhanced Privacy Enabled: A fokozott adatvédelem be van kapcsolva. A kiszolgáló csak titkosított szinkronizálási adatokat tárol.
     Enhanced Privacy Unsupported: Figyelmeztetés — ez a kiszolgáló nem támogatja a fokozott adatvédelmet. A szinkronizált adatokat a kiszolgáló üzemeltetője láthatja.
-    Description: 'Szinkronizáld a feliratkozásokat, profilokat, lejátszási listákat, megtekintési előzményeket és támogatott beállításokat egy OpenTubeX- vagy LibreTube-szinkronizálási kiszolgálóval. Előfordulhat, hogy a LibreTube-kiszolgálók nem támogatnak minden szinkronizálási funkciót.'
+    Description: 'Szinkronizáld a feliratkozásokat, profilokat, lejátszási listákat, megtekintési előzményeket és támogatott beállításokat egy Malik-Tube- vagy LibreTube-szinkronizálási kiszolgálóval. Előfordulhat, hogy a LibreTube-kiszolgálók nem támogatnak minden szinkronizálási funkciót.'
     Server URL: Szinkronizálási kiszolgáló URL-je
     Checking Server: Szinkronizálási kiszolgáló ellenőrzése…
     Server Unavailable: Nem lehet kapcsolódni ehhez a szinkronizálási kiszolgálóhoz. Ellenőrizze az URL-t, majd próbálja újra.
@@ -1616,7 +1616,7 @@ Settings:
     Approve Pairing: Párosítás jóváhagyása
     Try Again: Újrapróbálkozás
     Scan Again: Újbóli beolvasás
-    Camera Unavailable: Az OpenTubeX nem tudott hozzáférni a kamerához. Ellenőrizze a kameraengedélyt, vagy adja meg kézzel a párosítási kódot.
+    Camera Unavailable: Az Malik-Tube nem tudott hozzáférni a kamerához. Ellenőrizze a kameraengedélyt, vagy adja meg kézzel a párosítási kódot.
     Pairing Unsupported: Ez a szinkronizálási kiszolgáló nem támogatja a biztonságos eszközpárosítást.
     Pairing Failed: Az eszközpárosítás sikertelen. Próbálja újra egy új kóddal.
     Pairing Request Changed: A párosítási kérés megváltozott, lejárt vagy már felhasználták. Hozzon létre új kódot.
@@ -1638,7 +1638,7 @@ Settings:
     Disconnect: Leválasztás
     Delete Account: Szinkronizálási fiók törlése
     Delete Account Confirmation: Törli a szinkronizálási fiókot?
-    Delete Account Warning: Ez véglegesen törli a szinkronizálási fiókot és a kiszolgálón tárolt összes adatot. A helyi OpenTubeX-adatok nem törlődnek.
+    Delete Account Warning: Ez véglegesen törli a szinkronizálási fiókot és a kiszolgálón tárolt összes adatot. A helyi Malik-Tube-adatok nem törlődnek.
     Confirm Delete Account: Fiók törlése
     Password Required: Jelszó szükséges
     Account Deleted: Szinkronizálási fiók törölve
@@ -1680,7 +1680,7 @@ Settings:
     Server Update Required: "Frissítse ezt a kiszolgálót a titkosított, valós idejű szinkronizálás támogatásához."
     Log In with Provider: 'Bejelentkezés ezzel: {provider}'
     Log In with Single Sign-On: 'Bejelentkezés egyszeri bejelentkezéssel'
-    Continue in Browser: 'Folytasd a böngészőben. Az OpenTubeX folytatja, amikor végeztél.'
+    Continue in Browser: 'Folytasd a böngészőben. Az Malik-Tube folytatja, amikor végeztél.'
     Connected with Single Sign-On: 'Egyszeri bejelentkezéssel csatlakoztatva'
     Delete Single Sign-On Account Hint: 'Megnyílik a böngésző, hogy a bejelentkezési szolgáltatódnál megerősíthesd a törlést.'
   Proxy Settings:
@@ -1743,7 +1743,7 @@ Tutorial:
   Finish: Befejezés
   Done: Kész
   Welcome:
-    Title: Üdvözli az OpenTubeX
+    Title: Üdvözli az Malik-Tube
     Description: Kezdjen tiszta lappal, vagy hozza át feliratkozásait, előzményeit és lejátszási listáit egy másik alkalmazásból vagy biztonsági mentésből.
     Start Fresh: Kezdés tiszta lappal
     Import Data: Adatok importálása
@@ -1752,7 +1752,7 @@ Tutorial:
     Description: Válassza ki a témát, a kezdőlapot és a régiót. Ezeket és sok mást bármikor módosíthat a Beállításokban.
   Playback:
     Title: Lejátszás és adatvédelem
-    Description: Válassza ki, hogyan játssza le az OpenTubeX a videókat, megjegyezze-e, mit néz meg, és mely közösségi kiegészítőket használjon.
+    Description: Válassza ki, hogyan játssza le az Malik-Tube a videókat, megjegyezze-e, mit néz meg, és mely közösségi kiegészítőket használjon.
   Navigation:
     Title: A könyvtára mindig kéznél van
     Description: A navigációval elérheti a feliratkozásokat, lejátszási listákat, előzményeket és további tartalmakat.
@@ -1843,15 +1843,15 @@ Channel:
   All Results: Összes
   Posts:
     Original post unavailable: "Az eredeti bejegyzés nem érhető el"
-    Members-only video hidden by OpenTubeX: "Az OpenTubeX elrejtett egy csak tagoknak szóló videót"
-    Video hidden by OpenTubeX because of its title: "Az OpenTubeX elrejtette a videót, mert a címe rejtett szöveget tartalmaz"
+    Members-only video hidden by Malik-Tube: "Az Malik-Tube elrejtett egy csak tagoknak szóló videót"
+    Video hidden by Malik-Tube because of its title: "Az Malik-Tube elrejtette a videót, mert a címe rejtett szöveget tartalmaz"
     Correct: "Helyes"
     Incorrect: "Helytelen"
   Show refresh errors: "Frissítési hibák megjelenítése"
 Video:
   Play in Background: "Lejátszás a háttérben"
   Info panel source: 'Forrás: {source}'
-  External DRM Protected: "A DRM-védelemmel ellátott videók nem játszhatók le az OpenTubeX-ban, mivel ezekhez zárt forráskódú, tulajdonosi komponensekre van szükség."
+  External DRM Protected: "A DRM-védelemmel ellátott videók nem játszhatók le az Malik-Tube-ban, mivel ezekhez zárt forráskódú, tulajdonosi komponensekre van szükség."
   Invalid Media URL: "Érvénytelen média-URL"
   Mark As Fully Watched: Megjelölés teljesen megtekintettként
   AI-generated video summary: "MI által készített videóösszefoglaló"
@@ -2450,7 +2450,7 @@ Tooltips:
     Sync Playlists: "A YouTube-lejátszási listái, a „Megnézendő” és a „Kedvelt videók” megjelennek a „Saját lejátszási listák” között, és az itt rajtuk végzett módosítások a YouTube-on is megtörténnek. Nem szinkronizálódnak a többi eszközére, és nem kerülnek bele, amikor az összes lejátszási listát exportálja, vagy biztonsági mentést készít az adatairól. Ha ezt kikapcsolja vagy kijelentkezik, hagyományos lejátszási listaként megtarthatja őket ezen az eszközön. A YouTube-on mindenképpen megmaradnak."
   General Settings:
     Invidious Instance Credentials: 'Csak akkor szükséges, ha a példány felhasználónevet és jelszót kér. Csak ezen az eszközön tárolódnak, és csak ennek a példánynak lesznek elküldve.'
-    Reply Notifications: "Az OpenTubeX ellenőrzi, hogy érkezett-e új válasz az általad figyelt hozzászólásokra. Arról is értesít, ha egy alkotó szívet ad valamelyik hozzászólásodra. A hozzászólás addig marad figyelve, amíg 30 nap el nem telik új válasz, szív vagy a megnyitásod nélkül. Legfeljebb 50 hozzászólás maradhat figyelve, ezért újabbak figyelésekor a legrégebben inaktívak figyelése megszűnik. Bármelyik hozzászólást figyelheted a mellette lévő csengő gombbal."
+    Reply Notifications: "Az Malik-Tube ellenőrzi, hogy érkezett-e új válasz az általad figyelt hozzászólásokra. Arról is értesít, ha egy alkotó szívet ad valamelyik hozzászólásodra. A hozzászólás addig marad figyelve, amíg 30 nap el nem telik új válasz, szív vagy a megnyitásod nélkül. Legfeljebb 50 hozzászólás maradhat figyelve, ezért újabbak figyelésekor a legrégebben inaktívak figyelése megszűnik. Bármelyik hozzászólást figyelheted a mellette lévő csengő gombbal."
     Built-in Streams: |
       Az automatikus mód a legtöbb videót a YouTube visionOS-kliensével játssza le, amely gyorsabban indul és támogatja az automatikus minőséget. Az élő közvetítések és az általa nem lejátszható videók SABR-t használnak.
       A Csak SABR mindig a YouTube webes kliensét használja, amely lassabban indul, és nincs automatikus minősége.
@@ -2462,13 +2462,13 @@ Tooltips:
       VP9: egyensúly a hatékonyság és a kompatibilitás között, általában a legnagyobb felbontásig elérhető.
       H.264: szinte minden eszközön a legkönnyebben dekódolható, de több adatot használ, és általában 1080p-nél véget ér.
       A módosítások a következő videótól érvényesek. Ha az előnyben részesített kodek nem érhető el, egy másikat használ.
-    Always Use Backup Media Server: "A videókat a YouTube által megadott tartalék szerverről játssza le a kijelölt helyett, például ha az internetszolgáltató gyorsítótára gyakran lassú. Egyébként az OpenTubeX csak akkor vált, ha a kijelölt szerver nem válaszol."
+    Always Use Backup Media Server: "A videókat a YouTube által megadott tartalék szerverről játssza le a kijelölt helyett, például ha az internetszolgáltató gyorsítótára gyakran lassú. Egyébként az Malik-Tube csak akkor vált, ha a kijelölt szerver nem válaszol."
     Automatically switch stream extraction methods: "A yt-dlp kipróbálása, ha a beépített lejátszás sikertelen, vagy a beépített lejátszás kipróbálása, ha a yt-dlp sikertelen."
     Enable Tabs: "Nyitva tartja az aktuális oldalt. A többi lap az alkalmazás újraindításáig megmarad; visszaállításukhoz engedélyezd újra a lapokat."
     Data Saver Thumbnails: "Alacsonyabb felbontású bélyegképek használata az adatforgalom csökkentéséhez."
     Use AI Translation Completions: Az emberi fordítások hiányzó részeinek kitöltése mesterséges intelligenciával létrehozott szöveggel. Az emberi fordítások mindig elsőbbséget élveznek.
     Stream Extraction Method: |
-      Válassza ki, hogyan szerezze be az OpenTubeX a videó-adatfolyamokat. A yt-dlp használatához annak elérhetőnek kell lennie.
+      Válassza ki, hogyan szerezze be az Malik-Tube a videó-adatfolyamokat. A yt-dlp használatához annak elérhetőnek kell lennie.
       A videók indítása tovább tarthat a yt-dlp használatakor.
     Avoid translation: |
       A videócímek, -leírások és -fejezetek YouTube általi automatikus fordításának kikapcsolása.
@@ -2477,18 +2477,18 @@ Tooltips:
       ronthatja az alkalmazás megbízhatóságát.
     Show Thumbnail Previews: Animált előnézet megjelenítése, amikor az egér a videó bélyegképe fölött van.
     Startup Behavior: |
-      Válassza ki, mit tegyen az OpenTubeX indításkor.
+      Válassza ki, mit tegyen az Malik-Tube indításkor.
       Az összes lap betöltése azonnal visszaállít minden mentett lapot, de a háttérben lévő lapokon nem indulnak el automatikusan a videók.
-      A korábban betöltött lapok betöltése újratölti az OpenTubeX bezárásakor betöltött lapokat, a többit pedig betöltetlenül hagyja.
+      A korábban betöltött lapok betöltése újratölti az Malik-Tube bezárásakor betöltött lapokat, a többit pedig betöltetlenül hagyja.
       A legutóbb aktív lap betöltése visszaállítja az előző munkamenetet, a többi lapot pedig nyitva, de betöltetlenül hagyja; azok kattintáskor töltődnek be.
       Az üres munkamenet indítása kihagyja a mentett lapokat, és új ablakot nyit.
-    Remember Tab Navigation History: Az egyes lapok vissza- és előrelépési előzményeinek mentése, majd visszaállítása az OpenTubeX újraindításakor.
-    Yattee Server: Az a yattee-server-példány, amelyről az OpenTubeX a videókat, csatornákat, lejátszási listákat és keresési találatokat tölti be. A felhasználónév és a jelszó csak ezen az eszközön tárolódik.
+    Remember Tab Navigation History: Az egyes lapok vissza- és előrelépési előzményeinek mentése, majd visszaállítása az Malik-Tube újraindításakor.
+    Yattee Server: Az a yattee-server-példány, amelyről az Malik-Tube a videókat, csatornákat, lejátszási listákat és keresési találatokat tölti be. A felhasználónév és a jelszó csak ezen az eszközön tárolódik.
     Proxy Videos Through Yattee Server: A videó- és hangadatfolyamokat a kiszolgálón keresztül továbbítja. Hagyja bekapcsolva, kivéve ha a kiszolgáló ugyanazt az internetkapcsolatot használja, mint Ön, mert a YouTube csak annak a címnek küldi az adatfolyamokat, amely kérte őket. A bélyegképek mindig közvetlenül a YouTube-ról töltődnek be.
-    Notifications: Válaszd ki, hogyan értesítsen az OpenTubeX élő közvetítésekről, új feltöltésekről és automatikus letöltésekről. A Rendszer és alkalmazáson belül beállításnál az értesítések használat közben az OpenTubeX-ben jelennek meg, egyébként rendszerértesítésként, és a csengő megőrzi őket. A Ki az értesítési beállításokat is elrejti.
+    Notifications: Válaszd ki, hogyan értesítsen az Malik-Tube élő közvetítésekről, új feltöltésekről és automatikus letöltésekről. A Rendszer és alkalmazáson belül beállításnál az értesítések használat közben az Malik-Tube-ben jelennek meg, egyébként rendszerértesítésként, és a csengő megőrzi őket. A Ki az értesítési beállításokat is elrejti.
     Ignore System Haptics Setting: Rezgés hosszú nyomáskor és kézmozdulatoknál akkor is, ha az érintési visszajelzés ki van kapcsolva az Android beállításaiban.
   Proxy Settings:
-    IP Block Recovery Script Path: Az IP-cím letiltásának észlelésekor futtatandó parancsfájl elérési útja. Az OpenTubeX megvárja a befejezését, majd újratölti a videót. Ha a tartalék módszer engedélyezett, csak akkor fut le, ha az is sikertelen.
+    IP Block Recovery Script Path: Az IP-cím letiltásának észlelésekor futtatandó parancsfájl elérési útja. Az Malik-Tube megvárja a befejezését, majd újratölti a videót. Ha a tartalék módszer engedélyezett, csak akkor fut le, ha az is sikertelen.
   Player Settings:
     Rewind on Resume: "Szüneteltetett videó folytatásakor ennyi másodpercet ugrik vissza, hogy újra láthasd az utolsó pillanatokat. A kikapcsoláshoz állítsd 0-ra."
     Minimum Pause Before Rewinding: "Csak akkor teker vissza, ha a videó legalább ennyi ideig szünetelt. Állítsd 0-ra, hogy minden szünet után visszatekerjen."
@@ -2528,17 +2528,17 @@ Tooltips:
     Concurrent Downloads: Az egyszerre futtatható yt-dlp-feladatok legnagyobb száma.
     Bandwidth Limit: A várólista összesített átviteli sebességének korlátozása az érték egyidejű feladatok közötti elosztásával. A 0 korlátlan sebességet jelent.
   External Software Settings:
-    yt-dlp Source: Az OpenTubeX használhatja a rendszerre telepített yt-dlp-t, vagy letöltheti és kezelheti a saját, a felhasználói adatok mappájában tárolt példányát.
-    yt-dlp Channel: Válassza ki, melyik yt-dlp kiadási csatornát töltse le és kezelje az OpenTubeX. A legtöbb felhasználónak a Stable ajánlott.
-    FFmpeg Source: Az OpenTubeX használhatja a rendszerre telepített FFmpeg és FFprobe programot, vagy letöltheti és kezelheti a saját, a felhasználói adatok mappájában tárolt statikus összeállításait.
+    yt-dlp Source: Az Malik-Tube használhatja a rendszerre telepített yt-dlp-t, vagy letöltheti és kezelheti a saját, a felhasználói adatok mappájában tárolt példányát.
+    yt-dlp Channel: Válassza ki, melyik yt-dlp kiadási csatornát töltse le és kezelje az Malik-Tube. A legtöbb felhasználónak a Stable ajánlott.
+    FFmpeg Source: Az Malik-Tube használhatja a rendszerre telepített FFmpeg és FFprobe programot, vagy letöltheti és kezelheti a saját, a felhasználói adatok mappájában tárolt statikus összeállításait.
     Managed Tool Updates: Válassza ki, hogy a kezelt eszközök automatikusan frissüljenek, frissítés előtt kérdezzenek rá, vagy csak a kézi gombokkal frissüljenek. A hiányzó eszközök szükség esetén továbbra is letöltődnek.
-    yt-dlp Executable Path: Az OpenTubeX alapértelmezés szerint azt feltételezi, hogy a yt-dlp megtalálható a PATH környezeti változó alapján. Szükség esetén itt egyéni elérési út adható meg.
+    yt-dlp Executable Path: Az Malik-Tube alapértelmezés szerint azt feltételezi, hogy a yt-dlp megtalálható a PATH környezeti változó alapján. Szükség esetén itt egyéni elérési út adható meg.
     Cookie Source: Válassza ki, hogy a yt-dlp egy Netscape cookie-fájlból vagy egy telepített böngészőből olvassa-e be a cookie-kat a hitelesített lejátszáshoz.
     Cookie File: Válasszon Netscape-formátumú cookie-fájlt a hitelesített lejátszáshoz.
-    Browser for Cookies: A böngészőtámogatás adatait a kiválasztott yt-dlp végrehajtható fájlból olvassa be az alkalmazás. Hitelesített lejátszás kérésekor az OpenTubeX arra utasítja a yt-dlp-t, hogy ebből a böngészőből olvassa be a cookie-kat.
+    Browser for Cookies: A böngészőtámogatás adatait a kiválasztott yt-dlp végrehajtható fájlból olvassa be az alkalmazás. Hitelesített lejátszás kérésekor az Malik-Tube arra utasítja a yt-dlp-t, hogy ebből a böngészőből olvassa be a cookie-kat.
     Browser Profile: Nem kötelező böngészőprofilnév vagy -mappa. Hagyja üresen a legutóbb használt profil kiválasztásához.
     Use Cookies For: Válaszd ki, mihez használja a yt-dlp a beállított sütiket. A lejátszás akkor használja őket, amikor a yt-dlp adatfolyamokat nyer ki, anélkül hogy az adatfolyam-kinyerési módszert yt-dlp-re állítaná. A yt-dlp kiválasztásával csak fiókkal elérhető formátumok is megjelenhetnek, köztük a YouTube Premium nagyobb bitrátája, ha a fiók hozzáfér. A feliratok az automatikus fordításokra is vonatkoznak.
-    FFmpeg Executable Path: Az FFmpeg szükséges a különálló videó- és hangadatfolyamok egyesítéséhez, valamint a hangkonvertáláshoz. Az OpenTubeX alapértelmezés szerint azt feltételezi, hogy az FFmpeg megtalálható a PATH környezeti változó alapján. Szükség esetén itt egyéni elérési út adható meg.
+    FFmpeg Executable Path: Az FFmpeg szükséges a különálló videó- és hangadatfolyamok egyesítéséhez, valamint a hangkonvertáláshoz. Az Malik-Tube alapértelmezés szerint azt feltételezi, hogy az FFmpeg megtalálható a PATH környezeti változó alapján. Szükség esetén itt egyéni elérési út adható meg.
   Distraction Free Settings:
     Hide Watched in Search and Recommendations: "Elrejti a megtekintett videókat a keresési találatok, a lejátszási oldal Következő része és a kezdőlap YouTube-ajánlásai közül. Az automatikus lejátszás is kihagyja őket."
     Hide Playlist Stats: Elrejti a videók számát, a megtekintések számát, az utolsó frissítés dátumát és a teljes időtartamot a lejátszási listák oldalain.
@@ -2554,20 +2554,20 @@ Tooltips:
     Blocked Items: Az Elrejtés eltávolítja az alábbi listáknak megfelelő videókat, lejátszási listákat és csatornákat. Az Elhomályosítás elhomályosítva jeleníti meg őket, amíg fel nem feded őket. A Megjelenítés figyelmen kívül hagyja a listákat.
   Subscription Settings:
     Refresh These Feeds Together: "Ha frissíted az egyik bejelölt hírfolyamot, a többi bejelölt hírfolyam közvetlenül utána frissül. Az automatikus frissítések továbbra is az egyes hírfolyamok saját időközét követik."
-    Fetch Feed on Startup: Bekapcsolva az OpenTubeX automatikusan lekéri a feliratkozási hírfolyamot indításkor és új ablak megnyitásakor.
+    Fetch Feed on Startup: Bekapcsolva az Malik-Tube automatikusan lekéri a feliratkozási hírfolyamot indításkor és új ablak megnyitásakor.
     Show New Content Feed: Egy Új lap megjelenítése azokkal a feliratkozási hírfolyamelemekkel, amelyek az előző lekéréskor még nem szerepeltek.
     Enable RSS Feeds: Egy RSS lapot jelenít meg a Feliratkozások oldalon RSS- vagy Atom-hírcsatornák elemeivel, így más platformok alkotóit is követheti. Elemei a yt-dlp segítségével nyílnak meg.
     Show New Content Indicators: Egy kis pont megjelenítése azok mellett a feliratkozási hírfolyamelemek mellett, amelyek az előző lekéréskor még nem szerepeltek.
     Show Scheduled Live Streams / Premieres First: A közelgő élő közvetítések és premierek a feliratkozási hírfolyam tetején maradnak. Kikapcsolva a kezdésükig a bejelentésük helyén maradnak. Kikapcsolás után frissítse egyszer a feliratkozási hírfolyamot a meglévő ütemezett bejegyzések bejelentési dátumának lekéréséhez.
-    Auto Refresh Interval: "Milyen gyakran frissítse automatikusan az OpenTubeX a feliratkozási hírfolyamot, amíg az alkalmazás nyitva van. Androidon a nullától eltérő időköz akkor is frissíti a hírfolyamot, amikor az alkalmazás be van zárva."
-    Refresh Subscriptions While App Is Closed: "A kiválasztott beállításokkal frissíti a hírcsatornákat. Számítógépen az OpenTubeX kilépésig a rendszertálcán marad. Androidon a rendszer határozza meg a háttérfrissítések idejét."
-    Notify About New Uploads: Rendszerértesítéseket jelenít meg ezen az eszközön azokról a csatornákról, amelyeknek a feliratkozási beállításaiban bekapcsolta az értesítéseket. Az OpenTubeX a feliratkozások frissítésekor keres új tartalmat, ezért válasszon automatikus frissítési időközt. Ha bezárt alkalmazásnál is értesítést szeretne kapni, kapcsolja be a bezárt alkalmazásnál történő frissítést is.
-    RSS Feeds Auto Refresh Interval: Milyen gyakran frissíti automatikusan az OpenTubeX az RSS-hírcsatornáidat, amíg az alkalmazás nyitva van.
+    Auto Refresh Interval: "Milyen gyakran frissítse automatikusan az Malik-Tube a feliratkozási hírfolyamot, amíg az alkalmazás nyitva van. Androidon a nullától eltérő időköz akkor is frissíti a hírfolyamot, amikor az alkalmazás be van zárva."
+    Refresh Subscriptions While App Is Closed: "A kiválasztott beállításokkal frissíti a hírcsatornákat. Számítógépen az Malik-Tube kilépésig a rendszertálcán marad. Androidon a rendszer határozza meg a háttérfrissítések idejét."
+    Notify About New Uploads: Rendszerértesítéseket jelenít meg ezen az eszközön azokról a csatornákról, amelyeknek a feliratkozási beállításaiban bekapcsolta az értesítéseket. Az Malik-Tube a feliratkozások frissítésekor keres új tartalmat, ezért válasszon automatikus frissítési időközt. Ha bezárt alkalmazásnál is értesítést szeretne kapni, kapcsolja be a bezárt alkalmazásnál történő frissítést is.
+    RSS Feeds Auto Refresh Interval: Milyen gyakran frissíti automatikusan az Malik-Tube az RSS-hírcsatornáidat, amíg az alkalmazás nyitva van.
     Faster Subscription Refresh: "Először minden csatorna RSS-hírcsatornáját ellenőrzi, és csak az új feltöltéssel rendelkező csatornák videóit, Shorts-videóit és élő közvetítéseit tölti be. Az automatikus frissítések az elmúlt 10 percben betöltött csatornákat is kihagyják. Az új feltöltés nélküli csatornáknál a megtekintések száma, az eltávolított videók és a módosított címek csak néhány óránként frissülnek, és az új feltöltések később jelenhetnek meg, ha az RSS-hírcsatorna lemarad. Az Invidious API-val nem érhető el."
     Show Collaborations From Other Channels: "Azokat a videókat is megjeleníti, amelyeket a feliratkozott csatornák egy másik, azokat feltöltő csatornával közösen készítettek. A YouTube ezeket csak a csatorna Kezdőlap lapján listázza, ezért egy videófrissítés legfeljebb néhány csatornát ellenőriz, és az újak megjelenése egy napig vagy tovább is tarthat. Csak az ott megjelenő legújabb közös videók találhatók meg, egyes csatornák egyet sem mutatnak, és a közzétételi dátumuk hozzávetőleges. Az Invidious API-val nem érhető el."
-    Platforms Auto Refresh Interval: Milyen gyakran frissíti automatikusan az OpenTubeX a más platformokon követett csatornáidat, amíg az alkalmazás nyitva van.
+    Platforms Auto Refresh Interval: Milyen gyakran frissíti automatikusan az Malik-Tube a más platformokon követett csatornáidat, amíg az alkalmazás nyitva van.
     Enable Twitch Page: Lehetővé teszi, hogy megnyisd a Twitch-oldalt a navigációból és a parancspalettáról. Ott népszerű kategóriákat és élő csatornákat böngészhetsz, valamint kereshetsz a Twitchen.
-    Twitch Notify When Live: Értesít, amikor valamelyik követett Twitch-csatornád adást indít. Az OpenTubeX néhány percenként ellenőriz, amíg nyitva van, és akkor is, amikor be van zárva, ha ilyenkor frissíti a feliratkozásokat.
+    Twitch Notify When Live: Értesít, amikor valamelyik követett Twitch-csatornád adást indít. Az Malik-Tube néhány percenként ellenőriz, amíg nyitva van, és akkor is, amikor be van zárva, ha ilyenkor frissíti a feliratkozásokat.
   Theme Settings:
     Toggle Playback With Tab Icon: Egy lejátszott vagy szüneteltetett videót tartalmazó lap ikonjára kattintva a videó szünetel vagy folytatódik anélkül, hogy arra a lapra váltana.
     Only Show Important Notifications: Elrejti azokat az alkalmazáson belüli értesítéseket, amelyek csak egy műveletet erősítenek meg vagy állapotot jeleznek, beleértve a Visszavonás lehetőséget kínálókat is. A hibák, figyelmeztetések, az Ön által beállított emlékeztetők és a döntést kérő értesítések, például a frissítési felkérések, továbbra is megjelennek. A háttérfolyamatok, például a feliratkozások frissítésének állapota értesítés helyett a globális folyamatjelző sávon jelenik meg. A rendszerértesítéseket nem érinti.
@@ -2817,12 +2817,12 @@ App Icon:
   Title: "Alkalmazásikon"
   Error: "Nem sikerült betölteni vagy módosítani az alkalmazás ikonját"
   Running Only Hint: "A megnyitott ablakokra vonatkozik. A dokk, a panel vagy az indító továbbra is az eredeti ikont mutathatja."
-  Windows Hint: "Az OpenTubeX parancsikonjait is módosítja. A tálcára rögzített ikonok kijelentkezés vagy a Windows újraindítása után frissülnek."
+  Windows Hint: "Az Malik-Tube parancsikonjait is módosítja. A tálcára rögzített ikonok kijelentkezés vagy a Windows újraindítása után frissülnek."
 
 App Lock:
   Title: "Alkalmazászár"
   Enable: "Képernyőzár megkövetelése"
-  Enable Tooltip: "Ujjlenyomatot, arcot, PIN-kódot, mintát vagy jelszót kér, amikor visszatér az OpenTubeX-be. Android 13 és újabb rendszeren a legutóbbi alkalmazások nézete sem mutat előnézetet az alkalmazásról."
+  Enable Tooltip: "Ujjlenyomatot, arcot, PIN-kódot, mintát vagy jelszót kér, amikor visszatér az Malik-Tube-be. Android 13 és újabb rendszeren a legutóbbi alkalmazások nézete sem mutat előnézetet az alkalmazásról."
   Lock After: "Zárolás ennyi idő után"
   Immediately: "Azonnal"
   1 Minute: "1 perc"
@@ -2831,9 +2831,9 @@ App Lock:
   1 Hour: "1 óra"
   Unavailable: "Az alkalmazászár használatához állítson be képernyőzárat az Android beállításaiban."
   Error: "Nem sikerült módosítani az alkalmazászárat"
-  Locked: "Az OpenTubeX zárolva van"
+  Locked: "Az Malik-Tube zárolva van"
   Unlock: "Feloldás"
-  Prompt Title: "OpenTubeX feloldása"
+  Prompt Title: "Malik-Tube feloldása"
 
 Tray:
   Hide All Windows: "Összes ablak elrejtése"
@@ -2888,11 +2888,11 @@ Search Filters:
 Storage Startup Error:
   Title: "Nem sikerült betölteni az alkalmazás adatait"
   Message: "Szabadítson fel tárhelyet az eszközön, majd próbálja újra. A szinkronizálás az adatok betöltéséig szünetel."
-  Web Message: "Ha az OpenTubeX egy másik lapon is meg van nyitva, zárd be, és próbáld újra."
-  Insecure Web Message: "Az OpenTubeX csak akkor tudja tárolni az adataidat, ha HTTPS-en keresztül vagy localhoston nyitod meg. Nyisd meg inkább ezt a címet https:// előtaggal."
+  Web Message: "Ha az Malik-Tube egy másik lapon is meg van nyitva, zárd be, és próbáld újra."
+  Insecure Web Message: "Az Malik-Tube csak akkor tudja tárolni az adataidat, ha HTTPS-en keresztül vagy localhoston nyitod meg. Nyisd meg inkább ezt a címet https:// előtaggal."
   Retry: "Újrapróbálkozás"
-  In Use Title: "Az OpenTubeX egy másik lapon is meg van nyitva"
-  In Use Message: "Az OpenTubeX egyszerre csak egy lapon használható. Ha itt használod, a másik lapon bezárul."
+  In Use Title: "Az Malik-Tube egy másik lapon is meg van nyitva"
+  In Use Message: "Az Malik-Tube egyszerre csak egy lapon használható. Ha itt használod, a másik lapon bezárul."
   Use Here: "Használat itt"
 Search Bar:
   Use Suggestion: Javaslat használata
@@ -2920,12 +2920,12 @@ Installer:
   Create Desktop Shortcut: Asztali parancsikon létrehozása
 Older Version Changes:
   Title: "Módosítások egy régebbi verzióból"
-  Message: "Az OpenTubeX egy régebbi verziójában végzett módosításaid érvénybe léptek a könyvtáradban."
+  Message: "Az Malik-Tube egy régebbi verziójában végzett módosításaid érvénybe léptek a könyvtáradban."
   Detail: "Ha egy elem mindkét verzióban módosult, a régebbi verzió módosítása maradt meg. A korábbi könyvtárad biztonsági másolata a profilmappádban található."
 Library Format Changed:
   Title: "A könyvtár új formátumba került"
   Message: "A könyvtárad mostantól új tárolási formátumot használ."
-  Detail: "Az OpenTubeX régebbi verziói továbbra is meg tudják nyitni a könyvtáradat, de a frissítés előtti állapotában mutatják. A régebbi verzióban végzett módosítások bekerülnek, amikor visszatérsz ehhez a verzióhoz."
+  Detail: "Az Malik-Tube régebbi verziói továbbra is meg tudják nyitni a könyvtáradat, de a frissítés előtti állapotában mutatják. A régebbi verzióban végzett módosítások bekerülnek, amikor visszatérsz ehhez a verzióhoz."
 Invidious Fallback Warning: "Ez a kérés megkerüli a beállított Invidious-példányt, és közvetlenül a YouTube-hoz csatlakozik, felfedve az IP-címedet."
 Automatically unloaded to free memory: "Automatikusan kiürítve memória felszabadításához"
 Home Widgets:
@@ -2971,7 +2971,7 @@ Yattee Server:
   Errors:
     Invalid credentials: A Yattee-kiszolgáló elutasította a felhasználónevet vagy a jelszót. Ellenőrizze őket a Beállítások → Speciális menüben.
     Rate limited: A Yattee-kiszolgáló túl sok sikertelen próbálkozás miatt blokkolja a bejelentkezéseket. Próbálja újra később.
-    Streams not relayed: A Yattee-kiszolgáló nem továbbította ennek a videónak az adatfolyamait. Amíg a videók a kiszolgálón keresztül érkeznek, az OpenTubeX nem kapcsolódik közvetlenül a YouTube-hoz.
+    Streams not relayed: A Yattee-kiszolgáló nem továbbította ennek a videónak az adatfolyamait. Amíg a videók a kiszolgálón keresztül érkeznek, az Malik-Tube nem kapcsolódik közvetlenül a YouTube-hoz.
     Not configured: Adja meg Yattee-kiszolgálója URL-jét a Beállítások → Speciális menüben.
     HTTPS required: Az Android csak HTTPS-t használó Yattee-kiszolgálókról tud videókat lejátszani.
     Streams unavailable: A videó streamjeit nem sikerült betölteni a Yattee-kiszolgálóról. Ellenőrizze a kiszolgálót a Beállítások → Speciális menü „Kapcsolat tesztelése” gombjával.

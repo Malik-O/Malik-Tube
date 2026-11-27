@@ -35,8 +35,8 @@ App Menu:
 Close Confirmation:
   Background Sync Warning: Ukončením aplikace se zastaví aktualizace odběrů na pozadí.
   Hide Window: Skrýt okno
-  Title: Ukončit OpenTubeX?
-  Message: Opravdu chcete ukončit OpenTubeX?
+  Title: Ukončit Malik-Tube?
+  Message: Opravdu chcete ukončit Malik-Tube?
   Quit: Ukončit
   Never Ask Again: Příště se neptat
 Close Window Confirmation:
@@ -224,7 +224,7 @@ Subscriptions:
     Invalid Feed URL: Zadejte webovou adresu začínající http:// nebo https://.
     Feed Already Followed: Tento kanál již sledujete.
     Feed Could Not Be Loaded: Kanál se nepodařilo načíst. Zkontrolujte, zda adresa odkazuje na kanál RSS nebo Atom.
-    Feed Requires Browser Check: Tento web vyžaduje ověření prohlížeče, které OpenTubeX nedokáže dokončit. Zkuste pro tento kanál jinou adresu nebo jinou instanci RSSHub.
+    Feed Requires Browser Check: Tento web vyžaduje ověření prohlížeče, které Malik-Tube nedokáže dokončit. Zkuste pro tento kanál jinou adresu nebo jinou instanci RSSHub.
     Refresh Errors: 1 kanál se nepodařilo obnovit. | {count} kanály se nepodařilo obnovit. | {count} kanálů se nepodařilo obnovit.
     Description: Přidejte kanál RSS nebo Atom a sledujte tvůrce z jiných platforem. Instance {rssHub} poskytují kanály pro mnoho webů, například Twitch.
     Empty Items: Vaše kanály zatím neobsahují žádné položky.
@@ -392,8 +392,8 @@ Settings:
   YouTube Account Settings:
     Watch Posted Comments: "Sledovat odpovědi na mé komentáře"
     YouTube Account Settings: "Účet YouTube"
-    Unofficial App Warning: "OpenTubeX není oficiální aplikace YouTube. Přihlášením se to, co tu děláte, propojí s vaším účtem Google a Google může účty, které používají neoficiální aplikace, omezit nebo zablokovat. Přihlašujte se jen účtem, o který si můžete dovolit přijít."
-    Sign In Explanation: "OpenTubeX se přihlašuje jako aplikace pro televizi: přihlášení schválíte na webu společnosti Google a OpenTubeX nikdy neuvidí vaše heslo. Přihlášení zůstává v tomto zařízení a nesynchronizuje se ani nezálohuje."
+    Unofficial App Warning: "Malik-Tube není oficiální aplikace YouTube. Přihlášením se to, co tu děláte, propojí s vaším účtem Google a Google může účty, které používají neoficiální aplikace, omezit nebo zablokovat. Přihlašujte se jen účtem, o který si můžete dovolit přijít."
+    Sign In Explanation: "Malik-Tube se přihlašuje jako aplikace pro televizi: přihlášení schválíte na webu společnosti Google a Malik-Tube nikdy neuvidí vaše heslo. Přihlášení zůstává v tomto zařízení a nesynchronizuje se ani nezálohuje."
     Sign In: "Přihlásit se"
     Sign In Anyway: "Přesto se přihlásit"
     Sign Out: "Odhlásit se"
@@ -436,7 +436,7 @@ Settings:
     Sync Failed: "Synchronizace s YouTube se nezdařila: {error}"
   Diagnostics:
     Diagnostics: Diagnostika
-    Description: Když je diagnostický protokol zapnutý, OpenTubeX uchovává nedávné zprávy protokolu v paměti, abyste je mohli přiložit k hlášení chyb. Nikdy je sám neukládá ani neodesílá a vypnutím protokolu se smažou. Hlášení neobsahují soubory cookie, tokeny, IP adresy ani parametry URL, mohou však obsahovat ID přehraných videí, proto hlášení před sdílením zkontrolujte.
+    Description: Když je diagnostický protokol zapnutý, Malik-Tube uchovává nedávné zprávy protokolu v paměti, abyste je mohli přiložit k hlášení chyb. Nikdy je sám neukládá ani neodesílá a vypnutím protokolu se smažou. Hlášení neobsahují soubory cookie, tokeny, IP adresy ani parametry URL, mohou však obsahovat ID přehraných videí, proto hlášení před sdílením zkontrolujte.
     Enable Logging: Zapnout diagnostický protokol
     Copy Report: Kopírovat hlášení
     Save Report: Uložit hlášení
@@ -581,7 +581,7 @@ Settings:
       Built-in: Vestavěný
     Confirm Before: Požadovat potvrzení před…
     Confirmation Options:
-      Closing App: Ukončením aplikace OpenTubeX
+      Closing App: Ukončením aplikace Malik-Tube
       Closing Window: Zavřením okna s více kartami
       Closing Tabs: Zavřením více karet
       Loading Tabs: Načtením více karet
@@ -649,7 +649,7 @@ Settings:
       Auto: Automaticky
     Preferred API Backend:
       Yattee Server: Server Yattee
-      Local API Extension Required: Webová aplikace může místní API používat jen s rozšířením prohlížeče OpenTubeX Local API.
+      Local API Extension Required: Webová aplikace může místní API používat jen s rozšířením prohlížeče Malik-Tube Local API.
       Install Local API Extension: Nainstalovat rozšíření
     Yattee Server:
       Server URL: URL serveru Yattee
@@ -835,7 +835,7 @@ Settings:
       Save and Apply: Uložit a použít
       Discard Changes: Zahodit změny
       Reset Colors: Obnovit barvy základního motivu
-      Theme File: Soubor motivu OpenTubeX
+      Theme File: Soubor motivu Malik-Tube
       Theme Saved: Vlastní motiv byl uložen a použit
       Theme Imported: Motiv byl importován do editoru
       Theme Exported: Motiv byl exportován
@@ -1136,7 +1136,7 @@ Settings:
     Managed Tools Update Started Template: Pro nástroje {tools} byla nalezena aktualizace. Probíhá stahování…
     Managed Tools Update Finished Template: Aktualizace nástrojů {tools} byla dokončena
     Managed Tools Update Available Template: Pro nástroje {tools} je dostupná aktualizace.
-    Managed Tools Update Source Notice: "OpenTubeX ji stahuje přímo z GitHubu, takže ji F-Droid ani jiné obchody s aplikacemi nekontrolují."
+    Managed Tools Update Source Notice: "Malik-Tube ji stahuje přímo z GitHubu, takže ji F-Droid ani jiné obchody s aplikacemi nekontrolují."
     Update Managed Tools: Aktualizovat
     Managed Tools Download Error Template: 'Spravované nástroje se nepodařilo stáhnout: {errors}'
     Download Folder: Složka pro stahování
@@ -1182,10 +1182,10 @@ Settings:
     yt-dlp Channel: Kanál yt-dlp
     Sources:
       System: Systém (PATH nebo vlastní cesta)
-      Managed: Spravováno aplikací OpenTubeX
+      Managed: Spravováno aplikací Malik-Tube
     Detected Version Template: 'Zjištěná verze yt-dlp: {version}'
     Managed Not Downloaded: yt-dlp zatím není stažený. Stáhnete jej kliknutím na tlačítko níže.
-    System yt-dlp Missing Warning: yt-dlp nebyl v systému nalezen. Nainstalujte jej, nastavte níže vlastní cestu nebo změňte zdroj na „Spravováno aplikací OpenTubeX“.
+    System yt-dlp Missing Warning: yt-dlp nebyl v systému nalezen. Nainstalujte jej, nastavte níže vlastní cestu nebo změňte zdroj na „Spravováno aplikací Malik-Tube“.
     Download yt-dlp: Stáhnout yt-dlp
     Update yt-dlp: Aktualizovat yt-dlp
     Checking yt-dlp: Kontrola yt-dlp…
@@ -1196,14 +1196,14 @@ Settings:
     Detected FFmpeg Version Template: 'Zjištěná verze FFmpeg: {version}'
     Detected FFmpeg and FFprobe Version Template: 'Zjištěná verze FFmpeg/FFprobe: {version}'
     FFmpeg Managed Not Downloaded: FFmpeg zatím není stažený. Stáhnete jej kliknutím na tlačítko níže.
-    System FFmpeg Missing Warning: FFmpeg nebyl v systému nalezen. Je nutný ke slučování obrazu se zvukem a k převodu zvuku. Nainstalujte jej, nastavte níže vlastní cestu nebo změňte zdroj na „Spravováno aplikací OpenTubeX“.
+    System FFmpeg Missing Warning: FFmpeg nebyl v systému nalezen. Je nutný ke slučování obrazu se zvukem a k převodu zvuku. Nainstalujte jej, nastavte níže vlastní cestu nebo změňte zdroj na „Spravováno aplikací Malik-Tube“.
     Download FFmpeg: Stáhnout FFmpeg
     Update FFmpeg: Aktualizovat FFmpeg
     Checking FFmpeg: Kontrola FFmpeg…
     Downloading FFmpeg: Stahování FFmpeg…
     Detected FFprobe Version Template: 'Zjištěná verze FFprobe: {version}'
     FFprobe Managed Not Downloaded: FFprobe zatím není stažený. Stáhnete jej spolu s FFmpeg kliknutím na tlačítko níže.
-    System FFprobe Missing Warning: FFprobe nebyl v systému nalezen. Je nutný ke kontrole médií při následném zpracování. Nainstalujte jej vedle FFmpeg nebo změňte zdroj na „Spravováno aplikací OpenTubeX“.
+    System FFprobe Missing Warning: FFprobe nebyl v systému nalezen. Je nutný ke kontrole médií při následném zpracování. Nainstalujte jej vedle FFmpeg nebo změňte zdroj na „Spravováno aplikací Malik-Tube“.
     Checking FFprobe: Kontrola FFprobe…
     Download FFmpeg and FFprobe: Stáhnout FFmpeg a FFprobe
     Update FFmpeg and FFprobe: Aktualizovat FFmpeg a FFprobe
@@ -1243,7 +1243,7 @@ Settings:
       Playback: Přehrávání
       Downloads: Stahování
       Subtitles: Titulky
-    Restricted Playback Authentication Hint: OpenTubeX ve výchozím nastavení předá tyto cookies nástroji yt-dlp až poté, co u videa s věkovým omezením nebo pouze pro členy zvolíte „Zkusit s nastavenými cookies“.
+    Restricted Playback Authentication Hint: Malik-Tube ve výchozím nastavení předá tyto cookies nástroji yt-dlp až poté, co u videa s věkovým omezením nebo pouze pro členy zvolíte „Zkusit s nastavenými cookies“.
     Restricted Playback Authentication Warning: Použití nástroje yt-dlp s účtem Google může vést k dočasnému nebo trvalému omezení účtu.
   Privacy Settings:
     Internet Connectivity Checks: "Kontroly připojení k internetu"
@@ -1292,24 +1292,24 @@ Settings:
     Browser Runtime Data: Provozní data prohlížeče
     Browser Runtime Data Hint: Úložiště relace a místní úložiště Chromia, cookies, stav soukromí a sítě a soubory pádů.
     Subscription Feed Cache: Mezipaměť odběrů a kanálu
-    Subscription Feed Cache Description: Uchovává načtená videa, krátká videa, živé přenosy a příspěvky z odběrů. OpenTubeX ji znovu vytvoří při příštím obnovení kanálu.
+    Subscription Feed Cache Description: Uchovává načtená videa, krátká videa, živé přenosy a příspěvky z odběrů. Malik-Tube ji znovu vytvoří při příštím obnovení kanálu.
     Clear Subscription Feed Cache: Vymazat mezipaměť odběrů a kanálu
     Clear Subscription Feed Cache Confirmation: Vymazat mezipaměť odběrů a kanálu?
     Subscription Feed Cache Effect: Kanály odběrů mohou být až do obnovení prázdné. Odběry ani profily se nezmění.
     Session Search Cache: Mezipaměť vyhledávání relace
     In Memory: V paměti
-    Session Search Cache Description: '{count} hledání je uloženo v paměti pro rychlejší návrat. Tato mezipaměť se při ukončení aplikace OpenTubeX zahodí. | {count} hledání jsou uložena v paměti pro rychlejší návrat. Tato mezipaměť se při ukončení aplikace OpenTubeX zahodí. | {count} hledání je uloženo v paměti pro rychlejší návrat. Tato mezipaměť se při ukončení aplikace OpenTubeX zahodí.'
+    Session Search Cache Description: '{count} hledání je uloženo v paměti pro rychlejší návrat. Tato mezipaměť se při ukončení aplikace Malik-Tube zahodí. | {count} hledání jsou uložena v paměti pro rychlejší návrat. Tato mezipaměť se při ukončení aplikace Malik-Tube zahodí. | {count} hledání je uloženo v paměti pro rychlejší návrat. Tato mezipaměť se při ukončení aplikace Malik-Tube zahodí.'
     Clear Session Search Cache: Vymazat mezipaměť vyhledávání relace
     Clear Session Search Cache Confirmation: Vymazat mezipaměť vyhledávání relace?
     Session Search Cache Effect: Stránky výsledků uložené v mezipaměti se zahodí. Uložená historie vyhledávání se nezmění.
     HTTP Cache: Mezipaměť HTTP
-    HTTP Cache Description: Electron ukládá síťové odpovědi na disk, aby je při opakovaném požadavku nemusel znovu stahovat. OpenTubeX tuto mezipaměť vytváří podle potřeby.
+    HTTP Cache Description: Electron ukládá síťové odpovědi na disk, aby je při opakovaném požadavku nemusel znovu stahovat. Malik-Tube tuto mezipaměť vytváří podle potřeby.
     Managed By Electron: Spravováno aplikací Electron
     Clear HTTP Cache: Vymazat mezipaměť HTTP
     Clear HTTP Cache Confirmation: Vymazat mezipaměť HTTP aplikace Electron?
     HTTP Cache Effect: Obrázky a další síťové prostředky se mohou při prvním načtení zpomalit, než se mezipaměť znovu vytvoří.
     Tab Image Cache: Miniatury karet a avatary kanálů
-    Tab Image Cache Description: Uchovává náhledové obrázky a avatary kanálů pro otevřené a obnovené karty. OpenTubeX je při používání karet znovu vytváří.
+    Tab Image Cache Description: Uchovává náhledové obrázky a avatary kanálů pro otevřené a obnovené karty. Malik-Tube je při používání karet znovu vytváří.
     Clear Tab Image Cache: Vymazat mezipaměť obrázků karet
     Clear Tab Image Cache Confirmation: Vymazat miniatury karet a avatary kanálů?
     Tab Image Cache Effect: Obrázky karet mohou krátce zmizet. Při používání příslušných karet se znovu vytvoří.
@@ -1337,7 +1337,7 @@ Settings:
     Search History Effect: Uložené návrhy z předchozích hledání zmizí. Mezipaměť aktuální relace zůstane zachovaná.
     Other User Data: Ostatní uživatelská data
     Other Profile Files: Ostatní soubory profilu
-    Other Profile Files Hint: Zálohy, dočasné soubory a položky profilu, které OpenTubeX zatím nerozpoznává.
+    Other Profile Files Hint: Zálohy, dočasné soubory a položky profilu, které Malik-Tube zatím nerozpoznává.
     Subscriptions And Profiles: Odběry a profily
     Subscriptions And Profiles Description: Uchovává odebírané kanály, názvy profilů a jejich obsah.
     Subscriptions And Profiles Effect: Všechny odběry a další profily se trvale smažou. Vymažou se také data kanálu v mezipaměti.
@@ -1441,7 +1441,7 @@ Settings:
     Settings could not be imported: "Nastavení se nepodařilo importovat"
     Some settings could not be imported: "Některá nastavení se nepodařilo importovat (selhalo {failed} z {total})"
     Scheduled backups: "Plánované zálohy"
-    Scheduled backup description: "Ukládejte úplné ZIP zálohy, když je OpenTubeX otevřený. Zmeškané zálohy se vytvoří při spuštění. Limit platí jen pro plánované zálohy v této složce."
+    Scheduled backup description: "Ukládejte úplné ZIP zálohy, když je Malik-Tube otevřený. Zmeškané zálohy se vytvoří při spuštění. Limit platí jen pro plánované zálohy v této složce."
     Choose backup folder: "Vybrat složku záloh"
     No backup folder selected: "Není vybrána složka záloh"
     Enable scheduled backups: "Povolit plánované zálohy"
@@ -1483,10 +1483,10 @@ Settings:
     Profile Directory: Složka profilu
     Open Profile Directory: Otevřít složku profilu
     Invalid JSON row, skipping item: Neplatný JSON na řádku {row}, položka se přeskočí
-    Import subscriptions formats: 'Podporované formáty: OpenTubeX / FreeTube (.db), YouTube Takeout (.csv, .json, .opml), NewPipe (.json), záloha LibreTube nebo export FreeTube (.json)'
-    Import history formats: 'Podporované formáty: OpenTubeX / FreeTube (.db), YouTube Takeout (.json), záloha LibreTube (.json)'
-    Import playlists formats: 'Podporované formáty: OpenTubeX / FreeTube (.db), YouTube Takeout (.csv)'
-    Import search history formats: 'Podporované formáty: OpenTubeX / FreeTube (.db), YouTube Takeout (.json)'
+    Import subscriptions formats: 'Podporované formáty: Malik-Tube / FreeTube (.db), YouTube Takeout (.csv, .json, .opml), NewPipe (.json), záloha LibreTube nebo export FreeTube (.json)'
+    Import history formats: 'Podporované formáty: Malik-Tube / FreeTube (.db), YouTube Takeout (.json), záloha LibreTube (.json)'
+    Import playlists formats: 'Podporované formáty: Malik-Tube / FreeTube (.db), YouTube Takeout (.csv)'
+    Import search history formats: 'Podporované formáty: Malik-Tube / FreeTube (.db), YouTube Takeout (.json)'
     Channel playback speeds: "Rychlosti přehrávání kanálů"
     Import channel playback speeds: "Importovat rychlosti přehrávání kanálů"
     Channel playback speeds file: "Soubor s rychlostmi přehrávání kanálů"
@@ -1575,7 +1575,7 @@ Settings:
     Privacy Policy: Zásady ochrany soukromí tohoto serveru
     Enhanced Privacy Enabled: Rozšířená ochrana soukromí je zapnutá. Server ukládá pouze šifrovaná synchronizovaná data.
     Enhanced Privacy Unsupported: Varování. Tento server nepodporuje rozšířenou ochranu soukromí. Jeho provozovatel může synchronizovaná data zobrazit.
-    Description: 'Synchronizujte odběry, profily, playlisty, historii sledování a podporovaná nastavení se synchronizačním serverem OpenTubeX nebo LibreTube. Servery LibreTube nemusí podporovat všechny funkce synchronizace.'
+    Description: 'Synchronizujte odběry, profily, playlisty, historii sledování a podporovaná nastavení se synchronizačním serverem Malik-Tube nebo LibreTube. Servery LibreTube nemusí podporovat všechny funkce synchronizace.'
     Server URL: URL synchronizačního serveru
     Checking Server: Kontrola synchronizačního serveru…
     Server Unavailable: K tomuto synchronizačnímu serveru se nelze připojit. Zkontrolujte adresu URL a zkuste to znovu.
@@ -1616,7 +1616,7 @@ Settings:
     Approve Pairing: Schválit spárování
     Try Again: Zkusit znovu
     Scan Again: Skenovat znovu
-    Camera Unavailable: OpenTubeX nemá přístup ke kameře. Zkontrolujte oprávnění ke kameře nebo zadejte párovací kód ručně.
+    Camera Unavailable: Malik-Tube nemá přístup ke kameře. Zkontrolujte oprávnění ke kameře nebo zadejte párovací kód ručně.
     Pairing Unsupported: Tento synchronizační server nepodporuje zabezpečené párování zařízení.
     Pairing Failed: Párování zařízení se nezdařilo. Zkuste to znovu s novým kódem.
     Pairing Request Changed: Požadavek na spárování se změnil, vypršela jeho platnost nebo již byl použit. Vytvořte nový kód.
@@ -1638,7 +1638,7 @@ Settings:
     Disconnect: Odpojit
     Delete Account: Smazat synchronizační účet
     Delete Account Confirmation: Smazat synchronizační účet?
-    Delete Account Warning: Synchronizační účet a všechna data uložená na tomto serveru se trvale smažou. Místní data aplikace OpenTubeX se nesmažou.
+    Delete Account Warning: Synchronizační účet a všechna data uložená na tomto serveru se trvale smažou. Místní data aplikace Malik-Tube se nesmažou.
     Confirm Delete Account: Smazat účet
     Password Required: Je vyžadováno heslo
     Account Deleted: Synchronizační účet byl smazán
@@ -1680,7 +1680,7 @@ Settings:
     Server Update Required: "Aktualizujte tento server, aby podporoval šifrovanou synchronizaci v reálném čase."
     Log In with Provider: 'Přihlásit se přes {provider}'
     Log In with Single Sign-On: 'Přihlásit se jednotným přihlášením'
-    Continue in Browser: 'Pokračujte v prohlížeči. OpenTubeX bude pokračovat, až skončíte.'
+    Continue in Browser: 'Pokračujte v prohlížeči. Malik-Tube bude pokračovat, až skončíte.'
     Connected with Single Sign-On: 'Připojeno jednotným přihlášením'
     Delete Single Sign-On Account Hint: 'Otevře se prohlížeč, abyste mohli smazání potvrdit u svého poskytovatele přihlášení.'
   Proxy Settings:
@@ -1743,7 +1743,7 @@ Tutorial:
   Finish: Dokončit
   Done: Hotovo
   Welcome:
-    Title: Vítejte v aplikaci OpenTubeX
+    Title: Vítejte v aplikaci Malik-Tube
     Description: Začněte od nuly, nebo si přeneste odběry, historii a playlisty z jiné aplikace či ze zálohy.
     Start Fresh: Začít od nuly
     Import Data: Importovat data
@@ -1752,7 +1752,7 @@ Tutorial:
     Description: Vyberte si motiv, úvodní stránku a oblast. Tato a další nastavení můžete kdykoli změnit v Nastavení.
   Playback:
     Title: Přehrávání a soukromí
-    Description: Zvolte, jak se mají přehrávat videa, zda si má OpenTubeX pamatovat, co sledujete, a které komunitní doplňky má používat.
+    Description: Zvolte, jak se mají přehrávat videa, zda si má Malik-Tube pamatovat, co sledujete, a které komunitní doplňky má používat.
   Navigation:
     Title: Knihovnu máte vždy po ruce
     Description: Pomocí navigace přejdete k odběrům, playlistům, historii a dalším částem.
@@ -1843,15 +1843,15 @@ Channel:
   All Results: Vše
   Posts:
     Original post unavailable: "Původní příspěvek není k dispozici"
-    Members-only video hidden by OpenTubeX: "OpenTubeX skryl video pouze pro členy"
-    Video hidden by OpenTubeX because of its title: "OpenTubeX skryl video, protože jeho název obsahuje skrytý text"
+    Members-only video hidden by Malik-Tube: "Malik-Tube skryl video pouze pro členy"
+    Video hidden by Malik-Tube because of its title: "Malik-Tube skryl video, protože jeho název obsahuje skrytý text"
     Correct: "Správně"
     Incorrect: "Špatně"
   Show refresh errors: "Zobrazovat chyby obnovení"
 Video:
   Play in Background: "Přehrát na pozadí"
   Info panel source: 'Zdroj: {source}'
-  External DRM Protected: "Videa chráněná DRM nelze v aplikaci OpenTubeX přehrávat, protože vyžadují proprietární komponenty s uzavřeným zdrojovým kódem."
+  External DRM Protected: "Videa chráněná DRM nelze v aplikaci Malik-Tube přehrávat, protože vyžadují proprietární komponenty s uzavřeným zdrojovým kódem."
   Invalid Media URL: "Neplatná adresa URL média"
   Mark As Fully Watched: Označit jako zcela zhlédnuté
   AI-generated video summary: "Shrnutí videa vytvořené AI"
@@ -2449,7 +2449,7 @@ Tooltips:
     Rate Videos: "Zobrazuje u videí a příspěvků tlačítka Líbí se a Nelíbí se. Aby se zobrazilo vaše hodnocení, každé otevřené video se vyhledá na YouTube s vaším účtem, takže YouTube zjistí, která videa otevíráte, i když se nepřidají do historie sledování. Hodnocení příspěvků se nevyhledává, takže se zobrazí jen to, které zadáte zde."
   General Settings:
     Invidious Instance Credentials: 'Potřeba jen tehdy, když instance vyžaduje uživatelské jméno a heslo. Ukládají se jen v tomto zařízení a posílají se jen této instanci.'
-    Reply Notifications: "OpenTubeX kontroluje, zda na komentáře, které sledujete, přibyly nové odpovědi. Také vás upozorní, když autor dá srdíčko některému z vašich komentářů. Komentář zůstává sledovaný, dokud neuplyne 30 dní bez nových odpovědí, srdíček nebo jeho otevření. Sledovat lze najednou nejvýše 50 komentářů, takže když začnete sledovat další, přestanou se sledovat ty, které byly nejdéle neaktivní. Libovolný komentář můžete sledovat pomocí tlačítka se zvonečkem vedle něj."
+    Reply Notifications: "Malik-Tube kontroluje, zda na komentáře, které sledujete, přibyly nové odpovědi. Také vás upozorní, když autor dá srdíčko některému z vašich komentářů. Komentář zůstává sledovaný, dokud neuplyne 30 dní bez nových odpovědí, srdíček nebo jeho otevření. Sledovat lze najednou nejvýše 50 komentářů, takže když začnete sledovat další, přestanou se sledovat ty, které byly nejdéle neaktivní. Libovolný komentář můžete sledovat pomocí tlačítka se zvonečkem vedle něj."
     Built-in Streams: |
       Automatický režim přehrává většinu videí přes klienta visionOS od YouTube, který začíná rychleji a podporuje automatickou kvalitu. Živé přenosy a videa, která nedokáže přehrát, používají SABR.
       Pouze SABR vždy používá webového klienta YouTube, který začíná pomaleji a nemá automatickou kvalitu.
@@ -2461,13 +2461,13 @@ Tooltips:
       VP9: rovnováha mezi efektivitou a kompatibilitou, obvykle dostupný až do nejvyššího rozlišení.
       H.264: nejsnáze dekódovatelný téměř na jakémkoli zařízení, ale spotřebuje více dat a obvykle končí u 1080p.
       Změny se projeví u dalšího videa. Pokud preferovaný kodek není dostupný, použije se jiný.
-    Always Use Backup Media Server: "Streamuje videa ze záložního serveru, který uvádí YouTube, místo přiděleného, například když je mezipaměť vašeho poskytovatele internetu často pomalá. Jinak OpenTubeX přepne jen tehdy, když přidělený server neodpovídá."
+    Always Use Backup Media Server: "Streamuje videa ze záložního serveru, který uvádí YouTube, místo přiděleného, například když je mezipaměť vašeho poskytovatele internetu často pomalá. Jinak Malik-Tube přepne jen tehdy, když přidělený server neodpovídá."
     Automatically switch stream extraction methods: "Vyzkoušet yt-dlp, pokud selže vestavěné přehrávání, nebo vestavěné přehrávání, pokud selže yt-dlp."
     Enable Tabs: "Aktuální stránka zůstane otevřená. Ostatní karty se uchovají do restartu aplikace; znovu karty povolte, chcete-li je obnovit."
     Data Saver Thumbnails: "Používat náhledy s nižším rozlišením pro snížení spotřeby dat."
     Use AI Translation Completions: Doplňuje mezery v lidských překladech textem vytvořeným umělou inteligencí. Lidské překlady mají vždy přednost.
     Stream Extraction Method: |
-      Zvolte, jak má OpenTubeX získávat streamy videí. Pokud vyberete yt-dlp, musí být tento nástroj dostupný.
+      Zvolte, jak má Malik-Tube získávat streamy videí. Pokud vyberete yt-dlp, musí být tento nástroj dostupný.
       Při použití yt-dlp může spuštění videa trvat déle.
     Avoid translation: |
       Vypne automatický překlad názvu, popisu a kapitol videa na YouTube.
@@ -2476,18 +2476,18 @@ Tooltips:
       snížit spolehlivost aplikace.
     Show Thumbnail Previews: Při najetí ukazatelem na miniaturu videa zobrazí animovaný náhled.
     Startup Behavior: |
-      Zvolte, co má OpenTubeX udělat při spuštění.
+      Zvolte, co má Malik-Tube udělat při spuštění.
       Načíst všechny karty okamžitě obnoví všechny uložené karty, ale videa na kartách na pozadí se automaticky nespustí.
-      Načíst dříve načtené karty znovu načte karty, které byly načtené při ukončení aplikace OpenTubeX, a ostatní ponechá uvolněné.
+      Načíst dříve načtené karty znovu načte karty, které byly načtené při ukončení aplikace Malik-Tube, a ostatní ponechá uvolněné.
       Načíst naposledy aktivní kartu obnoví předchozí relaci. Ostatní karty otevře, ale ponechá je uvolněné. Načtou se po kliknutí.
       Začít s prázdnou relací přeskočí uložené karty a otevře nové okno.
-    Remember Tab Navigation History: Historie procházení zpět a vpřed se pro každou kartu uloží a obnoví při příštím spuštění aplikace OpenTubeX.
-    Yattee Server: Instance yattee-server, ze které OpenTubeX načítá videa, kanály, playlisty a výsledky vyhledávání. Uživatelské jméno a heslo se ukládají pouze v tomto zařízení.
+    Remember Tab Navigation History: Historie procházení zpět a vpřed se pro každou kartu uloží a obnoví při příštím spuštění aplikace Malik-Tube.
+    Yattee Server: Instance yattee-server, ze které Malik-Tube načítá videa, kanály, playlisty a výsledky vyhledávání. Uživatelské jméno a heslo se ukládají pouze v tomto zařízení.
     Proxy Videos Through Yattee Server: Přenáší video a zvukové streamy přes server. Nechte tuto možnost zapnutou, pokud server nesdílí vaše internetové připojení, protože YouTube poskytuje streamy jen na adresu, která si je vyžádala. Náhledy se vždy načítají přímo z YouTube.
-    Notifications: Vyberte, jak vás OpenTubeX upozorňuje na živé přenosy, nová videa a automatická stahování. S volbou Systém a v aplikaci se oznámení zobrazují v OpenTubeX, když ho používáte, jinak jako systémová oznámení, a zvonek je uchovává. Vypnuto skryje i možnosti oznámení.
+    Notifications: Vyberte, jak vás Malik-Tube upozorňuje na živé přenosy, nová videa a automatická stahování. S volbou Systém a v aplikaci se oznámení zobrazují v Malik-Tube, když ho používáte, jinak jako systémová oznámení, a zvonek je uchovává. Vypnuto skryje i možnosti oznámení.
     Ignore System Haptics Setting: Vibrovat při dlouhém stisknutí a gestech, i když je v nastavení Androidu vypnutá odezva při dotyku.
   Proxy Settings:
-    IP Block Recovery Script Path: Cesta k souboru skriptu, který se spustí při zjištění blokování IP adresy. OpenTubeX počká na jeho dokončení a poté znovu načte video. Pokud je povolen záložní poskytovatel, skript se spustí až po jeho selhání.
+    IP Block Recovery Script Path: Cesta k souboru skriptu, který se spustí při zjištění blokování IP adresy. Malik-Tube počká na jeho dokončení a poté znovu načte video. Pokud je povolen záložní poskytovatel, skript se spustí až po jeho selhání.
   Player Settings:
     Rewind on Resume: "Při obnovení pozastaveného videa se vrátí o tolik sekund zpět, abyste znovu viděli poslední okamžiky. Nastavením na 0 funkci vypnete."
     Minimum Pause Before Rewinding: "Přetočí zpět, jen pokud bylo video pozastaveno alespoň takto dlouho. Nastavením na 0 se přetočí po každé pauze."
@@ -2527,17 +2527,17 @@ Tooltips:
     Concurrent Downloads: Maximální počet úloh yt-dlp, které mohou běžet současně.
     Bandwidth Limit: Omezí celkovou přenosovou rychlost fronty rozdělením limitu mezi souběžné úlohy. Hodnota 0 znamená bez omezení.
   External Software Settings:
-    yt-dlp Source: OpenTubeX může použít nástroj yt-dlp nainstalovaný v systému nebo stáhnout a spravovat vlastní kopii uloženou ve složce uživatelských dat.
-    yt-dlp Channel: Vyberte kanál vydání yt-dlp, který má OpenTubeX stahovat a spravovat. Pro většinu uživatelů se doporučuje stabilní kanál.
-    FFmpeg Source: OpenTubeX může použít nástroje FFmpeg a FFprobe nainstalované v systému nebo stáhnout a spravovat vlastní statická sestavení uložená ve složce uživatelských dat.
+    yt-dlp Source: Malik-Tube může použít nástroj yt-dlp nainstalovaný v systému nebo stáhnout a spravovat vlastní kopii uloženou ve složce uživatelských dat.
+    yt-dlp Channel: Vyberte kanál vydání yt-dlp, který má Malik-Tube stahovat a spravovat. Pro většinu uživatelů se doporučuje stabilní kanál.
+    FFmpeg Source: Malik-Tube může použít nástroje FFmpeg a FFprobe nainstalované v systému nebo stáhnout a spravovat vlastní statická sestavení uložená ve složce uživatelských dat.
     Managed Tool Updates: Zvolte, zda se mají spravované nástroje aktualizovat automaticky, zda se má aplikace před aktualizací zeptat nebo zda se mají aktualizovat pouze ručními tlačítky. Chybějící nástroje se v případě potřeby stáhnou vždy.
-    yt-dlp Executable Path: OpenTubeX ve výchozím nastavení předpokládá, že nástroj yt-dlp lze najít pomocí proměnné prostředí PATH. V případě potřeby zde můžete nastavit vlastní cestu.
+    yt-dlp Executable Path: Malik-Tube ve výchozím nastavení předpokládá, že nástroj yt-dlp lze najít pomocí proměnné prostředí PATH. V případě potřeby zde můžete nastavit vlastní cestu.
     Cookie Source: Zvolte, zda má yt-dlp pro ověřené přehrávání číst soubor cookies ve formátu Netscape, nebo cookies z nainstalovaného prohlížeče.
     Cookie File: Vyberte soubor cookies ve formátu Netscape pro ověřené přehrávání.
-    Browser for Cookies: Podpora prohlížečů se načítá z vybraného spustitelného souboru yt-dlp. Při požadavku na ověřené přehrávání OpenTubeX požádá yt-dlp o načtení tohoto prohlížeče.
+    Browser for Cookies: Podpora prohlížečů se načítá z vybraného spustitelného souboru yt-dlp. Při požadavku na ověřené přehrávání Malik-Tube požádá yt-dlp o načtení tohoto prohlížeče.
     Browser Profile: Volitelný název nebo složka profilu prohlížeče. Chcete-li použít naposledy otevřený profil, ponechte pole prázdné.
     Use Cookies For: Vyberte, k čemu yt-dlp používá nastavené cookies. Přehrávání je používá vždy, když yt-dlp získává streamy, aniž by se způsob získávání streamu přepnul na yt-dlp. Pokud je vybrán yt-dlp, mohou být dostupné formáty pouze pro účty, včetně vyšší přenosové rychlosti YouTube Premium, pokud k ní má účet přístup. Titulky zahrnují i automatické překlady.
-    FFmpeg Executable Path: FFmpeg je nutný ke slučování samostatných streamů obrazu a zvuku a k převodu zvuku. OpenTubeX ve výchozím nastavení předpokládá, že nástroj FFmpeg lze najít pomocí proměnné prostředí PATH. V případě potřeby zde můžete nastavit vlastní cestu.
+    FFmpeg Executable Path: FFmpeg je nutný ke slučování samostatných streamů obrazu a zvuku a k převodu zvuku. Malik-Tube ve výchozím nastavení předpokládá, že nástroj FFmpeg lze najít pomocí proměnné prostředí PATH. V případě potřeby zde můžete nastavit vlastní cestu.
   Distraction Free Settings:
     Hide Watched in Search and Recommendations: "Skryje zhlédnutá videa z výsledků vyhledávání, z části Další na stránce přehrávání a z doporučení YouTube na domovské stránce. Automatické přehrávání je také přeskočí."
     Hide Playlist Stats: Skryje počet videí, počet zhlédnutí, datum poslední aktualizace a celkovou délku na stránkách playlistů.
@@ -2553,20 +2553,20 @@ Tooltips:
     Blocked Items: Skrýt odstraní videa, playlisty a kanály, které odpovídají seznamům níže. Rozmazat je zobrazí rozmazané, dokud je neodkryjete. Zobrazit seznamy ignoruje.
   Subscription Settings:
     Refresh These Feeds Together: "Když obnovíte jeden ze zaškrtnutých kanálů, ostatní zaškrtnuté kanály se obnoví hned po něm. Automatické obnovování se dál řídí vlastním intervalem každého kanálu."
-    Fetch Feed on Startup: Pokud je funkce zapnutá, OpenTubeX automaticky načte kanál odběrů při spuštění a při otevření nového okna.
+    Fetch Feed on Startup: Pokud je funkce zapnutá, Malik-Tube automaticky načte kanál odběrů při spuštění a při otevření nového okna.
     Show New Content Feed: Zobrazí kartu Nové s položkami kanálu odběrů, které při předchozím načtení nebyly dostupné.
     Enable RSS Feeds: Zobrazí na stránce Odběry kartu RSS s položkami kanálů RSS nebo Atom, abyste mohli sledovat tvůrce z jiných platforem. Její položky se otevírají pomocí yt-dlp.
     Show New Content Indicators: Vedle položek kanálu odběrů, které při předchozím načtení nebyly dostupné, zobrazí malou tečku.
     Show Scheduled Live Streams / Premieres First: Ponechá nadcházející živé přenosy a premiéry v horní části kanálu odběrů. Pokud je funkce vypnutá, zůstanou až do zahájení na pozici podle data oznámení. Po vypnutí jednou obnovte kanál odběrů, aby se načetla data oznámení stávajících naplánovaných položek.
-    Auto Refresh Interval: "Určuje, jak často OpenTubeX automaticky obnovuje kanál odběrů, když je aplikace otevřená. V Androidu nenulový interval obnovuje kanál také tehdy, když je aplikace zavřená."
-    Refresh Subscriptions While App Is Closed: "Aktualizuje kanály podle zvoleného nastavení. Na počítači zůstává OpenTubeX v oznamovací oblasti až do ukončení. Android určuje čas aktualizací na pozadí."
-    Notify About New Uploads: Zobrazuje na tomto zařízení systémová oznámení pro kanály, u kterých jste v nastavení odběru zapnuli oznámení. OpenTubeX kontroluje nový obsah při obnovení odběrů, proto zvolte interval automatického obnovení. Chcete-li dostávat oznámení i při zavřené aplikaci, zapněte také obnovování při zavřené aplikaci.
-    RSS Feeds Auto Refresh Interval: Jak často OpenTubeX automaticky obnovuje vaše RSS kanály, když je aplikace otevřená.
+    Auto Refresh Interval: "Určuje, jak často Malik-Tube automaticky obnovuje kanál odběrů, když je aplikace otevřená. V Androidu nenulový interval obnovuje kanál také tehdy, když je aplikace zavřená."
+    Refresh Subscriptions While App Is Closed: "Aktualizuje kanály podle zvoleného nastavení. Na počítači zůstává Malik-Tube v oznamovací oblasti až do ukončení. Android určuje čas aktualizací na pozadí."
+    Notify About New Uploads: Zobrazuje na tomto zařízení systémová oznámení pro kanály, u kterých jste v nastavení odběru zapnuli oznámení. Malik-Tube kontroluje nový obsah při obnovení odběrů, proto zvolte interval automatického obnovení. Chcete-li dostávat oznámení i při zavřené aplikaci, zapněte také obnovování při zavřené aplikaci.
+    RSS Feeds Auto Refresh Interval: Jak často Malik-Tube automaticky obnovuje vaše RSS kanály, když je aplikace otevřená.
     Faster Subscription Refresh: "Nejprve zkontroluje RSS kanál každého kanálu a videa, Shorts a živé přenosy načte jen z kanálů s novými nahranými videi. Automatická obnovení navíc přeskočí kanály načtené v posledních 10 minutách. U kanálů bez nových videí se počty zhlédnutí, odstraněná videa a změněné názvy aktualizují jen jednou za několik hodin a nová videa se mohou objevit později, když RSS kanál zaostává. Není k dispozici s Invidious API."
     Show Collaborations From Other Channels: "Zobrazuje také videa, která odebírané kanály natočily společně s jiným kanálem, jenž je nahrál. YouTube je uvádí pouze na kartě Domů daného kanálu, takže aktualizace videí zkontroluje nejvýše několik kanálů a nové se mohou objevit až za den nebo později. Najdou se jen nejnovější spolupráce, které se tam zobrazují, některé kanály žádné nezobrazují a jejich data zveřejnění jsou přibližná. Není k dispozici s rozhraním Invidious API."
-    Platforms Auto Refresh Interval: Jak často OpenTubeX automaticky obnovuje kanály, které sledujete na jiných platformách, když je aplikace otevřená.
+    Platforms Auto Refresh Interval: Jak často Malik-Tube automaticky obnovuje kanály, které sledujete na jiných platformách, když je aplikace otevřená.
     Enable Twitch Page: Umožní otevřít stránku Twitch z navigace a z palety příkazů. Najdete na ní oblíbené kategorie a kanály živě a můžete na Twitchi vyhledávat.
-    Twitch Notify When Live: Upozorní vás, když některý z vašich sledovaných kanálů na Twitchi začne vysílat. OpenTubeX kontroluje každých několik minut, když je otevřený, a také když je zavřený, pokud v tu dobu aktualizuje odběry.
+    Twitch Notify When Live: Upozorní vás, když některý z vašich sledovaných kanálů na Twitchi začne vysílat. Malik-Tube kontroluje každých několik minut, když je otevřený, a také když je zavřený, pokud v tu dobu aktualizuje odběry.
   Theme Settings:
     Toggle Playback With Tab Icon: Kliknutím na ikonu karty s přehrávaným nebo pozastaveným videem jej pozastavíte nebo obnovíte, aniž byste na tuto kartu přepnuli.
     Only Show Important Notifications: Skryje oznámení v aplikaci, která pouze potvrzují akci nebo hlásí stav, včetně těch s možností Zpět. Chyby, varování, nastavená připomenutí a oznámení vyžadující rozhodnutí, například výzvy k aktualizaci, se zobrazují i nadále. Průběh operací na pozadí, například obnovování odběrů, se místo oznámení zobrazuje v globálním ukazateli průběhu. Systémová oznámení nejsou ovlivněna.
@@ -2816,12 +2816,12 @@ App Icon:
   Title: "Ikona aplikace"
   Error: "Ikonu aplikace se nepodařilo načíst nebo změnit"
   Running Only Hint: "Platí pro otevřená okna. Dok, panel nebo spouštěč mohou dál zobrazovat původní ikonu."
-  Windows Hint: "Změní také zástupce OpenTubeX. Ikony připnuté na hlavním panelu se aktualizují po odhlášení nebo restartu Windows."
+  Windows Hint: "Změní také zástupce Malik-Tube. Ikony připnuté na hlavním panelu se aktualizují po odhlášení nebo restartu Windows."
 
 App Lock:
   Title: "Zámek aplikace"
   Enable: "Vyžadovat zámek obrazovky"
-  Enable Tooltip: "Při návratu do OpenTubeX požádá o otisk prstu, obličej, PIN, gesto nebo heslo. V Androidu 13 a novějším se také v přehledu nedávných aplikací nezobrazuje náhled aplikace."
+  Enable Tooltip: "Při návratu do Malik-Tube požádá o otisk prstu, obličej, PIN, gesto nebo heslo. V Androidu 13 a novějším se také v přehledu nedávných aplikací nezobrazuje náhled aplikace."
   Lock After: "Zamknout po"
   Immediately: "Okamžitě"
   1 Minute: "1 minutě"
@@ -2830,9 +2830,9 @@ App Lock:
   1 Hour: "1 hodině"
   Unavailable: "Pokud chcete používat zámek aplikace, nastavte zámek obrazovky v nastavení Androidu."
   Error: "Zámek aplikace se nepodařilo změnit"
-  Locked: "OpenTubeX je zamčený"
+  Locked: "Malik-Tube je zamčený"
   Unlock: "Odemknout"
-  Prompt Title: "Odemknout OpenTubeX"
+  Prompt Title: "Odemknout Malik-Tube"
 
 Tray:
   Hide All Windows: "Skrýt všechna okna"
@@ -2887,11 +2887,11 @@ Search Filters:
 Storage Startup Error:
   Title: "Data aplikace se nepodařilo načíst"
   Message: "Uvolněte místo v zařízení a zkuste to znovu. Synchronizace je pozastavena, dokud se data nenačtou."
-  Web Message: "Pokud je OpenTubeX otevřený v jiné kartě, zavřete ji a zkuste to znovu."
-  Insecure Web Message: "OpenTubeX může ukládat vaše data, jen když je otevřený přes HTTPS nebo na localhost. Otevřete tuto adresu raději přes https://."
+  Web Message: "Pokud je Malik-Tube otevřený v jiné kartě, zavřete ji a zkuste to znovu."
+  Insecure Web Message: "Malik-Tube může ukládat vaše data, jen když je otevřený přes HTTPS nebo na localhost. Otevřete tuto adresu raději přes https://."
   Retry: "Zkusit znovu"
-  In Use Title: "OpenTubeX je otevřený v jiné kartě"
-  In Use Message: "OpenTubeX lze používat vždy jen v jedné kartě. Pokud ho použijete zde, v druhé kartě se zavře."
+  In Use Title: "Malik-Tube je otevřený v jiné kartě"
+  In Use Message: "Malik-Tube lze používat vždy jen v jedné kartě. Pokud ho použijete zde, v druhé kartě se zavře."
   Use Here: "Použít zde"
 Search Bar:
   Use Suggestion: Použít návrh
@@ -2919,12 +2919,12 @@ Installer:
   Create Desktop Shortcut: Vytvořit zástupce na ploše
 Older Version Changes:
   Title: "Změny ze starší verze"
-  Message: "Změny, které jste provedli ve starší verzi OpenTubeX, byly použity ve vaší knihovně."
+  Message: "Změny, které jste provedli ve starší verzi Malik-Tube, byly použity ve vaší knihovně."
   Detail: "Pokud byla položka změněna v obou verzích, byla zachována změna ze starší verze. Záloha vaší předchozí knihovny je ve složce profilu."
 Library Format Changed:
   Title: "Knihovna byla převedena do nového formátu"
   Message: "Vaše knihovna nyní používá nový formát úložiště."
-  Detail: "Starší verze OpenTubeX mohou vaši knihovnu stále otevřít, ale zobrazí ji ve stavu před touto aktualizací. Změny provedené ve starší verzi se přidají, až se vrátíte k této verzi."
+  Detail: "Starší verze Malik-Tube mohou vaši knihovnu stále otevřít, ale zobrazí ji ve stavu před touto aktualizací. Změny provedené ve starší verzi se přidají, až se vrátíte k této verzi."
 Invidious Fallback Warning: "Tento požadavek obchází nastavenou instanci Invidious a připojuje se přímo k YouTube, čímž odhaluje vaši IP adresu."
 Automatically unloaded to free memory: "Automaticky uvolněno z paměti"
 Home Widgets:
@@ -2970,7 +2970,7 @@ Yattee Server:
   Errors:
     Invalid credentials: Server Yattee odmítl uživatelské jméno nebo heslo. Zkontrolujte je v Nastavení → Pokročilé.
     Rate limited: Server Yattee po příliš mnoha neúspěšných pokusech blokuje přihlášení. Zkuste to později.
-    Streams not relayed: Server Yattee nepřenesl streamy tohoto videa. Dokud jsou videa směrována přes server, OpenTubeX se k YouTube nepřipojuje přímo.
+    Streams not relayed: Server Yattee nepřenesl streamy tohoto videa. Dokud jsou videa směrována přes server, Malik-Tube se k YouTube nepřipojuje přímo.
     Not configured: Zadejte URL svého serveru Yattee v Nastavení → Pokročilé.
     HTTPS required: Android dokáže přehrávat videa pouze ze serverů Yattee, které používají HTTPS.
     Streams unavailable: Streamy tohoto videa se nepodařilo načíst ze serveru Yattee. Server zkontrolujete pomocí „Otestovat připojení“ v Nastavení → Pokročilé.

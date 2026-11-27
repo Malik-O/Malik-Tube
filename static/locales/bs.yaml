@@ -231,7 +231,7 @@ Settings:
       Blur: Zamućenje
     Region for Trending: 'Regija za trendove'
         #! List countries
-    Open Deep Links In New Window: Otvori URL-ove proslijeđene OpenTubeX-u u novom prozoru
+    Open Deep Links In New Window: Otvori URL-ove proslijeđene Malik-Tube-u u novom prozoru
     Minimize to system tray: Minimiziraj u sistemsku traku
     Auto Load Next Page:
       Label: Automatsko učitavanje sljedeće stranice
@@ -256,7 +256,7 @@ Settings:
     Disable Smooth Scrolling: Onemogući glatko skrolovanje
     UI Scale: UI Skala
     Hide Side Bar Labels: Sakrij oznake bočne trake
-    Hide OpenTubeX Header Logo: Sakrij logotip zaglavlja OpenTubeX-a
+    Hide Malik-Tube Header Logo: Sakrij logotip zaglavlja Malik-Tube-a
     Base Theme:
       Base Theme: Osnovna tema
       Black: Crno
@@ -519,7 +519,7 @@ Settings:
     Playlist File: Datoteka popisa za reprodukciju
     Search history file: Datoteka historije pretraživanja
     Export Subscriptions: Izvoz pretplata
-    Export OpenTubeX: Izvoz OpenTubeX-a
+    Export Malik-Tube: Izvoz Malik-Tube-a
     Export YouTube: Izvoz s YouTubea
     Export NewPipe: Izvoz NewPipe
     Import History: Historija uvoza

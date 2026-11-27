@@ -35,8 +35,8 @@ App Menu:
 Close Confirmation:
   Background Sync Warning: Kuitaat a vo paouez gant hizivaat an enskrivadurioù en drekleur.
   Hide Window: Kuzhat ar prenestr
-  Title: "Kuitaat OpenTubeX?"
-  Message: "Ha sur oc'h e faot deoc'h kuitaat OpenTubeX?"
+  Title: "Kuitaat Malik-Tube?"
+  Message: "Ha sur oc'h e faot deoc'h kuitaat Malik-Tube?"
   Quit: "Kuitaat"
   Never Ask Again: "Na c'houlenn ken"
 Close Window Confirmation:
@@ -224,7 +224,7 @@ Subscriptions:
     Invalid Feed URL: Enankit ur chomlec'h web a grog gant http:// pe https://.
     Feed Already Followed: Heuliañ a rit ar gwazh-mañ dija.
     Feed Could Not Be Loaded: N'eus ket bet gallet kargañ ar gwazh. Gwiriit e kas ar chomlec'h d'ur gwazh RSS pe Atom.
-    Feed Requires Browser Check: Ul gwiriadur merdeer a c’houlenn al lec’hienn-mañ ha n’hall ket OpenTubeX e seveniñ. Klaskit ur chomlec’h all pe un istañs RSSHub all evit al lanvad-mañ.
+    Feed Requires Browser Check: Ul gwiriadur merdeer a c’houlenn al lec’hienn-mañ ha n’hall ket Malik-Tube e seveniñ. Klaskit ur chomlec’h all pe un istañs RSSHub all evit al lanvad-mañ.
     Refresh Errors: N'eus ket bet gallet adkargañ {count} gwazh. | N'eus ket bet gallet adkargañ {count} wazh. | N'eus ket bet gallet adkargañ {count} gwazh. | N'eus ket bet gallet adkargañ {count} a wazhioù. | N'eus ket bet gallet adkargañ {count} gwazh.
     Description: Ouzhpennit ur gwazh RSS pe Atom evit heuliañ krouerien war savennoù all. An istañsoù {rssHub} a bourchas gwazhioù evit kalz lec'hiennoù, evel Twitch.
     Empty Items: N'eus elfenn ebet en ho kwazhioù evit poent.
@@ -392,8 +392,8 @@ Settings:
   YouTube Account Settings:
     Watch Posted Comments: "Heuliañ ar respontoù d'an evezhiadennoù a embannan"
     YouTube Account Settings: "Kont YouTube"
-    Unofficial App Warning: "OpenTubeX n'eo ket un arload ofisiel YouTube. Pa gennaskit e vez liammet ar pezh a rit amañ ouzh ho kont Google, ha Google a c'hall bevenniñ pe stankañ ar c'hontoù a implij arloadoù n'int ket ofisiel. Na gennaskit nemet gant ur gont a c'hallit koll hep keuz."
-    Sign In Explanation: "OpenTubeX a gennask evel un arload skinwel: aprouiñ a rit anezhañ war lec'hienn Google, ha ne wel morse OpenTubeX ho ker-tremen. Ar c'hennaskañ a chom war an trobarzhell-mañ ha n'eo ket goubredet nag enrollet en un enrolladenn gwarez."
+    Unofficial App Warning: "Malik-Tube n'eo ket un arload ofisiel YouTube. Pa gennaskit e vez liammet ar pezh a rit amañ ouzh ho kont Google, ha Google a c'hall bevenniñ pe stankañ ar c'hontoù a implij arloadoù n'int ket ofisiel. Na gennaskit nemet gant ur gont a c'hallit koll hep keuz."
+    Sign In Explanation: "Malik-Tube a gennask evel un arload skinwel: aprouiñ a rit anezhañ war lec'hienn Google, ha ne wel morse Malik-Tube ho ker-tremen. Ar c'hennaskañ a chom war an trobarzhell-mañ ha n'eo ket goubredet nag enrollet en un enrolladenn gwarez."
     Sign In: "Kennaskañ"
     Sign In Anyway: "Kennaskañ memes tra"
     Sign Out: "Digennaskañ"
@@ -436,7 +436,7 @@ Settings:
     Sync Failed: "N'haller ket goubredañ gant YouTube: {error}"
   Diagnostics:
     Diagnostics: Diagnoz
-    Description: E-pad ma vez gweredekaet an deizlevr diagnoz, OpenTubeX a vir ar c'hemennadennoù deizlevr nevez er memor evit ma c'hallfec'h o stagañ ouzh danevelloù fazioù. Biskoazh ne enrollo na ne gaso anezho e-unan, ha diweredekaat an deizlevr a ziverk anezho. An danevelloù n'int ket enno toupinoù, jedouerioù, chomlec'hioù IP na arventennoù URL, met gallout a reont kaout IDoù ar videoioù ho peus lennet, setu gwiriit an danevell a-raok he rannañ.
+    Description: E-pad ma vez gweredekaet an deizlevr diagnoz, Malik-Tube a vir ar c'hemennadennoù deizlevr nevez er memor evit ma c'hallfec'h o stagañ ouzh danevelloù fazioù. Biskoazh ne enrollo na ne gaso anezho e-unan, ha diweredekaat an deizlevr a ziverk anezho. An danevelloù n'int ket enno toupinoù, jedouerioù, chomlec'hioù IP na arventennoù URL, met gallout a reont kaout IDoù ar videoioù ho peus lennet, setu gwiriit an danevell a-raok he rannañ.
     Enable Logging: Gweredekaat an deizlevr diagnoz
     Copy Report: Eilañ an danevell
     Save Report: Enrollañ an danevell
@@ -581,7 +581,7 @@ Settings:
       Built-in: "Enframmat"
     Confirm Before: "Kadarnaat a-raok…"
     Confirmation Options:
-      Closing App: "Kuitaat OpenTubeX"
+      Closing App: "Kuitaat Malik-Tube"
       Closing Window: "Serriñ ur prenestr gant meur a ivinell"
       Closing Tabs: "Serriñ meur a ivinell"
       Loading Tabs: "Kargañ meur a ivinell"
@@ -649,7 +649,7 @@ Settings:
       Auto: Emgefreek
     Preferred API Backend:
       Yattee Server: Servijer Yattee
-      Local API Extension Required: An arload web ne c’hall implijout an API lec’hel nemet gant astenn ar merdeer OpenTubeX Local API.
+      Local API Extension Required: An arload web ne c’hall implijout an API lec’hel nemet gant astenn ar merdeer Malik-Tube Local API.
       Install Local API Extension: Staliañ an astenn
     Yattee Server:
       Server URL: URL ar servijer Yattee
@@ -835,7 +835,7 @@ Settings:
       Save and Apply: "Enrollañ hag arloañ"
       Discard Changes: "Nullañ ar c'hemmoù"
       Reset Colors: "Adlakaat livioù an neuz diazez"
-      Theme File: "Restr neuz OpenTubeX"
+      Theme File: "Restr neuz Malik-Tube"
       Theme Saved: "Enrollet hag arloet eo bet an neuz personelaet"
       Theme Imported: "Enporzhiet eo bet an neuz en aozer"
       Theme Exported: "Ezporzhiet eo bet an neuz"
@@ -1136,7 +1136,7 @@ Settings:
     Managed Tools Update Started Template: "Kavet ez eus bet un hizivadenn evit {tools}. O pellgargañ…"
     Managed Tools Update Finished Template: "Echu eo hizivaat {tools}"
     Managed Tools Update Available Template: "Un hizivadenn zo hegerz evit {tools}."
-    Managed Tools Update Source Notice: "OpenTubeX a bellgarg anezhañ war-eeun diwar GitHub, setu ne vez ket gwiriet gant F-Droid hag ar stalioù arloadoù all."
+    Managed Tools Update Source Notice: "Malik-Tube a bellgarg anezhañ war-eeun diwar GitHub, setu ne vez ket gwiriet gant F-Droid hag ar stalioù arloadoù all."
     Update Managed Tools: "Hizivaat"
     Managed Tools Download Error Template: "N'eus ket bet gallet pellgargañ an ostilhoù meret: {errors}"
     Download Folder: "Teuliad pellgargañ"
@@ -1182,10 +1182,10 @@ Settings:
     yt-dlp Channel: "Kanol yt-dlp"
     Sources:
       System: "Reizhiad (PATH pe hent personelaet)"
-      Managed: "Meret gant OpenTubeX"
+      Managed: "Meret gant Malik-Tube"
     Detected Version Template: "Stumm yt-dlp dinoet: {version}"
     Managed Not Downloaded: "N'eo ket bet pellgarget yt-dlp c'hoazh. Klikit war ar bouton amañ dindan evit e bellgargañ."
-    System yt-dlp Missing Warning: "N'eo ket bet kavet yt-dlp war ho reizhiad. Staliit anezhañ, lakait un hent personelaet amañ dindan pe dibabit «Meret gant OpenTubeX» evel tarzh."
+    System yt-dlp Missing Warning: "N'eo ket bet kavet yt-dlp war ho reizhiad. Staliit anezhañ, lakait un hent personelaet amañ dindan pe dibabit «Meret gant Malik-Tube» evel tarzh."
     Download yt-dlp: "Pellgargañ yt-dlp"
     Update yt-dlp: "Hizivaat yt-dlp"
     Checking yt-dlp: "O wiriañ yt-dlp…"
@@ -1196,14 +1196,14 @@ Settings:
     Detected FFmpeg Version Template: "Stumm FFmpeg dinoet: {version}"
     Detected FFmpeg and FFprobe Version Template: "Stumm FFmpeg/FFprobe dinoet: {version}"
     FFmpeg Managed Not Downloaded: "N'eo ket bet pellgarget FFmpeg c'hoazh. Klikit war ar bouton amañ dindan evit e bellgargañ."
-    System FFmpeg Missing Warning: "N'eo ket bet kavet FFmpeg war ho reizhiad. Rekis eo evit kendeuziñ ar video hag ar son hag evit amdreiñ ar son. Staliit anezhañ, lakait un hent personelaet amañ dindan pe dibabit «Meret gant OpenTubeX» evel tarzh."
+    System FFmpeg Missing Warning: "N'eo ket bet kavet FFmpeg war ho reizhiad. Rekis eo evit kendeuziñ ar video hag ar son hag evit amdreiñ ar son. Staliit anezhañ, lakait un hent personelaet amañ dindan pe dibabit «Meret gant Malik-Tube» evel tarzh."
     Download FFmpeg: "Pellgargañ FFmpeg"
     Update FFmpeg: "Hizivaat FFmpeg"
     Checking FFmpeg: "O wiriañ FFmpeg…"
     Downloading FFmpeg: "O pellgargañ FFmpeg…"
     Detected FFprobe Version Template: "Stumm FFprobe dinoet: {version}"
     FFprobe Managed Not Downloaded: "N'eo ket bet pellgarget FFprobe c'hoazh. Klikit war ar bouton amañ dindan evit e bellgargañ gant FFmpeg."
-    System FFprobe Missing Warning: "N'eo ket bet kavet FFprobe war ho reizhiad. Rekis eo evit ensellet ar mediaoù e-pad an eiltretañ. Staliit anezhañ e-kichen FFmpeg pe dibabit «Meret gant OpenTubeX» evel tarzh."
+    System FFprobe Missing Warning: "N'eo ket bet kavet FFprobe war ho reizhiad. Rekis eo evit ensellet ar mediaoù e-pad an eiltretañ. Staliit anezhañ e-kichen FFmpeg pe dibabit «Meret gant Malik-Tube» evel tarzh."
     Checking FFprobe: "O wiriañ FFprobe…"
     Download FFmpeg and FFprobe: "Pellgargañ FFmpeg ha FFprobe"
     Update FFmpeg and FFprobe: "Hizivaat FFmpeg ha FFprobe"
@@ -1243,7 +1243,7 @@ Settings:
       Playback: Lenn
       Downloads: Pellgargadurioù
       Subtitles: Istitloù
-    Restricted Playback Authentication Hint: "Dre ziouer, OpenTubeX ne dremen an toupinoù-mañ da yt-dlp nemet goude ma tibabit «Klask gant an toupinoù kefluniet» war ur video bevennet diouzh an oad pe miret d'an izili."
+    Restricted Playback Authentication Hint: "Dre ziouer, Malik-Tube ne dremen an toupinoù-mañ da yt-dlp nemet goude ma tibabit «Klask gant an toupinoù kefluniet» war ur video bevennet diouzh an oad pe miret d'an izili."
     Restricted Playback Authentication Warning: "Implijout yt-dlp gant ur gont Google a c'hall degas bevennoù padennek pe da viken war ar gont."
   Privacy Settings:
     Internet Connectivity Checks: "Gwiriañ ar genrouedad"
@@ -1292,24 +1292,24 @@ Settings:
     Browser Runtime Data: "Roadennoù erounit ar merdeer"
     Browser Runtime Data Hint: "Estez ha kadaviñ lec'hel Chromium, toupinoù, stad ar prevezded hag ar rouedad, ha restroù sac'hadenn."
     Subscription Feed Cache: "Krubuilh ar c'houmanantoù hag ar gwazhioù"
-    Subscription Feed Cache Description: "Kadaviñ a ra videoioù, videoioù berr (Shorts), skignadoù war-eeun ha pennadoù adtapet ar c'houmanantoù. Adkrouet e vez gant OpenTubeX pa vez adkarget ar gwazh da-heul."
+    Subscription Feed Cache Description: "Kadaviñ a ra videoioù, videoioù berr (Shorts), skignadoù war-eeun ha pennadoù adtapet ar c'houmanantoù. Adkrouet e vez gant Malik-Tube pa vez adkarget ar gwazh da-heul."
     Clear Subscription Feed Cache: "Skarzhañ krubuilh ar c'houmanantoù hag ar gwazhioù"
     Clear Subscription Feed Cache Confirmation: "Skarzhañ krubuilh ar c'houmanantoù hag ar gwazhioù?"
     Subscription Feed Cache Effect: "Gallout a ra gwazhioù ar c'houmanantoù bezañ goullo betek ma vint adkarget. Ne vo ket kemmet ho koumanantoù nag ho profiloù."
     Session Search Cache: "Krubuilh enklask an estez"
     In Memory: "Er vemor"
-    Session Search Cache Description: "{count} enklask zo er grubuilh er vemor evit distreiñ buanoc'h. Dilezet e vez ar grubuilh-mañ pa vez serret OpenTubeX. | {count} enklask zo er grubuilh er vemor evit distreiñ buanoc'h. Dilezet e vez ar grubuilh-mañ pa vez serret OpenTubeX. | {count} enklask zo er grubuilh er vemor evit distreiñ buanoc'h. Dilezet e vez ar grubuilh-mañ pa vez serret OpenTubeX. | {count} enklask zo er grubuilh er vemor evit distreiñ buanoc'h. Dilezet e vez ar grubuilh-mañ pa vez serret OpenTubeX. | {count} enklask zo er grubuilh er vemor evit distreiñ buanoc'h. Dilezet e vez ar grubuilh-mañ pa vez serret OpenTubeX."
+    Session Search Cache Description: "{count} enklask zo er grubuilh er vemor evit distreiñ buanoc'h. Dilezet e vez ar grubuilh-mañ pa vez serret Malik-Tube. | {count} enklask zo er grubuilh er vemor evit distreiñ buanoc'h. Dilezet e vez ar grubuilh-mañ pa vez serret Malik-Tube. | {count} enklask zo er grubuilh er vemor evit distreiñ buanoc'h. Dilezet e vez ar grubuilh-mañ pa vez serret Malik-Tube. | {count} enklask zo er grubuilh er vemor evit distreiñ buanoc'h. Dilezet e vez ar grubuilh-mañ pa vez serret Malik-Tube. | {count} enklask zo er grubuilh er vemor evit distreiñ buanoc'h. Dilezet e vez ar grubuilh-mañ pa vez serret Malik-Tube."
     Clear Session Search Cache: "Skarzhañ krubuilh enklask an estez"
     Clear Session Search Cache Confirmation: "Skarzhañ krubuilh enklask an estez?"
     Session Search Cache Effect: "Dilezet e vo pajennoù disoc'hoù ar grubuilh. Ne vo ket kemmet istor an enklaskoù enrollet."
     HTTP Cache: "Krubuilh HTTP"
-    HTTP Cache Description: "Kadaviñ a ra Electron respontoù ar rouedad war ar bladenn evit kargañ azgoulennoù zo hep pellgargañ ar memes roadennoù en-dro. Adkrouiñ a ra OpenTubeX ar grubuilh-mañ pa vez ezhomm."
+    HTTP Cache Description: "Kadaviñ a ra Electron respontoù ar rouedad war ar bladenn evit kargañ azgoulennoù zo hep pellgargañ ar memes roadennoù en-dro. Adkrouiñ a ra Malik-Tube ar grubuilh-mañ pa vez ezhomm."
     Managed By Electron: "Meret gant Electron"
     Clear HTTP Cache: "Skarzhañ ar grubuilh HTTP"
     Clear HTTP Cache Confirmation: "Skarzhañ krubuilh HTTP Electron?"
     HTTP Cache Effect: "Gallout a ra ar skeudennoù ha pourvezioù rouedad all kargañ gorrekoc'h ur wech e-pad ma vez adkrouet ar grubuilh."
     Tab Image Cache: "Skeudennigoù an ivinelloù ha skeudennoù ar chadennoù"
-    Tab Image Cache Description: "Kadaviñ a ra rakwelioù ha skeudennoù ar chadennoù evit an ivinelloù digor hag assavet. Adkrouiñ a ra OpenTubeX anezho pa vez implijet an ivinelloù."
+    Tab Image Cache Description: "Kadaviñ a ra rakwelioù ha skeudennoù ar chadennoù evit an ivinelloù digor hag assavet. Adkrouiñ a ra Malik-Tube anezho pa vez implijet an ivinelloù."
     Clear Tab Image Cache: "Skarzhañ krubuilh skeudennoù an ivinelloù"
     Clear Tab Image Cache Confirmation: "Skarzhañ skeudennigoù an ivinelloù ha skeudennoù ar chadennoù?"
     Tab Image Cache Effect: "Gallout a ra skeudennoù an ivinelloù mont diwar wel berr-ha-berr. Adkrouet e vint pa vo implijet an ivinelloù."
@@ -1337,7 +1337,7 @@ Settings:
     Search History Effect: "Aet e vo kuit an alioù enklask enrollet diwar hoc'h enklaskoù kent. Chom a raio krubuilh an estez vremanel."
     Other User Data: "Roadennoù implijer all"
     Other Profile Files: "Restroù profil all"
-    Other Profile Files Hint: "Eiladennoù-gwarediñ, restroù padennek hag elfennoù profil na anavez ket OpenTubeX c'hoazh."
+    Other Profile Files Hint: "Eiladennoù-gwarediñ, restroù padennek hag elfennoù profil na anavez ket Malik-Tube c'hoazh."
     Subscriptions And Profiles: "Koumanantoù ha profiloù"
     Subscriptions And Profiles Description: "Kadaviñ a ra ar chadennoù koumanantet, anvioù ar profiloù hag izili ar profiloù."
     Subscriptions And Profiles Effect: "Dilamet e vo da viken an holl goumanantoù hag ar profiloù ouzhpenn. Skarzhet e vo ivez roadennoù krubuilh ar gwazhioù."
@@ -1441,7 +1441,7 @@ Settings:
     Settings could not be imported: "N'eus ket bet gallet enporzhiañ an arventennoù"
     Some settings could not be imported: "N'eus ket bet gallet enporzhiañ an holl arventennoù ({failed} diwar {total} c'hwitet)"
     Scheduled backups: "Eiladennoù gwareziñ steuñvet"
-    Scheduled backup description: "Enrollañ eiladennoù ZIP klok pa vez OpenTubeX digor. An eiladennoù manket a vez graet d’ar loc’hañ. An harz a dalvez evit an eiladennoù steuñvet en teuliad-mañ hepken."
+    Scheduled backup description: "Enrollañ eiladennoù ZIP klok pa vez Malik-Tube digor. An eiladennoù manket a vez graet d’ar loc’hañ. An harz a dalvez evit an eiladennoù steuñvet en teuliad-mañ hepken."
     Choose backup folder: "Dibab teuliad ar gwareziñ"
     No backup folder selected: "Teuliad gwareziñ ebet dibabet"
     Enable scheduled backups: "Gweredekaat ar gwareziñ steuñvet"
@@ -1483,10 +1483,10 @@ Settings:
     Profile Directory: "Teuliad ar profil"
     Open Profile Directory: "Digeriñ teuliad ar profil"
     Invalid JSON row, skipping item: "JSON didalvoudek war al linenn {row}; lezet eo an elfenn a-gostez"
-    Import subscriptions formats: "Mentrezhioù skoret: OpenTubeX / FreeTube (.db), YouTube Takeout (.csv, .json, .opml), NewPipe (.json), gwaredadenn LibreTube pe ezporzhadenn FreeTube (.json)"
-    Import history formats: "Mentrezhioù skoret: OpenTubeX / FreeTube (.db), YouTube Takeout (.json), gwaredadenn LibreTube (.json)"
-    Import playlists formats: "Mentrezhioù skoret: OpenTubeX / FreeTube (.db), YouTube Takeout (.csv)"
-    Import search history formats: "Mentrezhioù skoret: OpenTubeX / FreeTube (.db), YouTube Takeout (.json)"
+    Import subscriptions formats: "Mentrezhioù skoret: Malik-Tube / FreeTube (.db), YouTube Takeout (.csv, .json, .opml), NewPipe (.json), gwaredadenn LibreTube pe ezporzhadenn FreeTube (.json)"
+    Import history formats: "Mentrezhioù skoret: Malik-Tube / FreeTube (.db), YouTube Takeout (.json), gwaredadenn LibreTube (.json)"
+    Import playlists formats: "Mentrezhioù skoret: Malik-Tube / FreeTube (.db), YouTube Takeout (.csv)"
+    Import search history formats: "Mentrezhioù skoret: Malik-Tube / FreeTube (.db), YouTube Takeout (.json)"
     Channel playback speeds: "Tizhoù lenn ar chadennoù"
     Import channel playback speeds: "Enporzhiañ tizhoù lenn ar chadennoù"
     Channel playback speeds file: "Restr tizhoù lenn ar chadennoù"
@@ -1576,7 +1576,7 @@ Settings:
     Privacy Policy: "Reolenn brevezded ar servijer-mañ"
     Enhanced Privacy Enabled: "Gweredekaet eo ar prevezded kreñvaet. Roadennoù goubredañ sifret hepken a vez kadavet gant ar servijer."
     Enhanced Privacy Unsupported: "Diwallit: ar servijer-mañ ne skor ket ar prevezded kreñvaet. Gallout a ra e verour gwelet ar roadennoù goubredet."
-    Description: 'Goubredit ar c’houmanantoù, ar profiloù, ar rolloù-lenn, istor ar selladennoù hag an arventennoù skoret gant ur servijer goubredañ OpenTubeX pe LibreTube. Marteze ne skor ket servijerioù LibreTube an holl arc’hwelioù goubredañ.'
+    Description: 'Goubredit ar c’houmanantoù, ar profiloù, ar rolloù-lenn, istor ar selladennoù hag an arventennoù skoret gant ur servijer goubredañ Malik-Tube pe LibreTube. Marteze ne skor ket servijerioù LibreTube an holl arc’hwelioù goubredañ.'
     Server URL: URL ar servijer goubredañ
     Checking Server: "O wiriañ ar servijer goubredañ…"
     Server Unavailable: "N'eus ket bet gallet kennaskañ ouzh ar servijer goubredañ-mañ. Gwiriit an URL ha klaskit en-dro."
@@ -1617,7 +1617,7 @@ Settings:
     Approve Pairing: "Asantiñ ar parañ"
     Try Again: "Klask en-dro"
     Scan Again: "C'hwilerviñ en-dro"
-    Camera Unavailable: "N'eus ket bet gallet da OpenTubeX haeziñ ur c'hamera. Gwiriit an aotre kamera pe lakait ar c'hod parañ gant an dorn."
+    Camera Unavailable: "N'eus ket bet gallet da Malik-Tube haeziñ ur c'hamera. Gwiriit an aotre kamera pe lakait ar c'hod parañ gant an dorn."
     Pairing Unsupported: "Ar servijer goubredañ-mañ ne skor ket parañ diogel an trevnadoù."
     Pairing Failed: "C'hwitet eo parañ an trevnad. Klaskit en-dro gant ur c'hod nevez."
     Pairing Request Changed: "Kemmet pe diamzeret eo an azgoulenn parañ, pe implijet eo bet dija. Krouit ur c'hod nevez."
@@ -1639,7 +1639,7 @@ Settings:
     Disconnect: "Digennaskañ"
     Delete Account: "Dilemel ar gont goubredañ"
     Delete Account Confirmation: "Dilemel ar gont goubredañ?"
-    Delete Account Warning: "Dilemel a ra da viken ho kont goubredañ hag an holl roadennoù kadavet war ar servijer-mañ. Ne vo ket dilamet roadennoù lec'hel OpenTubeX."
+    Delete Account Warning: "Dilemel a ra da viken ho kont goubredañ hag an holl roadennoù kadavet war ar servijer-mañ. Ne vo ket dilamet roadennoù lec'hel Malik-Tube."
     Confirm Delete Account: "Dilemel ar gont"
     Password Required: "Rekis eo ar ger-tremen"
     Account Deleted: "Dilamet eo bet ar gont goubredañ"
@@ -1681,7 +1681,7 @@ Settings:
     Server Update Required: "Hizivait ar servijer-mañ evit ma vo skoret ar c’henamzeriañ sifret en amzer wir."
     Log In with Provider: 'Kevreañ gant {provider}'
     Log In with Single Sign-On: 'Kevreañ gant an anaouadur unel'
-    Continue in Browser: 'Kendalc''hit en ho merdeer. OpenTubeX a gendalc''ho pa vo echu ganeoc''h.'
+    Continue in Browser: 'Kendalc''hit en ho merdeer. Malik-Tube a gendalc''ho pa vo echu ganeoc''h.'
     Connected with Single Sign-On: 'Kevreet gant an anaouadur unel'
     Delete Single Sign-On Account Hint: 'Digoret e vo ho merdeer evit ma kadarnafec''h an dilemel gant ho pourchaser kevreañ.'
   Proxy Settings:
@@ -1745,7 +1745,7 @@ Tutorial:
   Finish: "Echuiñ"
   Done: Graet
   Welcome:
-    Title: "Degemer mat e OpenTubeX"
+    Title: "Degemer mat e Malik-Tube"
     Description: Kregit a-nevez, pe degasit ho koumanantoù, ho roll istor hag ho rolloù-videoioù eus un arload all pe eus un eilenn gwarez.
     Start Fresh: Kregiñ a-nevez
     Import Data: "Enporzhiañ roadennoù"
@@ -1754,7 +1754,7 @@ Tutorial:
     Description: Dibabit ho tem, ho pajenn degemer hag ho rannvro. Gallout a rit cheñch an dra-se ha kalz muioc'h en arventennoù forzh pegoulz.
   Playback:
     Title: Lenn ha prevezded
-    Description: Dibabit penaos e vez lennet ar videoioù, hag-eñ e talc'h OpenTubeX soñj eus ar pezh a sellit outañ, ha peseurt askouezhioù ar gumuniezh a implij.
+    Description: Dibabit penaos e vez lennet ar videoioù, hag-eñ e talc'h Malik-Tube soñj eus ar pezh a sellit outañ, ha peseurt askouezhioù ar gumuniezh a implij.
   Navigation:
     Title: "Ho levraoueg zo atav tost"
     Description: "Implijit ar merdeiñ evit mont d'ar c'houmanantoù, d'ar rolloù-videoioù, d'an istor ha d'ar peurrest."
@@ -1845,15 +1845,15 @@ Channel:
   All Results: "Pep tra"
   Posts:
     Original post unavailable: "N'eo ket hegerz an embann orin"
-    Members-only video hidden by OpenTubeX: "Video evit an izili hepken kuzhet gant OpenTubeX"
-    Video hidden by OpenTubeX because of its title: "Video kuzhet gant OpenTubeX peogwir e titl a endalc'h testenn guzhet"
+    Members-only video hidden by Malik-Tube: "Video evit an izili hepken kuzhet gant Malik-Tube"
+    Video hidden by Malik-Tube because of its title: "Video kuzhet gant Malik-Tube peogwir e titl a endalc'h testenn guzhet"
     Correct: "Reizh"
     Incorrect: "Direizh"
   Show refresh errors: "Diskouez fazioù an adkargañ"
 Video:
   Play in Background: "Lenn en drekleur"
   Info panel source: 'Mammenn: {source}'
-  External DRM Protected: "Ne c'heller ket lenn ar videoioù gwarezet gant DRM war OpenTubeX, peogwir e vije ezhomm implijout elfennoù perc'hennet gant gwirioù ha n'int ket digor."
+  External DRM Protected: "Ne c'heller ket lenn ar videoioù gwarezet gant DRM war Malik-Tube, peogwir e vije ezhomm implijout elfennoù perc'hennet gant gwirioù ha n'int ket digor."
   Invalid Media URL: "URL media didalvoudek"
   Mark As Fully Watched: Merkañ evel gwelet penn-da-benn
   AI-generated video summary: "Diverradenn ar video ganet gant an IA"
@@ -2460,7 +2460,7 @@ Tooltips:
     Rate Videos: "Diskouez a ra an nozelennoù plijout ha displijout war ar videoioù hag an embannadurioù. Evit diskouez ho priziadenn e vez klasket pep video a zigorit war YouTube gant ho kont, neuze e oar YouTube peseurt videoioù a zigorit, ha pa ne vezont ket ouzhpennet d'ho roll-istor sellet zoken. Ne vez ket klasket priziadennoù an embannadurioù, neuze ne vez diskouezet nemet ar re a roit amañ."
   General Settings:
     Invidious Instance Credentials: 'Ret eo hepken ma c''houlenn an istañs un anv implijer hag ur ger-tremen. Enrollet int war an trevnad-mañ hepken ha kaset d''an istañs-mañ hepken.'
-    Reply Notifications: "OpenTubeX a wir an evezhiadennoù a heuliit evit respontoù nevez. Kemenn a ra deoc'h ivez pa ro ur c'hrouer ur galon da unan eus hoc'h evezhiadennoù. Un evezhiadenn a chom heuliet betek ma tremen 30 devezh hep respont nevez, hep kalon nevez ha hep ma vefe digoret ganeoc'h. Betek 50 evezhiadenn a c'hall bezañ heuliet war un dro, setu ma paouez an heuliañ evit ar re n'int ket bet oberiant hiziv an hirañ pa heuilhit re all. Heuliit an evezhiadenn a fell deoc'h gant ar bouton kloc'h e-kichen."
+    Reply Notifications: "Malik-Tube a wir an evezhiadennoù a heuliit evit respontoù nevez. Kemenn a ra deoc'h ivez pa ro ur c'hrouer ur galon da unan eus hoc'h evezhiadennoù. Un evezhiadenn a chom heuliet betek ma tremen 30 devezh hep respont nevez, hep kalon nevez ha hep ma vefe digoret ganeoc'h. Betek 50 evezhiadenn a c'hall bezañ heuliet war un dro, setu ma paouez an heuliañ evit ar re n'int ket bet oberiant hiziv an hirañ pa heuilhit re all. Heuliit an evezhiadenn a fell deoc'h gant ar bouton kloc'h e-kichen."
     Built-in Streams: |
       Emgefreek a lenn al lodenn vrasañ eus ar videoioù dre arval visionOS YouTube, a grog buanoc'h hag a skor ar perzhded emgefreek. Ar froudoù war-eeun hag ar videoioù n'hall ket lenn a implij SABR.
       SABR hepken a implij atav arval web YouTube, a grog gorrekoc'h ha n'en deus perzhded emgefreek ebet.
@@ -2472,13 +2472,13 @@ Tooltips:
       VP9: ur c'hempouez etre efedusted ha kenglotadusted, hegerz peurliesañ betek an diarunusted uhelañ.
       H.264: an aesañ da zigodañ war kazi pep trevnad, met implijout a ra muioc'h a roadennoù hag a-wechoù n'a ket pelloc'h eget 1080p.
       Arloet e vo ar c'hemmoù d'ar video da-heul. Ma n'eo ket hegerz ar c'hodek dibabet, e vo implijet unan all.
-    Always Use Backup Media Server: "Kas a ra ar videoioù diwar ar servijer a-gein meneget gant YouTube e-lec'h an hini roet, da skouer pa vez gorrek alies krubuilh ho pourchaser kenrouedad. A-hend-all ne cheñch OpenTubeX nemet pa ne respont ket ar servijer roet."
+    Always Use Backup Media Server: "Kas a ra ar videoioù diwar ar servijer a-gein meneget gant YouTube e-lec'h an hini roet, da skouer pa vez gorrek alies krubuilh ho pourchaser kenrouedad. A-hend-all ne cheñch Malik-Tube nemet pa ne respont ket ar servijer roet."
     Automatically switch stream extraction methods: "Klask yt-dlp ma c’hwit al lenn enkorfet, pe al lenn enkorfet ma c’hwit yt-dlp."
     Enable Tabs: "Chom a ra ar bajenn vremanel digor. Miret e vez an ivinelloù all betek adlocʼhañ an arload; gweredekait an ivinelloù en-dro evit o adsevel."
     Data Saver Thumbnails: "Implijit skeudennoù bihan gant un diarunusted izeloc’h evit espern roadennoù."
     Use AI Translation Completions: "Leuniañ ar pezh a vank en troidigezhioù denel gant testenn savet gant an IA. An troidigezhioù denel a vez implijet da gentañ bepred."
     Stream Extraction Method: |
-      Dibabit penaos e tap OpenTubeX gwazhioù ar videoioù. yt-dlp a rank bezañ hegerz pa vez diuzet.
+      Dibabit penaos e tap Malik-Tube gwazhioù ar videoioù. yt-dlp a rank bezañ hegerz pa vez diuzet.
       Gallout a ra ar videoioù lakaat muioc'h a amzer da gregiñ gant yt-dlp.
     Avoid translation: |
       Diweredekaat troidigezh emgefreek YouTube evit titl, deskrivadur ha chabistroù ur video.
@@ -2487,18 +2487,18 @@ Tooltips:
       an arload da vezañ digredus evit ur pennad.
     Show Thumbnail Previews: "Diskouez rakwelioù fiñv pa vez al logodenn war skeudennigoù ar videoioù."
     Startup Behavior: |
-      Dibabit pezh a ra OpenTubeX pa loc'h.
+      Dibabit pezh a ra Malik-Tube pa loc'h.
       Kargañ an holl ivinelloù a assav diouzhtu pep ivinell enrollet, met ar videoioù ne vezont ket lennet ent emgefreek en ivinelloù en drekleur.
-      Kargañ an ivinelloù a oa karget a-raok a adkarg an ivinelloù a oa karget pa oa bet serret OpenTubeX hag a zalc'h ar re all diskarget.
+      Kargañ an ivinelloù a oa karget a-raok a adkarg an ivinelloù a oa karget pa oa bet serret Malik-Tube hag a zalc'h ar re all diskarget.
       Kargañ an ivinell oberiant diwezhañ a assav an estez kent gant an ivinelloù all digor met diskarget; karget e vezont pa glikit warno.
       Loc'hañ gant un estez goullo a laosk an ivinelloù enrollet a-gostez hag a zigor ur prenestr nevez.
-    Remember Tab Navigation History: "Enrollet ha graet e vez assav eus istor merdeiñ war-raok ha war-gil pep ivinell pa vez adloc'het OpenTubeX."
-    Yattee Server: An istañs yattee-server a vez implijet gant OpenTubeX evit kargañ videoioù, chadennoù, rolloù videoioù ha disoc'hoù klask. Ne vez enrollet an anv implijer hag ar ger-tremen nemet war an trevnad-mañ.
+    Remember Tab Navigation History: "Enrollet ha graet e vez assav eus istor merdeiñ war-raok ha war-gil pep ivinell pa vez adloc'het Malik-Tube."
+    Yattee Server: An istañs yattee-server a vez implijet gant Malik-Tube evit kargañ videoioù, chadennoù, rolloù videoioù ha disoc'hoù klask. Ne vez enrollet an anv implijer hag ar ger-tremen nemet war an trevnad-mañ.
     Proxy Videos Through Yattee Server: Treuzkas a ra ar gwazhioù video ha son dre ar servijer. Lezit an dra-se gweredekaet nemet ma implij ar servijer an hevelep kennask internet ha c'hwi, rak YouTube ne gas ar gwazhioù nemet d'ar chomlec'h en deus o goulennet. Ar skeudennoùigoù a vez karget war-eeun diouzh YouTube bepred.
-    Notifications: Dibabit penaos e kas OpenTubeX kemennoù deoc’h diwar-benn ar c’hwitelladennoù war-eeun, ar pellgasadennoù nevez hag ar pellgargadennoù emgefreek. Gant Reizhiad hag en arload e teu ar c’hemennoù war wel en OpenTubeX e-pad ma implijit anezhañ, ha evel kemennoù reizhiad en un doare all, hag ar c’hloc’h a vir anezho. Diweredekaet a guzh ivez dibarzhioù ar c’hemennoù.
+    Notifications: Dibabit penaos e kas Malik-Tube kemennoù deoc’h diwar-benn ar c’hwitelladennoù war-eeun, ar pellgasadennoù nevez hag ar pellgargadennoù emgefreek. Gant Reizhiad hag en arload e teu ar c’hemennoù war wel en Malik-Tube e-pad ma implijit anezhañ, ha evel kemennoù reizhiad en un doare all, hag ar c’hloc’h a vir anezho. Diweredekaet a guzh ivez dibarzhioù ar c’hemennoù.
     Ignore System Haptics Setting: Bransellat pa vez pouezet pell hag e-pad ar jestroù, ha pa vez lazhet an adstumm stok en arventennoù Android zoken.
   Proxy Settings:
-    IP Block Recovery Script Path: "Hent ar restr skript da erounit pa vez dinoet ur stankadur IP. Gortoz a ra OpenTubeX ma vo echu, hag adkargañ a ra ar video. Ma vez gweredekaet an diskoulm erlec'hiañ ne vez erounit ar skript nemet pa c'hwit an diskoulm-se ivez."
+    IP Block Recovery Script Path: "Hent ar restr skript da erounit pa vez dinoet ur stankadur IP. Gortoz a ra Malik-Tube ma vo echu, hag adkargañ a ra ar video. Ma vez gweredekaet an diskoulm erlec'hiañ ne vez erounit ar skript nemet pa c'hwit an diskoulm-se ivez."
   Player Settings:
     Rewind on Resume: "Distreiñ a ra kement-se a eilennoù pa adkregit gant ur video ehanet, evit gwelet ar mareoù diwezhañ en-dro. Lakait 0 evit e lazhañ."
     Minimum Pause Before Rewinding: "Distreiñ a ra hepken pa oa ehanet ar video da nebeutañ e-pad an amzer-se. Lakait 0 evit distreiñ goude pep ehan."
@@ -2538,17 +2538,17 @@ Tooltips:
     Concurrent Downloads: "Niver brasañ a labourioù yt-dlp a c'hall bezañ erounit war un dro."
     Bandwidth Limit: "Bevenniñ a ra fonnder treuzkas bodaet al lost en ur rannañ ar vevenn-mañ etre al labourioù war un dro. Lakait 0 evit chom hep bevenn."
   External Software Settings:
-    yt-dlp Source: "Gallout a ra OpenTubeX implijout yt-dlp staliet war ho reizhiad, pe bellgargañ ha merañ e eiladenn dezhañ e-unan. Kadavet e vez e teuliad roadennoù an implijer."
-    yt-dlp Channel: "Dibabit kanol stummoù yt-dlp pellgarget ha meret gant OpenTubeX. Ar ganol stabil zo erbedet evit an darn vrasañ eus an implijerien."
-    FFmpeg Source: "Gallout a ra OpenTubeX implijout FFmpeg ha FFprobe staliet war ho reizhiad, pe bellgargañ ha merañ e stummoù statek dezhañ e-unan. Kadavet e vezont e teuliad roadennoù an implijer."
+    yt-dlp Source: "Gallout a ra Malik-Tube implijout yt-dlp staliet war ho reizhiad, pe bellgargañ ha merañ e eiladenn dezhañ e-unan. Kadavet e vez e teuliad roadennoù an implijer."
+    yt-dlp Channel: "Dibabit kanol stummoù yt-dlp pellgarget ha meret gant Malik-Tube. Ar ganol stabil zo erbedet evit an darn vrasañ eus an implijerien."
+    FFmpeg Source: "Gallout a ra Malik-Tube implijout FFmpeg ha FFprobe staliet war ho reizhiad, pe bellgargañ ha merañ e stummoù statek dezhañ e-unan. Kadavet e vezont e teuliad roadennoù an implijer."
     Managed Tool Updates: "Dibabit ma vez hizivaet an ostilhoù meret ent emgefreek, ma vez goulennet a-raok hizivaat, pe ma vezont hizivaet gant ar boutonoù dorn hepken. Pellgarget e vez an ostilhoù a vank pa vezont rekis."
-    yt-dlp Executable Path: "Dre ziouer e soñj OpenTubeX e c'haller kavout yt-dlp dre argemmenn endro PATH. Gallout a reer lakaat un hent personelaet amañ ma vez ezhomm."
+    yt-dlp Executable Path: "Dre ziouer e soñj Malik-Tube e c'haller kavout yt-dlp dre argemmenn endro PATH. Gallout a reer lakaat un hent personelaet amañ ma vez ezhomm."
     Cookie Source: "Dibabit ma rank yt-dlp lenn ur restr toupinoù Netscape pe toupinoù eus ur merdeer staliet evit al lenn dilesaet."
     Cookie File: "Dibabit ur restr toupinoù er mentrezh Netscape evit al lenn dilesaet."
-    Browser for Cookies: "Lennet e vez skor ar merdeer diwar erounezadus yt-dlp diuzet. OpenTubeX a c'houlenn digant yt-dlp lenn ar merdeer-mañ pa vez goulennet al lenn dilesaet."
+    Browser for Cookies: "Lennet e vez skor ar merdeer diwar erounezadus yt-dlp diuzet. Malik-Tube a c'houlenn digant yt-dlp lenn ar merdeer-mañ pa vez goulennet al lenn dilesaet."
     Browser Profile: "Anv pe deuliad profil merdeer diret. Laoskit goullo evit implijout ar profil haeziñ diwezhañ."
     Use Cookies For: Dibabit evit petra e implij yt-dlp an toupinoù kefluniet. Al lenn a implij anezho bep tro ma tenn yt-dlp gwazhioù, hep cheñch an doare eztennañ gwazhioù da yt-dlp. Gant yt-dlp diuzet e c'hall mentrezhioù miret d'ar c'hontoù bezañ hegerz, en o zouez fonnder gwell YouTube Premium pa vez aotreet ar gont. An istitloù a ra ivez evit an troidigezhioù emgefreek.
-    FFmpeg Executable Path: "Rekis eo FFmpeg evit kendeuziñ gwazhioù video ha son distag hag evit amdreiñ ar son. Dre ziouer e soñj OpenTubeX e c'haller kavout FFmpeg dre argemmenn endro PATH. Gallout a reer lakaat un hent personelaet amañ ma vez ezhomm."
+    FFmpeg Executable Path: "Rekis eo FFmpeg evit kendeuziñ gwazhioù video ha son distag hag evit amdreiñ ar son. Dre ziouer e soñj Malik-Tube e c'haller kavout FFmpeg dre argemmenn endro PATH. Gallout a reer lakaat un hent personelaet amañ ma vez ezhomm."
   Distraction Free Settings:
     Hide Watched in Search and Recommendations: "Kuzhat a ra ar videoioù sellet outo diouzh disoc’hoù ar c’hlask, Da-heul war ar bajenn sellet hag erbedadennoù YouTube war an Degemer. Ar lenn emgefre a lamm dreist dezho ivez."
     Hide Playlist Stats: Kuzhat a ra niver ar videoioù, niver ar sellerezhioù, deiziad an hizivadur diwezhañ hag an amzer hollek war pajennoù ar rolloù-lenn.
@@ -2564,20 +2564,20 @@ Tooltips:
     Blocked Items: Kuzhat a lam kuit ar videoioù, ar rolloù lenn hag ar chadennoù a glot gant ar rolloù dindan. Dispisaat a ziskouez anezho dispis betek ma tiskouezot anezho. Diskouez ne ra van ebet ouzh ar rolloù.
   Subscription Settings:
     Refresh These Feeds Together: "Pa freskaez unan eus ar gwazhioù merket, e vez freskaet ar gwazhioù merket all diouzhtu war he lerc'h. Ar freskadurioù emgefre a heuilh atav etrezamzer pep gwazh."
-    Fetch Feed on Startup: "Pa vez gweredekaet e adtap OpenTubeX gwazh ho koumanantoù ent emgefreek el loc'hañ ha pa vez digoret ur prenestr nevez."
+    Fetch Feed on Startup: "Pa vez gweredekaet e adtap Malik-Tube gwazh ho koumanantoù ent emgefreek el loc'hañ ha pa vez digoret ur prenestr nevez."
     Show New Content Feed: "Diskouez un ivinell Nevez gant elfennoù eus gwazh ar c'houmanantoù na oant ket aze en adtapout kent."
     Enable RSS Feeds: Diskouez a ra un ivinell RSS war pajenn ar c'houmanantoù gant elfennoù gwazhioù RSS pe Atom, evit ma c'hallfec'h heuliañ krouerien war savennoù all. Digoret e vez e elfennoù gant yt-dlp.
     Show New Content Indicators: "Diskouez ur pik bihan e-kichen elfennoù eus gwazh ar c'houmanantoù na oant ket aze en adtapout kent."
     Show Scheduled Live Streams / Premieres First: "Derc'hel ar skignadoù war-eeun hag ar c'hentañ skignadennoù da zont e penn gwazh ar c'houmanantoù. Pa vez diweredekaet e chomont el lec'h ma oant bet embannet betek ma krogont. Adkargit gwazh ar c'houmanantoù ur wech goude diweredekaat evit adtapout deiziadoù embann an elfennoù rakluniet a zo anezho dija."
-    Auto Refresh Interval: "Alies ma adkarg OpenTubeX gwazh ho koumanantoù ent emgefreek pa vez digor an arload. War Android, un etremez anvannel a freska ar gwazh ivez pa vez serret an arload."
-    Refresh Subscriptions While App Is Closed: "Hizivaat a ra al lanvioù gant an arventennoù dibabet. War an urzhiataer e chom OpenTubeX e takad ar c'hemennoù betek kuitaat. Android a ziviz pegoulz e vez hizivaet en drekleur."
-    Notify About New Uploads: Diskouez a ra rebuadoù reizhiad war an trevnad-mañ evit ar chadennoù ho peus gweredekaet o rebuadoù en o arventennoù koumanant. OpenTubeX a wir ha bez ez eus endalc'had nevez pa vez freskaet ar c'houmanantoù, setu dibabit un etrevez adkargañ emgefreek. Evit bezañ kelaouet pa vez serret an arload, gweredekait ivez ar freskañ pa vez serret an arload.
-    RSS Feeds Auto Refresh Interval: Pegen alies e vez adkarget ho kwazhioù RSS ent emgefreek gant OpenTubeX e-pad ma vez digor an arload.
+    Auto Refresh Interval: "Alies ma adkarg Malik-Tube gwazh ho koumanantoù ent emgefreek pa vez digor an arload. War Android, un etremez anvannel a freska ar gwazh ivez pa vez serret an arload."
+    Refresh Subscriptions While App Is Closed: "Hizivaat a ra al lanvioù gant an arventennoù dibabet. War an urzhiataer e chom Malik-Tube e takad ar c'hemennoù betek kuitaat. Android a ziviz pegoulz e vez hizivaet en drekleur."
+    Notify About New Uploads: Diskouez a ra rebuadoù reizhiad war an trevnad-mañ evit ar chadennoù ho peus gweredekaet o rebuadoù en o arventennoù koumanant. Malik-Tube a wir ha bez ez eus endalc'had nevez pa vez freskaet ar c'houmanantoù, setu dibabit un etrevez adkargañ emgefreek. Evit bezañ kelaouet pa vez serret an arload, gweredekait ivez ar freskañ pa vez serret an arload.
+    RSS Feeds Auto Refresh Interval: Pegen alies e vez adkarget ho kwazhioù RSS ent emgefreek gant Malik-Tube e-pad ma vez digor an arload.
     Faster Subscription Refresh: "Gwiriañ a ra lanv RSS pep chadenn da gentañ ha ne garg nemet videoioù, Shorts ha skignadennoù war-eeun ar chadennoù o deus pellgasadennoù nevez. Ar freskadurioù emgefre a lez a-gostez ivez ar chadennoù karget e-pad an 10 munutenn diwezhañ. Evit ar chadennoù hep pellgasadennoù nevez, ne vez hizivaet an niver a selloù, ar videoioù dilamet hag an titloù kemmet nemet bep un nebeud eurioù, ha gallout a ra ar pellgasadennoù nevez dont war wel diwezhatoc'h pa vez dale gant al lanv RSS. N'eo ket hegerz gant API Invidious."
     Show Collaborations From Other Channels: "Diskouez a ra ivez ar videoioù graet gant ar chadennoù m'emaoc'h koumanantet dezho asambles gant ur chadenn all he deus o fellgaset. YouTube ne ziskouez anezho nemet war ivinell Degemer ur chadenn, setu ne wiri ur freskadenn videoioù nemet un nebeud chadennoù d'ar muiañ, ha gallout a ra ar re nevez kemer un devezh pe muioc'h evit dont war wel. N'eus kavet nemet ar c'henlabouradennoù nevesañ diskouezet eno, chadennoù zo ne ziskouezont hini ebet, ha brasjedet eo o deiziadoù embann. N'eo ket hegerz gant API Invidious."
-    Platforms Auto Refresh Interval: Pegen alies e vez adkarget ar chadennoù a heuliit war savennoù all ent emgefreek gant OpenTubeX e-pad ma vez digor an arload.
+    Platforms Auto Refresh Interval: Pegen alies e vez adkarget ar chadennoù a heuliit war savennoù all ent emgefreek gant Malik-Tube e-pad ma vez digor an arload.
     Enable Twitch Page: Ma c'hallit digeriñ pajenn Twitch dre ar merdeiñ ha paled arc'hadoù. Enni e c'hallit furchal er rummadoù brudet hag er chadennoù war-eeun ha klask war Twitch.
-    Twitch Notify When Live: Ho kemenn a ra pa grog unan eus ar chadennoù Twitch a heuliit da skignañ. Gwiriañ a ra OpenTubeX bep un nebeud munutennoù keit ha ma vez digor, hag ivez keit ha ma vez serret ma nevesa ar c'houmanantoù neuze.
+    Twitch Notify When Live: Ho kemenn a ra pa grog unan eus ar chadennoù Twitch a heuliit da skignañ. Gwiriañ a ra Malik-Tube bep un nebeud munutennoù keit ha ma vez digor, hag ivez keit ha ma vez serret ma nevesa ar c'houmanantoù neuze.
   Theme Settings:
     Toggle Playback With Tab Icon: Klikañ war arlun un ivinell gant ur video o vezañ lennet pe ehanet a ehan pe a adlañs anezhañ hep mont d’an ivinell-se.
     Only Show Important Notifications: Kuzhat a ra ar c'hemennoù en arload na reont nemet kadarnaat un ober pe reiñ ur stad, en o zouez ar re a ginnig Dizober. Diskouezet e vez c'hoazh ar fazioù, ar c'hemennoù-diwall, an degasoù-koun ho peus kefluniet hag ar c'hemennoù a c'houlenn un diviz, evel ar c'hinnigoù hizivaat. Diskouezet e vez araokadur an oberoù en drekleur, evel freskaat ar c'houmanantoù, er varrenn araokadur hollek e-lec'h en ur c'hemenn. Ar c'hemennoù reizhiad n'int ket tizhet.
@@ -2827,12 +2827,12 @@ App Icon:
   Title: "Arlun an arload"
   Error: "N'eus ket bet gallet kargañ pe cheñch arlun an arload"
   Running Only Hint: "Arloet e vez d'ar prenestroù digor. Gallout a ra ho tok, ho panell pe ho loc'her derc'hel da ziskouez an arlun orin."
-  Windows Hint: "Kemmañ a ra ivez berradennoù OpenTubeX. Hizivaet e vo an arlunioù spilhennet er varrenn trevelloù goude ma kuitaot pe ma adloc'hot Windows."
+  Windows Hint: "Kemmañ a ra ivez berradennoù Malik-Tube. Hizivaet e vo an arlunioù spilhennet er varrenn trevelloù goude ma kuitaot pe ma adloc'hot Windows."
 
 App Lock:
   Title: "Prenañ an arload"
   Enable: "Goulenn prenañ ar skramm"
-  Enable Tooltip: "Goulenn ho siell-biz, ho fas, ho PIN, ho c'hoariad pe ho ger-tremen pa zistroit da OpenTubeX. Diwar Android 13, n'ez eus ket ken a rakwel eus an arload e roll an arloadoù nevez."
+  Enable Tooltip: "Goulenn ho siell-biz, ho fas, ho PIN, ho c'hoariad pe ho ger-tremen pa zistroit da Malik-Tube. Diwar Android 13, n'ez eus ket ken a rakwel eus an arload e roll an arloadoù nevez."
   Lock After: "Prenañ goude"
   Immediately: "Kerkent"
   1 Minute: "1 munut"
@@ -2841,9 +2841,9 @@ App Lock:
   1 Hour: "1 eur"
   Unavailable: "Arventennit ur prenañ skramm e arventennoù Android evit implijout prenañ an arload."
   Error: "N'haller ket cheñch prenañ an arload"
-  Locked: "Prennet eo OpenTubeX"
+  Locked: "Prennet eo Malik-Tube"
   Unlock: "Dibrennañ"
-  Prompt Title: "Dibrennañ OpenTubeX"
+  Prompt Title: "Dibrennañ Malik-Tube"
 
 Tray:
   Hide All Windows: "Kuzhat an holl brenestroù"
@@ -2898,11 +2898,11 @@ Search Filters:
 Storage Startup Error:
   Title: "N'eus ket bet gallet kargañ roadennoù an arload"
   Message: "Dieubit plas war an trevnad ha klaskit en-dro. Ehanet eo ar goubredañ betek ma vo karget ho roadennoù."
-  Web Message: "Ma'z eo digor OpenTubeX en ivinell all, serrit anezhi hag klaskit en-dro."
-  Insecure Web Message: "Ne c'hall OpenTubeX enrollañ ho roadennoù nemet pa vez digoret dre HTTPS pe war localhost. Digorit ar chomlec'h-mañ gant https:// e-lec'h."
+  Web Message: "Ma'z eo digor Malik-Tube en ivinell all, serrit anezhi hag klaskit en-dro."
+  Insecure Web Message: "Ne c'hall Malik-Tube enrollañ ho roadennoù nemet pa vez digoret dre HTTPS pe war localhost. Digorit ar chomlec'h-mañ gant https:// e-lec'h."
   Retry: "Klask en-dro"
-  In Use Title: "Digor eo OpenTubeX en ivinell all"
-  In Use Message: "N'haller implijout OpenTubeX nemet en un ivinell war un dro. Ma implijit anezhañ amañ e vo serret en ivinell all."
+  In Use Title: "Digor eo Malik-Tube en ivinell all"
+  In Use Message: "N'haller implijout Malik-Tube nemet en un ivinell war un dro. Ma implijit anezhañ amañ e vo serret en ivinell all."
   Use Here: "Implijout amañ"
 Search Bar:
   Use Suggestion: Implij ar c’hinnig
@@ -2930,12 +2930,12 @@ Installer:
   Create Desktop Shortcut: Krouiñ ur verradenn war ar burev
 Older Version Changes:
   Title: "Kemmoù eus ur stumm koshoc'h"
-  Message: "Ar c'hemmoù graet ganeoc'h en ur stumm koshoc'h eus OpenTubeX a zo bet lakaet en ho levraoueg."
+  Message: "Ar c'hemmoù graet ganeoc'h en ur stumm koshoc'h eus Malik-Tube a zo bet lakaet en ho levraoueg."
   Detail: "Ma oa bet kemmet un elfenn en daou stumm, eo bet miret ar c'hemm eus ar stumm koshañ. Un eilenn gwarez eus ho levraoueg a-raok a zo en teuliad ar profil."
 Library Format Changed:
   Title: "Dilec'hiet eo al levraoueg d'ur stumm nevez"
   Message: "Ul lakadur stokañ nevez a vez implijet gant ho levraoueg bremañ."
-  Detail: "Gallout a ra stummoù koshoc'h OpenTubeX digeriñ ho levraoueg c'hoazh, met diskouez a reont anezhi evel ma oa a-raok an hizivadenn-mañ. Ar c'hemmoù a rit en ur stumm koshoc'h a vez ouzhpennet pa zistroit d'ar stumm-mañ."
+  Detail: "Gallout a ra stummoù koshoc'h Malik-Tube digeriñ ho levraoueg c'hoazh, met diskouez a reont anezhi evel ma oa a-raok an hizivadenn-mañ. Ar c'hemmoù a rit en ur stumm koshoc'h a vez ouzhpennet pa zistroit d'ar stumm-mañ."
 Invidious Fallback Warning: "An azgoulenn-mañ a dremen heb ho skouer Invidious kefluniet hag a gennask war-eeun ouzh YouTube, o tiskouez ho chomlec’h IP."
 Automatically unloaded to free memory: "Diskarget ent emgefre evit dieubiñ memor"
 Home Widgets:
@@ -2981,7 +2981,7 @@ Yattee Server:
   Errors:
     Invalid credentials: Nac'het en deus ar servijer Yattee an anv implijer pe ar ger-tremen. Gwiriit anezho en Arventennoù → Araokaet.
     Rate limited: Stankañ a ra ar servijer Yattee ar c'hennaskadennoù goude re a daolioù-esae c'hwitet. Klaskit en-dro diwezhatoc'h.
-    Streams not relayed: N'en deus ket treuzkaset ar servijer Yattee gwazhioù ar video-mañ. E-pad ma vez kaset ar videoioù dre ar servijer, ne gennask ket OpenTubeX war-eeun ouzh YouTube.
+    Streams not relayed: N'en deus ket treuzkaset ar servijer Yattee gwazhioù ar video-mañ. E-pad ma vez kaset ar videoioù dre ar servijer, ne gennask ket Malik-Tube war-eeun ouzh YouTube.
     Not configured: Roit URL ho servijer Yattee en Arventennoù → Araokaet.
     HTTPS required: Ne c'hall Android lenn videoioù nemet eus servijerioù Yattee a implij HTTPS.
     Streams unavailable: N'haller ket kargañ froudoù ar video-mañ eus ar servijer Yattee. Implijit « Amprouiñ ar c'hennask » en Arventennoù → Araokaet evit gwiriañ ar servijer.

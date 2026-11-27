@@ -35,8 +35,8 @@ App Menu:
 Close Confirmation:
   Background Sync Warning: Uscendo, l'aggiornamento in background delle iscrizioni verrà interrotto.
   Hide Window: Nascondi finestra
-  Title: Uscire da OpenTubeX?
-  Message: Vuoi davvero uscire da OpenTubeX?
+  Title: Uscire da Malik-Tube?
+  Message: Vuoi davvero uscire da Malik-Tube?
   Quit: Esci
   Never Ask Again: Non chiedere più
 Close Window Confirmation:
@@ -224,7 +224,7 @@ Subscriptions:
     Invalid Feed URL: Inserisci un indirizzo web che inizi con http:// o https://.
     Feed Already Followed: Segui già questo feed.
     Feed Could Not Be Loaded: Impossibile caricare il feed. Verifica che l'indirizzo punti a un feed RSS o Atom.
-    Feed Requires Browser Check: Questo sito richiede una verifica del browser che OpenTubeX non può completare. Prova un altro indirizzo o un’altra istanza RSSHub per questo feed.
+    Feed Requires Browser Check: Questo sito richiede una verifica del browser che Malik-Tube non può completare. Prova un altro indirizzo o un’altra istanza RSSHub per questo feed.
     Refresh Errors: Impossibile aggiornare 1 feed. | Impossibile aggiornare {count} feed. | Impossibile aggiornare {count} feed.
     Description: Aggiungi un feed RSS o Atom per seguire creatori di altre piattaforme. Le istanze {rssHub} forniscono feed per molti siti, come Twitch.
     Empty Items: Al momento i tuoi feed non contengono elementi.
@@ -392,8 +392,8 @@ Settings:
   YouTube Account Settings:
     Watch Posted Comments: "Segui le risposte ai commenti che pubblico"
     YouTube Account Settings: "Account YouTube"
-    Unofficial App Warning: "OpenTubeX non è un'app ufficiale di YouTube. Accedendo, ciò che fai qui viene collegato al tuo account Google e Google può limitare o bloccare gli account che usano app non ufficiali. Accedi solo con un account che puoi permetterti di perdere."
-    Sign In Explanation: "OpenTubeX accede come un'app per TV: approvi l'accesso sul sito di Google e OpenTubeX non vede mai la tua password. L'accesso resta su questo dispositivo e non viene sincronizzato né incluso nei backup."
+    Unofficial App Warning: "Malik-Tube non è un'app ufficiale di YouTube. Accedendo, ciò che fai qui viene collegato al tuo account Google e Google può limitare o bloccare gli account che usano app non ufficiali. Accedi solo con un account che puoi permetterti di perdere."
+    Sign In Explanation: "Malik-Tube accede come un'app per TV: approvi l'accesso sul sito di Google e Malik-Tube non vede mai la tua password. L'accesso resta su questo dispositivo e non viene sincronizzato né incluso nei backup."
     Sign In: "Accedi"
     Sign In Anyway: "Accedi comunque"
     Sign Out: "Esci"
@@ -436,7 +436,7 @@ Settings:
     Sync Failed: "Impossibile sincronizzare con YouTube: {error}"
   Diagnostics:
     Diagnostics: Diagnostica
-    Description: Finché il log diagnostico è attivo, OpenTubeX conserva in memoria i messaggi di log recenti per consentirti di allegarli alle segnalazioni di bug. Non li salva né li invia mai di sua iniziativa, e disattivare il log li elimina. I rapporti escludono cookie, token, indirizzi IP e parametri URL, ma possono contenere gli ID dei video che hai riprodotto, quindi controlla un rapporto prima di condividerlo.
+    Description: Finché il log diagnostico è attivo, Malik-Tube conserva in memoria i messaggi di log recenti per consentirti di allegarli alle segnalazioni di bug. Non li salva né li invia mai di sua iniziativa, e disattivare il log li elimina. I rapporti escludono cookie, token, indirizzi IP e parametri URL, ma possono contenere gli ID dei video che hai riprodotto, quindi controlla un rapporto prima di condividerlo.
     Enable Logging: Attiva il log diagnostico
     Copy Report: Copia rapporto
     Save Report: Salva rapporto
@@ -581,7 +581,7 @@ Settings:
       Built-in: Integrato
     Confirm Before: Chiedi conferma prima di…
     Confirmation Options:
-      Closing App: Chiudere OpenTubeX
+      Closing App: Chiudere Malik-Tube
       Closing Window: Chiudere una finestra con più schede
       Closing Tabs: Chiudere più schede
       Loading Tabs: Caricare più schede
@@ -649,7 +649,7 @@ Settings:
       Auto: Automatico
     Preferred API Backend:
       Yattee Server: Server Yattee
-      Local API Extension Required: L’app web può usare l’API locale solo con l’estensione per browser OpenTubeX Local API.
+      Local API Extension Required: L’app web può usare l’API locale solo con l’estensione per browser Malik-Tube Local API.
       Install Local API Extension: Installa l’estensione
     Yattee Server:
       Server URL: URL del server Yattee
@@ -835,7 +835,7 @@ Settings:
       Save and Apply: Salva e applica
       Discard Changes: Annulla modifiche
       Reset Colors: Ripristina il tema di base
-      Theme File: File di tema OpenTubeX
+      Theme File: File di tema Malik-Tube
       Theme Saved: Tema personalizzato salvato e applicato
       Theme Imported: Tema importato nell'editor
       Theme Exported: Tema esportato
@@ -1136,7 +1136,7 @@ Settings:
     Managed Tools Update Started Template: È disponibile un aggiornamento per {tools}. Download in corso…
     Managed Tools Update Finished Template: Aggiornamento di {tools} completato
     Managed Tools Update Available Template: È disponibile un aggiornamento per {tools}.
-    Managed Tools Update Source Notice: "OpenTubeX lo scarica direttamente da GitHub, quindi F-Droid e gli altri store di app non lo controllano."
+    Managed Tools Update Source Notice: "Malik-Tube lo scarica direttamente da GitHub, quindi F-Droid e gli altri store di app non lo controllano."
     Update Managed Tools: Aggiorna
     Managed Tools Download Error Template: 'Impossibile scaricare gli strumenti gestiti: {errors}'
     Download Folder: Cartella dei download
@@ -1182,10 +1182,10 @@ Settings:
     yt-dlp Channel: Canale di yt-dlp
     Sources:
       System: Sistema (PATH o percorso personalizzato)
-      Managed: Gestito da OpenTubeX
+      Managed: Gestito da Malik-Tube
     Detected Version Template: 'Versione di yt-dlp rilevata: {version}'
     Managed Not Downloaded: yt-dlp non è ancora stato scaricato. Fai clic sul pulsante qui sotto per scaricarlo.
-    System yt-dlp Missing Warning: yt-dlp non è stato trovato nel sistema. Installalo, imposta un percorso personalizzato qui sotto oppure seleziona l'origine "Gestito da OpenTubeX".
+    System yt-dlp Missing Warning: yt-dlp non è stato trovato nel sistema. Installalo, imposta un percorso personalizzato qui sotto oppure seleziona l'origine "Gestito da Malik-Tube".
     Download yt-dlp: Scarica yt-dlp
     Update yt-dlp: Aggiorna yt-dlp
     Checking yt-dlp: Controllo di yt-dlp…
@@ -1196,14 +1196,14 @@ Settings:
     Detected FFmpeg Version Template: 'Versione di FFmpeg rilevata: {version}'
     Detected FFmpeg and FFprobe Version Template: 'Versione di FFmpeg/FFprobe rilevata: {version}'
     FFmpeg Managed Not Downloaded: FFmpeg non è ancora stato scaricato. Fai clic sul pulsante qui sotto per scaricarlo.
-    System FFmpeg Missing Warning: FFmpeg non è stato trovato nel sistema. È necessario per unire video e audio e per convertire l'audio. Installalo, imposta un percorso personalizzato qui sotto oppure seleziona l'origine "Gestito da OpenTubeX".
+    System FFmpeg Missing Warning: FFmpeg non è stato trovato nel sistema. È necessario per unire video e audio e per convertire l'audio. Installalo, imposta un percorso personalizzato qui sotto oppure seleziona l'origine "Gestito da Malik-Tube".
     Download FFmpeg: Scarica FFmpeg
     Update FFmpeg: Aggiorna FFmpeg
     Checking FFmpeg: Controllo di FFmpeg…
     Downloading FFmpeg: Download di FFmpeg…
     Detected FFprobe Version Template: 'Versione di FFprobe rilevata: {version}'
     FFprobe Managed Not Downloaded: FFprobe non è ancora stato scaricato. Fai clic sul pulsante qui sotto per scaricarlo insieme a FFmpeg.
-    System FFprobe Missing Warning: FFprobe non è stato trovato nel sistema. È necessario per analizzare i contenuti multimediali durante la post-elaborazione. Installalo accanto a FFmpeg oppure seleziona l'origine "Gestito da OpenTubeX".
+    System FFprobe Missing Warning: FFprobe non è stato trovato nel sistema. È necessario per analizzare i contenuti multimediali durante la post-elaborazione. Installalo accanto a FFmpeg oppure seleziona l'origine "Gestito da Malik-Tube".
     Checking FFprobe: Controllo di FFprobe…
     Download FFmpeg and FFprobe: Scarica FFmpeg e FFprobe
     Update FFmpeg and FFprobe: Aggiorna FFmpeg e FFprobe
@@ -1243,7 +1243,7 @@ Settings:
       Playback: Riproduzione
       Downloads: Download
       Subtitles: Sottotitoli
-    Restricted Playback Authentication Hint: Per impostazione predefinita, OpenTubeX passa questi cookie a yt-dlp solo dopo che hai scelto "Prova con i cookie configurati" per un video con limiti di età o riservato ai membri.
+    Restricted Playback Authentication Hint: Per impostazione predefinita, Malik-Tube passa questi cookie a yt-dlp solo dopo che hai scelto "Prova con i cookie configurati" per un video con limiti di età o riservato ai membri.
     Restricted Playback Authentication Warning: L'uso di yt-dlp con un account Google può causare restrizioni temporanee o permanenti dell'account.
   Privacy Settings:
     Internet Connectivity Checks: "Controlli della connessione Internet"
@@ -1292,24 +1292,24 @@ Settings:
     Browser Runtime Data: Dati di esecuzione del browser
     Browser Runtime Data Hint: Dati di sessione e archiviazione locale, cookie, stato della privacy e della rete e file degli arresti anomali di Chromium.
     Subscription Feed Cache: Cache delle iscrizioni e dei feed
-    Subscription Feed Cache Description: Memorizza video, Shorts, dirette e post recuperati dalle iscrizioni. OpenTubeX la ricrea al successivo aggiornamento dei feed.
+    Subscription Feed Cache Description: Memorizza video, Shorts, dirette e post recuperati dalle iscrizioni. Malik-Tube la ricrea al successivo aggiornamento dei feed.
     Clear Subscription Feed Cache: Cancella cache delle iscrizioni e dei feed
     Clear Subscription Feed Cache Confirmation: Cancellare la cache delle iscrizioni e dei feed?
     Subscription Feed Cache Effect: I feed delle iscrizioni potrebbero apparire vuoti finché non vengono aggiornati. Le iscrizioni e i profili non verranno modificati.
     Session Search Cache: Cache delle ricerche della sessione
     In Memory: In memoria
-    Session Search Cache Description: '{count} ricerca è memorizzata nella cache per tornare indietro più rapidamente. La cache viene eliminata alla chiusura di OpenTubeX. | {count} ricerche sono memorizzate nella cache per tornare indietro più rapidamente. La cache viene eliminata alla chiusura di OpenTubeX. | {count} ricerche sono memorizzate nella cache per tornare indietro più rapidamente. La cache viene eliminata alla chiusura di OpenTubeX.'
+    Session Search Cache Description: '{count} ricerca è memorizzata nella cache per tornare indietro più rapidamente. La cache viene eliminata alla chiusura di Malik-Tube. | {count} ricerche sono memorizzate nella cache per tornare indietro più rapidamente. La cache viene eliminata alla chiusura di Malik-Tube. | {count} ricerche sono memorizzate nella cache per tornare indietro più rapidamente. La cache viene eliminata alla chiusura di Malik-Tube.'
     Clear Session Search Cache: Cancella cache delle ricerche della sessione
     Clear Session Search Cache Confirmation: Cancellare la cache delle ricerche della sessione?
     Session Search Cache Effect: Le pagine dei risultati nella cache verranno eliminate. La cronologia delle ricerche salvata non verrà modificata.
     HTTP Cache: Cache HTTP
-    HTTP Cache Description: Electron salva le risposte di rete sul disco, così le richieste ripetute possono essere caricate senza scaricare di nuovo gli stessi dati. OpenTubeX ricrea la cache quando serve.
+    HTTP Cache Description: Electron salva le risposte di rete sul disco, così le richieste ripetute possono essere caricate senza scaricare di nuovo gli stessi dati. Malik-Tube ricrea la cache quando serve.
     Managed By Electron: Gestita da Electron
     Clear HTTP Cache: Cancella cache HTTP
     Clear HTTP Cache Confirmation: Cancellare la cache HTTP di Electron?
     HTTP Cache Effect: Immagini e altre risorse di rete potrebbero caricarsi più lentamente una volta, durante la ricostruzione della cache.
     Tab Image Cache: Miniature delle schede e avatar dei canali
-    Tab Image Cache Description: Memorizza le immagini di anteprima e gli avatar dei canali per le schede aperte e ripristinate. OpenTubeX li ricrea durante l'uso delle schede.
+    Tab Image Cache Description: Memorizza le immagini di anteprima e gli avatar dei canali per le schede aperte e ripristinate. Malik-Tube li ricrea durante l'uso delle schede.
     Clear Tab Image Cache: Cancella cache delle immagini delle schede
     Clear Tab Image Cache Confirmation: Cancellare le miniature delle schede e gli avatar dei canali?
     Tab Image Cache Effect: Le immagini delle schede potrebbero scomparire brevemente e verranno ricreate durante l'uso delle schede.
@@ -1337,7 +1337,7 @@ Settings:
     Search History Effect: I suggerimenti salvati dalle ricerche precedenti scompariranno. La cache della sessione corrente resterà.
     Other User Data: Altri dati dell'utente
     Other Profile Files: Altri file del profilo
-    Other Profile Files Hint: Backup, file temporanei e voci del profilo non ancora riconosciute da OpenTubeX.
+    Other Profile Files Hint: Backup, file temporanei e voci del profilo non ancora riconosciute da Malik-Tube.
     Subscriptions And Profiles: Iscrizioni e profili
     Subscriptions And Profiles Description: Memorizza i canali a cui sei iscritto, i nomi dei profili e le relative associazioni.
     Subscriptions And Profiles Effect: Tutte le iscrizioni e i profili aggiuntivi verranno eliminati definitivamente. Verranno cancellati anche i dati della cache dei feed.
@@ -1441,7 +1441,7 @@ Settings:
     Settings could not be imported: "Impossibile importare le impostazioni"
     Some settings could not be imported: "Non è stato possibile importare tutte le impostazioni (non riuscite: {failed} su {total})"
     Scheduled backups: "Backup pianificati"
-    Scheduled backup description: "Salva backup ZIP completi mentre OpenTubeX è aperto. I backup saltati vengono eseguiti all’avvio. Il limite riguarda solo i backup pianificati in questa cartella."
+    Scheduled backup description: "Salva backup ZIP completi mentre Malik-Tube è aperto. I backup saltati vengono eseguiti all’avvio. Il limite riguarda solo i backup pianificati in questa cartella."
     Choose backup folder: "Scegli la cartella dei backup"
     No backup folder selected: "Nessuna cartella di backup selezionata"
     Enable scheduled backups: "Attiva i backup pianificati"
@@ -1483,10 +1483,10 @@ Settings:
     Profile Directory: Cartella del profilo
     Open Profile Directory: Apri cartella del profilo
     Invalid JSON row, skipping item: JSON non valido alla riga {row}, elemento ignorato
-    Import subscriptions formats: 'Formati supportati: OpenTubeX / FreeTube (.db), YouTube Takeout (.csv, .json, .opml), NewPipe (.json), backup di LibreTube o esportazione di FreeTube (.json)'
-    Import history formats: 'Formati supportati: OpenTubeX / FreeTube (.db), YouTube Takeout (.json), backup di LibreTube (.json)'
-    Import playlists formats: 'Formati supportati: OpenTubeX / FreeTube (.db), YouTube Takeout (.csv)'
-    Import search history formats: 'Formati supportati: OpenTubeX / FreeTube (.db), YouTube Takeout (.json)'
+    Import subscriptions formats: 'Formati supportati: Malik-Tube / FreeTube (.db), YouTube Takeout (.csv, .json, .opml), NewPipe (.json), backup di LibreTube o esportazione di FreeTube (.json)'
+    Import history formats: 'Formati supportati: Malik-Tube / FreeTube (.db), YouTube Takeout (.json), backup di LibreTube (.json)'
+    Import playlists formats: 'Formati supportati: Malik-Tube / FreeTube (.db), YouTube Takeout (.csv)'
+    Import search history formats: 'Formati supportati: Malik-Tube / FreeTube (.db), YouTube Takeout (.json)'
     Channel playback speeds: "Velocità di riproduzione dei canali"
     Import channel playback speeds: "Importa velocità di riproduzione dei canali"
     Channel playback speeds file: "File delle velocità di riproduzione dei canali"
@@ -1575,7 +1575,7 @@ Settings:
     Privacy Policy: Informativa sulla privacy di questo server
     Enhanced Privacy Enabled: La privacy avanzata è abilitata. Il server memorizza solo dati di sincronizzazione cifrati.
     Enhanced Privacy Unsupported: Avviso — questo server non supporta la privacy avanzata. I dati sincronizzati sono visibili al suo gestore.
-    Description: 'Sincronizza iscrizioni, profili, playlist, cronologia di visualizzazione e impostazioni supportate con un server di sincronizzazione OpenTubeX o LibreTube. I server LibreTube potrebbero non supportare tutte le funzioni di sincronizzazione.'
+    Description: 'Sincronizza iscrizioni, profili, playlist, cronologia di visualizzazione e impostazioni supportate con un server di sincronizzazione Malik-Tube o LibreTube. I server LibreTube potrebbero non supportare tutte le funzioni di sincronizzazione.'
     Server URL: URL del server di sincronizzazione
     Checking Server: Controllo del server di sincronizzazione…
     Server Unavailable: Impossibile connettersi a questo server di sincronizzazione. Controlla l'URL e riprova.
@@ -1616,7 +1616,7 @@ Settings:
     Approve Pairing: Approva associazione
     Try Again: Riprova
     Scan Again: Scansiona di nuovo
-    Camera Unavailable: OpenTubeX non ha potuto accedere a una fotocamera. Controlla l'autorizzazione della fotocamera oppure inserisci manualmente il codice di associazione.
+    Camera Unavailable: Malik-Tube non ha potuto accedere a una fotocamera. Controlla l'autorizzazione della fotocamera oppure inserisci manualmente il codice di associazione.
     Pairing Unsupported: Questo server di sincronizzazione non supporta l'associazione sicura dei dispositivi.
     Pairing Failed: Associazione del dispositivo non riuscita. Riprova con un nuovo codice.
     Pairing Request Changed: La richiesta di associazione è cambiata, è scaduta o è già stata usata. Crea un nuovo codice.
@@ -1638,7 +1638,7 @@ Settings:
     Disconnect: Disconnetti
     Delete Account: Elimina account di sincronizzazione
     Delete Account Confirmation: Eliminare l'account di sincronizzazione?
-    Delete Account Warning: L'account di sincronizzazione e tutti i dati memorizzati su questo server verranno eliminati definitivamente. I dati locali di OpenTubeX non verranno eliminati.
+    Delete Account Warning: L'account di sincronizzazione e tutti i dati memorizzati su questo server verranno eliminati definitivamente. I dati locali di Malik-Tube non verranno eliminati.
     Confirm Delete Account: Elimina account
     Password Required: La password è obbligatoria
     Account Deleted: Account di sincronizzazione eliminato
@@ -1680,7 +1680,7 @@ Settings:
     Server Update Required: "Aggiorna questo server per supportare la sincronizzazione cifrata in tempo reale."
     Log In with Provider: 'Accedi con {provider}'
     Log In with Single Sign-On: 'Accedi con il single sign-on'
-    Continue in Browser: 'Continua nel browser. OpenTubeX riprenderà al termine.'
+    Continue in Browser: 'Continua nel browser. Malik-Tube riprenderà al termine.'
     Connected with Single Sign-On: 'Connesso con il single sign-on'
     Delete Single Sign-On Account Hint: 'Si aprirà il browser per confermare l''eliminazione con il tuo provider di accesso.'
   Proxy Settings:
@@ -1743,7 +1743,7 @@ Tutorial:
   Finish: Fine
   Done: Fatto
   Welcome:
-    Title: Ti diamo il benvenuto in OpenTubeX
+    Title: Ti diamo il benvenuto in Malik-Tube
     Description: Inizia da zero o porta le tue iscrizioni, la cronologia e le playlist da un'altra app o da un backup.
     Start Fresh: Inizia da zero
     Import Data: Importa dati
@@ -1752,7 +1752,7 @@ Tutorial:
     Description: Scegli il tema, la pagina iniziale e la regione. Puoi modificare queste e altre opzioni in qualsiasi momento nelle Impostazioni.
   Playback:
     Title: Riproduzione e privacy
-    Description: Scegli come vengono riprodotti i video, se OpenTubeX ricorda ciò che guardi e quali componenti aggiuntivi della community utilizza.
+    Description: Scegli come vengono riprodotti i video, se Malik-Tube ricorda ciò che guardi e quali componenti aggiuntivi della community utilizza.
   Navigation:
     Title: La tua raccolta è sempre a portata di mano
     Description: Usa la navigazione per accedere a iscrizioni, playlist, cronologia e altro.
@@ -1843,15 +1843,15 @@ Channel:
   All Results: Tutti
   Posts:
     Original post unavailable: "Post originale non disponibile"
-    Members-only video hidden by OpenTubeX: "Video riservato ai membri nascosto da OpenTubeX"
-    Video hidden by OpenTubeX because of its title: "Video nascosto da OpenTubeX perché il titolo contiene testo nascosto"
+    Members-only video hidden by Malik-Tube: "Video riservato ai membri nascosto da Malik-Tube"
+    Video hidden by Malik-Tube because of its title: "Video nascosto da Malik-Tube perché il titolo contiene testo nascosto"
     Correct: "Corretto"
     Incorrect: "Sbagliato"
   Show refresh errors: "Mostra errori di aggiornamento"
 Video:
   Play in Background: "Riproduci in background"
   Info panel source: 'Fonte: {source}'
-  External DRM Protected: "I video protetti da DRM non possono essere riprodotti in OpenTubeX, poiché richiedono componenti proprietari e closed source."
+  External DRM Protected: "I video protetti da DRM non possono essere riprodotti in Malik-Tube, poiché richiedono componenti proprietari e closed source."
   Invalid Media URL: "URL multimediale non valido"
   Mark As Fully Watched: Segna come visto interamente
   AI-generated video summary: "Riepilogo del video generato dall'IA"
@@ -2449,7 +2449,7 @@ Tooltips:
     Sync Playlists: "Le tue playlist di YouTube, «Guarda più tardi» e «Video piaciuti» compaiono in «Le tue playlist», e le modifiche che vi apporti qui vengono applicate anche su YouTube. Non vengono sincronizzate con gli altri tuoi dispositivi né incluse quando esporti tutte le playlist o esegui il backup dei tuoi dati. Quando disattivi questa opzione o esci, puoi mantenerle su questo dispositivo come playlist normali. In ogni caso, restano su YouTube."
   General Settings:
     Invidious Instance Credentials: 'Necessari solo se l''istanza richiede un nome utente e una password. Vengono salvati solo su questo dispositivo e inviati solo a questa istanza.'
-    Reply Notifications: "OpenTubeX controlla se i commenti che segui ricevono nuove risposte. Ti avvisa anche quando un creator mette un cuore a uno dei tuoi commenti. Un commento resta seguito finché non passano 30 giorni senza nuove risposte, cuori o che tu lo apra. Si possono seguire fino a 50 commenti alla volta, quindi seguirne altri interrompe il follow dei commenti inattivi da più tempo. Segui qualsiasi commento con il pulsante a forma di campanella accanto."
+    Reply Notifications: "Malik-Tube controlla se i commenti che segui ricevono nuove risposte. Ti avvisa anche quando un creator mette un cuore a uno dei tuoi commenti. Un commento resta seguito finché non passano 30 giorni senza nuove risposte, cuori o che tu lo apra. Si possono seguire fino a 50 commenti alla volta, quindi seguirne altri interrompe il follow dei commenti inattivi da più tempo. Segui qualsiasi commento con il pulsante a forma di campanella accanto."
     Built-in Streams: |
       Automatico riproduce la maggior parte dei video tramite il client visionOS di YouTube, che si avvia più rapidamente e supporta la qualità automatica. Le dirette e i video che non può riprodurre usano SABR.
       Solo SABR usa sempre il client web di YouTube, che si avvia più lentamente e non ha la qualità automatica.
@@ -2461,13 +2461,13 @@ Tooltips:
       VP9: un equilibrio tra efficienza e compatibilità, di solito disponibile fino alla risoluzione più alta.
       H.264: il più facile da decodificare su quasi ogni dispositivo, ma usa più dati e di solito si ferma a 1080p.
       Le modifiche si applicano al video successivo. Se il codec preferito non è disponibile, ne viene usato un altro.
-    Always Use Backup Media Server: "Riproduce i video dal server di riserva indicato da YouTube invece di quello assegnato, ad esempio quando la cache del tuo provider Internet è spesso lenta. Altrimenti OpenTubeX cambia server solo quando quello assegnato non risponde."
+    Always Use Backup Media Server: "Riproduce i video dal server di riserva indicato da YouTube invece di quello assegnato, ad esempio quando la cache del tuo provider Internet è spesso lenta. Altrimenti Malik-Tube cambia server solo quando quello assegnato non risponde."
     Automatically switch stream extraction methods: "Prova yt-dlp se la riproduzione integrata non riesce, o la riproduzione integrata se yt-dlp non riesce."
     Enable Tabs: "Mantiene aperta la pagina attuale. Le altre schede vengono conservate fino al riavvio dell’app; riattiva le schede per ripristinarle."
     Data Saver Thumbnails: "Usa miniature a risoluzione inferiore per ridurre il consumo di dati."
     Use AI Translation Completions: Completa le parti mancanti delle traduzioni umane con testo generato dall'IA. Le traduzioni umane hanno sempre la precedenza.
     Stream Extraction Method: |
-      Scegli come OpenTubeX ottiene i flussi video. Se selezioni yt-dlp, deve essere disponibile.
+      Scegli come Malik-Tube ottiene i flussi video. Se selezioni yt-dlp, deve essere disponibile.
       Con yt-dlp l'avvio dei video potrebbe richiedere più tempo.
     Avoid translation: |
       Disabilita la traduzione automatica di YouTube per titolo, descrizione e capitoli di un video.
@@ -2476,18 +2476,18 @@ Tooltips:
       temporaneamente l'affidabilità dell'app.
     Show Thumbnail Previews: Mostra anteprime animate al passaggio del puntatore sulle miniature dei video.
     Startup Behavior: |
-      Scegli cosa deve fare OpenTubeX all'avvio.
+      Scegli cosa deve fare Malik-Tube all'avvio.
       Carica tutte le schede ripristina subito ogni scheda salvata, ma quelle in background non riproducono automaticamente i video.
-      Carica le schede già caricate in precedenza ricarica quelle che erano caricate alla chiusura di OpenTubeX e lascia le altre scaricate dalla memoria.
+      Carica le schede già caricate in precedenza ricarica quelle che erano caricate alla chiusura di Malik-Tube e lascia le altre scaricate dalla memoria.
       Carica l'ultima scheda attiva ripristina la sessione precedente con le altre schede aperte ma scaricate dalla memoria; vengono caricate quando fai clic su di esse.
       Avvia con una sessione vuota ignora le schede salvate e apre una nuova finestra.
-    Remember Tab Navigation History: La cronologia di navigazione avanti e indietro di ogni scheda viene salvata e ripristinata al riavvio di OpenTubeX.
-    Yattee Server: L’istanza di yattee-server da cui OpenTubeX carica video, canali, playlist e risultati di ricerca. Il nome utente e la password vengono salvati solo su questo dispositivo.
+    Remember Tab Navigation History: La cronologia di navigazione avanti e indietro di ogni scheda viene salvata e ripristinata al riavvio di Malik-Tube.
+    Yattee Server: L’istanza di yattee-server da cui Malik-Tube carica video, canali, playlist e risultati di ricerca. Il nome utente e la password vengono salvati solo su questo dispositivo.
     Proxy Videos Through Yattee Server: Inoltra i flussi video e audio tramite il server. Lascia questa opzione attiva, a meno che il server non condivida la tua connessione a Internet, perché YouTube fornisce i flussi solo all’indirizzo che li ha richiesti. Le miniature vengono sempre caricate direttamente da YouTube.
-    Notifications: Scegli come OpenTubeX ti avvisa di dirette, nuovi caricamenti e download automatici. Con Sistema e nell’app, le notifiche compaiono in OpenTubeX mentre lo usi e altrimenti come notifiche di sistema, e la campanella le conserva. Disattivate nasconde anche le opzioni di notifica.
+    Notifications: Scegli come Malik-Tube ti avvisa di dirette, nuovi caricamenti e download automatici. Con Sistema e nell’app, le notifiche compaiono in Malik-Tube mentre lo usi e altrimenti come notifiche di sistema, e la campanella le conserva. Disattivate nasconde anche le opzioni di notifica.
     Ignore System Haptics Setting: Vibra con le pressioni prolungate e i gesti anche quando il feedback al tocco è disattivato nelle impostazioni di Android.
   Proxy Settings:
-    IP Block Recovery Script Path: Percorso del file di script da eseguire quando viene rilevato un blocco IP. OpenTubeX ne attende il completamento, quindi ricarica il video. Se è abilitato il metodo di riserva, lo script viene eseguito solo quando anche questo non riesce.
+    IP Block Recovery Script Path: Percorso del file di script da eseguire quando viene rilevato un blocco IP. Malik-Tube ne attende il completamento, quindi ricarica il video. Se è abilitato il metodo di riserva, lo script viene eseguito solo quando anche questo non riesce.
   Player Settings:
     Rewind on Resume: "Torna indietro di questo numero di secondi quando riprendi un video in pausa, così puoi rivedere gli ultimi istanti. Imposta 0 per disattivarlo."
     Minimum Pause Before Rewinding: "Riavvolge solo se il video è rimasto in pausa almeno per questo tempo. Imposta 0 per riavvolgere dopo ogni pausa."
@@ -2527,17 +2527,17 @@ Tooltips:
     Concurrent Downloads: Numero massimo di processi yt-dlp eseguibili contemporaneamente.
     Bandwidth Limit: Limita la velocità di trasferimento complessiva della coda dividendo questo valore tra i processi simultanei. Inserisci 0 per non imporre limiti.
   External Software Settings:
-    yt-dlp Source: OpenTubeX può usare yt-dlp installato nel sistema oppure scaricarne e gestirne una copia, salvata nella cartella dei dati utente.
-    yt-dlp Channel: Seleziona il canale di rilascio di yt-dlp che OpenTubeX deve scaricare e gestire. Stabile è consigliato per la maggior parte degli utenti.
-    FFmpeg Source: OpenTubeX può usare FFmpeg e FFprobe installati nel sistema oppure scaricare e gestire le proprie build statiche, salvate nella cartella dei dati utente.
+    yt-dlp Source: Malik-Tube può usare yt-dlp installato nel sistema oppure scaricarne e gestirne una copia, salvata nella cartella dei dati utente.
+    yt-dlp Channel: Seleziona il canale di rilascio di yt-dlp che Malik-Tube deve scaricare e gestire. Stabile è consigliato per la maggior parte degli utenti.
+    FFmpeg Source: Malik-Tube può usare FFmpeg e FFprobe installati nel sistema oppure scaricare e gestire le proprie build statiche, salvate nella cartella dei dati utente.
     Managed Tool Updates: Scegli se aggiornare automaticamente gli strumenti gestiti, chiedere prima dell'aggiornamento o aggiornarli solo con i pulsanti manuali. Gli strumenti mancanti vengono comunque scaricati quando servono.
-    yt-dlp Executable Path: Per impostazione predefinita, OpenTubeX presume che yt-dlp sia disponibile tramite la variabile d'ambiente PATH. Se necessario, puoi impostare qui un percorso personalizzato.
+    yt-dlp Executable Path: Per impostazione predefinita, Malik-Tube presume che yt-dlp sia disponibile tramite la variabile d'ambiente PATH. Se necessario, puoi impostare qui un percorso personalizzato.
     Cookie Source: Scegli se yt-dlp deve leggere un file di cookie Netscape o i cookie di un browser installato per la riproduzione autenticata.
     Cookie File: Seleziona un file di cookie in formato Netscape per la riproduzione autenticata.
-    Browser for Cookies: Il supporto dei browser viene rilevato dall'eseguibile yt-dlp selezionato. OpenTubeX chiede a yt-dlp di leggere i cookie da questo browser quando viene richiesta la riproduzione autenticata.
+    Browser for Cookies: Il supporto dei browser viene rilevato dall'eseguibile yt-dlp selezionato. Malik-Tube chiede a yt-dlp di leggere i cookie da questo browser quando viene richiesta la riproduzione autenticata.
     Browser Profile: Nome o cartella facoltativi del profilo del browser. Lascia vuoto per usare il profilo aperto più di recente.
     Use Cookies For: Scegli per cosa yt-dlp usa i cookie configurati. La riproduzione li usa ogni volta che yt-dlp estrae flussi, senza impostare yt-dlp come metodo di estrazione dei flussi. Se yt-dlp è selezionato, potrebbero essere disponibili formati riservati all'account, inclusa la velocità in bit migliorata di YouTube Premium se l'account vi ha accesso. I sottotitoli includono anche le traduzioni automatiche.
-    FFmpeg Executable Path: FFmpeg è necessario per unire flussi video e audio separati e per convertire l'audio. Per impostazione predefinita, OpenTubeX presume che FFmpeg sia disponibile tramite la variabile d'ambiente PATH. Se necessario, puoi impostare qui un percorso personalizzato.
+    FFmpeg Executable Path: FFmpeg è necessario per unire flussi video e audio separati e per convertire l'audio. Per impostazione predefinita, Malik-Tube presume che FFmpeg sia disponibile tramite la variabile d'ambiente PATH. Se necessario, puoi impostare qui un percorso personalizzato.
   Distraction Free Settings:
     Hide Watched in Search and Recommendations: "Nasconde i video visualizzati dai risultati di ricerca, da Prossimi video nella pagina di riproduzione e dai consigli di YouTube nella Home. Anche la riproduzione automatica li salta."
     Hide Playlist Stats: Nasconde il numero di video, il numero di visualizzazioni, la data dell’ultimo aggiornamento e la durata totale nelle pagine delle playlist.
@@ -2553,20 +2553,20 @@ Tooltips:
     Blocked Items: Nascondi rimuove video, playlist e canali che corrispondono agli elenchi qui sotto. Sfoca li mostra sfocati finché non li riveli. Mostra ignora gli elenchi.
   Subscription Settings:
     Refresh These Feeds Together: "Quando aggiorni uno dei feed selezionati, gli altri feed selezionati vengono aggiornati subito dopo. Gli aggiornamenti automatici seguono comunque l'intervallo di ciascun feed."
-    Fetch Feed on Startup: Se abilitato, OpenTubeX recupera automaticamente il feed delle iscrizioni all'avvio e all'apertura di una nuova finestra.
+    Fetch Feed on Startup: Se abilitato, Malik-Tube recupera automaticamente il feed delle iscrizioni all'avvio e all'apertura di una nuova finestra.
     Show New Content Feed: Mostra una scheda Nuovi con gli elementi del feed delle iscrizioni assenti durante il recupero precedente.
     Enable RSS Feeds: Mostra una scheda RSS nella pagina Iscrizioni con gli elementi di feed RSS o Atom, così puoi seguire creatori di altre piattaforme. I suoi elementi si aprono con yt-dlp.
     Show New Content Indicators: Mostra un puntino accanto agli elementi del feed delle iscrizioni assenti durante il recupero precedente.
     Show Scheduled Live Streams / Premieres First: Mantiene le prossime dirette e première all'inizio del feed delle iscrizioni. Se disabilitato, restano nella posizione dell'annuncio fino all'inizio. Dopo la disattivazione, aggiorna una volta il feed per recuperare le date degli annunci delle voci programmate esistenti.
-    Auto Refresh Interval: "Frequenza con cui OpenTubeX aggiorna automaticamente il feed delle iscrizioni mentre l'app è aperta. Su Android, un intervallo diverso da zero aggiorna il feed anche quando l’app è chiusa."
-    Refresh Subscriptions While App Is Closed: "Aggiorna i feed con le impostazioni scelte. Sul desktop, OpenTubeX rimane nell’area di notifica fino all’uscita. Android decide quando eseguire gli aggiornamenti in background."
-    Notify About New Uploads: Mostra notifiche di sistema su questo dispositivo per i canali di cui hai attivato le notifiche nelle relative impostazioni di iscrizione. OpenTubeX cerca nuovi contenuti quando aggiorna le iscrizioni, quindi scegli un intervallo di aggiornamento automatico. Per ricevere notifiche anche quando l'app è chiusa, attiva anche l'aggiornamento quando l'app è chiusa.
-    RSS Feeds Auto Refresh Interval: Ogni quanto OpenTubeX aggiorna automaticamente i tuoi feed RSS mentre l'app è aperta.
+    Auto Refresh Interval: "Frequenza con cui Malik-Tube aggiorna automaticamente il feed delle iscrizioni mentre l'app è aperta. Su Android, un intervallo diverso da zero aggiorna il feed anche quando l’app è chiusa."
+    Refresh Subscriptions While App Is Closed: "Aggiorna i feed con le impostazioni scelte. Sul desktop, Malik-Tube rimane nell’area di notifica fino all’uscita. Android decide quando eseguire gli aggiornamenti in background."
+    Notify About New Uploads: Mostra notifiche di sistema su questo dispositivo per i canali di cui hai attivato le notifiche nelle relative impostazioni di iscrizione. Malik-Tube cerca nuovi contenuti quando aggiorna le iscrizioni, quindi scegli un intervallo di aggiornamento automatico. Per ricevere notifiche anche quando l'app è chiusa, attiva anche l'aggiornamento quando l'app è chiusa.
+    RSS Feeds Auto Refresh Interval: Ogni quanto Malik-Tube aggiorna automaticamente i tuoi feed RSS mentre l'app è aperta.
     Faster Subscription Refresh: "Controlla prima il feed RSS di ogni canale e carica video, Shorts e dirette solo dai canali con nuovi caricamenti. Gli aggiornamenti automatici saltano anche i canali caricati negli ultimi 10 minuti. Per i canali senza nuovi caricamenti, visualizzazioni, video rimossi e titoli modificati si aggiornano solo ogni poche ore, e i nuovi caricamenti potrebbero comparire più tardi quando il feed RSS è in ritardo. Non disponibile con l'API di Invidious."
     Show Collaborations From Other Channels: "Mostra anche i video che i canali a cui sei iscritto hanno realizzato insieme a un altro canale che li ha caricati. YouTube li elenca solo nella scheda Home di un canale, quindi un aggiornamento dei video controlla al massimo alcuni canali e le nuove possono impiegare un giorno o più a comparire. Vengono trovate solo le collaborazioni più recenti mostrate lì, alcuni canali non ne mostrano nessuna e le loro date di pubblicazione sono approssimative. Non disponibile con l'API di Invidious."
-    Platforms Auto Refresh Interval: Ogni quanto OpenTubeX aggiorna automaticamente i canali che segui su altre piattaforme mentre l'app è aperta.
+    Platforms Auto Refresh Interval: Ogni quanto Malik-Tube aggiorna automaticamente i canali che segui su altre piattaforme mentre l'app è aperta.
     Enable Twitch Page: Ti permette di aprire la pagina Twitch dalla navigazione e dalla tavolozza dei comandi. Lì puoi sfogliare le categorie popolari e i canali in diretta e cercare su Twitch.
-    Twitch Notify When Live: Ti avvisa quando uno dei canali Twitch che segui inizia a trasmettere. OpenTubeX controlla ogni pochi minuti mentre è aperto, e anche mentre è chiuso se in quel momento aggiorna le iscrizioni.
+    Twitch Notify When Live: Ti avvisa quando uno dei canali Twitch che segui inizia a trasmettere. Malik-Tube controlla ogni pochi minuti mentre è aperto, e anche mentre è chiuso se in quel momento aggiorna le iscrizioni.
   Theme Settings:
     Toggle Playback With Tab Icon: Facendo clic sull’icona di una scheda con un video in riproduzione o in pausa, lo si mette in pausa o lo si riprende senza passare a quella scheda.
     Only Show Important Notifications: Nasconde le notifiche nell'app che si limitano a confermare un'azione o a segnalare uno stato, comprese quelle che offrono Annulla. Errori, avvisi, promemoria che hai impostato e notifiche che richiedono una decisione, come le richieste di aggiornamento, continuano a essere mostrati. L'avanzamento delle operazioni in background, come l'aggiornamento delle iscrizioni, viene mostrato nella barra di avanzamento globale anziché in una notifica. Le notifiche di sistema non sono interessate.
@@ -2816,12 +2816,12 @@ App Icon:
   Title: "Icona dell'app"
   Error: "Impossibile caricare o cambiare l'icona dell'app"
   Running Only Hint: "Si applica alle finestre aperte. Il dock, il pannello o il launcher potrebbero continuare a mostrare l'icona originale."
-  Windows Hint: "Modifica anche i collegamenti a OpenTubeX. Le icone aggiunte alla barra delle applicazioni si aggiornano dopo la disconnessione o il riavvio di Windows."
+  Windows Hint: "Modifica anche i collegamenti a Malik-Tube. Le icone aggiunte alla barra delle applicazioni si aggiornano dopo la disconnessione o il riavvio di Windows."
 
 App Lock:
   Title: "Blocco dell'app"
   Enable: "Richiedi il blocco schermo"
-  Enable Tooltip: "Richiede impronta, volto, PIN, sequenza o password quando torni su OpenTubeX. Su Android 13 e versioni successive, le app recenti non mostrano più nemmeno un'anteprima dell'app."
+  Enable Tooltip: "Richiede impronta, volto, PIN, sequenza o password quando torni su Malik-Tube. Su Android 13 e versioni successive, le app recenti non mostrano più nemmeno un'anteprima dell'app."
   Lock After: "Blocca dopo"
   Immediately: "Subito"
   1 Minute: "1 minuto"
@@ -2830,9 +2830,9 @@ App Lock:
   1 Hour: "1 ora"
   Unavailable: "Imposta un blocco schermo nelle impostazioni di Android per usare il blocco dell'app."
   Error: "Impossibile modificare il blocco dell'app"
-  Locked: "OpenTubeX è bloccato"
+  Locked: "Malik-Tube è bloccato"
   Unlock: "Sblocca"
-  Prompt Title: "Sblocca OpenTubeX"
+  Prompt Title: "Sblocca Malik-Tube"
 
 Tray:
   Hide All Windows: "Nascondi tutte le finestre"
@@ -2887,11 +2887,11 @@ Search Filters:
 Storage Startup Error:
   Title: "Impossibile caricare i dati dell’app"
   Message: "Libera spazio sul dispositivo e riprova. La sincronizzazione è sospesa finché i dati non vengono caricati."
-  Web Message: "Se OpenTubeX è aperto in un'altra scheda, chiudila e riprova."
-  Insecure Web Message: "OpenTubeX può salvare i tuoi dati solo se viene aperto tramite HTTPS o su localhost. Apri invece questo indirizzo con https://."
+  Web Message: "Se Malik-Tube è aperto in un'altra scheda, chiudila e riprova."
+  Insecure Web Message: "Malik-Tube può salvare i tuoi dati solo se viene aperto tramite HTTPS o su localhost. Apri invece questo indirizzo con https://."
   Retry: "Riprova"
-  In Use Title: "OpenTubeX è aperto in un'altra scheda"
-  In Use Message: "OpenTubeX può essere usato in una sola scheda alla volta. Usandolo qui, verrà chiuso nell'altra scheda."
+  In Use Title: "Malik-Tube è aperto in un'altra scheda"
+  In Use Message: "Malik-Tube può essere usato in una sola scheda alla volta. Usandolo qui, verrà chiuso nell'altra scheda."
   Use Here: "Usa qui"
 Search Bar:
   Use Suggestion: Usa suggerimento
@@ -2919,12 +2919,12 @@ Installer:
   Create Desktop Shortcut: Crea un collegamento sul desktop
 Older Version Changes:
   Title: "Modifiche da una versione precedente"
-  Message: "Le modifiche apportate in una versione precedente di OpenTubeX sono state applicate alla tua libreria."
+  Message: "Le modifiche apportate in una versione precedente di Malik-Tube sono state applicate alla tua libreria."
   Detail: "Se un elemento è stato modificato in entrambe le versioni, è stata mantenuta la modifica della versione precedente. Un backup della libreria precedente si trova nella cartella del profilo."
 Library Format Changed:
   Title: "Libreria convertita in un nuovo formato"
   Message: "La tua libreria ora usa un nuovo formato di archiviazione."
-  Detail: "Le versioni precedenti di OpenTubeX possono ancora aprire la tua libreria, ma la mostrano com'era prima di questo aggiornamento. Le modifiche apportate in una versione precedente vengono aggiunte quando torni a questa versione."
+  Detail: "Le versioni precedenti di Malik-Tube possono ancora aprire la tua libreria, ma la mostrano com'era prima di questo aggiornamento. Le modifiche apportate in una versione precedente vengono aggiunte quando torni a questa versione."
 Invidious Fallback Warning: "Questa richiesta aggira l’istanza Invidious configurata e si connette direttamente a YouTube, esponendo il tuo indirizzo IP."
 Automatically unloaded to free memory: "Scaricata automaticamente per liberare memoria"
 Home Widgets:
@@ -2970,7 +2970,7 @@ Yattee Server:
   Errors:
     Invalid credentials: Il server Yattee ha rifiutato il nome utente o la password. Controllali in Impostazioni → Avanzate.
     Rate limited: Il server Yattee blocca gli accessi dopo troppi tentativi non riusciti. Riprova più tardi.
-    Streams not relayed: Il server Yattee non ha inoltrato i flussi di questo video. Mentre i video passano tramite il server, OpenTubeX non si connette direttamente a YouTube.
+    Streams not relayed: Il server Yattee non ha inoltrato i flussi di questo video. Mentre i video passano tramite il server, Malik-Tube non si connette direttamente a YouTube.
     Not configured: Inserisci l’URL del tuo server Yattee in Impostazioni → Avanzate.
     HTTPS required: Android può riprodurre solo video provenienti da server Yattee che usano HTTPS.
     Streams unavailable: Impossibile caricare i flussi di questo video dal server Yattee. Usa «Verifica connessione» in Impostazioni → Avanzate per controllare il server.
