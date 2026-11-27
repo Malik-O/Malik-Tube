@@ -2486,6 +2486,35 @@ for (const settingId of Object.keys(state)) {
   }
 }
 
+// Malik-Tube study build: these stay locked no matter what a stored, synced,
+// or imported value says, so removed UI controls cannot be re-enabled elsewhere.
+const LOCKED_SETTING_VALUES = Object.freeze({
+  autoplayVideos: false,
+  enableHomeRecommendations: false,
+  enableSearchSuggestions: false,
+  enableTwitchPage: false,
+  hideChannelShorts: true,
+  hideComments: true,
+  hideEndScreenAnnotations: true,
+  hideEndScreenRecommendations: true,
+  hideFeaturedChannels: true,
+  hideLiveChat: true,
+  hideLiveChatReplay: true,
+  hideLiveStreams: true,
+  hideRecommendedVideos: true,
+  hideSharingActions: true,
+  hideSubscriptionsLive: true,
+  hideSubscriptionsShorts: true,
+  hideUpcomingPremieres: true,
+  loopShorts: false,
+  playNextVideo: false,
+  twitchLiveNotifications: false,
+  useCustomShortsPlayer: false,
+})
+for (const [settingId, lockedValue] of Object.entries(LOCKED_SETTING_VALUES)) {
+  getters[defaultGetterId(settingId)] = () => lockedValue
+}
+
 for (const settingId of Object.keys(DEFAULT_SETTINGS)) {
   const ownUpdater = Object.hasOwn(customActions, defaultUpdaterId(settingId))
   if (!SHARED_ONLY_SETTINGS.has(settingId) && (!ownUpdater || PROFILE_ROUTED_CUSTOM_SETTINGS.has(settingId))) {

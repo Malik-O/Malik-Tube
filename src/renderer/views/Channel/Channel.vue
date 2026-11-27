@@ -581,8 +581,6 @@ const videoLiveShortSelectNames = computed(() => {
 const SUPPORTED_CHANNEL_TABS = [
   'home',
   'videos',
-  'shorts',
-  'live',
   'releases',
   'shows',
   'podcasts',
@@ -594,8 +592,6 @@ const SUPPORTED_CHANNEL_TABS = [
 
 const channelTabs = shallowRef([
   'videos',
-  'shorts',
-  'live',
   'releases',
   'shows',
   'podcasts',
@@ -636,13 +632,13 @@ const isSubscribedInAnyProfile = computed(() => {
 const hideChannelHome = computed(() => store.getters.getHideChannelHome)
 
 /** @type {import('vue').ComputedRef<boolean>} */
-const hideChannelShorts = computed(() => store.getters.getHideChannelShorts)
+const hideChannelShorts = computed(() => true)
 
 /** @type {import('vue').ComputedRef<boolean>} */
 const useCustomShortsPlayer = computed(() => store.getters.getUseCustomShortsPlayer)
 
 /** @type {import('vue').ComputedRef<boolean>} */
-const hideLiveStreams = computed(() => store.getters.getHideLiveStreams)
+const hideLiveStreams = computed(() => true)
 
 /** @type {import('vue').ComputedRef<boolean>} */
 const hideChannelPodcasts = computed(() => store.getters.getHideChannelPodcasts)
@@ -1014,7 +1010,7 @@ async function getChannelLocal() {
 
       updateChannelDetails({ channelThumbnailUrl, channelName: channelName_, channelId: id.value })
 
-      setErrorMessage(t('Channel["This channel is age-restricted and currently cannot be viewed in OpenTubeX."]'), true)
+      setErrorMessage(t('Channel["This channel is age-restricted and currently cannot be viewed in Malik-Tube."]'), true)
       return
     }
 
@@ -1097,14 +1093,6 @@ async function getChannelLocal() {
 
     if (channelInstance.has_videos || isArtistTopicChannel.value) {
       tabs.push('videos')
-    }
-
-    if (!hideChannelShorts.value && channelInstance.has_shorts) {
-      tabs.push('shorts')
-    }
-
-    if (channelInstance.has_live_streams) {
-      tabs.push('live')
     }
 
     if (!hideChannelPodcasts.value && channelInstance.has_podcasts) {

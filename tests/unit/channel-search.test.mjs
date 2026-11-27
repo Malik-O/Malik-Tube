@@ -62,13 +62,17 @@ test('classifies the content types exposed by Invidious channel search', () => {
 test('filters channel results without changing their server order', () => {
   const results = [
     { title: 'Video', channelSearchResultType: CHANNEL_SEARCH_FILTERS.VIDEOS },
+    { title: 'Live', channelSearchResultType: CHANNEL_SEARCH_FILTERS.LIVE },
     { title: 'Short', channelSearchResultType: CHANNEL_SEARCH_FILTERS.SHORTS },
     { title: 'Playlist', channelSearchResultType: CHANNEL_SEARCH_FILTERS.PLAYLISTS },
   ]
 
-  assert.equal(filterChannelSearchResults(results, CHANNEL_SEARCH_FILTERS.ALL), results)
+  assert.deepEqual(
+    filterChannelSearchResults(results, CHANNEL_SEARCH_FILTERS.ALL),
+    [results[0], results[3]]
+  )
   assert.deepEqual(
     filterChannelSearchResults(results, CHANNEL_SEARCH_FILTERS.SHORTS),
-    [results[1]]
+    []
   )
 })

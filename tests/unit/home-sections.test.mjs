@@ -16,15 +16,12 @@ test('normalizes a complete current Home layout', () => {
   assert.deepEqual(normalizeHomeSectionLayout(input), input)
 })
 
-test('adds recommendations without resetting existing Home order or visibility', () => {
-  const previousLayout = DEFAULT_HOME_SECTION_LAYOUT
-    .filter(section => section.id !== 'recommendations')
-    .toReversed()
-    .map(section => ({ ...section, visible: false }))
-  assert.deepEqual(normalizeHomeSectionLayout(previousLayout), [
-    ...previousLayout,
+test('resets a Home layout containing a removed section', () => {
+  const previousLayout = [
+    ...DEFAULT_HOME_SECTION_LAYOUT.toReversed().map(section => ({ ...section, visible: false })),
     { id: 'recommendations', visible: true },
-  ])
+  ]
+  assert.deepEqual(normalizeHomeSectionLayout(previousLayout), DEFAULT_HOME_SECTION_LAYOUT)
 })
 
 test('continue watching includes only started, unfinished videos', () => {

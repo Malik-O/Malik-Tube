@@ -10,7 +10,8 @@ import { getUpcomingPremiereTimestamp } from '../../src/renderer/helpers/subscri
 import { isOnAiSlopList } from '../../src/renderer/helpers/aiSlopList.js'
 import { keepComputedLinked } from '../../src/renderer/helpers/keepComputedLinked.js'
 
-const subscriptionsSource = await readFile(new URL('../../src/renderer/helpers/subscriptionFilters.js', import.meta.url), 'utf8')
+const subscriptionsSource = (await readFile(new URL('../../src/renderer/helpers/subscriptionFilters.js', import.meta.url), 'utf8'))
+  .replaceAll('\r\n', '\n')
 const premiereStart = subscriptionsSource.indexOf('export function isUpcomingPremiere(')
 const premiereSource = subscriptionsSource.slice(premiereStart, subscriptionsSource.indexOf('\n}\n', premiereStart) + 2)
 const isUpcomingPremiere = compileFunction(`${premiereSource.replace('export ', '')}\nreturn isUpcomingPremiere`,
@@ -21,6 +22,7 @@ const isVideoHiddenByPreferences = compileFunction(`${visibilitySource.replace('
   ['isUpcomingPremiere', 'isOnAiSlopList'])(isUpcomingPremiere, isOnAiSlopList)
 
 const source = (await readFile(new URL('../../src/renderer/composables/useHomeRecommendations.js', import.meta.url), 'utf8'))
+  .replaceAll('\r\n', '\n')
   .replace(/^import[\s\S]*? from ['"][^'"]+['"]\n/gm, '')
   .replace('export function ', 'function ')
 

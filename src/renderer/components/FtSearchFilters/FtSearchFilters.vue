@@ -114,7 +114,6 @@ const TIME_VALUES = [
 const TYPE_VALUES = [
   'all',
   'video',
-  'shorts',
   'channel',
   'playlist',
   'movie'
@@ -128,7 +127,6 @@ const DURATION_VALUES = [
 ]
 
 const FEATURE_VALUES = [
-  'live',
   '4k',
   'hd',
   'subtitles',
@@ -141,7 +139,6 @@ const FEATURE_VALUES = [
 ]
 
 const NOT_ALLOWED_FOR_MOVIES_FEATURES = [
-  'live',
   'subtitles',
   '3d',
   'creative_commons'
@@ -165,7 +162,6 @@ const timeLabels = computed(() => [
 const typeLabels = computed(() => [
   t('Search Filters.Type.All Types'),
   t('Search Filters.Type.Videos'),
-  t('Global.Shorts'),
   t('Search Filters.Type.Channels'),
   t('Playlists'),
   t('Search Filters.Type.Movies')
@@ -179,7 +175,6 @@ const durationLabels = computed(() => [
 ])
 
 const featureLabels = computed(() => [
-  t('Search Filters.Features.Live'),
   t('Search Filters.Features.4K'),
   t('Search Filters.Features.HD'),
   t('Search Filters.Features.Subtitles'),
@@ -218,9 +213,7 @@ watch(timeValue, (value) => {
 const typeValue = ref(searchSettings.type)
 
 watch(typeValue, (value) => {
-  if (value === 'shorts') {
-    durationValue.value = ''
-  } else if (value === 'channel' || value === 'playlist') {
+  if (value === 'channel' || value === 'playlist') {
     timeValue.value = ''
     durationValue.value = ''
     if (featuresValue.value.length > 0) {

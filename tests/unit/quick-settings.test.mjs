@@ -8,8 +8,8 @@ import {
 
 test('keeps valid quick settings in the selected order', () => {
   assert.deepEqual(
-    normalizeQuickSettings(['useProxy', 'baseTheme', 'hideComments']),
-    ['useProxy', 'baseTheme', 'hideComments']
+    normalizeQuickSettings(['useProxy', 'baseTheme', 'rememberHistory']),
+    ['useProxy', 'baseTheme', 'rememberHistory']
   )
 })
 
