@@ -186,6 +186,37 @@
   font-size: 0.75rem;
 }
 
+.deviceTable .selectable {
+  cursor: pointer;
+}
+
+.deviceTable .selectable:hover td {
+  background-color: color-mix(in srgb, var(--primary-text-color) 5%, transparent);
+}
+
+.deviceTable .selectable.selected td,
+.deviceTable .selectable.selected:hover td {
+  background-color: color-mix(in srgb, var(--primary-color) 8%, transparent);
+}
+
+.selectedDeviceTag {
+  margin-inline-start: 8px;
+  padding-block: 2px;
+  padding-inline: 10px;
+  border-radius: var(--shape-corner-small);
+  background-color: var(--selected-container-color);
+  color: var(--on-selected-container-color);
+  font-size: 0.8rem;
+  font-weight: 600;
+  vertical-align: middle;
+}
+
+.serverHint {
+  margin-block: 0 10px;
+  color: var(--secondary-text-color);
+  font-size: 0.85rem;
+}
+
 .removedBadge {
   align-self: flex-start;
   margin-inline-start: 8px;

@@ -193,6 +193,10 @@ module.exports = function createRendererConfig({
         // the Admin view through helpers/passwords.js. An empty string when
         // ADMIN_PASSWORD is unset disables the page's unlock.
         'process.env.ADMIN_PASSWORD': JSON.stringify(getAdminPasswordHash()),
+        // Grants write access to /api/telemetry. Unlike ADMIN_PASSWORD this is
+        // shipped verbatim: it only lets a device submit its own snapshot, and
+        // reads stay gated server-side by the admin PIN.
+        'process.env.TELEMETRY_TOKEN': JSON.stringify(process.env.TELEMETRY_TOKEN ?? ''),
         __VUE_OPTIONS_API__: 'true',
         __VUE_PROD_DEVTOOLS__: 'false',
         __VUE_PROD_HYDRATION_MISMATCH_DETAILS__: 'false',

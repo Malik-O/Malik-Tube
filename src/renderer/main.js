@@ -155,6 +155,7 @@ function startApp() {
     mounted = true
     app.mount('#app')
     initializeAppScrollbars({ useNativePageScrollbar: process.env.IS_CAPACITOR })
+    import('./helpers/adminTelemetry').then(({ initAdminTelemetry }) => initAdminTelemetry())
   })
 }
 

@@ -305,6 +305,7 @@ Admin:
   Removed at: Removed at
   Removed statistics: Removed statistics
   Date: Date
+  Server devices unavailable: Remote devices could not be loaded; showing local data only.
 
 Home Page:
   Keep disabled and hide this section: "Keep disabled and hide this section"

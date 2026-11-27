@@ -115,6 +115,10 @@
       <FtCard class="adminCard">
         <h3 class="sectionTitle">
           {{ t('Admin.Watch statistics') }}
+          <span
+            v-if="selectedDevice !== null"
+            class="selectedDeviceTag"
+          >{{ selectedDevice.name || selectedDevice.deviceId }}</span>
         </h3>
         <div class="summaryGrid">
           <article
@@ -130,12 +134,20 @@
         <h4 class="sectionTitle">
           {{ t('Admin.Devices') }}
         </h4>
+        <p
+          v-if="serverDevicesFailed"
+          class="serverHint"
+          role="status"
+        >
+          {{ t('Admin.Server devices unavailable') }}
+        </p>
         <div class="deviceTableWrapper">
           <table class="deviceTable">
             <thead>
               <tr>
                 <th>{{ t('Admin.Device name') }}</th>
                 <th>{{ t('Admin.Platform') }}</th>
+                <th>{{ t('Admin.Videos watched') }}</th>
                 <th>{{ t('Stats.Total watch time') }}</th>
                 <th>{{ t('Admin.Last active') }}</th>
               </tr>
@@ -144,6 +156,11 @@
               <tr
                 v-for="device in deviceRows"
                 :key="device.id"
+                :class="{
+                  selectable: device.selectable || device.id === 'local',
+                  selected: selectedDevice !== null ? device.id === selectedDevice.deviceId : device.id === 'local',
+                }"
+                @click="selectDevice(device)"
               >
                 <td>
                   <FtIcon
@@ -158,6 +175,7 @@
                   >{{ t('Admin.This device') }}</span>
                 </td>
                 <td>{{ device.platform }}</td>
+                <td>{{ device.historyCount ?? '—' }}</td>
                 <td>{{ formatSeconds(device.totalSeconds) }}</td>
                 <td>{{ device.lastActive }}</td>
               </tr>
@@ -201,6 +219,10 @@
           <h3 class="sectionTitle">
             {{ t('Admin.Video history') }}
             <span class="historyCount">{{ filteredHistory.length }}</span>
+            <span
+              v-if="selectedDevice !== null"
+              class="selectedDeviceTag"
+            >{{ selectedDevice.name || selectedDevice.deviceId }}</span>
           </h3>
           <FtSelect
             :placeholder="t('Admin.Show')"
@@ -328,6 +350,9 @@ function handlePinChange(value) {
   invalidPin.value = false
 }
 
+// Kept in memory only to authorize the admin API calls; cleared on lock.
+const authPin = ref('')
+
 async function unlock() {
   if (verifying.value || pin.value === '') return
   invalidPin.value = false
@@ -335,10 +360,12 @@ async function unlock() {
 
   try {
     if (await verifyPassword(pin.value, adminPasswordHash)) {
+      authPin.value = pin.value
       unlocked.value = true
       pin.value = ''
       loadDeviceInfo()
       loadRemovedRecords()
+      loadServerDevices()
     } else {
       invalidPin.value = true
       pinInput.value?.select()
@@ -351,7 +378,10 @@ async function unlock() {
 function lock() {
   unlocked.value = false
   pin.value = ''
+  authPin.value = ''
   invalidPin.value = false
+  selectedDevice.value = null
+  serverDevices.value = []
 }
 
 async function loadDeviceInfo() {
@@ -392,6 +422,16 @@ const currentDeviceId = computed(() => store.getters.getSyncServerDeviceId)
 const currentDeviceName = computed(() => store.getters.getSyncServerDeviceName)
 
 const allDaysMerged = computed(() => {
+  // A selected remote device's stats come as day records; local days already
+  // arrive as a { date: seconds } map merged with synced devices.
+  if (selectedDevice.value !== null) {
+    const days = {}
+    for (const day of selectedDevice.value.stats ?? []) {
+      if (day.removedAt != null) continue
+      days[day.date] = (days[day.date] ?? 0) + day.seconds
+    }
+    return days
+  }
   const merged = { ...localDays.value }
   for (const device of syncedDevices.value) {
     for (const [date, seconds] of Object.entries(device.days ?? {})) {
@@ -410,6 +450,42 @@ function lastActiveDay(days) {
   return dates.length === 0 ? '—' : dates[dates.length - 1]
 }
 
+// Devices that opened the site, reported to the server-side admin API.
+// The selected one feeds the statistics and history sections below.
+const serverDevices = ref([])
+const serverDevicesFailed = ref(false)
+const selectedDevice = ref(null)
+
+async function loadServerDevices() {
+  try {
+    const response = await fetch('/api/admin/devices', {
+      headers: { authorization: `Bearer ${authPin.value}` },
+    })
+    if (!response.ok) throw new Error(String(response.status))
+    serverDevices.value = (await response.json()).devices ?? []
+    serverDevicesFailed.value = false
+  } catch {
+    serverDevices.value = []
+    serverDevicesFailed.value = true
+  }
+}
+
+async function selectDevice(device) {
+  if (device.id === 'local') {
+    selectedDevice.value = null
+    return
+  }
+  try {
+    const response = await fetch(`/api/admin/device?id=${encodeURIComponent(device.id)}`, {
+      headers: { authorization: `Bearer ${authPin.value}` },
+    })
+    if (!response.ok) throw new Error(String(response.status))
+    selectedDevice.value = await response.json()
+  } catch {
+    selectedDevice.value = null
+  }
+}
+
 const deviceRows = computed(() => {
   const ownEntry = syncedDevices.value.find(device => containsWatchStatsDevice(device, currentDeviceId.value))
   const rows = [{
@@ -420,6 +496,21 @@ const deviceRows = computed(() => {
     totalSeconds: Math.max(sumDays(localDays.value), sumDays(ownEntry?.days)),
     lastActive: lastActiveDay({ ...ownEntry?.days, ...localDays.value }),
   }]
+  if (serverDevices.value.length > 0) {
+    for (const device of serverDevices.value) {
+      rows.push({
+        id: device.deviceId,
+        name: device.name || device.deviceId,
+        platform: device.platform || '—',
+        isCurrent: false,
+        selectable: true,
+        totalSeconds: device.watchSeconds,
+        lastActive: formatWatchedAt(Date.parse(device.lastSeen)),
+        historyCount: device.historyCount,
+      })
+    }
+    return rows
+  }
   for (const device of syncedDevices.value) {
     if (containsWatchStatsDevice(device, currentDeviceId.value)) continue
     rows.push({
@@ -438,7 +529,9 @@ function deviceIcon(platform) {
   return platform ? getSyncServerDeviceIcon(platform) : ['fas', 'display']
 }
 
-const historyEntries = computed(() => allHistory.value)
+const displayStatDays = computed(() => selectedDevice.value?.stats ?? allStatDays.value)
+
+const historyEntries = computed(() => selectedDevice.value?.history ?? allHistory.value)
 const historyQuery = ref('')
 const historyFilter = ref('all')
 const historyFilterValues = ['all', 'visible', 'removed']
@@ -457,7 +550,7 @@ const filteredHistory = computed(() => {
   return entries.slice(0, 500)
 })
 
-const removedStatDays = computed(() => allStatDays.value.filter(day => day.removedAt != null))
+const removedStatDays = computed(() => displayStatDays.value.filter(day => day.removedAt != null))
 
 const todaySeconds = computed(() => allDaysMerged.value[localDateKey(Date.now())] ?? 0)
 
