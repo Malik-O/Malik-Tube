@@ -322,12 +322,23 @@ class History {
     // about to be removed.
     const records = await Settings.runSeenStateUpdate(async () => {
       // Keep the newest record of each video so updates by video ID and the
-      // cache agree on one document.
-      const { records, duplicateIds } = newestUniqueHistoryRecords(await this.db.history.findAsync({}))
+      // cache agree on one document. Records the user removed stay stored for
+      // the admin page but never reach the history the app shows.
+      const { records, duplicateIds } = newestUniqueHistoryRecords(await this.db.history.findAsync({ removedAt: { $exists: false } }))
       if (duplicateIds.length > 0) await this.db.history.removeAsync(createIdQuery('_id', duplicateIds), { multi: true })
       return records
     })
     await this.prepareVideoIdIndex()
+    return records
+  }
+
+  /**
+   * Every history record, including the ones the user removed (`removedAt`),
+   * for the admin page. Sorted newest first like `find`.
+   */
+  static async findAll() {
+    await this.migrateWatchedStatus()
+    const { records } = newestUniqueHistoryRecords(await this.db.history.findAsync({}))
     return records
   }
 
@@ -349,6 +360,14 @@ class History {
     const records = await Settings.runSeenStateUpdate(() => this.db.history.findSerializedAsync())
     await this.prepareVideoIdIndex()
     return records
+  }
+
+  /**
+   * Every record as stored JSON text, including removed ones (`removedAt`),
+   * for the admin page. The renderer parses and sorts them like `find`.
+   */
+  static _findAllSerialized() {
+    return Settings.runSeenStateUpdate(() => this.db.history.findSerializedAsync())
   }
 
   /**
@@ -502,17 +521,26 @@ class History {
     return Settings.runSeenStateUpdate(async () => {
       const migratedRecords = records.map(migrateLegacyHistoryRecord)
       const retained = new Set(migratedRecords.map(record => record.videoId))
-      const removed = (await this.db.history.findAsync({}, { videoId: 1 })).map(record => record.videoId).filter(id => !retained.has(id))
+      // Records the import leaves out count as removed: they stay stored with a
+      // `removedAt` mark for the admin page instead of disappearing.
+      const removedIds = []
+      const preserved = []
+      for (const stored of await this.db.history.findAsync({})) {
+        if (retained.has(stored.videoId)) continue
+        if (stored.removedAt == null) removedIds.push(stored.videoId)
+        preserved.push(stored.removedAt == null ? { ...stored, removedAt: Date.now() } : stored)
+      }
 
+      const replacement = [...migratedRecords, ...preserved]
       // SQLite replaces the history in one transaction, so an invalid imported
       // record keeps the saved history. NeDB, used by unit tests, cannot.
       if (typeof this.db.history.replaceAllAsync === 'function') {
-        await this.db.history.replaceAllAsync(migratedRecords)
+        await this.db.history.replaceAllAsync(replacement)
       } else {
         await this.db.history.removeAsync({}, { multi: true })
-        await this.db.history.insertAsync(migratedRecords)
+        await this.db.history.insertAsync(replacement)
       }
-      if (removed.length) await this.recommendations.remove(removed)
+      if (removedIds.length) await this.recommendations.remove(removedIds)
     })
   }
 
@@ -525,7 +553,13 @@ class History {
   static async _applySyncChanges({ insertions, updates, deletions }) {
     if (deletions.length > 0) {
       await this.recommendations.remove(deletions)
-      await this.db.history.removeAsync(createIdQuery('videoId', deletions), { multi: true })
+      // Synced deletions soft-delete like local ones, so every device keeps the
+      // same records for its admin page. A newer synced watch revives the record.
+      await this.db.history.updateAsync(
+        createIdQuery('videoId', deletions),
+        { $set: { removedAt: Date.now() } },
+        { multi: true }
+      )
     }
     // Playback can store a video while the merge waits on the server. Update
     // it instead of inserting a duplicate, unless it was watched more recently.
@@ -640,14 +674,16 @@ class History {
     // Queue with the history writes, so an earlier pending upsert cannot recreate the record.
     return Settings.runSeenStateUpdate(async () => {
       await this.recommendations.remove([videoId])
-      return this.db.history.removeAsync({ videoId })
+      // Removed records stay stored with a `removedAt` mark for the admin page;
+      // every read the app shows filters them out.
+      return this.db.history.updateAsync({ videoId }, { $set: { removedAt: Date.now() } })
     })
   }
 
   static deleteOlderThan(cutoff, excludedVideoIds = []) {
     // Queue with the history writes, so a video watched again meanwhile isn't removed.
     return Settings.runSeenStateUpdate(async () => {
-      const query = { timeWatched: { $lt: cutoff } }
+      const query = { timeWatched: { $lt: cutoff }, removedAt: { $exists: false } }
       if (excludedVideoIds.length > 0) {
         query.videoId = { $nin: excludedVideoIds }
       }
@@ -657,7 +693,11 @@ class History {
 
       if (videoIds.length > 0) {
         await this.recommendations.remove(videoIds)
-        await this.db.history.removeAsync(createIdQuery('videoId', videoIds), { multi: true })
+        await this.db.history.updateAsync(
+          createIdQuery('videoId', videoIds),
+          { $set: { removedAt: Date.now() } },
+          { multi: true }
+        )
       }
 
       return videoIds
@@ -667,7 +707,11 @@ class History {
   static deleteAll() {
     return Settings.runSeenStateUpdate(async () => {
       await this.recommendations.reset()
-      return this.db.history.removeAsync({}, { multi: true })
+      return this.db.history.updateAsync(
+        { removedAt: { $exists: false } },
+        { $set: { removedAt: Date.now() } },
+        { multi: true }
+      )
     })
   }
 }
@@ -685,13 +729,22 @@ class WatchStats {
   }
 
   static find() {
+    // Days the user removed stay stored for the admin page but never reach the
+    // statistics the app shows.
+    return this.db.watchStats.findAsync({ date: { $exists: true }, removedAt: { $exists: false } }).sort({ date: 1 })
+  }
+
+  /** Every day's statistics, including removed ones (`removedAt`), for the admin page. */
+  static findAll() {
     return this.db.watchStats.findAsync({ date: { $exists: true } }).sort({ date: 1 })
   }
 
   static mergeBackup(backup) {
     validateBackupWatchStats(backup)
     return this.runWrite(async () => {
-      const currentRecords = await this.find()
+      // Merge against every stored day, including removed ones, so an imported
+      // day never creates a second document for the same date.
+      const currentRecords = await this.findAll()
       const currentAdjustment = await this.getHistoricalAdjustment()
       const byDate = new Map(currentRecords.map(record => [record.date, record]))
       for (const imported of backup.records) {
@@ -730,11 +783,22 @@ class WatchStats {
   }
 
   static addWatchTime(date, seconds) {
-    return this.runWrite(() => this.db.watchStats.updateAsync(
-      { date },
-      { $inc: { seconds }, $set: { date } },
-      { upsert: true }
-    ))
+    return this.runWrite(async () => {
+      const existing = await this.db.watchStats.findOneAsync({ date })
+      if (existing?.removedAt != null) {
+        // A day hidden by a statistics reset starts over from the watch time
+        // recorded after it, without the seconds kept for the admin page.
+        return this.db.watchStats.updateAsync(
+          { _id: existing._id },
+          { $set: { date, seconds }, $unset: { removedAt: true } }
+        )
+      }
+      return this.db.watchStats.updateAsync(
+        { date },
+        { $inc: { seconds }, $set: { date } },
+        { upsert: true }
+      )
+    })
   }
 
   static addHistoricalWatchTime(date, secondsByChannel) {
@@ -787,7 +851,7 @@ class WatchStats {
   }
 
   static async _getHistoryEstimates(completedAt = Number.POSITIVE_INFINITY) {
-    const history = await this.db.history.findAsync({})
+    const history = await this.db.history.findAsync({ removedAt: { $exists: false } })
     const estimatesByDate = new Map()
 
     for (const record of history) {
@@ -880,7 +944,12 @@ class WatchStats {
   }
 
   static async _deleteAll() {
-    await this.db.watchStats.removeAsync({ date: { $exists: true } }, { multi: true })
+    // Removed days stay stored with a `removedAt` mark for the admin page.
+    await this.db.watchStats.updateAsync(
+      { date: { $exists: true }, removedAt: { $exists: false } },
+      { $set: { removedAt: Date.now() } },
+      { multi: true }
+    )
     await this.db.watchStats.updateAsync(
       { _id: this.migrationId },
       { $set: { hadEstimates: false, adjustment: null } },

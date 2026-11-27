@@ -112,10 +112,25 @@ class History {
     // and the context bridge far faster than the records' object graph.
     const scope = getDataScope()
     const stored = await dbHistory(DBActions.GENERAL.FIND, undefined, { replacesState })
-    const { records, duplicateIds } = newestUniqueHistoryRecords(stored.map(record => JSON.parse(record)))
+    // Removed records stay stored for the admin page but never reach the app.
+    // Filtering them out before the dedupe keeps it consistent with the main
+    // process, which only ever looks at the records the app shows.
+    const { records, duplicateIds } = newestUniqueHistoryRecords(
+      stored.map(record => JSON.parse(record)).filter(record => record.removedAt == null)
+    )
     // The main process selects and removes duplicates in one queued step. Its
     // records replace these, which a write in between could have outdated.
     if (duplicateIds.length > 0) return withDataScope(scope, () => dbHistory(DBActions.HISTORY.REMOVE_DUPLICATES))
+    return records
+  }
+
+  /**
+   * Every record including removed ones (`removedAt`), for the admin page.
+   * @returns {Promise<object[]>}
+   */
+  static async findAll() {
+    const stored = await dbHistory(DBActions.HISTORY.FIND_ALL)
+    const { records } = newestUniqueHistoryRecords(stored.map(record => JSON.parse(record)))
     return records
   }
 
@@ -180,6 +195,11 @@ class History {
 class WatchStats {
   static find() {
     return dbWatchStats(DBActions.GENERAL.FIND)
+  }
+
+  /** Every day's statistics including removed ones (`removedAt`), for the admin page. */
+  static findAll() {
+    return dbWatchStats(DBActions.WATCH_STATS.FIND_ALL)
   }
 
   static mergeBackup(backup) {

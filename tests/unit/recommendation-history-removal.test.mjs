@@ -22,7 +22,7 @@ const sources = await Promise.all([
   'src/renderer/store/modules/history.js',
   'src/renderer/store/modules/recommendations.js',
   'src/renderer/store/index.js',
-].map(path => readFile(new URL(`../../${path}`, import.meta.url), 'utf8')))
+].map(async path => (await readFile(new URL(`../../${path}`, import.meta.url), 'utf8')).replace(/\r\n/g, '\n')))
 
 // Resolve bundler imports locally, keeping the real datastore handlers, Vuex
 // actions, mutations and plugin registration. No Electron or network is needed.

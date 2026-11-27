@@ -5,7 +5,7 @@ import { compileFunction, runInNewContext } from 'node:vm'
 import { babelParse } from 'vue/compiler-sfc'
 import { createWatchStatsHelpers } from '../helpers/sync-watch-stats.mjs'
 
-const source = readFileSync(new URL('../../src/renderer/store/modules/watch-stats.js', import.meta.url), 'utf8')
+const source = readFileSync(new URL('../../src/renderer/store/modules/watch-stats.js', import.meta.url), 'utf8').replace(/\r\n/g, '\n')
 const loadStore = compileFunction(source.replace(/^import .*\n/gm, '').replace('export default', 'return'),
   ['DBWatchStatsHandlers', 'getDataScope', 'createWatchStatsReset', 'savedWatchStatsReset', 'console'])
 const { savedWatchStatsReset } = createWatchStatsHelpers()

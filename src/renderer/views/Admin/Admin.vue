@@ -164,14 +164,53 @@
             </tbody>
           </table>
         </div>
+
+        <template v-if="removedStatDays.length > 0">
+          <h4 class="sectionTitle">
+            {{ t('Admin.Removed statistics') }}
+          </h4>
+          <div class="deviceTableWrapper">
+            <table class="deviceTable">
+              <thead>
+                <tr>
+                  <th>{{ t('Admin.Date') }}</th>
+                  <th>{{ t('Stats.Total watch time') }}</th>
+                  <th>{{ t('Admin.Removed at') }}</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr
+                  v-for="day in removedStatDays"
+                  :key="day.date"
+                >
+                  <td>
+                    {{ day.date }}
+                    <span class="removedBadge">{{ t('Admin.Removed') }}</span>
+                  </td>
+                  <td>{{ formatSeconds(day.seconds ?? 0) }}</td>
+                  <td>{{ formatWatchedAt(day.removedAt) }}</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </template>
       </FtCard>
 
       <FtCard class="adminCard">
         <div class="historyHeader">
           <h3 class="sectionTitle">
             {{ t('Admin.Video history') }}
-            <span class="historyCount">{{ historyEntries.length }}</span>
+            <span class="historyCount">{{ filteredHistory.length }}</span>
           </h3>
+          <FtSelect
+            :placeholder="t('Admin.Show')"
+            :value="historyFilter"
+            :select-names="historyFilterNames"
+            :select-values="historyFilterValues"
+            size-to-content
+            class="historyFilter"
+            @change="historyFilter = $event"
+          />
           <FtInput
             :placeholder="t('Admin.Search history')"
             :icon="['fas', 'filter']"
@@ -198,6 +237,7 @@
               v-for="entry in filteredHistory"
               :key="entry.videoId ?? entry.timeWatched"
               class="historyRow"
+              :class="{ removed: entry.removedAt != null }"
             >
               <div class="historyRowMain">
                 <router-link
@@ -212,9 +252,14 @@
                   class="historyTitle"
                 >{{ entry.title }}</span>
                 <span class="historyChannel">{{ entry.author }}</span>
+                <span
+                  v-if="entry.removedAt != null"
+                  class="removedBadge"
+                >{{ t('Admin.Removed') }}</span>
               </div>
               <div class="historyRowMeta">
                 <span>{{ formatWatchedAt(entry.timeWatched) }}</span>
+                <span v-if="entry.removedAt != null">{{ formatRemovedAt(entry.removedAt) }}</span>
                 <span v-if="entry.watchProgress > 0 && entry.lengthSeconds > 0">
                   {{ formatProgress(entry) }}
                 </span>
@@ -235,8 +280,10 @@ import { useI18n } from 'vue-i18n'
 import FtButton from '../../components/FtButton/FtButton.vue'
 import FtCard from '../../components/ft-card/ft-card.vue'
 import FtInput from '../../components/FtInput/FtInput.vue'
+import FtSelect from '../../components/FtSelect/FtSelect.vue'
 
 import store from '../../store'
+import { DBHistoryHandlers, DBWatchStatsHandlers } from '../../../datastores/handlers/index'
 import { verifyPassword } from '../../helpers/passwords'
 import { formatShortDateTime } from '../../helpers/dateFormat'
 import { formatWholeMinutes, localDateKey } from '../../helpers/digitalWellbeing'
@@ -291,6 +338,7 @@ async function unlock() {
       unlocked.value = true
       pin.value = ''
       loadDeviceInfo()
+      loadRemovedRecords()
     } else {
       invalidPin.value = true
       pinInput.value?.select()
@@ -308,6 +356,18 @@ function lock() {
 
 async function loadDeviceInfo() {
   systemInfo.value = await getCurrentSyncServerDeviceInfo()
+}
+
+const allHistory = ref([])
+const allStatDays = ref([])
+
+async function loadRemovedRecords() {
+  const [historyRecords, statDays] = await Promise.all([
+    DBHistoryHandlers.findAll(),
+    DBWatchStatsHandlers.findAll(),
+  ])
+  allHistory.value = historyRecords
+  allStatDays.value = statDays
 }
 
 const platformLabel = computed(() => {
@@ -378,18 +438,26 @@ function deviceIcon(platform) {
   return platform ? getSyncServerDeviceIcon(platform) : ['fas', 'display']
 }
 
-const historyEntries = computed(() => store.getters.getHistoryCacheSorted)
+const historyEntries = computed(() => allHistory.value)
 const historyQuery = ref('')
+const historyFilter = ref('all')
+const historyFilterValues = ['all', 'visible', 'removed']
+const historyFilterNames = computed(() => [t('Admin.All'), t('Admin.Visible'), t('Admin.Removed')])
 
 const filteredHistory = computed(() => {
+  let entries = historyEntries.value
+  if (historyFilter.value === 'visible') entries = entries.filter(entry => entry.removedAt == null)
+  else if (historyFilter.value === 'removed') entries = entries.filter(entry => entry.removedAt != null)
   const query = historyQuery.value.trim().toLowerCase()
-  const entries = query
-    ? historyEntries.value.filter(entry =>
-        (entry.title ?? '').toLowerCase().includes(query) ||
-        (entry.author ?? '').toLowerCase().includes(query))
-    : historyEntries.value
+  if (query) {
+    entries = entries.filter(entry =>
+      (entry.title ?? '').toLowerCase().includes(query) ||
+      (entry.author ?? '').toLowerCase().includes(query))
+  }
   return entries.slice(0, 500)
 })
+
+const removedStatDays = computed(() => allStatDays.value.filter(day => day.removedAt != null))
 
 const todaySeconds = computed(() => allDaysMerged.value[localDateKey(Date.now())] ?? 0)
 
@@ -419,6 +487,10 @@ function formatSeconds(seconds) {
 function formatWatchedAt(timeWatched) {
   if (!Number.isFinite(timeWatched)) return '—'
   return formatShortDateTime(new Date(timeWatched), locale.value)
+}
+
+function formatRemovedAt(removedAt) {
+  return `${t('Admin.Removed at')} ${formatWatchedAt(removedAt)}`
 }
 
 function formatProgress(entry) {

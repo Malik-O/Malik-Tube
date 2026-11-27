@@ -214,6 +214,10 @@ export function setupDatastoreIpc({ datastoreRequests, onSettingUpserted, onSett
           // Strings cross IPC and the context bridge far faster than records.
           return await handlers.history._findSerialized()
 
+        case DBActions.HISTORY.FIND_ALL:
+          // Every record including removed ones, for the admin page.
+          return await handlers.history._findAllSerialized()
+
         case DBActions.HISTORY.REMOVE_DUPLICATES:
           return await handlers.history.find()
 
@@ -327,6 +331,10 @@ export function setupDatastoreIpc({ datastoreRequests, onSettingUpserted, onSett
       switch (action) {
         case DBActions.GENERAL.FIND:
           return await handlers.watchStats.find()
+
+        case DBActions.WATCH_STATS.FIND_ALL:
+          // Every day's statistics including removed ones, for the admin page.
+          return await handlers.watchStats.findAll()
 
         case DBActions.WATCH_STATS.MERGE_BACKUP: {
           const merged = await handlers.watchStats.mergeBackup(data)

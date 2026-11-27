@@ -186,6 +186,18 @@
   font-size: 0.75rem;
 }
 
+.removedBadge {
+  align-self: flex-start;
+  margin-inline-start: 8px;
+  padding-block: 1px;
+  padding-inline: 8px;
+  border-radius: var(--shape-corner-small);
+  background-color: color-mix(in srgb, var(--red-500) 16%, transparent);
+  color: var(--red-500);
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+
 .historyHeader {
   display: flex;
   align-items: center;
@@ -212,6 +224,10 @@
 
 .historySearch {
   min-inline-size: min(100%, 260px);
+}
+
+.historyFilter {
+  flex-shrink: 0;
 }
 
 .historyList {
@@ -249,6 +265,11 @@
 .historyChannel {
   color: var(--secondary-text-color);
   font-size: 0.85rem;
+}
+
+.historyRow.removed .historyTitle,
+.historyRow.removed .historyChannel {
+  opacity: 0.55;
 }
 
 .historyRowMeta {

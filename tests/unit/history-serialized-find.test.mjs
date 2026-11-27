@@ -57,8 +57,8 @@ test('history loads newest first and keeps the newest record of each video', () 
 })
 
 async function electronHistory(t) {
-  const [base, electron] = await Promise.all(['base', 'electron'].map(name =>
-    readFile(new URL(`../../src/datastores/handlers/${name}.js`, import.meta.url), 'utf8')))
+  const [base, electron] = await Promise.all(['base', 'electron'].map(async name =>
+    (await readFile(new URL(`../../src/datastores/handlers/${name}.js`, import.meta.url), 'utf8')).replace(/\r\n/g, '\n')))
   const db = {
     settings: createDesktopDatastore(':memory:'),
     history: createDesktopDatastore(':memory:', undefined, { indexes: ['videoId'] }),
