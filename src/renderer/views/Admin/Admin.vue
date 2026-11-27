@@ -254,14 +254,43 @@
           v-overlay-scrollbars
           class="historyList"
         >
-          <div class="historyListInner">
+          <div class="historyGrid">
             <div
               v-for="entry in filteredHistory"
               :key="entry.videoId ?? entry.timeWatched"
-              class="historyRow"
+              class="historyCard"
               :class="{ removed: entry.removedAt != null }"
             >
-              <div class="historyRowMain">
+              <component
+                :is="entry.videoId ? 'router-link' : 'div'"
+                class="historyThumbWrap"
+                :to="entry.videoId ? { path: `/watch/${entry.videoId}` } : undefined"
+              >
+                <img
+                  v-if="entry.videoId"
+                  class="historyThumb"
+                  :src="historyThumbnail(entry)"
+                  :alt="entry.title || entry.videoId"
+                  loading="lazy"
+                  @error="onThumbnailError"
+                >
+                <div
+                  v-else
+                  class="historyThumb historyThumbEmpty"
+                >
+                  <FtIcon :icon="['fas', 'film']" />
+                </div>
+                <span
+                  v-if="entry.removedAt != null"
+                  class="removedBadge thumbBadge"
+                >{{ t('Admin.Removed') }}</span>
+                <FtEmbeddedProgress
+                  v-if="entry.watchProgress > 0 && entry.lengthSeconds > 0"
+                  :progress="Math.min(100, Math.round(entry.watchProgress / entry.lengthSeconds * 100))"
+                  :corner-radius="8"
+                />
+              </component>
+              <div class="historyCardBody">
                 <router-link
                   v-if="entry.videoId"
                   class="historyTitle"
@@ -274,17 +303,11 @@
                   class="historyTitle"
                 >{{ entry.title }}</span>
                 <span class="historyChannel">{{ entry.author }}</span>
+                <span class="historyCardMeta">{{ formatWatchedAt(entry.timeWatched) }}</span>
                 <span
                   v-if="entry.removedAt != null"
-                  class="removedBadge"
-                >{{ t('Admin.Removed') }}</span>
-              </div>
-              <div class="historyRowMeta">
-                <span>{{ formatWatchedAt(entry.timeWatched) }}</span>
-                <span v-if="entry.removedAt != null">{{ formatRemovedAt(entry.removedAt) }}</span>
-                <span v-if="entry.watchProgress > 0 && entry.lengthSeconds > 0">
-                  {{ formatProgress(entry) }}
-                </span>
+                  class="historyCardMeta removedMeta"
+                >{{ formatRemovedAt(entry.removedAt) }}</span>
               </div>
             </div>
           </div>
@@ -301,6 +324,7 @@ import { useI18n } from 'vue-i18n'
 
 import FtButton from '../../components/FtButton/FtButton.vue'
 import FtCard from '../../components/ft-card/ft-card.vue'
+import FtEmbeddedProgress from '../../components/FtEmbeddedProgress/FtEmbeddedProgress.vue'
 import FtInput from '../../components/FtInput/FtInput.vue'
 import FtSelect from '../../components/FtSelect/FtSelect.vue'
 
@@ -586,8 +610,19 @@ function formatRemovedAt(removedAt) {
   return `${t('Admin.Removed at')} ${formatWatchedAt(removedAt)}`
 }
 
-function formatProgress(entry) {
-  return `${Math.round(entry.watchProgress / entry.lengthSeconds * 100)}%`
+// mqdefault exists for every YouTube video, unlike maxresdefault.
+function historyThumbnail(entry) {
+  return `https://i.ytimg.com/vi/${entry.videoId}/mqdefault.jpg`
+}
+
+// Videos deleted upstream still have an hqdefault fallback; hide otherwise.
+function onThumbnailError(event) {
+  const img = event.target
+  if (img.src.endsWith('/mqdefault.jpg')) {
+    img.src = img.src.replace('/mqdefault.jpg', '/hqdefault.jpg')
+  } else {
+    img.remove()
+  }
 }
 </script>
 

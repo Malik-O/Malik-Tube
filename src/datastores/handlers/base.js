@@ -675,8 +675,13 @@ class History {
     return Settings.runSeenStateUpdate(async () => {
       await this.recommendations.remove([videoId])
       // Removed records stay stored with a `removedAt` mark for the admin page;
-      // every read the app shows filters them out.
-      return this.db.history.updateAsync({ videoId }, { $set: { removedAt: Date.now() } })
+      // every read the app shows filters them out. All matching records are
+      // marked: a stored duplicate would otherwise keep the video visible.
+      return this.db.history.updateAsync(
+        { videoId, removedAt: { $exists: false } },
+        { $set: { removedAt: Date.now() } },
+        { multi: true }
+      )
     })
   }
 
