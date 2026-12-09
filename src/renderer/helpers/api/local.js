@@ -949,6 +949,7 @@ export function mergeLateWatchNext(info, playerResponse, nextResponse, actions) 
  * @returns {Promise<{
  *   info: import('youtubei.js').YT.VideoInfo,
  *   poToken: string | undefined,
+ *   mintPoToken?: (() => Promise<string | undefined>) | null,
  *   clientInfo: {
  *     clientName: number,
  *     clientVersion: string,
@@ -1104,6 +1105,8 @@ export async function getLocalVideoInfo(id, { shouldGeneratePoToken = () => true
     let contentPoToken = direct?.poToken
     /** @type {(() => Promise<string>) | null} */
     let requestWebStreamsToken = null
+    /** @type {(() => Promise<string | undefined>) | null} */
+    let mintPoToken = null
     if (direct) {
       player.po_token = contentPoToken
     } else if ((process.env.IS_ELECTRON || process.env.IS_CAPACITOR) &&
@@ -1114,6 +1117,13 @@ export async function getLocalVideoInfo(id, { shouldGeneratePoToken = () => true
         htmlExtracts.initialAttestationData,
         htmlExtracts.ytConfig,
         shouldGeneratePoToken
+      )
+      // Unlike the load, a SABR session outlives later loads in the same tab
+      mintPoToken = () => generateContentPoToken(
+        id,
+        htmlExtracts.session.context,
+        htmlExtracts.initialAttestationData,
+        htmlExtracts.ytConfig
       )
       if (visionOsStreams && htmlExtracts.playerResponse) {
         // The watch page's metadata and visionOS's streams need no token. Attest
@@ -1154,12 +1164,12 @@ export async function getLocalVideoInfo(id, { shouldGeneratePoToken = () => true
           }
         })
     const musicMediaType = await resolveMusicMediaType(playerResponse, htmlExtracts.session.actions, id)
-    return { playerResponse, contentPoToken, requestWebStreamsToken, musicMediaType, visionOsStreams }
+    return { playerResponse, contentPoToken, requestWebStreamsToken, mintPoToken, musicMediaType, visionOsStreams }
   }
 
   // /next needs neither the playback token nor the player script.
   // Without the watch page, playback starts before /next arrives.
-  const [{ playerResponse, contentPoToken, requestWebStreamsToken, musicMediaType, visionOsStreams }, nextResponse] = await Promise.all([
+  const [{ playerResponse, contentPoToken, requestWebStreamsToken, mintPoToken, musicMediaType, visionOsStreams }, nextResponse] = await Promise.all([
     loadPlayerResponse(),
     direct
       ? null
@@ -1380,6 +1390,8 @@ export async function getLocalVideoInfo(id, { shouldGeneratePoToken = () => true
   return {
     info,
     poToken: streamPoToken,
+    // SABR asks for a new token while YouTube has not attested the session yet
+    mintPoToken: streamPoToken ? mintPoToken : null,
     clientInfo,
     adEndTimeUnixMs,
     paidPromotionDurationMs,
