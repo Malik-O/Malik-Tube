@@ -790,8 +790,8 @@ const UnsupportedPlayerActions = /** @type {const} */({
 
 // Utils
 const MAIN_PROFILE_ID = 'allChannels'
-const DEFAULT_LANDING_PAGE = 'subscriptions'
-const LEGACY_DEFAULT_LANDING_PAGE = 'subscriptions'
+const DEFAULT_LANDING_PAGE = 'home'
+const LEGACY_DEFAULT_LANDING_PAGE = 'home'
 
 function resolveLandingPage(landingPage, availablePages = null) {
   if (typeof availablePages === 'boolean') {

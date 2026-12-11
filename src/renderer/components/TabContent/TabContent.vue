@@ -157,7 +157,7 @@ function getBrowsingEntry(route) {
   const previous = getPreviousBrowsingRoute(props.tab)
   return previous
     ? { index: index - 1, route: navigation.resolve(previous) }
-    : { index: -1, route: navigation.resolve('/subscriptions') }
+    : { index: -1, route: navigation.resolve('/') }
 }
 
 function getEntryPath(index) {

@@ -183,13 +183,6 @@
                 />
               </component>
             </div>
-            <FtSubscribeButton
-              v-if="channelId && !hideUnsubscribeButton"
-              :channel-id="channelId"
-              :channel-name="channelName"
-              :channel-thumbnail="channelThumbnail"
-              :subscription-count-text="subscriptionCountText"
-            />
           </div>
         </template>
         <FtCollaboratorsPrompt
@@ -362,7 +355,6 @@ import FtCard from '../ft-card/ft-card.vue'
 import FtCollaboratorsPrompt from '../FtCollaboratorsPrompt/FtCollaboratorsPrompt.vue'
 import FtIconButton from '../FtIconButton/FtIconButton.vue'
 import FtShareButton from '../FtShareButton/FtShareButton.vue'
-import FtSubscribeButton from '../FtSubscribeButton/FtSubscribeButton.vue'
 import FtVerifiedBadge from '../FtVerifiedBadge/FtVerifiedBadge.vue'
 import WatchVideoFormatPrompt from '../WatchVideoFormatPrompt/WatchVideoFormatPrompt.vue'
 import WatchVideoMetadataHistory from '../WatchVideoMetadataHistory/WatchVideoMetadataHistory.vue'
@@ -449,10 +441,6 @@ const props = defineProps({
   viewCount: {
     type: Number,
     default: null
-  },
-  subscriptionCountText: {
-    type: String,
-    required: true
   },
   likeCount: {
     type: Number,
@@ -746,9 +734,6 @@ const titleHtml = computed(() => linkifyHashtagsAndHandles(escapeHTML(props.titl
 
 /** @type {import('vue').ComputedRef<boolean>} */
 const hideSharingActions = computed(() => store.getters.getHideSharingActions)
-
-/** @type {import('vue').ComputedRef<boolean>} */
-const hideUnsubscribeButton = computed(() => store.getters.getHideUnsubscribeButton)
 
 /** @type {import('vue').ComputedRef<boolean>} */
 const hideUploader = computed(() => store.getters.getHideUploader)

@@ -66,8 +66,6 @@ export async function initializeCapacitorPullToRefresh() {
     refreshing = true
     try {
       if (blocked() || !isPullToRefreshContextCurrent(context, currentTab())) return
-      const subscriptionFeedRefreshing = () => ['default', 'subscriptions'].includes(currentTab()?.route.name) &&
-        store.getters.getSubscriptionFeedRefreshInProgress
       const request = { handled: false }
       await tabLifecycleService.run(context.tabId, 'pullToRefresh', request)
       if (!request.handled) {
@@ -75,14 +73,13 @@ export async function initializeCapacitorPullToRefresh() {
       }
       await nextTick()
       // Wait through the tab loader's 100ms settling period and then for loading
-      // to complete. Feed refreshes can outlive the route's own loading indicator.
+      // to complete.
       const deadline = Date.now() + 55000
       do {
         await new Promise(resolve => setTimeout(resolve, 150))
         if (blocked() || currentTab()?.id !== context.tabId || currentTab()?.route.fullPath !== context.fullPath) break
       } while (Date.now() < deadline && (currentTab()?.isLoading ||
-        tabRuntimeRegistry.getRoot(context.tabId)?.querySelector('[data-tab-loading-indicator]:not(.retainedPage *)') ||
-        subscriptionFeedRefreshing()))
+        tabRuntimeRegistry.getRoot(context.tabId)?.querySelector('[data-tab-loading-indicator]:not(.retainedPage *)')))
     } catch (error) {
       console.error('Failed to refresh the current page', error)
     } finally {

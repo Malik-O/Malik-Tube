@@ -48,13 +48,6 @@
             </span>
           </span>
         </component>
-        <FtSubscribeButton
-          v-if="!hideUnsubscribeButton"
-          :channel-id="collaborator.id"
-          :channel-name="collaborator.name"
-          :channel-thumbnail="collaborator.thumbnail"
-          :subscription-count-text="''"
-        />
       </div>
     </div>
   </FtPrompt>
@@ -66,7 +59,6 @@ import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
 
 import FtPrompt from '../FtPrompt/FtPrompt.vue'
-import FtSubscribeButton from '../FtSubscribeButton/FtSubscribeButton.vue'
 
 import store from '../../store'
 import { useTabContext } from '../../tabs/TabContext'
@@ -84,8 +76,6 @@ const { t } = useI18n()
 const { isTabPresented } = useTabContext()
 
 const enableChannelLinks = computed(() => !store.getters.getDisableChannelLinks)
-
-const hideUnsubscribeButton = computed(() => store.getters.getHideUnsubscribeButton)
 </script>
 
 <style scoped src="./FtCollaboratorsPrompt.css" />

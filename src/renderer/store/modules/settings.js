@@ -1878,7 +1878,7 @@ const customActions = {
       }
 
       if (state.landingPage === 'settings') {
-        await dispatch('updateLandingPage', 'subscriptions')
+        await dispatch('updateLandingPage', 'home')
       }
 
       const hasLandingPage = userSettings.some(entry => entry._id === 'landingPage')

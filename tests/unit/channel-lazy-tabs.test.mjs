@@ -195,32 +195,6 @@ test('the local home tab is parsed once at load for related channels, not refetc
   assert.deepEqual(view.fetched, ['getChannelHomeLocal', 'getChannelVideosLocal'])
 })
 
-test('subscribing caches only the tabs that were fetched', async () => {
-  const view = channelView()
-  await view.context.getChannelInfoInvidious()
-  view.context.handleSubscription()
-  assert.deepEqual(view.dispatched, ['updateSubscriptionVideosCacheByChannel'])
-
-  view.dispatched.length = 0
-  view.context.changeTab('community')
-  // The community tab is still loading and caches its own posts when it finishes.
-  view.context.handleSubscription()
-  assert.deepEqual(view.dispatched, ['updateSubscriptionVideosCacheByChannel'])
-
-  await new Promise(resolve => setImmediate(resolve))
-  view.dispatched.length = 0
-  view.context.handleSubscription()
-  assert.deepEqual(view.dispatched, ['updateSubscriptionVideosCacheByChannel', 'updateSubscriptionPostsCacheByChannel'])
-
-  // A sort change reloads the videos without fetchTab, and a failed load leaves
-  // an empty list. Neither replaces the cached feed.
-  view.dispatched.length = 0
-  view.context.elementListLoadingTabs.value.videos = true
-  view.context.latestCommunityPosts.value = []
-  view.context.handleSubscription()
-  assert.deepEqual(view.dispatched, [])
-})
-
 test('a superseded Invidious channel load does not update the page', async () => {
   const view = channelView()
   let respond

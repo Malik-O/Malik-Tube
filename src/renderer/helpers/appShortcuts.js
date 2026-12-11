@@ -1,7 +1,5 @@
-// Launchers on iOS and Pixel phones show only four shortcuts. Refreshing opens
-// Subscriptions too, so it takes the place of the plain Subscriptions shortcut.
+// Launchers on iOS and Pixel phones show only three shortcuts.
 const shortcuts = [
-  { id: 'refreshSubscriptions', path: '/subscriptions', androidIcon: 'ic_shortcut_refresh', iosIcon: 'arrow.clockwise' },
   { id: 'userplaylists', path: '/userplaylists', androidIcon: 'ic_shortcut_playlists', iosIcon: 'bookmark.fill' },
   { id: 'history', path: '/history', androidIcon: 'ic_shortcut_history', iosIcon: 'clock.arrow.circlepath' },
   // Downloads opens in the settings window, so it has no path.
@@ -17,7 +15,5 @@ export function createAppShortcuts(labels) {
  * @returns {string | null}
  */
 export function getAppShortcutPath(shortcutId) {
-  // Subscriptions shortcuts pinned to the Android home screen keep working.
-  if (shortcutId === 'subscriptions') return '/subscriptions'
   return shortcuts.find(shortcut => shortcut.id === shortcutId)?.path ?? null
 }

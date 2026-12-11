@@ -308,7 +308,7 @@ async function syncSubscriptions(account) {
     showToast({ message, icon: ['fas', 'subscriptions'] })
     recordNotification({
       kind: 'youtube-subscriptions',
-      path: '/subscribedchannels',
+      path: '/',
       title: i18n.global.t('Settings.YouTube Account Settings.YouTube Account Settings'),
       body: message
     })

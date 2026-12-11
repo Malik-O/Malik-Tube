@@ -6,13 +6,6 @@
     <div class="switchColumnGrid">
       <div class="switchColumn">
         <FtToggleSwitch
-          :label="$t('Settings.Parental Control Settings.Hide Unsubscribe Button')"
-          compact
-          :default-value="hideUnsubscribeButton"
-          setting-key="hideUnsubscribeButton"
-          @change="updateHideUnsubscribeButton"
-        />
-        <FtToggleSwitch
           :label="$t('Settings.Parental Control Settings.Show Family Friendly Only')"
           compact
           :default-value="showFamilyFriendlyOnly"
@@ -59,10 +52,6 @@ const hideSearchBar = computed(() => {
   return store.getters.getHideSearchBar
 })
 
-const hideUnsubscribeButton = computed(() => {
-  return store.getters.getHideUnsubscribeButton
-})
-
 const hideUploader = computed(() => {
   return store.getters.getHideUploader
 })
@@ -80,13 +69,6 @@ const disableChannelLinks = computed(() => {
  */
 function updateHideSearchBar(value) {
   store.dispatch('updateHideSearchBar', value)
-}
-
-/**
- * @param {boolean} value
- */
-function updateHideUnsubscribeButton(value) {
-  store.dispatch('updateHideUnsubscribeButton', value)
 }
 
 /**

@@ -157,74 +157,6 @@
       </FtCard>
 
       <FtCard
-        v-else-if="section.id === 'newSinceLastVisit'"
-        class="homeSection"
-        data-home-section="newSinceLastVisit"
-      >
-        <HomeSectionHeading
-          :title="sectionLabel(section.id)"
-          :icon="['fas', 'fire']"
-          :to="newSubscriptionFeedRoute"
-        />
-        <HomeShelf
-          :items="newSubscriptionEntries"
-          :label="sectionLabel(section.id)"
-        >
-          <template #default="{ items }">
-            <ul class="mediaGrid newSubscriptionGrid">
-              <li
-                v-for="item in items"
-                :key="item.entry.videoId ?? item.entry.postId"
-              >
-                <FtBlockedItem
-                  :blocked="isBlurredByBlockLists(item.entry, { useChannelsHidden: false })"
-                  :reveal-key="item.entry.videoId ?? item.entry.postId"
-                >
-                  <RouterLink
-                    :to="newSubscriptionEntryRoute(item)"
-                    :data-tab-title="newSubscriptionEntryTabTitle(item.entry)"
-                  >
-                    <span class="mediaThumbnail">
-                      <FtRetryImage
-                        v-if="item.entry.videoId"
-                        :src="videoThumbnail(item.entry)"
-                        sizes="144px"
-                        :class="{ blur: blurThumbnails }"
-                        width="160"
-                        height="90"
-                        loading="lazy"
-                      />
-                      <span
-                        v-else
-                        class="newPostVisual"
-                        aria-hidden="true"
-                      >
-                        <FtIcon :icon="['fas', 'message']" />
-                      </span>
-                      <span class="newContentType">
-                        <FtIcon
-                          :icon="newSubscriptionCategoryIcon(item.category)"
-                          aria-hidden="true"
-                        />
-                        {{ newSubscriptionCategoryLabel(item.category) }}
-                      </span>
-                    </span>
-                    <span class="mediaDetails">
-                      <strong
-                        dir="auto"
-                        :title="newSubscriptionEntryTitle(item.entry)"
-                      >{{ newSubscriptionEntryTitle(item.entry) }}</strong>
-                      <span dir="auto">{{ item.entry.author }}</span>
-                    </span>
-                  </RouterLink>
-                </FtBlockedItem>
-              </li>
-            </ul>
-          </template>
-        </HomeShelf>
-      </FtCard>
-
-      <FtCard
         v-else-if="section.id === 'watchQueue'"
         class="homeSection"
         data-home-section="watchQueue"
@@ -438,11 +370,10 @@ import { computed, onBeforeUnmount, onMounted, ref, useTemplateRef, watch } from
 import { useI18n } from 'vue-i18n'
 import { RouterLink } from 'vue-router'
 
-import FtBlockedItem from '../../components/FtBlockedItem/FtBlockedItem.vue'
+import FtIconButton from '../../components/FtIconButton/FtIconButton.vue'
 import { clampOverlayScrollTop } from '../../helpers/overlayScrollbars'
 import FtButton from '../../components/FtButton/FtButton.vue'
 import FtCard from '../../components/ft-card/ft-card.vue'
-import FtIconButton from '../../components/FtIconButton/FtIconButton.vue'
 import FtRetryImage from '../../components/FtRetryImage.vue'
 import FtToggleSwitch from '../../components/FtToggleSwitch/FtToggleSwitch.vue'
 import HomeShelf from './HomeShelf.vue'
@@ -453,12 +384,9 @@ import {
   getRecentDownloads,
   normalizeHomeSectionLayout,
 } from '../../helpers/homeSections'
-import { isBlurredByBlockLists } from '../../helpers/blockedItems'
 import { liveReminder, supportsLiveReminders } from '../../helpers/liveReminders'
-import { useHomeNewSubscriptionEntries } from '../../helpers/sharedNewSubscriptionFeed'
 import { supportsYtDlp } from '../../helpers/ytDlpCapabilities'
 import { getExternalMediaHistoryId, isExternalMediaHistoryId } from '../../helpers/externalMediaHistory'
-import { getPostTabTitle } from '../../helpers/tabTitles'
 import thumbnailPlaceholder from '../../assets/img/thumbnail_placeholder.svg'
 import { formatDateTime } from '../../helpers/dateFormat'
 import { useOrderedItemReorder } from '../../composables/useOrderedItemReorder'
@@ -503,11 +431,6 @@ const recentPlaylists = computed(() => store.getters.getAllPlaylists
 // Downloads without a playable file open the Downloads window instead.
 const recentDownloadEntries = computed(() => getRecentDownloads(store.getters.getYtDlpDownloads)
   .map(download => ({ download, route: downloadRoute(download) })))
-const newSubscriptionEntries = useHomeNewSubscriptionEntries()
-const newSubscriptionFeedRoute = Object.freeze({
-  path: '/subscriptions',
-  query: { tab: 'new' },
-})
 const watchSecondsByDate = computed(() => store.getters.getWatchSecondsByDate)
 const todayWatchSeconds = computed(() => watchSecondsByDate.value[toDateKey(new Date())] ?? 0)
 const statsWeekStartsOn = computed(() => Number(store.getters.getStatsWeekStartsOn))
@@ -532,10 +455,6 @@ const sectionDefinitions = computed(() => ({
   continueWatching: {
     label: t('Home Page.Continue watching'),
     get hasContent() { return continueWatching.value.length > 0 },
-  },
-  newSinceLastVisit: {
-    label: t('Home Page.New since last visit'),
-    get hasContent() { return store.getters.getShowNewSubscriptionFeed && newSubscriptionEntries.value.length > 0 },
   },
   watchQueue: {
     label: t('Home Page.Watch queue'),
@@ -584,51 +503,6 @@ function playlistThumbnail(playlist) {
   return playlist.videos.length > 0
     ? videoThumbnail(playlist.videos[0])
     : thumbnailPlaceholder
-}
-
-function newSubscriptionEntryTitle(entry) {
-  return entry.title ?? entry.postText ?? t('Global.Posts')
-}
-
-/** Matches the title the opened page shows. */
-function newSubscriptionEntryTabTitle(entry) {
-  return entry.postId ? getPostTabTitle(entry.author) : entry.title
-}
-
-function newSubscriptionCategoryLabel(category) {
-  switch (category) {
-    case 'videos': return t('Global.Videos')
-    case 'shorts': return t('Global.Shorts')
-    case 'live': return t('Global.Live')
-    case 'posts': return t('Global.Posts')
-    default: return category
-  }
-}
-
-function newSubscriptionCategoryIcon(category) {
-  switch (category) {
-    case 'videos': return ['fas', 'video']
-    case 'shorts': return ['fas', 'clapperboard']
-    case 'live': return ['fas', 'tower-broadcast']
-    default: return ['fas', 'message']
-  }
-}
-
-function newSubscriptionEntryRoute({ category, entry }) {
-  if (entry.postId) {
-    return {
-      path: `/post/${entry.postId}`,
-      query: entry.authorId ? { authorId: entry.authorId } : undefined,
-    }
-  }
-
-  const query = {}
-  if (category === 'shorts') {
-    query.short = 'true'
-    query.shortSource = 'subscriptions'
-  }
-
-  return { path: `/watch/${entry.videoId}`, query }
 }
 
 function watchProgressPercent(video) {

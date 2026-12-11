@@ -232,16 +232,6 @@
       </FtFlexBox>
     </FtPrompt>
     <FtPrompt
-      v-if="channelUnsubscribeConfirmation"
-      autosize
-      :label="t('Channel.Unsubscribe')"
-      :extra-labels="[t('Channels.Unsubscribe Prompt', { channelName: channelUnsubscribeConfirmation.channelName })]"
-      :option-names="[t('Yes'), t('No')]"
-      :option-values="['yes', 'no']"
-      :option-icons="[['fas', 'check'], ['fas', 'xmark']]"
-      @click="answerChannelUnsubscribeConfirmation"
-    />
-    <FtPrompt
       v-if="showAndroidExitPrompt"
       autosize
       is-first-option-destructive
@@ -664,7 +654,7 @@ import { App as CapacitorApp } from '@capacitor/app'
 import { Capacitor, SystemBars, SystemBarsStyle } from '@capacitor/core'
 import { Browser } from '@capacitor/browser'
 import { clampOverlayScrollTop, restoreOverlayScrollTop } from './helpers/overlayScrollbars'
-import { computed, defineAsyncComponent, effectScope, nextTick, onBeforeUnmount, onMounted, provide, ref, shallowRef, unref, useId, useTemplateRef, watch } from 'vue'
+import { computed, defineAsyncComponent, nextTick, onBeforeUnmount, onMounted, provide, ref, shallowRef, unref, useId, useTemplateRef, watch } from 'vue'
 import { useScrollClamp } from './composables/useScrollClamp'
 import { usePhoneLayout } from './composables/usePhoneLayout'
 import { useTitleBarOverlay } from './composables/useTitleBarOverlay'
@@ -753,7 +743,7 @@ import { fetchReleasePages, findUpdateReleases, formatReleaseChangelog, isOlderR
 import { availableAppUpdate, setAppUpdateReleaseNotesHandler } from './helpers/appUpdate'
 import { copyToClipboard, isUnloadedBackgroundTabClick, openExternalLink, openInExternalPlayer, openInternalPath, shareLink, showToast } from './helpers/utils'
 import { titleUnloadedTabsFromSavedData } from './helpers/unloadedTabTitles'
-import { channelUnsubscribeConfirmation, getChannelLinkDetails, getChannelLinkMenuItems } from './helpers/channel-context-menu'
+import { getChannelLinkDetails, getChannelLinkMenuItems } from './helpers/channel-context-menu'
 import { initializeCapacitorLiveReminderActions } from './helpers/liveReminders'
 import {
   getSettingsNotificationTarget,
@@ -770,10 +760,6 @@ import {
   shouldPauseAndroidPlaybackOnAppStateChange,
 } from './helpers/androidMediaSession'
 import { classifyRequestFailure } from './helpers/api/requestDiagnostics'
-import { useRssFeedAutoRefresh } from './composables/useRssFeedAutoRefresh'
-import { usePlatformFeedAutoRefresh } from './composables/usePlatformFeedAutoRefresh'
-import { requestSubscriptionFeedRefresh } from './helpers/subscriptionFeedRefreshRequest'
-import { startTwitchLiveNotifications } from './helpers/platformFeed'
 import { findPlatformChannel, getPlatformChannelRoute } from '../platforms/index'
 import { startAndroidNotificationSuppressions } from './helpers/androidNotificationSuppressions'
 import { translateWindowTitle } from './helpers/strings'
@@ -1164,11 +1150,7 @@ const showCreatePlaylistPrompt = computed(() => store.getters.getShowCreatePlayl
 
 /** @type {import('vue').ComputedRef<number[]>} */
 const progressPercentages = computed(() => {
-  const percentages = store.getters.getProgressOperations.map(operation => operation.percentage ?? 0)
-  if (store.getters.getSubscriptionFeedRefreshInProgress) {
-    percentages.unshift(store.getters.getSubscriptionFeedRefreshProgress)
-  }
-  return percentages
+  return store.getters.getProgressOperations.map(operation => operation.percentage ?? 0)
 })
 const progressUsesToast = computed(() => {
   return shouldUseProgressToast(store.getters.getEffectiveShowProgressBarToast)
@@ -1927,16 +1909,7 @@ onMounted(async () => {
     const scope = store.getters.getActiveDataScope
     if (scope === null) return
     setDataScope(scope)
-    // The settings loaded the shared seen marks.
-    store.commit('setSubscriptionSeenVideos', '[]')
-    store.commit('setSubscriptionSeenPosts', '[]')
-    await Promise.all([
-      store.dispatch('loadWatchQueueScope', scope),
-      store.dispatch('grabSubscriptionSeenMarks').catch((error) => {
-        console.error(error)
-        store.dispatch('markDataScopeIncomplete', scope)
-      }),
-    ])
+    await store.dispatch('loadWatchQueueScope', scope)
     // Watch stats load with the settings, before the profiles.
     if (store.getters.getEnableWatchStats) store.dispatch('grabWatchStats')
   })
@@ -2077,8 +2050,6 @@ onMounted(async () => {
       })
     }
 
-    startSubscriptionAutoRefresh()
-
     await nextTick()
     // Startup prompts teleport into .app, which only exists after dataReady renders.
     if (isCapacitor) {
@@ -2167,8 +2138,6 @@ onMounted(async () => {
   if (process.env.IS_ELECTRON) {
     removeOpenTabOrganizerListener = window.ftElectron.tabs.onOpenOrganizer(openTabOrganizer)
   }
-  rssFeedAutoRefresh.start()
-  platformFeedAutoRefresh.start()
 })
 
 onBeforeUnmount(() => {
@@ -2200,11 +2169,6 @@ onBeforeUnmount(() => {
     window.ftElectron.tabs.setShortcutsBlocked(false).catch(() => {})
   }
   cancelWatchSideNavTransitionReset()
-  subscriptionAutoRefresh?.stop()
-  subscriptionAutoRefreshScope?.stop()
-  rssFeedAutoRefresh.stop()
-  platformFeedAutoRefresh.stop()
-  stopTwitchLiveNotifications?.()
   stopCommentReplyNotifications?.()
   stopAndroidNotificationSuppressions?.()
   clearInterval(historyCleanupTimer)
@@ -2351,33 +2315,10 @@ function scheduleRetentionCleanup(action, days) {
 }
 
 let appUnmounted = false
-let subscriptionAutoRefresh = null
-let subscriptionAutoRefreshScope = null
-let subscriptionAutoRefreshPromise = null
-function startSubscriptionAutoRefresh() {
-  if (subscriptionAutoRefreshPromise || appUnmounted) return subscriptionAutoRefreshPromise
-  subscriptionAutoRefreshPromise = import('./composables/useSubscriptionAutoRefresh')
-    .then(async ({ useSubscriptionAutoRefresh }) => {
-      if (appUnmounted) return
-      subscriptionAutoRefreshScope = effectScope()
-      subscriptionAutoRefresh = subscriptionAutoRefreshScope.run(() => useSubscriptionAutoRefresh({ dataReady, t }))
-      subscriptionAutoRefresh.start()
-      if (isCapacitor) {
-        await subscriptionAutoRefresh.listenForNativeCancellation()
-      }
-    })
-    .catch(error => console.error('Failed to start subscription auto refresh', error))
-  return subscriptionAutoRefreshPromise
-}
-const rssFeedAutoRefresh = useRssFeedAutoRefresh(dataReady)
-const platformFeedAutoRefresh = usePlatformFeedAutoRefresh(dataReady)
-// Starts once the followed channels and the notification settings have loaded
-let stopTwitchLiveNotifications = null
 let stopCommentReplyNotifications = null
 let commentReplyNotificationsLoading = false
 let stopAndroidNotificationSuppressions = null
 watch(dataReady, (ready) => {
-  if (ready && stopTwitchLiveNotifications === null) stopTwitchLiveNotifications = startTwitchLiveNotifications()
   if (ready && stopAndroidNotificationSuppressions === null) {
     stopAndroidNotificationSuppressions = startAndroidNotificationSuppressions()
   }
@@ -3487,7 +3428,7 @@ function handleKeyboardShortcuts(event) {
     if ([shortcuts.RELOAD_TAB, shortcuts.RELOAD_TAB_ALT]
       .some(shortcut => matchesKeyboardShortcut(event, shortcut))) {
       const tabIds = getShortcutTabIds()
-      if (tabIds.length === 1 && /^\/(?:subscriptions|trending|popular)(?:\/|$)/.test(route.path)) {
+      if (tabIds.length === 1 && /^\/(?:trending|popular)(?:\/|$)/.test(route.path)) {
         event.preventDefault()
         return
       }
@@ -4278,12 +4219,6 @@ async function handleMobileLinkContextMenu(event) {
   mobileLinkActionsRef.value?.focus({ preventScroll: true })
 }
 
-/** @param {'yes' | 'no' | null} answer */
-function answerChannelUnsubscribeConfirmation(answer) {
-  channelUnsubscribeConfirmation.value.resolve(answer === 'yes')
-  channelUnsubscribeConfirmation.value = null
-}
-
 function closeOwnedMobileContextMenu(event) {
   if (mobileContextActions.value?.actions === event.detail) closeMobileLinkActions()
 }
@@ -4865,7 +4800,6 @@ async function enableCapacitorIntegrations() {
       }
       const path = getAppShortcutPath(shortcutId)
       if (!path) return
-      if (shortcutId === 'refreshSubscriptions') requestSubscriptionFeedRefresh()
       await store.dispatch('hideSettingsWindow')
       await openInternalPath({ path })
     }),
@@ -4913,7 +4847,6 @@ async function enableCapacitorIntegrations() {
 
   const stopShortcutUpdates = watch(locale, () => {
     const shortcuts = createAppShortcuts({
-      refreshSubscriptions: t('Feed.Refresh Feed', { subscriptionName: t('Subscriptions.Subscriptions') }),
       userplaylists: t('Playlists'),
       history: t('History.History'),
       downloads: t('Settings.Download Settings.Download Settings'),
@@ -4977,7 +4910,7 @@ function publishAppTitle(value) {
 watch(appTitle, publishAppTitle)
 
 // Also watch the route: the title string alone can stay identical across a
-// route change (e.g. '/' and '/subscriptions' share the same title), which
+// route change (e.g. '/' and '/home' share the same title), which
 // would leave a tab's placeholder title in place when the route-match guard
 // in setWindowTitle deferred an earlier update.
 watch([windowTitle, () => route.fullPath], setWindowTitle)

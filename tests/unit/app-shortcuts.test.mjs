@@ -4,17 +4,13 @@ import test from 'node:test'
 import vm from 'node:vm'
 
 import { createAppShortcuts, getAppShortcutPath } from '../../src/renderer/helpers/appShortcuts.js'
-import {
-  requestSubscriptionFeedRefresh,
-  takeSubscriptionFeedRefreshRequest,
-} from '../../src/renderer/helpers/subscriptionFeedRefreshRequest.js'
 import { getHomeWidgetPage } from '../../src/renderer/helpers/homeWidgetData.js'
 import { getNotificationOpenUrl } from '../../src/notificationHistory.js'
 import { shouldOpenExternalMediaUrl } from '../../src/renderer/helpers/externalMediaUrl.js'
 import { isSyncServerOidcCallbackUrl } from '../../src/renderer/helpers/sync-server-oidc.js'
 import { resolveMobileContextLinkCopyUrl } from '../../src/renderer/helpers/mobileLinkActions.js'
 
-const pages = ['subscriptions', 'refreshSubscriptions', 'userplaylists', 'history', 'downloads']
+const pages = ['userplaylists', 'history', 'downloads']
 
 async function loadKeyboardShortcutHandler(context) {
   const source = await readFile(new URL('../../src/renderer/App.vue', import.meta.url), 'utf8')
@@ -46,7 +42,6 @@ test('retained startup clicks and running-app clicks navigate and update localiz
   let searchFocusRequests = 0
   appWindow.addEventListener('opentubex:focus-search', () => { searchFocusRequests++ })
   const locale = { value: 'en-US' }
-  const refreshRequests = []
   let startupLaunchUrl = 'opentubex://https//www.youtube.com/feed/history'
   // A link tapped while the app is still starting, after the launch URL.
   let newerStartupTap = null
@@ -87,7 +82,7 @@ test('retained startup clicks and running-app clicks navigate and update localiz
         assert.equal(name, 'click')
         listeners.set(name, callback)
         // Native plugins retain shortcut clicks until the renderer subscribes.
-        await callback({ shortcutId: 'subscriptions' })
+        await callback({ shortcutId: 'userplaylists' })
         return { remove: () => listeners.delete(name) }
       },
       set: async ({ shortcuts }) => { updates.push(shortcuts) },
@@ -127,7 +122,6 @@ test('retained startup clicks and running-app clicks navigate and update localiz
     t: key => `${locale.value}:${key}`,
     createAppShortcuts,
     getAppShortcutPath,
-    requestSubscriptionFeedRefresh: () => { refreshRequests.push(paths.length) },
     openInternalPath: ({ path, query }) => {
       assert.equal(settingsOpen, false, 'settings must not cover the destination')
       paths.push(query ? `${path}?${new URLSearchParams(query)}` : path)
@@ -137,32 +131,31 @@ test('retained startup clicks and running-app clicks navigate and update localiz
   const enable = vm.runInNewContext(`${integration}\nenableCapacitorIntegrations`, context)
   const cleanup = await enable()
   assert.deepEqual(wakeStates, [true])
-  assert.deepEqual(paths, ['/subscriptions'])
+  assert.deepEqual(paths, ['/userplaylists'])
   for (const page of pages.slice(1)) {
     settingsOpen = true
     await listeners.get('click')({ shortcutId: page })
   }
   await listeners.get('click')({ shortcutId: 'settings' })
-  assert.deepEqual(paths, ['/subscriptions', '/subscriptions', '/userplaylists', '/history', 'settings:downloads'])
-  assert.deepEqual(refreshRequests, [1], 'only the refresh shortcut requests a refresh, before opening the page')
+  assert.deepEqual(paths, ['/userplaylists', '/history', 'settings:downloads'])
   listeners.get('appUrlOpen')({ url: 'https://youtu.be/123' })
   listeners.get('appUrlOpen')({ url: 'opentubex://https://www.youtube.com/watch?v=jNQXAC9IVRw' })
   listeners.get('appUrlOpen')({ url: 'opentubex://https//www.youtube.com/feed/subscriptions' })
   assert.deepEqual(youtubeLinks, ['https://www.youtube.com/feed/history', 'https://youtu.be/123', 'https://www.youtube.com/watch?v=jNQXAC9IVRw', 'https://www.youtube.com/feed/subscriptions'])
-  for (const page of ['subscriptions', 'watch-later', 'search', 'stats', 'downloads', 'download/7']) {
+  for (const page of ['watch-later', 'search', 'stats', 'downloads', 'download/7']) {
     settingsOpen = true
     listeners.get('appUrlOpen')({ url: `opentubex://open/${page}` })
     await new Promise(resolve => setImmediate(resolve))
   }
-  assert.deepEqual(paths.slice(pages.length), ['/subscriptions', '/playlist/watchLater?playlistType=user', '/stats', 'settings:downloads', 'download:7'])
+  assert.deepEqual(paths.slice(3), ['/playlist/watchLater?playlistType=user', '/stats', 'settings:downloads', 'download:7'])
   assert.equal(searchFocusRequests, 1)
   assert.equal(youtubeLinks.length, 4, 'widget pages must not be treated as YouTube links')
-  assert.equal(updates[0].length, 4, 'iOS and Pixel launchers show four shortcuts')
-  assert.equal(updates[0][2].title, 'en-US:History.History')
+  assert.equal(updates[0].length, 3, 'iOS and Pixel launchers show three shortcuts')
+  assert.equal(updates[0][1].title, 'en-US:History.History')
   assert.equal(updates[0][0].path, undefined, 'paths stay out of the native shortcut list')
   locale.value = 'de-DE'
   updateLocale()
-  assert.equal(updates[1][2].title, 'de-DE:History.History')
+  assert.equal(updates[1][1].title, 'de-DE:History.History')
   cleanup()
   assert.deepEqual(wakeStates, [true, false])
   assert.equal(stopped, true)
@@ -187,31 +180,6 @@ test('retained startup clicks and running-app clicks navigate and update localiz
   ;(await enable())()
   assert.deepEqual(youtubeLinks.slice(openedBeforeCallback), ['https://youtu.be/789'])
   assert.deepEqual(oidcCallbacks, ['opentubex://oidc?token=a.b.c', 'opentubex://oidc?token=d.e.f'])
-})
-
-test('a feed refresh request runs once, after the page has loaded', () => {
-  const state = { presented: false, hasTab: true, refreshing: false, ready: false }
-  const take = () => takeSubscriptionFeedRefreshRequest(() => state)
-  assert.equal(take(), false, 'nothing was requested')
-  requestSubscriptionFeedRefresh()
-  assert.equal(take(), false, 'a page in a background tab leaves the request')
-  state.presented = true
-  assert.equal(take(), false, 'the feed is still loading')
-  state.ready = true
-  assert.equal(take(), true)
-  assert.equal(take(), false, 'the request must not repeat')
-
-  requestSubscriptionFeedRefresh()
-  state.refreshing = true
-  assert.equal(take(), false, 'a running refresh fulfills the request')
-  state.refreshing = false
-  assert.equal(take(), false)
-
-  requestSubscriptionFeedRefresh()
-  state.hasTab = false
-  assert.equal(take(), false, 'a page without feed tabs drops the request')
-  state.hasTab = true
-  assert.equal(take(), false)
 })
 
 test('tab organizer shortcut opens and closes it again with its search focused', async () => {

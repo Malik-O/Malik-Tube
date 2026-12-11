@@ -289,10 +289,8 @@ test('migrates navigation visibility switches to an ordered list', () => {
   }), {
     hidePlaylists: false,
     navigationItems: [
-      'subscriptions',
       'userplaylists',
       'history',
-      'subscribedchannels',
       'stats',
     ],
   })

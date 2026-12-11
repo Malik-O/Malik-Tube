@@ -219,8 +219,6 @@ export const BASIC_QUICK_SETTING_DEFINITIONS = Object.freeze([
   ['enableDescriptionTranslations', 'Settings.General Settings.Comment Translation.Enable Description Translations', 'language', ['fas', 'language']],
   ['enablePostTranslations', 'Settings.General Settings.Comment Translation.Enable Post Translations', 'language', ['fas', 'language']],
   ['useVoiceOverTranslation', 'Settings.Player Settings.Voice-over Translation.Enable', 'language', ['fas', 'headphones'], { electronOnly: true, capacitorSupported: true, iosUnsupported: true }],
-  ['hideSubscriptionsCommunity', 'Settings.Distraction Free Settings.Hide Subscriptions Posts', 'content', ['fas', 'bullhorn']],
-  ['fetchSubscriptionsAutomatically', 'Settings.Subscription Settings.Fetch Feed on Startup', 'content', ['fas', 'rss']],
   ['blurThumbnails', 'Settings.General Settings.Blur Thumbnails', 'content', ['fas', 'eye-slash']],
   ['backendFallback', 'Settings.General Settings.Fallback to Non-Preferred Backend on Failure', 'advanced', ['fas', 'server'], { electronOnly: true, capacitorSupported: true }],
 ].map(definition => Object.freeze(Array.isArray(definition)

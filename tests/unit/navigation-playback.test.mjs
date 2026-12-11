@@ -109,7 +109,7 @@ function mountWatch(t, { tab = null, path = '/watch/video', paused = false, hasL
       }
     },
     resolveRouteComponent,
-    getTabNavigationService: () => ({ createRouterFacade: () => ({ beforeEach: guard => { navigationGuards.add(guard); return () => navigationGuards.delete(guard) } }), setTitle: (...args) => titles.push(args), resolve: path => ({ path, fullPath: path, params: { id: path.split(/[/?]/)[2] } }), updateRetainedWatchEntry: () => {}, back: () => navigate(props.route.path === '/subscriptions' ? '/watch/video' : previous), forward: () => navigate('/watch/video'), push: (_id, path) => navigate(path) }),
+    getTabNavigationService: () => ({ createRouterFacade: () => ({ beforeEach: guard => { navigationGuards.add(guard); return () => navigationGuards.delete(guard) } }), setTitle: (...args) => titles.push(args), resolve: path => ({ path, fullPath: path, params: { id: path.split(/[/?]/)[2] } }), updateRetainedWatchEntry: () => {}, back: () => navigate(props.route.path === '/userplaylists' ? '/watch/video' : previous), forward: () => navigate('/watch/video'), push: (_id, path) => navigate(path) }),
     tabLifecycleService: { register: (_id, hooks) => { lifecycle = hooks; return () => {} } },
     tabLifecycleKey: 'lifecycle',
     tabPresentedKey: 'presented',
@@ -202,7 +202,7 @@ test('navigation interrupting a preview preserves the original Watch history scr
   const navigation = mounted.provides.get('navigation')
   await navigation.beginMinimizePreview()
   tab.history[1].scroll = { left: 0, top: mounted.viewport.scrollY }
-  await mounted.navigate('/subscriptions')
+  await mounted.navigate('/userplaylists')
   await navigation.clearMinimizePreview()
   assert.equal(mounted.scrollCommits.at(-1).historyIndex, 1)
   assert.equal(mounted.scrollCommits.at(-1).scroll.top, 20)
@@ -216,17 +216,17 @@ test('settling minimize does not queue navigation behind an interruption awaitin
   const mounted = mountWatch(t, { exitPresentationModes })
   const navigation = mounted.provides.get('navigation')
   await navigation.beginMinimizePreview()
-  const interrupted = mounted.navigate('/subscriptions')
+  const interrupted = mounted.navigate('/userplaylists')
   await new Promise(resolve => setImmediate(resolve))
   const finishing = navigation.finishMinimizePreview(true)
   await new Promise(resolve => setImmediate(resolve))
   exit.resolve()
   await Promise.all([interrupted, finishing])
   assert.equal(exitPresentationModes.mock.callCount(), 1, 'the settling swipe must not start another navigation')
-  assert.equal(mounted.props.route.fullPath, '/subscriptions')
+  assert.equal(mounted.props.route.fullPath, '/userplaylists')
 })
 
-for (const destination of ['/subscriptions', '/watch/next']) {
+for (const destination of ['/userplaylists', '/watch/next']) {
   test(`settling minimize does not navigate again after interruption by ${destination}`, async t => {
     const tab = {
       historyIndex: 1,
@@ -246,7 +246,7 @@ for (const destination of ['/subscriptions', '/watch/next']) {
   })
 }
 
-for (const destination of ['/subscriptions', '/watch/next']) {
+for (const [destination, landed] of [['/userplaylists', '/'], ['/watch/next', '/watch/next']]) {
   test(`preview preserves Watch scroll when capped history shifts on ${destination}`, async t => {
     const tab = {
       historyIndex: 99,
@@ -260,14 +260,14 @@ for (const destination of ['/subscriptions', '/watch/next']) {
     mounted.viewport.scrollY = 700.25
     await navigation.beginMinimizePreview()
     assert.equal(mounted.viewport.scrollY, 0, 'fallback preview uses the browsing viewport')
-    if (destination === '/subscriptions') await navigation.finishMinimizePreview(true)
+    if (destination === '/userplaylists') await navigation.finishMinimizePreview(true)
     else await mounted.navigate(destination)
     await navigation.clearMinimizePreview()
     assert.equal(tab.history.length, 100)
     assert.equal(tab.history[98].route.fullPath, '/watch/video')
     assert.equal(tab.history[98].scroll.top, 700.25, 'surviving Watch entry keeps its own offset')
     assert.equal(tab.history[97].scroll.top, 98.25, 'an earlier entry for the same video is untouched')
-    assert.equal(tab.history[99].route.fullPath, destination)
+    assert.equal(tab.history[99].route.fullPath, landed)
     assert.equal(tab.history[99].scroll.top, 0, 'the destination does not inherit Watch scroll')
   })
 }
@@ -292,7 +292,7 @@ test('retained navigation waits for fullscreen exit before deactivating Watch', 
 
 test('retains a playing native video outside the watch DOM across navigation', async t => {
   const mounted = mountWatch(t)
-  await mounted.navigate('/subscriptions')
+  await mounted.navigate('/userplaylists')
   assert.equal(mounted.disposals(), 0)
   assert.equal(mounted.provides.get('navigation').detached.value, true)
   assert.equal(mounted.provides.get('presented').value, false)
@@ -307,7 +307,7 @@ test('retains a playing native video outside the watch DOM across navigation', a
 
 test('retains external media across navigation', async t => {
   const mounted = mountWatch(t, { path: '/external-media' })
-  await mounted.navigate('/subscriptions')
+  await mounted.navigate('/userplaylists')
   assert.equal(mounted.disposals(), 0)
   assert.equal(mounted.provides.get('navigation').detached.value, true)
   assert.equal(mounted.provides.get('route').fullPath, '/external-media')
@@ -318,7 +318,7 @@ test('retains external media across navigation', async t => {
 
 test('opening other media disposes the detached player it replaces', async t => {
   const mounted = mountWatch(t)
-  await mounted.navigate('/subscriptions')
+  await mounted.navigate('/userplaylists')
   await mounted.navigate('/external-media')
   assert.equal(mounted.disposals(), 1)
   assert.equal(mounted.provides.get('navigation').detached.value, false)
@@ -328,12 +328,12 @@ test('opening other media disposes the detached player it replaces', async t => 
 test('play in background disposes detached other media and plays the video instead', async t => {
   const mounted = mountWatch(t, { path: '/external-media' })
   const navigation = mounted.provides.get('navigation')
-  await mounted.navigate('/subscriptions')
+  await mounted.navigate('/userplaylists')
   assert.equal(navigation.detached.value, true)
   await mounted.exposed().playInBackground('/watch/other')
   assert.equal(mounted.disposals(), 1)
   assert.equal(mounted.resumes(), 0)
-  assert.equal(mounted.props.route.path, '/subscriptions')
+  assert.equal(mounted.props.route.path, '/userplaylists')
   assert.equal(mounted.provides.get('route').fullPath, '/watch/other')
   assert.equal(navigation.detached.value, true)
   assert.equal(navigation.takeBackgroundStart('/watch/other'), true)
@@ -342,7 +342,7 @@ test('play in background disposes detached other media and plays the video inste
 for (const options of [{ hasLoaded: false, paused: true }]) {
   test(`navigation retains the mounted player ${JSON.stringify(options)}`, async t => {
     const mounted = mountWatch(t, options)
-    await mounted.navigate('/subscriptions')
+    await mounted.navigate('/userplaylists')
     assert.equal(mounted.disposals(), 0)
     assert.equal(mounted.provides.get('navigation').detached.value, true)
     await mounted.navigate('/watch/video')
@@ -353,7 +353,7 @@ for (const options of [{ hasLoaded: false, paused: true }]) {
 
 test('disabling retention disposes the hidden player only once', async t => {
   const mounted = mountWatch(t)
-  await mounted.navigate('/subscriptions')
+  await mounted.navigate('/userplaylists')
   mounted.getters.getKeepPlayingOnNavigation = false
   await nextTick()
   await mounted.lifecycle.beforeDispose()
@@ -363,7 +363,7 @@ test('disabling retention disposes the hidden player only once', async t => {
 for (const options of [{ mounted: false }, { paused: true, enabled: false }, { hasLoaded: false, enabled: false }]) {
   test(`does not retain unavailable playback ${JSON.stringify(options)}`, async t => {
     const mounted = mountWatch(t, options)
-    await mounted.navigate('/subscriptions')
+    await mounted.navigate('/userplaylists')
     assert.equal(mounted.disposals(), 1)
     assert.equal(mounted.provides.get('navigation').detached.value, false)
   })
@@ -371,7 +371,7 @@ for (const options of [{ mounted: false }, { paused: true, enabled: false }, { h
 
 test('return navigation waits for disabled retained playback to finish disposal', async t => {
   const mounted = mountWatch(t)
-  await mounted.navigate('/subscriptions')
+  await mounted.navigate('/userplaylists')
   let finish
   const pending = new Promise(resolve => { finish = resolve })
   mounted.provides.get('lifecycle').register('tab', { beforeDispose: () => pending })
@@ -409,7 +409,7 @@ for (const previous of [null, '/watch/other']) {
   test(`minimization has a browsing fallback when history is ${previous}`, async t => {
     const mounted = mountWatch(t, { previous })
     await mounted.provides.get('navigation').minimize()
-    assert.equal(mounted.props.route.path, '/subscriptions')
+    assert.equal(mounted.props.route.path, '/')
     assert.equal(mounted.disposals(), 0)
   })
 }
@@ -483,12 +483,12 @@ for (const commit of [true, false]) {
 test('play in background docks a new player and switches it in place without leaving the page', async t => {
   const mounted = mountWatch(t, { paused: true, enabled: false })
   const navigation = mounted.provides.get('navigation')
-  await mounted.navigate('/subscriptions')
+  await mounted.navigate('/userplaylists')
   assert.equal(mounted.disposals(), 1)
   assert.equal(navigation.detached.value, false)
 
   await mounted.exposed().playInBackground('/watch/other')
-  assert.equal(mounted.props.route.path, '/subscriptions')
+  assert.equal(mounted.props.route.path, '/userplaylists')
   assert.equal(mounted.provides.get('route').fullPath, '/watch/other')
   assert.equal(navigation.detached.value, true)
   assert.equal(navigation.minimized.value, true, 'docks where navigation playback is off')

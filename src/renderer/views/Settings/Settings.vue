@@ -493,7 +493,6 @@ import FocusSection from '../../components/Settings/Focus/FocusSection.vue'
 import GeneralSection from '../../components/Settings/General/GeneralSection.vue'
 import PlaybackSection from '../../components/Settings/Playback/PlaybackSection.vue'
 import PrivacySection from '../../components/Settings/Privacy/PrivacySection.vue'
-import SubscriptionsSection from '../../components/Settings/Subscriptions/SubscriptionsSection.vue'
 import ProfileSettings from '../ProfileSettings/ProfileSettings.vue'
 import About from '../About/About.vue'
 import Downloads from '../Downloads/Downloads.vue'
@@ -549,7 +548,8 @@ const LEGACY_SETTINGS_SECTION_MAP = {
   player: 'playback',
   'caption-appearance': 'playback',
   channel: 'playback',
-  subscription: 'subscriptions',
+  subscription: 'general',
+  subscriptions: 'general',
   distraction: 'focus',
   'parental-control': 'focus',
   'sponsor-block': 'add-ons',
@@ -568,10 +568,6 @@ const { locale, t } = useI18n()
 const normalizeSearchText = value => normalizeSettingsSearchText(value, locale.value)
 initializePlatformInfo()
 const settingsSearchSubsectionTargets = computed(() => ({
-  subscriptions: [{
-    search: t('Settings.Subscription Settings.Subscription Settings'),
-    target: t('Settings.Subscription Settings.Subscription Settings')
-  }],
   playback: [{
     search: t('Settings.Player Settings.Caption Appearance.Caption Appearance'),
     target: t('Settings.Player Settings.Caption Appearance.Captions')
@@ -752,15 +748,6 @@ const settingsComponentsData = computed(() => [
     hue: 145,
     group: 1,
     component: AddOnsSection
-  },
-  {
-    type: 'subscriptions',
-    title: t('Subscriptions.Subscriptions'),
-    description: t('Settings.Categories.Subscriptions Description'),
-    icon: ['fas', 'users'],
-    hue: 60,
-    group: 2,
-    component: SubscriptionsSection
   },
   ...(supportsYtDlp
     ? [{

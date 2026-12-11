@@ -7,7 +7,6 @@ const VIDEO_ID = /^[\w-]{11}$/
 // `settings` pages open in the settings window instead of a route.
 const PAGES = {
   search: null,
-  subscriptions: { path: '/subscriptions' },
   'watch-later': { path: '/playlist/watchLater', query: { playlistType: 'user' } },
   history: { path: '/history' },
   playlists: { path: '/userplaylists' },

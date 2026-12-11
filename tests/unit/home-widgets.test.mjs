@@ -11,7 +11,7 @@ import {
 
 test('home screen widget links open only their fixed pages and downloads', () => {
   assert.deepEqual(getHomeWidgetPage('opentubex://open/search'), { page: 'search', route: null })
-  assert.deepEqual(getHomeWidgetPage('opentubex-nightly://open/subscriptions'), { page: 'subscriptions', route: { path: '/subscriptions' } })
+  assert.deepEqual(getHomeWidgetPage('opentubex-nightly://open/subscriptions'), null)
   assert.deepEqual(getHomeWidgetPage('opentubex://open/watch-later'), {
     page: 'watch-later',
     route: { path: '/playlist/watchLater', query: { playlistType: 'user' } }

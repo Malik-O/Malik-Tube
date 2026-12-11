@@ -54,15 +54,6 @@
               >
                 {{ annotation.title }}
               </RouterLink>
-              <FtSubscribeButton
-                v-if="annotation.channelId"
-                class="annotationSubscribeButton"
-                :channel-id="annotation.channelId"
-                :channel-name="annotation.title"
-                :channel-thumbnail="annotation.thumbnail"
-                :hide-profile-dropdown-toggle="true"
-                :open-dropdown-on-subscribe="false"
-              />
               <p
                 v-if="annotation.description"
                 class="channelHovercardDescription"
@@ -110,7 +101,6 @@ import FtRetryImage from '../FtRetryImage.vue'
 import { computed, onBeforeUnmount, ref, useTemplateRef, watch } from 'vue'
 import { useI18n } from 'vue-i18n'
 
-import FtSubscribeButton from '../FtSubscribeButton/FtSubscribeButton.vue'
 import { getVideoRect } from './annotationSurface'
 
 const props = defineProps({

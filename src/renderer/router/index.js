@@ -42,9 +42,7 @@ function createAsyncRoute(loader) {
   return component
 }
 
-const Subscriptions = createAsyncRoute(() => import('../views/Subscriptions/Subscriptions.vue'))
 const Home = createAsyncRoute(() => import('../views/Home/Home.vue'))
-const SubscribedChannels = createAsyncRoute(() => import('../views/SubscribedChannels/SubscribedChannels.vue'))
 // Your Playlists only shows playlist cards, which load lazily as well. Loading
 // them with the view renders them in its first frame instead of a frame after
 // their own request. The view still opens if they fail. Their async wrapper
@@ -109,33 +107,20 @@ export const routes = [
   {
     // Stands for the landing page, which users choose. At startup, App.vue
     // and the mobile tab service replace it with that page's route. The
-    // Subscriptions page and title below are only a fallback, so don't treat
-    // '/' as the Subscriptions page, e.g. when titling tabs.
+    // Home page and title below are only a fallback, so don't treat '/' as
+    // the Home page, e.g. when titling tabs.
     path: '/',
     name: 'default',
     meta: {
-      title: 'Subscriptions',
+      title: 'Home',
       hasResizableThumbnails: true
     },
-    component: Subscriptions
+    component: Home
   },
-  {
-    path: '/subscriptions',
-    name: 'subscriptions',
-    meta: {
-      title: getFixedInternalRouteTitle('/subscriptions'),
-      hasResizableThumbnails: true
-    },
-    component: Subscriptions
-  },
-  {
-    path: '/subscribedchannels',
-    name: 'subscribedChannels',
-    meta: {
-      title: getFixedInternalRouteTitle('/subscribedchannels')
-    },
-    component: SubscribedChannels
-  },
+  // Released builds had routes for these pages, so restored and synced tabs
+  // can still hold these paths.
+  { path: '/subscriptions', redirect: '/' },
+  { path: '/subscribedchannels', redirect: '/' },
   { path: '/trending', redirect: '/' },
   { path: '/popular', redirect: '/' },
   {

@@ -3671,20 +3671,6 @@ function runApp() {
             },
             type: 'normal'
           },
-          {
-            label: t('Subscriptions.Subscriptions'),
-            click: (_menuItem, browserWindow, _event) => {
-              navigateTo('/subscriptions', browserWindow)
-            },
-            type: 'normal'
-          },
-          {
-            label: t('Channels.Channels'),
-            click: (_menuItem, browserWindow, _event) => {
-              navigateTo('/subscribedchannels', browserWindow)
-            },
-            type: 'normal'
-          },
           (backendFallback || backendPreference === 'local') && {
             label: t('Trending.Trending'),
             click: (_menuItem, browserWindow, _event) => {

@@ -18,7 +18,6 @@ const SETTINGS_SECTIONS = [
   ['appearance', 'Settings.Categories.Appearance', 'Settings.Categories.Appearance Description', ['theme', 'display']],
   ['playback', 'Settings.Quick Settings.Playback', 'Settings.Categories.Playback Description', ['player', 'video']],
   ['add-ons', 'Settings.Categories.Add-ons', 'Settings.Categories.Add-ons Description', ['addons', 'extensions', 'sponsorblock']],
-  ['subscriptions', 'Subscriptions.Subscriptions', 'Settings.Categories.Subscriptions Description', ['feeds', 'channels']],
   ['download', 'Settings.Download Settings.Download Settings', 'Settings.Categories.Downloads Description', ['yt-dlp', 'files']],
   ['focus', 'Settings.Categories.Focus', 'Settings.Categories.Focus Description', ['distraction free', 'hide', 'wellbeing', 'parental control']],
   ['privacy', 'Settings.Privacy Settings.Privacy Settings', 'Settings.Categories.Privacy Description', ['history', 'security']],
@@ -240,8 +239,6 @@ export function createCommandPaletteRegistry(context) {
 function addNavigationCommands(commands, context) {
   const { t, groups, navigate, routePath, goHistory, isElectron, routeAvailable } = context
   const navigationCommands = [
-    ['subscriptions', '/subscriptions', 'Subscriptions.Subscriptions', ['home', 'feed'], ['fas', 'subscriptions']],
-    ['channels', '/subscribedchannels', 'Channels.Channels', ['subscriptions', 'channel list'], ['fas', 'user-check']],
     ['playlists', '/userplaylists', 'Playlists', ['saved videos'], ['far', 'bookmark']],
     ['history', '/history', 'History.History', ['watched videos'], ['fas', 'clock-rotate-left']],
     ['stats', '/stats', 'Stats.Stats', ['watch statistics'], ['fas', 'chart-line']],
@@ -423,7 +420,7 @@ function addProfileCommands(commands, { t, locale, groups, store, navigate }) {
       disabledReason: profile._id === activeProfileId ? t('CommandPalette.Unavailable.Active Profile') : '',
       run: () => {
         switchActiveProfile(store, profile, t)
-        navigate('/subscriptions')
+        navigate('/')
       },
     }))
   }
@@ -511,7 +508,6 @@ function settingsSectionIcon(section) {
     appearance: ['fas', 'display'],
     playback: ['fas', 'circle-play'],
     'add-ons': ['fas', 'puzzle-piece'],
-    subscriptions: ['fas', 'users'],
     download: ['fas', 'download'],
     focus: ['fas', 'bullseye'],
     privacy: ['fas', 'lock'],

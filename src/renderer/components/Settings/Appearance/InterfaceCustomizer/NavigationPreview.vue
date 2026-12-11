@@ -51,24 +51,6 @@
             </span>
             <span class="previewNavLabel">{{ item.label }}</span>
           </div>
-          <hr>
-          <template v-if="!hideActiveSubscriptions">
-            <span
-              v-for="channel in channels"
-              :key="channel.key"
-              class="previewChannel"
-            >
-              <FtRetryImage
-                v-if="channel.thumbnail"
-                :fallback-icon="['fas', 'circle-user']"
-                height="35"
-                width="35"
-                loading="lazy"
-                :src="channel.thumbnail"
-                alt=""
-              />
-            </span>
-          </template>
         </nav>
         <div class="previewPage">
           <div
@@ -125,11 +107,9 @@ import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
 
 import FtLogoFull from '../../../FtLogoFull/FtLogoFull.vue'
-import FtRetryImage from '../../../FtRetryImage.vue'
 import FtProfileIcon from '../../../FtProfileIcon/FtProfileIcon.vue'
 
 import store from '../../../../store/index'
-import { youtubeImageUrlToInvidious } from '../../../../helpers/api/invidious'
 import { getFirstCharacter } from '../../../../helpers/strings'
 import { translateProfileName } from '../../../../helpers/profileSwitching'
 import { supportsYtDlp } from '../../../../helpers/ytDlpCapabilities'
@@ -151,7 +131,6 @@ const profileInitial = computed(() => activeProfile.value?.name
   ? getFirstCharacter(translateProfileName(activeProfile.value, t), locale.value)
   : '')
 const navigationBarLabels = computed(() => store.getters.getNavigationBarLabels)
-const hideActiveSubscriptions = computed(() => store.getters.getHideActiveSubscriptions)
 const hideLabelsSideBar = computed(() => store.getters.getHideLabelsSideBar)
 
 const definitions = new Map(NAVIGATION_ITEM_DEFINITIONS.map(item => [item.id, item]))
@@ -183,23 +162,6 @@ const hasPins = computed(() => {
 })
 const showMobileMore = computed(() => items.value.length > 5 || hasPins.value)
 const mobilePrimaryItems = computed(() => showMobileMore.value ? items.value.slice(0, 4) : items.value)
-
-const channels = computed(() => {
-  // Load thumbnails through the selected backend, like the side navigation.
-  const instanceUrl = store.getters.getBackendPreference === 'invidious'
-    ? store.getters.getCurrentInvidiousInstanceUrl
-    : null
-  const subscriptions = activeProfile.value.subscriptions.slice(0, 4).map(channel => {
-    const thumbnail = channel.thumbnail?.replace(/=s\d+/, '=s35')
-    return {
-      key: channel.id,
-      thumbnail: thumbnail && instanceUrl ? youtubeImageUrlToInvidious(thumbnail, instanceUrl) : thumbnail,
-    }
-  })
-  // Show placeholders so the option remains visible without subscriptions.
-  while (subscriptions.length < 4) subscriptions.push({ key: `placeholder-${subscriptions.length}`, thumbnail: null })
-  return subscriptions
-})
 </script>
 
 <style scoped src="./NavigationPreview.css" />

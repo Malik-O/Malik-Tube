@@ -1,7 +1,6 @@
 const PAGE_ICONS = [
   [/^\/home(?:\/|$)/, ['fas', 'house']],
-  [/^\/$|^\/subscriptions(?:\/|$)/, ['fas', 'subscriptions']],
-  [/^\/subscribedchannels(?:\/|$)/, ['fas', 'user-check']],
+  [/^\/$/, ['fas', 'house']],
   [/^\/trending(?:\/|$)/, ['fas', 'fire']],
   [/^\/popular(?:\/|$)/, ['fas', 'users']],
   [/^\/(?:userplaylists|playlist)(?:\/|$)/, ['far', 'bookmark']],

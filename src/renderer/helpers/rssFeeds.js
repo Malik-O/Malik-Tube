@@ -905,8 +905,3 @@ export function cancelRssFeedsRefresh() {
   activeRefresh?.abort()
   refreshChannel?.postMessage({ type: 'cancel', lockNames: [...otherWindowRefreshes.value] })
 }
-
-export function openRssFeedManager() {
-  store.commit('setSettingsWindowSection', { section: 'subscriptions', subpage: 'rss-feeds' })
-  store.dispatch('showSettingsWindow')
-}

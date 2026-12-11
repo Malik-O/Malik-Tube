@@ -209,31 +209,6 @@
     <h4
       class="groupTitle"
     >
-      {{ t('Settings.Distraction Free Settings.Sections.Subscriptions Page') }}
-    </h4>
-    <div class="switchColumnGrid">
-      <div class="switchColumn">
-        <FtToggleSwitch
-          :label="t('Settings.Distraction Free Settings.Hide Subscriptions Videos')"
-          :compact="true"
-          :default-value="hideSubscriptionsVideos"
-          setting-key="hideSubscriptionsVideos"
-          @change="updateHideSubscriptionsVideos"
-        />
-      </div>
-      <div class="switchColumn">
-        <FtToggleSwitch
-          :label="t('Settings.Distraction Free Settings.Hide Subscriptions Posts')"
-          :compact="true"
-          :default-value="hideSubscriptionsCommunity"
-          setting-key="hideSubscriptionsCommunity"
-          @change="updateHideSubscriptionsCommunity"
-        />
-      </div>
-    </div>
-    <h4
-      class="groupTitle"
-    >
       {{ t('Settings.Distraction Free Settings.Sections.Channel Page') }}
     </h4>
     <div class="switchColumnGrid">
@@ -660,26 +635,6 @@ const hideChannelHome = computed(() => store.getters.getHideChannelHome)
  */
 function updateHideChannelHome(value) {
   store.dispatch('updateHideChannelHome', value)
-}
-
-/** @type {import('vue').ComputedRef<boolean>} */
-const hideSubscriptionsVideos = computed(() => store.getters.getHideSubscriptionsVideos)
-
-/**
- * @param {boolean} value
- */
-function updateHideSubscriptionsVideos(value) {
-  store.dispatch('updateHideSubscriptionsVideos', value)
-}
-
-/** @type {import('vue').ComputedRef<boolean>} */
-const hideSubscriptionsCommunity = computed(() => store.getters.getHideSubscriptionsCommunity)
-
-/**
- * @param {boolean} value
- */
-function updateHideSubscriptionsCommunity(value) {
-  store.dispatch('updateHideSubscriptionsCommunity', value)
 }
 
 /** @type {import('vue').ComputedRef<boolean>} */

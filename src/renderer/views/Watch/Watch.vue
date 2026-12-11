@@ -306,13 +306,6 @@
                         :artist="channelVerifiedArtist"
                       />
                     </component>
-                    <FtSubscribeButton
-                      v-if="!hideUnsubscribeButton"
-                      :channel-id="channelId"
-                      :channel-name="channelName"
-                      :channel-thumbnail="channelThumbnail"
-                      :subscription-count-text="channelSubscriptionCountText"
-                    />
                   </div>
                   <h1 class="shortsFullscreenTitle">
                     <button
@@ -463,7 +456,6 @@
             <div class="shortsSkeletonChannelRow">
               <span class="shortsSkeletonAvatar ft-shimmer" />
               <span class="shortsSkeletonChannel ft-shimmer" />
-              <span class="shortsSkeletonSubscribe ft-shimmer" />
             </div>
             <span class="shortsSkeletonTitle ft-shimmer" />
           </template>
@@ -496,13 +488,6 @@
                   :artist="channelVerifiedArtist"
                 />
               </component>
-              <FtSubscribeButton
-                v-if="!hideUnsubscribeButton"
-                :channel-id="channelId"
-                :channel-name="channelName"
-                :channel-thumbnail="channelThumbnail"
-                :subscription-count-text="channelSubscriptionCountText"
-              />
             </div>
           </template>
           <h1
@@ -753,7 +738,6 @@
               :channel-collaborators="channelCollaborators"
               :published="videoPublished"
               :premiere-date="premiereDate"
-              :subscription-count-text="channelSubscriptionCountText"
               :offline="isOffline"
               :like-count="videoLikeCount"
               :dislike-count="videoDislikeCount"
@@ -911,7 +895,6 @@
           :channel-collaborators="channelCollaborators"
           :published="videoPublished"
           :premiere-date="premiereDate"
-          :subscription-count-text="channelSubscriptionCountText"
           :offline="isOffline"
           :like-count="videoLikeCount"
           :dislike-count="videoDislikeCount"

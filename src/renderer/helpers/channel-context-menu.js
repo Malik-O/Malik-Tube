@@ -1,25 +1,8 @@
-import { shallowRef } from 'vue'
-
 import store from '../store/index'
 import { getPlatformFetch } from './platformFetch'
-import { findFollowedChannel, followPlatformChannel, supportsPlatformFollows, unfollowPlatformChannel } from './platformFeed'
+import { findFollowedChannel, supportsPlatformFollows } from './platformFeed'
 import { copyToClipboard, showToast } from './utils'
 import { getPlatform, getPlatformChannelKey } from '../../platforms/index'
-
-/**
- * The unsubscribe confirmation that App shows for channel menus.
- * @type {import('vue').ShallowRef<{ channelName: string, resolve: (confirmed: boolean) => void } | null>}
- */
-export const channelUnsubscribeConfirmation = shallowRef(null)
-
-/** @param {string} channelName */
-function confirmUnsubscription(channelName) {
-  if (!store.getters.getUnsubscriptionPopupStatus) return Promise.resolve(true)
-  channelUnsubscribeConfirmation.value?.resolve(false)
-  return new Promise((resolve) => {
-    channelUnsubscribeConfirmation.value = { channelName, resolve }
-  })
-}
 
 export function getChannelLinkDetails(link) {
   const appUrl = window.location.href.split('#')[0]
@@ -95,34 +78,7 @@ export function getChannelLinkMenuItems(channel, t) {
       })
     }
   }]
-
-  // Subscriptions are saved by channel ID only.
-  if (!/^UC[\w-]{22}$/.test(id)) return items
-
-  const subscribed = store.getters.getActiveSubscribedChannelIdSet.has(id)
-  // The action applies to the profile the menu showed, even if it changes before the user confirms.
-  const profileId = store.getters.getActiveProfile._id
-  const getProfile = () => store.getters.getProfileList.find(profile => profile._id === profileId)
-  return [{
-    label: subscribed ? t('Channel.Unsubscribe') : t('Channel.Subscribe'),
-    icon: ['fas', subscribed ? 'user-minus' : 'user-plus'],
-    enabled: true,
-    run: async () => {
-      if (!subscribed) {
-        const profile = getProfile()
-        if (profile) {
-          const { subscribeToChannel } = await import('./channel-subscriptions')
-          await subscribeToChannel(profile, { id, name, thumbnail }, t)
-        }
-      } else if (await confirmUnsubscription(name)) {
-        const profile = getProfile()
-        if (profile) {
-          const { unsubscribeFromChannel } = await import('./channel-subscriptions')
-          await unsubscribeFromChannel(profile, id, t)
-        }
-      }
-    }
-  }, ...items]
+  return items
 }
 
 /**
@@ -183,21 +139,6 @@ function getPlatformChannelLinkMenuItems({ platform, id, name }, t) {
   }
 
   return [{
-    label: followed ? t('Subscriptions.Platforms.Unfollow') : t('Subscriptions.Platforms.Follow'),
-    icon: ['fas', followed ? 'user-minus' : 'user-plus'],
-    enabled: true,
-    run: async () => {
-      try {
-        if (followed) {
-          await unfollowPlatformChannel(followed)
-        } else if (await followPlatformChannel(platform, id) === null) {
-          showError(t('Subscriptions.Platforms.Channel Not Found'))
-        }
-      } catch (error) {
-        showLoadError(error)
-      }
-    }
-  }, {
     label: pinned ? t('User Playlists.Unpin from Navigation') : t('User Playlists.Pin to Navigation'),
     icon: ['fas', pinned ? 'thumbtack-slash' : 'thumbtack'],
     enabled: true,

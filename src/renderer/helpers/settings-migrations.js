@@ -66,7 +66,7 @@ export function migrateLegacySettings(settings) {
   const migratedSettings = { ...settings }
 
   if (migratedSettings.landingPage === 'settings') {
-    migratedSettings.landingPage = 'subscriptions'
+    migratedSettings.landingPage = 'home'
   }
 
   const navigationMigrationKeys = [...FORMER_NAVIGATION_SWITCHES, 'hidePlaylists']

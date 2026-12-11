@@ -24,10 +24,7 @@
         />
       </component>
     </div>
-    <div
-      ref="infoAndSubscribe"
-      class="infoAndSubscribe"
-    >
+    <div class="infoAndSubscribe">
       <div class="info">
         <component
           :is="enableChannelLinks ? 'router-link' : 'span'"
@@ -95,15 +92,6 @@
           dir="auto"
         />
       </div>
-      <FtSubscribeButton
-        v-if="!hideUnsubscribeButton"
-        class="channelSubscribeButton"
-        :channel-id="id"
-        :channel-name="name"
-        :channel-thumbnail="thumbnail"
-        :channel-handle="handle"
-        :compact="compactSubscribe"
-      />
     </div>
   </div>
 </template>
@@ -113,7 +101,6 @@ import FtRetryImage from '../FtRetryImage.vue'
 import { FtIcon } from '@opentubex/icons'
 import { computed, onBeforeUnmount, onMounted, ref, useTemplateRef, watch } from 'vue'
 
-import FtSubscribeButton from '../FtSubscribeButton/FtSubscribeButton.vue'
 import FtVerifiedBadge from '../FtVerifiedBadge/FtVerifiedBadge.vue'
 import { vSaferHtml } from '../../directives/vSaferHtml'
 
@@ -122,7 +109,6 @@ import store from '../../store/index'
 import { isOnAiSlopList } from '../../helpers/aiSlopList'
 import { youtubeImageUrlToInvidious } from '../../helpers/api/invidious'
 import { getOriginalChannelName } from '../../helpers/api/local'
-import { labeledSubscribeButtonWidth } from '../../helpers/subscribeButton'
 import { formatNumber, formatSubscriberCount } from '../../helpers/utils'
 
 const props = defineProps({
@@ -146,11 +132,6 @@ const hideChannelSubscriptions = computed(() => {
   return store.getters.getHideChannelSubscriptions
 })
 
-/** @type {import('vue').ComputedRef<boolean>} */
-const hideUnsubscribeButton = computed(() => {
-  return store.getters.getHideUnsubscribeButton
-})
-
 /** Channels on the AiSList warnlist are labelled instead of being hidden */
 const isAiSlopWarned = computed(() => isOnAiSlopList(store.getters.getAiSlopWarnedChannels, {
   authorId: props.data.id ?? props.data.authorId,
@@ -169,44 +150,10 @@ function updateMetadataWrapping() {
     Math.abs(firstItem.getBoundingClientRect().top - secondItem.getBoundingClientRect().top) > 1
 }
 
-const infoAndSubscribe = useTemplateRef('infoAndSubscribe')
-const compactSubscribe = ref(false)
-let subscribeResizeObserver = null
-
-/** Drops the subscribe label when the button group would overflow the card, like in narrow grid columns. */
-function updateSubscribeLayout() {
-  const buttonList = infoAndSubscribe.value?.querySelector('.buttonList')
-  const button = buttonList?.querySelector('.subscribeButton')
-  if (!button) return
-  const available = infoAndSubscribe.value.getBoundingClientRect().width
-  if (available <= 0) return
-  const style = getComputedStyle(buttonList)
-  const width = buttonList.getBoundingClientRect().width + (Number.parseFloat(style.marginInlineStart) || 0) +
-    (Number.parseFloat(style.marginInlineEnd) || 0) + labeledSubscribeButtonWidth(button) - button.getBoundingClientRect().width
-  const compact = width > available + 0.5
-  if (compact !== compactSubscribe.value) compactSubscribe.value = compact
-}
-
-function observeSubscribeButton() {
-  subscribeResizeObserver?.disconnect()
-  const buttonList = infoAndSubscribe.value?.querySelector('.buttonList')
-  if (subscribeResizeObserver && buttonList) {
-    subscribeResizeObserver.observe(infoAndSubscribe.value)
-    subscribeResizeObserver.observe(buttonList)
-    // The hidden label of the compact button changes width without resizing the group.
-    const label = buttonList.querySelector('.subscribeLabel')
-    if (label) subscribeResizeObserver.observe(label)
-  }
-  updateSubscribeLayout()
-}
-
-watch(hideUnsubscribeButton, observeSubscribeButton, { flush: 'post' })
-
 onMounted(() => {
   updateMetadataWrapping()
 
   if (typeof ResizeObserver !== 'function') {
-    updateSubscribeLayout()
     return
   }
 
@@ -215,14 +162,10 @@ onMounted(() => {
   for (const item of metadataLine.value.children) {
     metadataResizeObserver.observe(item)
   }
-
-  subscribeResizeObserver = new ResizeObserver(updateSubscribeLayout)
-  observeSubscribeButton()
 })
 
 onBeforeUnmount(() => {
   metadataResizeObserver?.disconnect()
-  subscribeResizeObserver?.disconnect()
 })
 
 let id = ''

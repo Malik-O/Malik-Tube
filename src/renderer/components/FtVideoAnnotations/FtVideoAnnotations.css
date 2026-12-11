@@ -187,28 +187,6 @@
   text-decoration: underline;
 }
 
-.annotationSubscribeButton {
-  margin-block: min(0.7cqw, 8px) min(1.1cqw, 12px);
-}
-
-.annotationSubscribeButton :deep(.buttonList) {
-  margin: 0;
-  background: transparent;
-  box-shadow: none;
-}
-
-.annotationSubscribeButton :deep(.btn) {
-  min-inline-size: 0;
-  margin: 0;
-  padding: 0;
-  border: 0 !important;
-  background: transparent !important;
-  box-shadow: none;
-  color: #282828 !important;
-  font-size: clamp(10px, 1.25cqw, 15px);
-  font-weight: 600;
-}
-
 .channelHovercardDescription {
   display: -webkit-box;
   overflow: hidden;

@@ -101,16 +101,6 @@
             :theme="isPinnedToNavigation ? 'secondary' : 'base-no-default'"
             @click="togglePinnedToNavigation"
           />
-
-          <FtSubscribeButton
-            v-if="!hideUnsubscribeButton && (!hasErrorMessage || isSubscribed)"
-            :channel-id="id"
-            :channel-name="name"
-            :channel-thumbnail="thumbnailUrl"
-            :channel-handle="handle"
-            :compact="compactSubscribe"
-            @subscribed="subscribed"
-          />
         </div>
       </div>
 
@@ -222,7 +212,6 @@ import FtCard from '../ft-card/ft-card.vue'
 import FtFixedBackground from '../FtFixedBackground/FtFixedBackground.vue'
 import FtFlexBox from '../ft-flex-box/ft-flex-box.vue'
 import FtShareButton from '../FtShareButton/FtShareButton.vue'
-import FtSubscribeButton from '../FtSubscribeButton/FtSubscribeButton.vue'
 import FtVerifiedBadge from '../FtVerifiedBadge/FtVerifiedBadge.vue'
 import FtInput from '../FtInput/FtInput.vue'
 import FtIconButton from '../FtIconButton/FtIconButton.vue'
@@ -231,7 +220,6 @@ import store from '../../store/index'
 
 import { ctrlFHandler, formatSubscriberCount } from '../../helpers/utils'
 import { openButtonMenu } from '../../helpers/buttonMenu'
-import { labeledSubscribeButtonWidth } from '../../helpers/subscribeButton'
 import { useTabContext } from '../../tabs/TabContext'
 
 const props = defineProps({
@@ -283,10 +271,6 @@ const props = defineProps({
     type: Boolean,
     default: true
   },
-  isSubscribed: {
-    type: Boolean,
-    default: false
-  },
   visibleTabs: {
     type: Array,
     default: () => ([])
@@ -319,14 +303,13 @@ async function togglePinnedToNavigation() {
   await store.dispatch('refreshPinnedChannelMetadata', { id: props.id, name: props.name, thumbnail: pinThumbnail.value })
 }
 
-const emit = defineEmits(['change-tab', 'search', 'subscribed'])
+const emit = defineEmits(['change-tab', 'search'])
 
 const { locale, t } = useI18n()
 const { isTabPresented } = useTabContext()
 const tabsContainer = useTemplateRef('tabsContainer')
 const tabsContent = useTemplateRef('tabsContent')
 let tabsResizeObserver = null
-let actionsResizeObserver = null
 
 const tabDefinitions = computed(() => [
   { id: 'home', panel: 'homePanel', icon: 'house', label: t('Channel.Home.Home') },
@@ -438,49 +421,13 @@ function observeTabs() {
   updateTabsLayout()
 }
 
-const info = useTemplateRef('info')
-const actions = useTemplateRef('actions')
-const compactSubscribe = ref(false)
-
-/** Drops the subscribe label when the actions would not fit in one row. */
-function updateActionsLayout() {
-  const row = actions.value
-  if (!row || !info.value) return
-  const available = info.value.getBoundingClientRect().width + 0.5
-  if (available <= 0.5) return
-  const children = [...row.children].filter(child => child.getBoundingClientRect().width > 0)
-  let width = children.reduce((sum, child) => sum + child.getBoundingClientRect().width, 0) +
-    Math.max(0, children.length - 1) * px(getComputedStyle(row).columnGap)
-  const button = row.querySelector('.subscribeButton')
-  if (button) {
-    width += labeledSubscribeButtonWidth(button) - button.getBoundingClientRect().width
-  }
-  const compact = width > available
-  if (compact !== compactSubscribe.value) compactSubscribe.value = compact
-}
-
-function observeActions() {
-  actionsResizeObserver?.disconnect()
-  if (info.value && actions.value) {
-    actionsResizeObserver?.observe(info.value)
-    for (const child of actions.value.children) actionsResizeObserver?.observe(child)
-    const label = actions.value.querySelector('.subscribeLabel')
-    if (label) actionsResizeObserver?.observe(label)
-  }
-  updateActionsLayout()
-}
-
 watch(() => props.currentTab, updateTabsLayout, { flush: 'post' })
 watch([() => props.visibleTabs, tabsContainer, locale,
   () => isTabPresented?.value], observeTabs, { flush: 'post' })
 
-onActivated(() => nextTick(() => {
-  observeTabs()
-  observeActions()
-}))
+onActivated(() => nextTick(observeTabs))
 onDeactivated(() => {
   tabsResizeObserver?.disconnect()
-  actionsResizeObserver?.disconnect()
 })
 
 const thumbnailLoadFailed = ref(false)
@@ -508,11 +455,6 @@ const hideSharingActions = computed(() => {
   return store.getters.getHideSharingActions
 })
 
-/** @type {import('vue').ComputedRef<boolean>} */
-const hideUnsubscribeButton = computed(() => {
-  return store.getters.getHideUnsubscribeButton
-})
-
 const showSubCount = computed(() => props.subCount !== null && !hideChannelSubscriptions.value)
 
 const formattedSubCount = computed(() => {
@@ -521,10 +463,6 @@ const formattedSubCount = computed(() => {
   }
   return formatSubscriberCount(props.subCount)
 })
-
-function subscribed() {
-  emit('subscribed')
-}
 
 /**
  * @param {string} tab
@@ -614,21 +552,14 @@ function keyboardShortcutHandler(event) {
   }
 }
 
-// Actions appear and disappear with these, without resizing the row.
-watch([hideSharingActions, hideUnsubscribeButton, isPinnedToNavigation, locale, () => props.canPin,
-  () => props.showSearchBar, () => props.hasErrorMessage], observeActions, { flush: 'post' })
-
 onMounted(() => {
   tabsResizeObserver = new ResizeObserver(updateTabsLayout)
-  actionsResizeObserver = new ResizeObserver(updateActionsLayout)
   observeTabs()
-  observeActions()
   document.addEventListener('keydown', keyboardShortcutHandler)
 })
 
 onBeforeUnmount(() => {
   tabsResizeObserver?.disconnect()
-  actionsResizeObserver?.disconnect()
   window.dispatchEvent(new CustomEvent('opentubex:close-context-menu', { detail: moreTabItems }))
   document.removeEventListener('keydown', keyboardShortcutHandler)
 })

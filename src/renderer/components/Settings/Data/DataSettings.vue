@@ -213,11 +213,6 @@
       </div>
     </FtSettingsSubpage>
     <ExportTypePrompt
-      v-if="showExportSubscriptionsPrompt"
-      :options="subscriptionsExportOptions"
-      @select="exportSubscriptions"
-    />
-    <ExportTypePrompt
       v-if="showExportWatchHistoryPrompt"
       :options="historyExportOptions"
       @select="exportWatchHistory"
@@ -282,8 +277,6 @@ import { migrateLegacySettings } from '../../../helpers/settings-migrations'
 import { clampOverlayScrollTop } from '../../../helpers/overlayScrollbars'
 import { startProgressBarOperation } from '../../../helpers/progressBar'
 
-import { MAIN_PROFILE_ID } from '../../../../constants'
-import { calculateColorLuminance, getRandomColor } from '../../../helpers/colors'
 import {
   deepCopy,
   getTodayDateStrLocalTimezone,
@@ -297,20 +290,14 @@ import { isPlaylistSortOrder, processToBeAddedPlaylistVideo } from '../../../hel
 import { normalizeRemoveWatchedVideosThreshold, stampPlaylistPreferenceEdits } from '../../../helpers/playlist-preferences-sync'
 import { normalizePlaylistThumbnail } from '../../../helpers/playlist-thumbnails'
 import {
-  convertLibreTubeSubscriptions,
   convertLibreTubeWatchHistoryToOpenTubeX,
-  detectSubscriptionJsonFormat,
-  extractChannelIdFromUploaderUrl,
-  getLibreTubeSubscriptions,
   isLibreTubeWatchHistoryBackup,
 } from '../../../helpers/libretube'
 import { parseLineDelimitedJson } from '../../../helpers/line-delimited-json'
-import { buildOpml, getOpmlYouTubeChannelId, parseOpmlFeeds } from '../../../helpers/opml'
-import { addChannelsToNamedGroups, normalizeSubscriptionGroups } from '../../../helpers/subscription-groups'
 import { updateChannelPreferences } from '../../../helpers/channel-preferences'
-import { checkYoutubeChannelId, resolveChannelId } from '../../../helpers/channels'
+import { resolveChannelId } from '../../../helpers/channels'
 import { parseSpeedByChannelValues, resolveSpeedByChannelValues } from '../../../helpers/speed-by-channel-import'
-import { previewBackupImport, previewTakeoutImport, parseTakeoutSubscriptions, parseTakeoutWatchHistory, parseTakeoutSearchHistory } from '../../../helpers/import-preview'
+import { previewBackupImport, previewTakeoutImport, parseTakeoutWatchHistory, parseTakeoutSearchHistory } from '../../../helpers/import-preview'
 import FtImportPreview from '../../FtImportPreview/FtImportPreview.vue'
 import FtLoader from '../../FtLoader/FtLoader.vue'
 import { BACKUP_SECTIONS, PROFILE_DATA_SECTIONS } from '../../../helpers/unifiedBackup'
@@ -338,16 +325,6 @@ const { t } = useI18n()
 
 /** The kinds of data that import and export on their own, apart from backups */
 const dataItems = computed(() => [{
-  id: 'subscriptions',
-  icon: ['fas', 'users'],
-  title: t('Subscriptions.Subscriptions'),
-  tooltip: t('Settings.Data Settings.Import subscription groups hint'),
-  description: t('Settings.Data Settings.Import subscriptions formats'),
-  importLabel: t('Settings.Data Settings.Import Subscriptions'),
-  exportLabel: t('Settings.Data Settings.Export Subscriptions'),
-  import: importSubscriptions,
-  export: () => { showExportSubscriptionsPrompt.value = true },
-}, {
   id: 'history',
   icon: ['fas', 'clock-rotate-left'],
   title: t('History.History'),
@@ -624,7 +601,6 @@ const takeoutPreviewReady = computed(() => selectedTakeoutTypes.value.length > 0
 const takeoutTypes = computed(() => [...new Set(takeoutEntries.value.map(entry => entry.type))])
 const takeoutLabels = computed(() => takeoutTypes.value.map(type => {
   return {
-    subscriptions: t('Subscriptions.Subscriptions'),
     history: t('History.History'),
     searchHistory: t('Settings.Data Settings.Search history'),
     playlists: t('Playlists'),
@@ -650,7 +626,8 @@ async function selectTakeoutZip() {
       START_IN_DIRECTORY
     )
     if (file === null) { return }
-    const entries = await listYouTubeTakeoutZipEntries(file)
+    const entries = (await listYouTubeTakeoutZipEntries(file))
+      .filter(entry => entry.type !== 'subscriptions')
     if (entries.length === 0) {
       showToast({ message: t('Settings.Data Settings.No supported Takeout data'), icon: ['fas', 'circle-exclamation'] })
       return
@@ -694,9 +671,7 @@ async function importSelectedTakeoutData() {
   let failedPlaylists = false
   try {
     await forEachTakeoutImportEntry(takeoutFile.value, selected, takeoutEntries.value, async entry => {
-      if (entry.type === 'subscriptions') {
-        await addSubscriptionsToPrimaryProfile(parseTakeoutSubscriptions(entry))
-      } else if (entry.type === 'history') {
+      if (entry.type === 'history') {
         await importYouTubeWatchHistory(JSON.parse(entry.content))
       } else if (entry.type === 'searchHistory') {
         await importYouTubeSearchHistory(JSON.parse(entry.content))
@@ -812,95 +787,10 @@ function isJsonObject(value) {
   return value !== null && typeof value === 'object' && !Array.isArray(value)
 }
 
-const subscriptionsExportOptions = computed(() => {
-  const exportFreeTube = t('Settings.Data Settings.Export Malik-Tube')
-  const exportYouTube = t('Settings.Data Settings.Export YouTube')
-
-  return [
-    { label: `${exportFreeTube} (.db)`, value: 'freetube', icon: ['fas', 'database'] },
-    { label: `${exportYouTube} (.csv)`, value: 'youtubenew', icon: ['fab', 'youtube'] },
-    { label: `${exportYouTube} (.json)`, value: 'youtube', icon: ['fab', 'youtube'] },
-    { label: `${exportYouTube} (.opml)`, value: 'youtubeold', icon: ['fab', 'youtube'] },
-    { label: `${t('Settings.Data Settings.Export NewPipe')} (.json)`, value: 'newpipe', icon: ['fas', 'file-export'] }
-  ]
-})
-
 const profileList = computed(() => store.getters.getProfileList)
 // Imports and exports use the active profile's data: a separate profile's own
 // subscriptions, or those of the profiles that share theirs.
 const primaryProfile = computed(() => deepCopy(store.getters.getSubscriptionRootProfile))
-const dataScopeProfiles = computed(() => store.getters.getDataScopeProfiles)
-
-// #region subscriptions import
-
-async function importSubscriptions() {
-  let response
-  try {
-    response = await readFileWithPicker(
-      t('Settings.Data Settings.Subscription File'),
-      {
-        'application/x-freetube-db': '.db',
-        'text/csv': '.csv',
-        'application/json': '.json',
-        'application/xml': ['.xml', '.opml']
-      },
-      IMPORT_DIRECTORY_ID,
-      START_IN_DIRECTORY
-    )
-  } catch (err) {
-    const message = t('Settings.Data Settings.Unable to read file')
-    showToast({ message: `${message}: ${err}`, icon: ['fas', 'circle-exclamation'] })
-    return
-  }
-
-  if (response === null) {
-    return
-  }
-
-  const { filename, content } = response
-
-  try {
-    if (filename.endsWith('.csv')) {
-      await importYouTubeSubscriptions(filename, content)
-    } else if (filename.endsWith('.db')) {
-      const records = parseImportedLineDelimitedJson(content)
-      if (records !== null) {
-        await importFreeTubeSubscriptions(records)
-      }
-    } else if (filename.endsWith('.opml') || filename.endsWith('.xml')) {
-      await importOpmlYouTubeSubscriptions(content)
-    } else if (filename.endsWith('.json')) {
-      const jsonContent = parseImportedJson(content, t('Settings.Data Settings.Invalid subscriptions file'))
-      if (jsonContent === null) {
-        return
-      }
-
-      const subscriptionFormat = detectSubscriptionJsonFormat(jsonContent)
-
-      switch (subscriptionFormat) {
-        case 'libretube-backup':
-          await importLibreTubeSubscriptions(getLibreTubeSubscriptions(jsonContent))
-          break
-        case 'libretube-freetube':
-          await importLibreTubeSubscriptions(jsonContent.subscriptions)
-          break
-        case 'newpipe':
-          await importNewPipeSubscriptions(jsonContent)
-          break
-        case 'youtube':
-          await importYouTubeSubscriptions(filename, content)
-          break
-        default:
-          showToast({
-            message: t('Settings.Data Settings.Invalid subscriptions file'),
-            icon: ['fas', 'circle-exclamation'],
-          })
-      }
-    }
-  } catch (error) {
-    showToast({ message: `${t('Settings.Data Settings.Unable to read file')}: ${error}`, icon: ['fas', 'circle-exclamation'] })
-  }
-}
 
 /**
  * @param {(progressOperation: ReturnType<typeof startProgressBarOperation>) => Promise<void> | void} importSubscriptions
@@ -922,481 +812,6 @@ function runWithDataImportProgress(importSubscriptions) {
     throw error
   }
 }
-
-/**
- * @param {any[]} oldData
- */
-function convertOldFreeTubeFormatToNew(oldData) {
-  const convertedData = []
-  for (const channel of oldData) {
-    const listOfProfilesAlreadyAdded = []
-    for (const profile of channel.profile) {
-      let index = convertedData.findIndex(p => p.name === profile.value)
-      if (index === -1) { // profile doesn't exist yet
-        const randomBgColor = getRandomColor().value
-        const contrastyTextColor = calculateColorLuminance(randomBgColor)
-        convertedData.push({
-          name: profile.value,
-          bgColor: randomBgColor,
-          textColor: contrastyTextColor,
-          subscriptions: [],
-          _id: channel._id
-        })
-        index = convertedData.length - 1
-      } else if (listOfProfilesAlreadyAdded.includes(index)) {
-        continue
-      }
-      listOfProfilesAlreadyAdded.push(index)
-      convertedData[index].subscriptions.push({
-        id: channel.channelId,
-        name: channel.channelName,
-        thumbnail: channel.channelThumbnail
-      })
-    }
-  }
-  return convertedData
-}
-
-/**
- * FreeTube's subscription-cache.db sits next to profiles.db and only holds
- * the cached feeds of each channel, not the subscriptions themselves.
- * @param {unknown[]} records
- */
-function isSubscriptionCacheFile(records) {
-  const feedKeys = ['videosTimestamp', 'liveStreamsTimestamp', 'shortsTimestamp', 'communityPostsTimestamp']
-  return records.some(record => isJsonObject(record) && feedKeys.some(key => Object.hasOwn(record, key))) &&
-    !records.some(record => isJsonObject(record) && Object.hasOwn(record, 'subscriptions'))
-}
-
-/**
- * The channels of an imported profile, or null when it has none to read
- * @param {unknown} subscriptions
- */
-function importedProfileChannels(subscriptions) {
-  if (!Array.isArray(subscriptions)) return null
-  return subscriptions.filter(channel => isJsonObject(channel) && typeof channel.id === 'string' && channel.id !== '')
-}
-
-/**
- * @param {unknown[]} profileRecords
- */
-async function importFreeTubeSubscriptions(profileRecords) {
-  if (isSubscriptionCacheFile(profileRecords)) {
-    showToast({
-      message: t('Settings.Data Settings.Subscription cache file'),
-      icon: ['fas', 'circle-exclamation'],
-      time: 15000,
-    })
-    return
-  }
-
-  const warn = createImportWarnings()
-  const firstEntry = profileRecords[0]
-  if (
-    isJsonObject(firstEntry) &&
-    firstEntry.channelId &&
-    firstEntry.channelName &&
-    firstEntry.channelThumbnail &&
-    firstEntry._id &&
-    firstEntry.profile
-  ) {
-    // Old FreeTube subscriptions format detected, so convert it to the new one:
-    profileRecords = convertOldFreeTubeFormatToNew(profileRecords)
-  }
-
-  const requiredKeys = [
-    '_id',
-    'name',
-    'bgColor',
-    'textColor',
-    'subscriptions'
-  ]
-  const optionalKeys = [
-    'icon',
-    'separate',
-  ]
-  const knownKeys = [...requiredKeys, ...optionalKeys]
-  // A separate profile imports every channel into itself.
-  const importsIntoSeparateProfile = store.getters.getActiveDataScope !== null
-  // Each write merges with the saved profile, so changes made meanwhile stay.
-  // Every profile is checked before the first write, so a bad one cannot leave the import half done.
-  const importedPrimaryProfile = { _id: primaryProfile.value._id, subscriptions: [] }
-  let shouldUpdatePrimaryProfile = false
-  /** @type {(() => Promise<boolean>)[]} */
-  const profileWrites = []
-
-  profileRecords.forEach((profileData) => {
-    // We would technically already be done by the time the data is parsed,
-    // however we want to limit the possibility of malicious data being sent
-    // to the app, so we'll only grab the data we need here.
-
-    if (!isJsonObject(profileData)) {
-      warn(t('Settings.Data Settings.Profile object has insufficient data, skipping item'))
-      return
-    }
-
-    const profileObject = {}
-    Object.keys(profileData).forEach((key) => {
-      if (!knownKeys.includes(key)) {
-        warn(`${t('Settings.Data Settings.Unknown data key')}: ${key}`)
-      } else {
-        profileObject[key] = profileData[key]
-      }
-    })
-
-    const hasAllRequiredKeys = requiredKeys.every(key => Object.hasOwn(profileObject, key))
-    const channels = hasAllRequiredKeys ? importedProfileChannels(profileObject.subscriptions) : null
-    if (channels === null || typeof profileObject._id !== 'string' || typeof profileObject.name !== 'string') {
-      warn(t('Settings.Data Settings.Profile object has insufficient data, skipping item'))
-    } else {
-      profileObject.subscriptions = channels
-      const icon = Object.hasOwn(profileObject, 'icon') ? { icon: profileObject.icon } : {}
-      const separate = profileObject.separate === true
-      delete profileObject.separate
-      if (separate && !importsIntoSeparateProfile) {
-        // Keeps its channels to itself, so they are not added to All Channels.
-        const existingProfile = profileList.value.find(profile => profile.separate === true && profile._id === profileObject._id) ??
-          profileList.value.find(profile => profile.separate === true && profile.name === profileObject.name)
-        if (existingProfile !== undefined) {
-          profileWrites.push(() => store.dispatch('mergeImportedProfile', { ...profileObject, _id: existingProfile._id }))
-        } else {
-          const newProfile = { ...profileObject, separate: true }
-          delete newProfile._id
-          profileWrites.push(() => store.dispatch('createProfile', newProfile))
-        }
-        return
-      }
-      if (importsIntoSeparateProfile) {
-        // Its name, colors and icon stay its own.
-      } else if (profileObject._id === MAIN_PROFILE_ID) {
-        Object.assign(importedPrimaryProfile, icon)
-      } else {
-        const existingProfile = profileList.value.find((profile) => {
-          return profile._id !== MAIN_PROFILE_ID && profile.separate !== true && profile.name === profileObject.name
-        })
-
-        if (existingProfile !== undefined) {
-          // Recreated in full if another window deletes it meanwhile
-          profileWrites.push(() => store.dispatch('mergeImportedProfile', { ...profileObject, _id: existingProfile._id }))
-        } else {
-          const hasProfileIdCollision = profileList.value.some((profile) => {
-            return profile._id === profileObject._id
-          })
-
-          if (hasProfileIdCollision) {
-            const newProfile = { ...profileObject }
-            delete newProfile._id
-            profileWrites.push(() => store.dispatch('createProfile', newProfile))
-          } else {
-            profileWrites.push(() => store.dispatch('mergeImportedProfile', profileObject))
-          }
-        }
-      }
-
-      importedPrimaryProfile.subscriptions.push(...channels)
-      shouldUpdatePrimaryProfile = true
-    }
-  })
-
-  if (!shouldUpdatePrimaryProfile && profileWrites.length === 0) {
-    return
-  }
-
-  if (shouldUpdatePrimaryProfile) profileWrites.push(() => store.dispatch('mergeImportedProfile', importedPrimaryProfile))
-  const results = await Promise.all(profileWrites.map(write => write()))
-  if (results.some(result => result !== true)) {
-    throw new Error('Could not import profiles')
-  }
-
-  showToast({
-    message: t('Settings.Data Settings.All subscriptions and profiles have been successfully imported'),
-    icon: ['fas', 'subscriptions'],
-  })
-}
-
-/**
- * Imports a YouTube subscriptions CSV or JSON export, which Takeout archives also contain.
- * @param {string} filename
- * @param {string} content
- */
-function importYouTubeSubscriptions(filename, content) {
-  let subscriptions
-  try {
-    subscriptions = parseTakeoutSubscriptions({ path: filename, content })
-  } catch (error) {
-    console.error(error)
-    showToast({ message: t('Settings.Data Settings.Invalid subscriptions file'), icon: ['fas', 'circle-exclamation'] })
-    return
-  }
-
-  return runWithDataImportProgress(() => addSubscriptionsToPrimaryProfile(subscriptions))
-}
-
-/**
- * @param {string} data
- */
-function importOpmlYouTubeSubscriptions(data) {
-  const subscriptions = parseOpmlFeeds(data).flatMap(({ xmlUrl, title, folders }) => {
-    const id = getOpmlYouTubeChannelId(xmlUrl)
-    if (id === null) {
-      console.error(`Unknown xmlUrl format: ${xmlUrl}`)
-      return []
-    }
-    return [{ id, name: title, thumbnail: null, groups: folders }]
-  })
-  if (subscriptions.length === 0) {
-    showToast({ message: t('Settings.Data Settings.Invalid subscriptions file'), icon: ['fas', 'circle-exclamation'] })
-    return
-  }
-
-  return runWithDataImportProgress(() => addSubscriptionsToPrimaryProfile(subscriptions))
-}
-
-/**
- * @param {object[]} libreTubeSubscriptions
- */
-function importLibreTubeSubscriptions(libreTubeSubscriptions) {
-  const subscriptions = convertLibreTubeSubscriptions(libreTubeSubscriptions)
-
-  if (subscriptions.length === 0) {
-    showToast({ message: t('Settings.Data Settings.Invalid subscriptions file'), icon: ['fas', 'circle-exclamation'] })
-    return
-  }
-
-  return runWithDataImportProgress(() => addSubscriptionsToPrimaryProfile(subscriptions))
-}
-
-/**
- * Adds the channels that are not subscribed yet to the primary profile, and
- * to the groups they name.
- * @param {{ id: string | null | undefined, name: string, thumbnail: string | null, groups?: string[] }[]} subscriptions
- */
-async function addSubscriptionsToPrimaryProfile(subscriptions) {
-  // Every caller imports YouTube channels, so anything else is a malformed entry
-  const channels = subscriptions.filter(channel => typeof channel.id === 'string' && checkYoutubeChannelId(channel.id))
-  // Merged with the saved subscriptions, which another window may change meanwhile
-  const profile = {
-    _id: primaryProfile.value._id,
-    subscriptions: channels.map(({ id, name, thumbnail }) => ({ id, name, thumbnail })),
-  }
-  if (await store.dispatch('mergeImportedProfile', profile) !== true) {
-    throw new Error('Could not import subscriptions')
-  }
-  if (channels.some(channel => channel.groups?.length > 0) &&
-    !await store.dispatch('updateSubscriptionGroups', groups => addChannelsToNamedGroups(normalizeSubscriptionGroups(groups), channels))) {
-    throw new Error('Could not import subscription groups')
-  }
-  showToast({
-    message: t('Settings.Data Settings.All subscriptions have been successfully imported'),
-    icon: ['fas', 'subscriptions'],
-  })
-}
-
-/**
- * @param {object} newPipeData
- */
-function importNewPipeSubscriptions(newPipeData) {
-  if (typeof newPipeData.subscriptions === 'undefined') {
-    showToast({ message: t('Settings.Data Settings.Invalid subscriptions file'), icon: ['fas', 'circle-exclamation'] })
-
-    return
-  }
-
-  const subscriptions = newPipeData.subscriptions
-    .map((channel) => {
-      const channelId = extractChannelIdFromUploaderUrl(channel.url)
-
-      if (!channelId) {
-        return null
-      }
-
-      return {
-        id: channelId,
-        name: channel.name,
-        thumbnail: null,
-      }
-    })
-    .filter(subscription => subscription !== null)
-
-  return runWithDataImportProgress(() => addSubscriptionsToPrimaryProfile(subscriptions))
-}
-
-// #endregion subscriptions import
-
-// #region subscriptions export
-
-const showExportSubscriptionsPrompt = ref(false)
-
-/**
- * @param {'freetube' | 'youtubenew' | 'youtube' | 'youtubeold' | 'newpipe' | null} option
- */
-function exportSubscriptions(option) {
-  showExportSubscriptionsPrompt.value = false
-
-  if (option === null) {
-    return
-  }
-
-  switch (option) {
-    case 'freetube':
-      exportFreeTubeSubscriptions()
-      break
-    case 'youtubenew':
-      exportCsvYouTubeSubscriptions()
-      break
-    case 'youtube':
-      exportYouTubeSubscriptions()
-      break
-    case 'youtubeold':
-      exportOpmlYouTubeSubscriptions()
-      break
-    case 'newpipe':
-      exportNewPipeSubscriptions()
-      break
-  }
-}
-
-async function exportFreeTubeSubscriptions() {
-  const subscriptionsDb = dataScopeProfiles.value.map((profile) => {
-    return JSON.stringify(profile)
-  }).join('\n') + '\n'
-  const dateStr = getTodayDateStrLocalTimezone()
-  const exportFileName = 'opentubex-subscriptions-' + dateStr + '.db'
-
-  await promptAndWriteToFile(
-    exportFileName,
-    subscriptionsDb,
-    t('Settings.Data Settings.Subscription File'),
-    'application/x-freetube-db',
-    '.db',
-    t('Settings.Data Settings.Subscriptions have been successfully exported')
-  )
-}
-
-async function exportYouTubeSubscriptions() {
-  const dateStr = getTodayDateStrLocalTimezone()
-  const exportFileName = 'youtube-subscriptions-' + dateStr + '.json'
-
-  const subscriptionsObject = primaryProfile.value.subscriptions.map((channel) => {
-    const object = {
-      contentDetails: {
-        activityType: 'all',
-        newItemCount: 0,
-        totalItemCount: 0
-      },
-      etag: '',
-      id: '',
-      kind: 'youtube#subscription',
-      snippet: {
-        channelId: channel.id,
-        description: '',
-        publishedAt: new Date(),
-        resourceId: {
-          channelId: channel.id,
-          kind: 'youtube#channel'
-        },
-        thumbnails: {
-          default: {
-            url: channel.thumbnail
-          },
-          high: {
-            url: channel.thumbnail
-          },
-          medium: {
-            url: channel.thumbnail
-          }
-        },
-        title: channel.name
-      }
-    }
-
-    return object
-  })
-
-  await promptAndWriteToFile(
-    exportFileName,
-    JSON.stringify(subscriptionsObject),
-    t('Settings.Data Settings.Subscription File'),
-    'application/json',
-    '.json',
-    t('Settings.Data Settings.Subscriptions have been successfully exported')
-  )
-}
-
-async function exportOpmlYouTubeSubscriptions() {
-  const dateStr = getTodayDateStrLocalTimezone()
-  const exportFileName = 'youtube-subscriptions-' + dateStr + '.opml'
-  const feeds = primaryProfile.value.subscriptions.map(channel => ({
-    xmlUrl: `https://www.youtube.com/feeds/videos.xml?channel_id=${channel.id}`,
-    title: channel.name,
-  }))
-
-  await promptAndWriteToFile(
-    exportFileName,
-    buildOpml('YouTube Subscriptions', feeds),
-    t('Settings.Data Settings.Subscription File'),
-    'application/xml',
-    '.opml',
-    t('Settings.Data Settings.Subscriptions have been successfully exported')
-  )
-}
-
-async function exportCsvYouTubeSubscriptions() {
-  const dateStr = getTodayDateStrLocalTimezone()
-  const exportFileName = 'youtube-subscriptions-' + dateStr + '.csv'
-
-  let exportText = 'Channel ID,Channel URL,Channel title\n'
-  primaryProfile.value.subscriptions.forEach((channel) => {
-    const channelUrl = `https://www.youtube.com/channel/${channel.id}`
-
-    // always have channel name quoted to simplify things
-    const channelName = `"${channel.name.replaceAll('"', '""')}"`
-    exportText += `${channel.id},${channelUrl},${channelName}\n`
-  })
-  exportText += '\n'
-
-  await promptAndWriteToFile(
-    exportFileName,
-    exportText,
-    t('Settings.Data Settings.Subscription File'),
-    'text/csv',
-    '.csv',
-    t('Settings.Data Settings.Subscriptions have been successfully exported')
-  )
-}
-
-async function exportNewPipeSubscriptions() {
-  const dateStr = getTodayDateStrLocalTimezone()
-  const exportFileName = 'newpipe-subscriptions-' + dateStr + '.json'
-
-  const newPipeObject = {
-    app_version: '0.19.8',
-    app_version_int: 953,
-    subscriptions: []
-  }
-
-  primaryProfile.value.subscriptions.forEach((channel) => {
-    const channelUrl = `https://www.youtube.com/channel/${channel.id}`
-    const subscription = {
-      service_id: 0,
-      url: channelUrl,
-      name: channel.name
-    }
-
-    newPipeObject.subscriptions.push(subscription)
-  })
-
-  await promptAndWriteToFile(
-    exportFileName,
-    JSON.stringify(newPipeObject),
-    t('Settings.Data Settings.Subscription File'),
-    'application/json',
-    '.json',
-    t('Settings.Data Settings.Subscriptions have been successfully exported')
-  )
-}
-
-// #endregion subscriptions export
 
 const historyExportOptions = computed(() => [
   { label: `${t('Settings.Data Settings.Export Malik-Tube')} (.db)`, value: 'freetube', icon: ['fas', 'database'] },

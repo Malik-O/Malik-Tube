@@ -1,6 +1,5 @@
 export const HOME_SECTION_IDS = Object.freeze([
   'continueWatching',
-  'newSinceLastVisit',
   'watchQueue',
   'playlists',
   'recentDownloads',

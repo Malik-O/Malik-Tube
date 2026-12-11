@@ -98,7 +98,11 @@ function componentSection(startMarker, endMarker) {
 
 test('Takeout selection opens before decoding and previews only selected categories', async () => {
   const file = { name: 'large-history.zip' }
-  const entries = [{ type: 'history', path: 'history/watch-history.json' }, { type: 'subscriptions', path: 'subscriptions/subscriptions.csv' }]
+  const entries = [
+    { type: 'history', path: 'history/watch-history.json' },
+    { type: 'subscriptions', path: 'subscriptions/subscriptions.csv' },
+    { type: 'playlists', path: 'playlists/List-videos.csv' },
+  ]
   const previewCalls = []
   const reads = []
   const errors = []
@@ -126,13 +130,15 @@ test('Takeout selection opens before decoding and previews only selected categor
   assert.equal(vm.runInContext('showTakeoutImport.value', context), true)
   assert.equal(previewCalls.length, 0, 'Opening category selection must not parse history')
   assert.equal(reads.length, 0, 'Opening category selection must not load current history')
-  vm.runInContext('selectedTakeoutTypes.value = ["subscriptions"]', context)
+  // Subscription entries are filtered out before the category picker opens.
+  assert.deepEqual(vm.runInContext('takeoutEntries.value.map(entry => entry.type)', context), ['history', 'playlists'])
+  vm.runInContext('selectedTakeoutTypes.value = ["history"]', context)
   await context.previewSelectedTakeoutData()
-  assert.deepEqual(previewCalls, [[entries[1]]])
-  assert.deepEqual(Array.from(reads[0].categories), [])
+  assert.deepEqual(previewCalls, [[entries[0]]])
+  assert.deepEqual(Array.from(reads[0].categories), ['history'])
   assert.equal(reads[0].scope, 'separate')
   assert.equal(vm.runInContext('takeoutPreviewReady.value', context), true)
-  vm.runInContext('selectedTakeoutTypes.value.push("history")', context)
+  vm.runInContext('selectedTakeoutTypes.value.push("playlists")', context)
   assert.equal(vm.runInContext('takeoutPreviewReady.value', context), false, 'Newly selected categories need a preview before importing')
   assert.deepEqual(errors, [])
 })

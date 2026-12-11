@@ -528,7 +528,7 @@ export class CapacitorTabService {
     // Keep two inactive browsing tabs warm. Player and editing routes are
     // protected, as are pinned tabs.
     const candidates = this.unloadableTabs(session).filter(tab => !tab.isPinned &&
-      /^\/(?:home|subscriptions|subscribedchannels|trending|popular|history|userplaylists|search|channel|hashtag)(?:\/|$)/.test(tab.route.path))
+      /^\/(?:home|trending|popular|history|userplaylists|search|channel|hashtag)(?:\/|$)/.test(tab.route.path))
     for (const tab of candidates.slice(0, Math.max(0, candidates.length - 2))) {
       session = unloadCapacitorTab(session, tab.id)
     }

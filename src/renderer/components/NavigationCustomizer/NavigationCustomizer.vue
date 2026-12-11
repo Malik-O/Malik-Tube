@@ -154,13 +154,6 @@
       setting-key="navigationBarLabels"
       @change="store.dispatch('updateNavigationBarLabels', $event)"
     />
-    <FtToggleSwitch
-      :label="t('Settings.General Settings.Navigation.Show Active Subscriptions')"
-      :compact="true"
-      :default-value="!hideActiveSubscriptions"
-      setting-key="hideActiveSubscriptions"
-      @change="store.dispatch('updateHideActiveSubscriptions', !$event)"
-    />
   </div>
 </template>
 
@@ -212,7 +205,6 @@ const catalog = computed(() => NAVIGATION_ITEM_DEFINITIONS
   })))
 const catalogById = computed(() => new Map(catalog.value.map(item => [item.id, item])))
 const navigationItems = computed(() => store.getters.getNavigationItems)
-const hideActiveSubscriptions = computed(() => store.getters.getHideActiveSubscriptions)
 const alwaysShowNavigationBar = computed(() => store.getters.getAlwaysShowNavigationBar)
 const NAVIGATION_BAR_LABEL_VALUES = ['all', 'active', 'none']
 const navigationBarLabels = computed(() => store.getters.getNavigationBarLabels)

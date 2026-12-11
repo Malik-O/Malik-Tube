@@ -26,7 +26,7 @@ const transferableDefaults = Object.fromEntries(Object.entries(createDefaultSett
 const expectedData = {
   ...data,
   // The instance's username and password stay on this device
-  settings: { ...transferableDefaults, ...data.settings, landingPage: 'subscriptions', defaultInvidiousInstance: 'https://invidious.example' },
+  settings: { ...transferableDefaults, ...data.settings, landingPage: 'home', defaultInvidiousInstance: 'https://invidious.example' },
 }
 
 async function setup(t) {
@@ -181,7 +181,7 @@ for (const currentSettings of [false, true]) {
           hideLiveChatReplay: true,
           moveDownloadsToAppHeader: true,
           aiVideoSummaryMode: 'hide',
-          navigationItems: ['subscriptions', 'userplaylists', 'history', 'subscribedchannels', 'stats', 'twitch'],
+          navigationItems: ['userplaylists', 'history', 'stats'],
           autoPictureInPictureTriggers: ['tab', 'minimize'],
           keepPlayerVisibleOnScroll: false,
           playlistThumbnailSize: 240,
@@ -196,7 +196,7 @@ for (const currentSettings of [false, true]) {
 }
 
 for (const [landingPage, expectedLandingPage] of [
-  ['history', 'history'], ['settings', 'subscriptions'],
+  ['history', 'history'], ['settings', 'home'],
 ]) {
   test(`scheduled archives resolve ${landingPage ?? 'the existing-profile default'} landing page`, async t => {
     const state = await setup(t)

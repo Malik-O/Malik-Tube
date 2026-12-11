@@ -16,10 +16,9 @@ import { probeHlsManifest, probeVrHlsManifest } from '../../helpers/player/hlsMa
 import { getAudioFormatLoudness } from '../../helpers/player/loudnessNormalization'
 import { releaseAndroidRotationFullscreenHandoff } from '../../helpers/player/androidFullscreen'
 import { sampleRecommendationPlayback } from '../../../recommendation-learning'
-import { defineComponent, inject, markRaw, shallowRef, watch } from 'vue'
+import { defineComponent, inject, markRaw, shallowRef } from 'vue'
 import { Capacitor } from '@capacitor/core'
 import { useRoute, useRouter } from 'vue-router'
-import store from '../../store/index'
 import { mapActions } from 'vuex'
 import shaka from 'shaka-player'
 import { Utils, YTNodes } from 'youtubei.js'
@@ -47,7 +46,6 @@ import FtAgeRestricted from '../../components/FtAgeRestricted/FtAgeRestricted.vu
 import { hasConfiguredRestrictedPlaybackAuthentication } from '../../helpers/restricted-playback'
 import { usesYtDlpCookiesFor } from '../../../ytDlpCookieUses'
 import FtRetryImage from '../../components/FtRetryImage.vue'
-import FtSubscribeButton from '../../components/FtSubscribeButton/FtSubscribeButton.vue'
 import FtVerifiedBadge from '../../components/FtVerifiedBadge/FtVerifiedBadge.vue'
 import FtShareButton from '../../components/FtShareButton/FtShareButton.vue'
 import FtIconButton from '../../components/FtIconButton/FtIconButton.vue'
@@ -82,8 +80,6 @@ import {
   buildChaptersVttFile,
   buildVTTFileLocally,
   formatDurationAsTimestamp,
-  formatNumber,
-  formatSubscriberCount,
   getCachedOembedTitle,
   getOembedTitle,
   getShortThumbnailUrl,
@@ -148,7 +144,6 @@ import { getCompatibleAdaptiveFormats } from '../../helpers/player/compatibleAda
 import { getLiveDvrWindowSeconds } from '../../helpers/player/liveManifest'
 import { selectSponsorBlockFullVideoLabel } from '../../helpers/player/sponsorBlockFullVideo'
 import {
-  buildSubscriptionShortsFeed,
   getChannelShortsNavigationContext,
   getShortsCompletionState,
   getShortsPlaybackWindow,
@@ -249,7 +244,6 @@ export default defineComponent({
     PhoneQueueButton,
     'watch-video-recommendations': WatchVideoRecommendations,
     'ft-age-restricted': FtAgeRestricted,
-    FtSubscribeButton,
     FtVerifiedBadge,
     FtShareButton,
     FtIconButton,
@@ -289,12 +283,6 @@ export default defineComponent({
     const showTabToast = useTabToast()
     const relativeTimeNow = useRelativeTimeClock()
     const liveChat = shallowRef(null)
-    // Opening a video marks it as seen in the New feed however it was opened
-    watch([() => tabRoute.params.id, () => store.getters.getSubscriptionCacheReady], ([videoId, cacheReady]) => {
-      if (cacheReady && !isIncognitoTab.value) {
-        store.dispatch('markSubscriptionVideoAsSeen', videoId)
-      }
-    }, { immediate: true })
 
     return {
       t,
@@ -447,7 +435,6 @@ export default defineComponent({
       channelThumbnail: '',
       channelId: '',
       channelCollaborators: [],
-      channelSubscriptionCountText: '',
       videoPublished: 0,
       premiereDate: undefined,
       videoStoryboardSrc: '',
@@ -1033,26 +1020,7 @@ export default defineComponent({
           this.tabRoute.query.shortChannelId
         )
       } else {
-        const maxPerChannel = this.$store.getters.getOnlyShowLatestFromChannel
-          ? this.$store.getters.getOnlyShowLatestFromChannelNumber
-          : null
-
-        feed = buildSubscriptionShortsFeed({
-          cache: this.$store.getters.getShortsCache,
-          subscriptions: this.$store.getters.getActiveProfile.subscriptions,
-          isHidden: video => isVideoHiddenByPreferences(video, {
-            hideLiveStreams: this.$store.getters.getHideLiveStreams,
-            hideUpcomingPremieres: this.$store.getters.getHideUpcomingPremieres,
-            forbiddenTitles: this.forbiddenTitles,
-          }),
-          isWatched: video => isHistoryEntryWatched(
-            this.$store.getters.getHistoryCacheById[video.videoId]
-          ),
-          hideWatched: this.$store.getters.getHideWatchedSubs,
-          restrictedPlaybackConfigured: hasConfiguredRestrictedPlaybackAuthentication(this.$store.getters),
-          maxPerChannel,
-          currentVideoId: this.videoId,
-        })
+        feed = []
       }
 
       if (
@@ -1163,9 +1131,6 @@ export default defineComponent({
     },
     disableChannelLinks: function () {
       return this.$store.getters.getDisableChannelLinks
-    },
-    hideUnsubscribeButton: function () {
-      return this.$store.getters.getHideUnsubscribeButton
     },
     hideSharingActions: function () {
       return this.$store.getters.getHideSharingActions
@@ -2972,7 +2937,6 @@ export default defineComponent({
       this.channelThumbnail = ''
       this.channelId = ''
       this.channelCollaborators = []
-      this.channelSubscriptionCountText = ''
       this.videoPublished = 0
       this.premiereDate = undefined
       this.videoStoryboardSrc = ''
@@ -3990,15 +3954,6 @@ export default defineComponent({
           this.videoPublished = result.basic_info.start_timestamp.getTime()
         }
 
-        const subscriberCountText = result.secondary_info?.owner?.subscriber_count?.text?.trim() || descriptionChannel?.section_subtitle.text
-        const subCount = parseLocalSubscriberCount(subscriberCountText ?? '')
-
-        if (!isNaN(subCount)) {
-          this.channelSubscriptionCountText = subCount >= 10000 ? formatNumber(subCount, { notation: 'compact' }) : formatSubscriberCount(subCount)
-        } else {
-          this.channelSubscriptionCountText = ''
-        }
-
         let chapters = []
         let chaptersKind = 'chapters'
         this.videoPopularity = this.isLive ? [] : getVideoPopularity(result)
@@ -4570,13 +4525,6 @@ export default defineComponent({
           this.hasResolvedVideoTitle = this.videoTitle.length > 0
           this.videoViewCount = result.viewCount
           this.hasPaidPromotion = result.paid
-
-          const subCount = parseLocalSubscriberCount(result.subCountText)
-          if (!isNaN(subCount)) {
-            this.channelSubscriptionCountText = subCount >= 10000 ? formatNumber(subCount, { notation: 'compact' }) : formatSubscriberCount(subCount)
-          } else {
-            this.channelSubscriptionCountText = ''
-          }
 
           if (this.hideVideoLikesAndDislikes) {
             this.videoLikeCount = null

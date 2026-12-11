@@ -204,31 +204,6 @@
   font-weight: 700;
 }
 
-.previewRail hr {
-  background-color: color-mix(in srgb, var(--primary-text-color) 16%, transparent);
-  block-size: 1px;
-  border: 0;
-  inline-size: calc(100% - 24px);
-  margin: 12px;
-}
-
-.previewChannel {
-  align-self: center;
-  background-color: var(--secondary-card-bg-color);
-  block-size: 35px;
-  border-radius: 50%;
-  flex-shrink: 0;
-  inline-size: 35px;
-  margin-block: 5px;
-  overflow: hidden;
-}
-
-.previewChannel :deep(:is(img, .retryImagePlaceholder)) {
-  block-size: 100%;
-  inline-size: 100%;
-  object-fit: cover;
-}
-
 .previewPage {
   align-content: start;
   display: grid;

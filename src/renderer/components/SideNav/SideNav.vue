@@ -24,7 +24,6 @@
         :to="`/${item.id}`"
         :title="item.id === 'history' ? historyTitle : item.label"
         :aria-label="item.label"
-        @pointerdown="item.id === 'subscriptions' && startSubscriptionsHold($event)"
       >
         <div class="thumbnailContainer">
           <FtIcon
@@ -45,7 +44,6 @@
         :reorder-status="reorderStatus"
         :class="{ compactLabels: compactNavigationLabels }"
         @move-pinned="movePinned"
-        @refresh-subscriptions="refreshSubscriptionsInBackground"
       />
       <hr>
       <div
@@ -93,7 +91,7 @@
             {{ playlist.playlistName }}
           </p>
         </router-link>
-        <hr v-if="pinnedChannels.length > 0 || !hideActiveSubscriptions">
+        <hr v-if="pinnedChannels.length > 0">
       </div>
       <div
         v-if="pinnedChannels.length > 0"
@@ -143,78 +141,8 @@
             {{ channel.name }}
           </p>
         </component>
-        <hr v-if="!hideActiveSubscriptions">
-      </div>
-      <div
-        v-if="!hideActiveSubscriptions"
-        class="mobileHidden"
-      >
-        <!-- The navigation renders again when a watch page collapses it, which
-             must not render every subscribed channel again with it. -->
-        <component
-          :is="enableChannelLinks ? 'router-link' : 'span'"
-          v-for="channel in displayedActiveSubscriptions"
-          :key="channel.id"
-          v-memo="[channel.id, channel.name, channel.thumbnail, isOpen, enableChannelLinks]"
-          :to="`/channel/${channel.id}`"
-          :data-tab-title="channel.name"
-          :class="enableChannelLinks ? '' : 'disabledIcon'"
-          class="navChannel channelLink mobileHidden"
-          :title="channel.name"
-          :role="enableChannelLinks ? 'button' : undefined"
-        >
-          <div
-            class="thumbnailContainer"
-          >
-            <FtRetryImage
-              v-if="channel.thumbnail != null"
-              :fallback-icon="['fas', 'circle-user']"
-              class="channelThumbnail"
-              height="35"
-              width="35"
-              loading="lazy"
-              :src="channel.thumbnail"
-              :alt="isOpen ? '' : channel.name"
-            />
-            <FtIcon
-              v-else
-              class="channelThumbnail noThumbnail"
-              :icon="['fas', 'circle-user']"
-            />
-          </div>
-          <p
-            v-if="isOpen"
-            class="navLabel"
-            dir="auto"
-          >
-            {{ channel.name }}
-          </p>
-        </component>
-        <div
-          v-if="hasMoreActiveSubscriptions"
-          :key="activeSubscriptionLimit"
-          v-observe-visibility="{
-            callback: onActiveSubscriptionsVisibilityChanged
-          }"
-          class="subscriptionLoadSentinel"
-          aria-hidden="true"
-        />
       </div>
     </div>
-    <FtPrompt
-      v-if="subscriptionsHoldRefresh?.showRefreshWarning.value"
-      theme="readable-width"
-      :label="$t('Subscriptions.New Feed Refresh Warning Title')"
-      :extra-labels="[
-        $t('Subscriptions.New Feed Refresh Warning', { count: subscriptionsHoldRefresh.activeSubscriptionIds.value.size }, subscriptionsHoldRefresh.activeSubscriptionIds.value.size),
-        $t('Confirmations.Settings Hint')
-      ]"
-      :option-names="[$t('Yes'), $t('No'), $t('Confirmations.Never Ask Again')]"
-      :option-values="['refresh', 'cancel', 'neverAskAgain']"
-      :option-icons="[['fas', 'arrows-rotate'], ['fas', 'xmark'], ['fas', 'eye-slash']]"
-      autosize
-      @click="subscriptionsHoldRefresh.handleRefreshWarning"
-    />
     <!-- A plain live region, as pages own the status role. -->
     <p
       class="pinReorderStatus"
@@ -227,12 +155,10 @@
 </template>
 
 <script setup>
-import FtPrompt from '../FtPrompt/FtPrompt.vue'
 import FtRetryImage from '../FtRetryImage.vue'
 import NavLabel from './NavLabel.vue'
 import { FtIcon } from '@opentubex/icons'
-import { computed, effectScope, nextTick, onBeforeUnmount, onMounted, onUpdated, ref, shallowRef, useTemplateRef, watch } from 'vue'
-import { ObserveVisibility as vObserveVisibility } from 'vue-observe-visibility'
+import { computed, nextTick, onBeforeUnmount, onMounted, onUpdated, ref, useTemplateRef, watch } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { useRoute } from 'vue-router'
 
@@ -252,19 +178,15 @@ import { supportsYtDlp } from '../../helpers/ytDlpCapabilities'
 import { createMobileNavigationScroll, lastScrollPosition, mobileNavigationMinimizePreview, readScrollPosition } from '../../helpers/mobileNavigationScroll'
 import { softwareKeyboardOpen } from '../../helpers/phoneViewport'
 import { getTabNavigationService } from '../../tabs/TabNavigationService'
-import { sortSubscribedChannels } from '../../helpers/subscription-groups'
 import { useGridReorder } from '../../composables/useGridReorder'
 import { moveItemToRenderedOrder } from '../../../orderedItems'
-import { usePointerHold } from '../../composables/usePointerHold'
-import { lightHaptic } from '../../helpers/mobileHaptics.js'
 
-const { locale, t } = useI18n()
+const { t } = useI18n()
 const appKeyboardShortcuts = computed(() => getConfiguredKeyboardShortcuts(
   store.getters.getKeyboardShortcuts
 ).APP.GENERAL)
 
 const SUPPORTS_LOCAL_API = process.env.SUPPORTS_LOCAL_API
-const activeSubscriptionsPerPage = 50
 
 const props = defineProps({
   forceExpanded: {
@@ -309,11 +231,6 @@ const currentInvidiousInstanceUrl = computed(() => {
   return store.getters.getCurrentInvidiousInstanceUrl
 })
 
-/** @type {import('vue').ComputedRef<object>} */
-const activeProfile = computed(() => {
-  return store.getters.getActiveProfile
-})
-
 // Channels of other platforms only have pages where yt-dlp plays their media
 const pinnedChannels = computed(() => store.getters.getPinnedChannels.flatMap(channel => {
   channel = { ...channel, ...store.getters.getPinnedChannelMetadata[channel.id] }
@@ -326,47 +243,6 @@ const pinnedChannels = computed(() => store.getters.getPinnedChannels.flatMap(ch
   }
   return [{ ...channel, thumbnail, route: { path: `/channel/${channel.id}` } }]
 }))
-
-const activeSubscriptions = computed(() => {
-  const instanceUrl = backendPreference.value === 'invidious' ? currentInvidiousInstanceUrl.value : null
-
-  // Only copy the displayed fields: a deep copy would track every nested
-  // channel setting and rerun this for unrelated subscription updates.
-  const subscriptions = activeProfile.value.subscriptions.map(({ id, name, thumbnail }) => {
-    // Change thumbnail size to 35x35, as that's the size we display it
-    // so we don't need to download a bigger image (the default is 176x176)
-    thumbnail = thumbnail?.replace(/=s\d+/, '=s35')
-    if (instanceUrl !== null) thumbnail = youtubeImageUrlToInvidious(thumbnail, instanceUrl)
-    return { id, name, thumbnail }
-  })
-
-  // Follow the order of the Channels page, so it can be arranged there.
-  const sortedSubscriptions = sortSubscribedChannels(
-    subscriptions,
-    store.getters.getSubscribedChannelsSortBy,
-    store.getters.getSubscribedChannelsCustomOrderList,
-    new Intl.Collator([locale.value, 'en'], { sensitivity: 'base', numeric: true })
-  )
-
-  const pinnedIds = new Set(store.getters.getPinnedChannels.map(channel => channel.id))
-  return sortedSubscriptions.filter(channel => !pinnedIds.has(channel.id))
-})
-
-const activeSubscriptionLimit = ref(activeSubscriptionsPerPage)
-
-const displayedActiveSubscriptions = computed(() => {
-  return activeSubscriptions.value.slice(0, activeSubscriptionLimit.value)
-})
-
-const hasMoreActiveSubscriptions = computed(() => {
-  return displayedActiveSubscriptions.value.length < activeSubscriptions.value.length
-})
-
-function onActiveSubscriptionsVisibilityChanged(isVisible) {
-  if (isVisible) {
-    activeSubscriptionLimit.value += activeSubscriptionsPerPage
-  }
-}
 
 // Pins keep their own order, which the navigation arranges like pinned channels.
 const pinnedPlaylists = computed(() => {
@@ -483,31 +359,6 @@ async function movePinnedWithKeyboard(event, reorder) {
   await nextTick()
   if (link.isConnected && document.activeElement !== link) link.focus()
 }
-
-// ===== Holding Subscriptions refreshes its feed =====
-const subscriptionsHoldRefreshScope = effectScope()
-/** @type {import('vue').ShallowRef<ReturnType<typeof import('../../composables/useSubscriptionsHoldRefresh').useSubscriptionsHoldRefresh> | null>} */
-const subscriptionsHoldRefresh = shallowRef(null)
-
-async function refreshSubscriptionsInBackground() {
-  lightHaptic()
-  try {
-    if (subscriptionsHoldRefresh.value === null) {
-      const { useSubscriptionsHoldRefresh } = await import('../../composables/useSubscriptionsHoldRefresh')
-      subscriptionsHoldRefresh.value ??= subscriptionsHoldRefreshScope.run(useSubscriptionsHoldRefresh)
-    }
-    subscriptionsHoldRefresh.value?.refresh()
-  } catch (error) {
-    console.error('Failed to refresh the subscriptions', error)
-  }
-}
-
-const { onPointerDown: startSubscriptionsHold } = usePointerHold(refreshSubscriptionsInBackground)
-
-/** @type {import('vue').ComputedRef<boolean>} */
-const hideActiveSubscriptions = computed(() => {
-  return store.getters.getHideActiveSubscriptions
-})
 
 /** @type {import('vue').ComputedRef<boolean>} */
 const showWatchStats = computed(() => {
@@ -750,17 +601,10 @@ watch(mobileNavigationMinimizePreview, tabId => {
   }
 }, { flush: 'post' })
 watch(alwaysShowNavigationBar, resetScrollVisibility)
-watch([
-  () => activeProfile.value._id,
-  () => activeProfile.value.subscriptions.length
-], () => {
-  activeSubscriptionLimit.value = activeSubscriptionsPerPage
-})
 
 // Reconcile the real content end when rail labels or destinations disappear
 // or a denser UI Density shortens the rows.
-// Hidden subscriptions must not be sorted just to be watched.
-watch([isOpen, () => props.forceExpanded, hideText, () => store.getters.getUiDensity, visibleNavigationItems, pinnedPlaylists, pinnedChannels, hideActiveSubscriptions, () => hideActiveSubscriptions.value ? null : displayedActiveSubscriptions.value], () => {
+watch([isOpen, () => props.forceExpanded, hideText, () => store.getters.getUiDensity, visibleNavigationItems, pinnedPlaylists, pinnedChannels], () => {
   const inner = innerRef.value
   if (inner == null || window.matchMedia('(max-width: 680px)').matches) return
   const contentEnd = [...inner.querySelectorAll(':scope > div.mobileHidden')].at(-1) ?? inner.querySelector('hr')
@@ -777,7 +621,6 @@ onMounted(() => {
 })
 
 onBeforeUnmount(() => {
-  subscriptionsHoldRefreshScope.stop()
   cancelAnimationFrame(labelFitFrame)
   labelObserver?.disconnect()
   cancelAnimationFrame(layoutTransitionFrame)

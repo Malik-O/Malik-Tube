@@ -2,8 +2,6 @@
 // choose, and the app replaces it with that page's route.
 const FIXED_INTERNAL_ROUTE_TITLES = Object.freeze({
   '/home': 'Home',
-  '/subscriptions': 'Subscriptions',
-  '/subscribedchannels': 'Channel List',
   '/trending': 'Trending',
   '/popular': 'Most Popular',
   '/userplaylists': 'Your Playlists',

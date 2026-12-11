@@ -222,7 +222,6 @@ test('settings search retains the subpage containing each control', () => {
     usingElectron: true,
   })
   for (const [section, label, subpage, subpageTab] of [
-    ['appearance', 'Show active subscriptions in sidebar', 'customize-interface', 'navigation'],
     ['appearance', "Always show navigation bar when it's at the bottom", 'customize-interface', 'navigation'],
     ['appearance', 'Bottom navigation bar labels', 'customize-interface', 'navigation'],
     ['appearance', 'Add item', 'customize-interface', 'navigation'],
@@ -230,7 +229,6 @@ test('settings search retains the subpage containing each control', () => {
     ['appearance', 'Add setting', 'customize-interface', 'quickSettings'],
     ['appearance', 'Customize control bar', 'customize-interface', 'controlBar'],
     ['appearance', 'Add action', 'customize-interface', 'fullscreenActions'],
-    ['appearance', 'Subscription tabs', 'customize-interface', 'subscriptionTabs'],
     ['appearance', 'Customize interface', undefined, undefined],
     ['appearance', 'Theme and colors', undefined, undefined],
     ['appearance', 'Light theme', 'theme', undefined],
@@ -257,17 +255,5 @@ test('activity links retain search tabs and subpages and reject unavailable or a
   assert.equal(findSettingsSearchTarget(index, []), null)
   assert.deepEqual(findSettingsSearchTarget(index, ['Playback Speed', 'Auto Update'], 'defaultPlayback'), {
     section: 'playback', match: { ...match, settingKey: 'defaultPlayback' }
-  })
-})
-
-test('subscription activity resolves to its control even with a partially translated Channel group', () => {
-  const index = createSettingsSearchIndex({
-    sections: [{ type: 'subscriptions', title: 'Subscription', description: '' }],
-    tm: path => path === 'Channel' ? {} : getAtPath(locale, path),
-    store: { getters: {} },
-    usingElectron: true,
-  })
-  assert.deepEqual(findSettingsSearchTarget(index, ['Subscription settings'], 'subscriptionChannelSettings'), {
-    section: 'subscriptions', match: { label: 'Subscription settings', settingKey: 'subscriptionChannelSettings' },
   })
 })

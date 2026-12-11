@@ -40,7 +40,6 @@ import {
   getInvidiousApiErrorMessage,
   showInvidiousFallbackToast,
   getChannelPlaylistId,
-  openInternalPath,
   showApiErrorToast,
   showToast,
   showToastOnAllTabs,
@@ -514,19 +513,7 @@ export function notifyNewSubscriptionChannelErrors(errors, t) {
 
   showToast({
     message: t('Subscriptions.Channel Errors.Toast'),
-    icon: ['fas', 'circle-exclamation'],
-    action: () => {
-      // The box only lists the selected group's channels
-      const groupChannelIds = new Set(store.getters.getActiveGroupSubscriptions.map(channel => channel.id))
-      if (!hiddenErrors.every(({ channelId }) => groupChannelIds.has(channelId))) {
-        store.dispatch('selectSubscriptionGroup', null)
-      }
-      const { feed } = hiddenErrors[0]
-      openInternalPath({
-        path: '/subscriptions',
-        query: { tab: feed === 'posts' ? 'community' : feed }
-      })
-    }
+    icon: ['fas', 'circle-exclamation']
   })
 }
 

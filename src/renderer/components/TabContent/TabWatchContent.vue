@@ -184,7 +184,7 @@ async function minimize() {
   if (getPreviousBrowsingRoute(tab)) {
     await navigation.back(props.tabId)
   } else {
-    await navigation.push(props.tabId, '/subscriptions')
+    await navigation.push(props.tabId, '/')
   }
   if (isWatchRoute.value) minimized.value = false
 }

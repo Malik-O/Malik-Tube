@@ -165,15 +165,9 @@ export const SETTINGS_SEARCH_SOURCES = {
     subpage: 'customize-interface',
     subpageTab: 'fullscreenActions'
   }, {
-    type: 'subscription-tabs',
-    key: 'Settings.Subscription Tabs',
-    include: new Set(['Title']),
-    subpage: 'customize-interface',
-    subpageTab: 'subscriptionTabs'
-  }, {
     type: 'navigation',
     key: 'Settings.General Settings.Navigation',
-    include: new Set(['Navigation', 'Customize Navigation', 'Show Active Subscriptions', 'Add Item', 'Always Show Navigation Bar', 'Navigation Bar Labels']),
+    include: new Set(['Navigation', 'Customize Navigation', 'Add Item', 'Always Show Navigation Bar', 'Navigation Bar Labels']),
     subpage: 'customize-interface',
     subpageTab: 'navigation'
   }, {
@@ -215,10 +209,6 @@ export const SETTINGS_SEARCH_SOURCES = {
     type: 'channel',
     key: 'Settings.Channel Settings'
   }],
-  subscriptions: [{
-    type: 'subscription',
-    key: 'Settings.Subscription Settings'
-  }],
   download: [{
     type: 'download',
     key: 'Settings.Download Settings'
@@ -227,7 +217,6 @@ export const SETTINGS_SEARCH_SOURCES = {
     type: 'distraction',
     key: 'Settings.Distraction Free Settings',
     exclude: new Set([
-      'Hide Active Subscriptions',
       'Digital Wellbeing',
     ]),
     tab: 'distraction'
@@ -356,14 +345,6 @@ export const SETTINGS_SEARCH_SOURCES = {
 // Search labels, by source type, whose control shows a shorter label, mapped to the control's
 // setting key so a result can still highlight it.
 export const SETTINGS_SEARCH_SETTING_KEYS = {
-  subscription: {
-    'Settings.Subscription Settings.Platforms.Auto Refresh Interval': 'platformFeedAutoRefreshInterval',
-    'Settings.Subscription Settings.RSS Feeds Auto Refresh Interval': 'rssFeedsAutoRefreshInterval',
-    'Settings.Subscription Settings.Videos Auto Refresh Interval': 'subscriptionFeedAutoRefreshInterval',
-    'Settings.Subscription Settings.Shorts Auto Refresh Interval': 'subscriptionShortsAutoRefreshInterval',
-    'Settings.Subscription Settings.Live Auto Refresh Interval': 'subscriptionLiveAutoRefreshInterval',
-    'Settings.Subscription Settings.Posts Auto Refresh Interval': 'subscriptionPostsAutoRefreshInterval'
-  },
   // The Player Controls switches show short labels, so their full labels
   // find them by setting.
   player: {

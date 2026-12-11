@@ -519,10 +519,6 @@
       margin-block-end: 8px;
     }
 
-    .shortsChannelRow :deep(.ftSubscribeButton) {
-      flex: none;
-    }
-
     .shortsFullscreenMetadataContent {
       min-inline-size: 0;
       inline-size: min(100%, 560px);
@@ -535,10 +531,6 @@
       align-items: center;
       gap: 10px;
       min-inline-size: 0;
-    }
-
-    .shortsFullscreenChannelRow :deep(.ftSubscribeButton) {
-      flex: none;
     }
 
     .shortsFullscreenChannel {
@@ -696,12 +688,6 @@
       inline-size: min(180px, 42%);
       block-size: 14px;
       border-radius: calc(7px * var(--ui-roundness));
-    }
-
-    .shortsSkeletonSubscribe {
-      inline-size: 116px;
-      block-size: 38px;
-      border-radius: calc(19px * var(--ui-roundness));
     }
 
     .shortsSkeletonTitle {

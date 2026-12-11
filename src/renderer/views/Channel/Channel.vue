@@ -18,14 +18,12 @@
       :sub-count="subCount"
       :show-share-menu="showShareMenu"
       :show-search-bar="showSearchBar"
-      :is-subscribed="isSubscribed"
       :visible-tabs="tabInfoValues"
       :current-tab="currentTab"
       :query="lastSearchQuery"
       class="card channelDetails"
       @change-tab="handleTabChange"
       @search="newSearchWithStatePersist"
-      @subscribed="handleSubscription"
     />
     <FtCard
       v-if="!isLoading && !errorMessage && (isFamilyFriendly || !showFamilyFriendlyOnly)"
@@ -617,8 +615,6 @@ const subscriptionInfo = computed(() => {
     return channel.id === id.value
   }) ?? null
 })
-
-const isSubscribed = computed(() => subscriptionInfo.value !== null)
 
 // The main profile holds every subscription, even ones the active profile lacks.
 const savedHandle = computed(() => store.getters.getSubscribedChannelsById.get(id.value)?.handle ?? null)
@@ -3129,17 +3125,6 @@ function fetchTab(tab) {
   pendingTabs.set(tab, load)
 }
 
-/**
- * A loaded tab has content to cache. A pending one caches its own content when
- * it finishes, so subscribing meanwhile must not cache its list.
- * @param {string} tab
- */
-function hasFetchedTab(tab) {
-  // Sort changes reload a tab without going through fetchTab, so also skip
-  // tabs whose list is still loading.
-  return loadedTabs.has(tab) && !pendingTabs.has(tab) && !elementListLoadingTabs.value[tab]
-}
-
 function changeTab(tab, moveFocus = true) {
   // `newTabNode` can be `null` when `tab` === "search"
   const newTabNode = document.getElementById(`${tab}Tab`)
@@ -3149,34 +3134,6 @@ function changeTab(tab, moveFocus = true) {
 
   if (moveFocus && newTabNode != null) {
     newTabNode.focus()
-  }
-}
-
-function handleSubscription() {
-  // We can't cache the shorts data as YouTube doesn't return published dates on the shorts channel tab
-
-  // Tabs that were never shown, or are still loading, have nothing fetched to
-  // cache. As in the tab loaders, an empty list (such as after a failed load)
-  // never replaces the cached feed.
-  if (videoSortBy.value === 'newest' && hasFetchedTab('videos') && latestVideos.value.length > 0) {
-    store.dispatch('updateSubscriptionVideosCacheByChannel', {
-      channelId: id.value,
-      videos: latestVideos.value
-    })
-  }
-
-  if (liveSortBy.value === 'newest' && hasFetchedTab('live') && latestLive.value.length > 0) {
-    store.dispatch('updateSubscriptionLiveCacheByChannel', {
-      channelId: id.value,
-      videos: latestLive.value
-    })
-  }
-
-  if (hasFetchedTab('community') && latestCommunityPosts.value.length > 0) {
-    store.dispatch('updateSubscriptionPostsCacheByChannel', {
-      channelId: id.value,
-      posts: latestCommunityPosts.value
-    })
   }
 }
 
