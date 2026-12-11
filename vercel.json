@@ -4,6 +4,12 @@
   "installCommand": "pnpm install --frozen-lockfile --ignore-scripts",
   "buildCommand": "pnpm run pack:web",
   "outputDirectory": "dist/web",
+  "build": {
+    "env": {
+      "OPENTUBEX_SELF_HOSTED": "true",
+      "SELF_HOSTED_INVIDIOUS": "true"
+    }
+  },
   "headers": [
     {
       "source": "/(.*)",
