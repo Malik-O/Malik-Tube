@@ -143,8 +143,11 @@ jobs:
       run: pnpm exec install-electron
       shell: bash
 
+    # Bakes a test ADMIN_PASSWORD into dist-e2e so specs can unlock /admin.
     - run: pnpm run test:e2e:pack
       shell: bash
+      env:
+        ADMIN_PASSWORD: opentubex-e2e
 
     - name: Upload E2E build
       uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
@@ -163,6 +166,8 @@ jobs:
       matrix: ${{ fromJSON(needs.prepare-e2e.outputs.matrix) }}
     env:
       OPENTUBEX_SYNC_SERVER_URL: http://127.0.0.1:8080
+      # Matches the ADMIN_PASSWORD baked into dist-e2e by prepare-e2e.
+      ADMIN_PASSWORD: opentubex-e2e
 
     permissions:
       contents: read

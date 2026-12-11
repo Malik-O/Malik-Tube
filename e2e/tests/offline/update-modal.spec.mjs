@@ -2,6 +2,8 @@ import { readFileSync } from 'node:fs'
 
 import { test, expect, goTo, waitForAppReady, setWindowSize, expectScrollAtRenderedEnd } from '../../helpers/app.mjs'
 
+test.use({ seed: { settings: { currentLocale: 'en-US' } } })
+
 const RELEASES_URL = /^https:\/\/api\.github\.com\/repos\/OpenTubeX\/OpenTubeX\/releases/
 const COMMIT_HASH = '3904e64f503cde6be8793606a04ad69c5d57cef0'
 const installedVersion = JSON.parse(
@@ -30,11 +32,28 @@ const NEWEST_NOTES = [
   '</details>'
 ].join('\n')
 
+// The e2e build bakes in the hash of ADMIN_PASSWORD (see _scripts/adminPassword.js).
+// CI sets it for the pack and test steps; locally it comes from .env/.env.local.
+function adminPassword() {
+  if (process.env.ADMIN_PASSWORD) return process.env.ADMIN_PASSWORD
+  for (const name of ['.env.local', '.env']) {
+    try {
+      const env = readFileSync(new URL(`../../../${name}`, import.meta.url), 'utf8')
+      const match = /^\s*ADMIN_PASSWORD\s*=\s*(.*)\s*$/m.exec(env)
+      if (match) return match[1].replace(/^(['"])(.*)\1$/, '$2')
+    } catch {
+      // Missing env file
+    }
+  }
+  return ''
+}
+
 /**
  * Serves the given releases to the in-app update check and restarts the
- * renderer so that it runs with the stub in place.
+ * renderer so that it runs with the stub in place. Resolves once the check's
+ * response arrived, so callers can assert on its result.
  */
-async function showUpdateNotification(page, releases) {
+async function stubUpdateCheck(page, releases) {
   await page.route(RELEASES_URL, (route) => route.fulfill({
     contentType: 'application/json',
     body: JSON.stringify(releases)
@@ -46,12 +65,39 @@ async function showUpdateNotification(page, releases) {
   const updateToggle = page.locator('.switch-ctn', { hasText: 'Check for Updates' })
   await updateToggle.locator('.switch-label').click()
   await expect(updateToggle.locator('input')).toBeChecked()
+  const checked = page.waitForResponse(RELEASES_URL)
   await page.reload()
   await waitForAppReady(page)
+  await checked
+}
 
-  const notification = page.locator('.toast', { hasText: 'is now available' })
-  await expect(notification).toBeVisible()
-  return notification
+/** Unlocks the admin page, the only place update alerts appear. */
+async function openAdminPage(page) {
+  // Electron tabs own their routes, so the admin page opens as a tab. Tabs
+  // stay mounted while inactive, so reuse one instead of stacking duplicates.
+  await page.evaluate(async () => {
+    if (!window.ftElectron) return window.$router.push('/admin')
+    const { tabs } = await window.ftElectron.tabs.getState()
+    const existing = tabs.find(tab => /#\/admin/.test(tab.url))
+    return existing
+      ? window.ftElectron.tabs.activate(existing.id)
+      : window.ftElectron.tabs.create({ route: '/admin', makeActive: true })
+  })
+  await expect(page).toHaveURL(/#\/admin/)
+  await expect(page.locator('.adminGate')).toBeVisible()
+  test.skip(await page.locator('.pinInput input').count() === 0,
+    'This build has no ADMIN_PASSWORD, so the admin page cannot be unlocked')
+  await page.locator('.pinInput input').fill(adminPassword())
+  await page.getByRole('button', { name: 'Unlock', exact: true }).click()
+  await expect(page.getByRole('button', { name: 'Lock', exact: true })).toBeVisible()
+}
+
+async function showUpdateBanner(page, releases) {
+  await stubUpdateCheck(page, releases)
+  await openAdminPage(page)
+  const banner = page.locator('.updateBanner')
+  await expect(banner).toBeVisible()
+  return banner
 }
 
 /** Moves the clock past the six-hour interval; becoming visible runs a due check. */
@@ -64,8 +110,8 @@ function runPeriodicUpdateCheck(page) {
 }
 
 async function showUpdatePrompt(page, releases) {
-  const notification = await showUpdateNotification(page, releases)
-  await notification.getByRole('button', { name: 'See changes and update' }).click()
+  const banner = await showUpdateBanner(page, releases)
+  await banner.getByRole('button', { name: 'See changes and update' }).click()
   await expect(page.locator('.changeLogTitle')).toBeVisible()
 }
 
@@ -132,51 +178,51 @@ test('release-note scrollbar stays anchored during touch scrolling without scrol
   }))).toEqual({ scrollTop: 0, hasScrollbar: false, overflows: false, trackAnimations: 0 })
 })
 
-test('the update notification stays dismissed for the current app session', async ({ page }) => {
-  const notification = await showUpdateNotification(page, [
+test('the update check alerts nobody but the admin', async ({ page }) => {
+  await stubUpdateCheck(page, [
     release(`OpenTubeX ${newestUpdateVersion}`, `v${newestUpdateVersion}-beta`, NEWEST_NOTES)
   ])
+  // Let the check apply its result, which only needs cached modules
+  await page.evaluate(() => new Promise(resolve => requestIdleCallback(() => requestIdleCallback(resolve))))
 
-  await expect(notification).toHaveClass(/indefinite/)
-  await expect(notification.locator('.timeout-indicator-track')).toHaveCount(0)
-  const updateButton = notification.getByRole('button', { name: 'See changes and update' })
-  const dismissButton = notification.getByRole('button', { name: 'Dismiss' })
-  await expect(updateButton).toBeVisible()
-  await expect(dismissButton).toBeVisible()
-
-  await page.getByRole('button', { name: 'New Tab' }).click()
-  await expect(page.locator('.toast', { hasText: 'is now available' })).toHaveCount(1)
-
-  await notification.getByRole('button', { name: 'Dismiss' }).click()
-  await expect(notification).toHaveCount(0)
-
-  await page.getByRole('button', { name: 'New Tab' }).click()
   await expect(page.locator('.toast', { hasText: 'is now available' })).toHaveCount(0)
+  await expect.poll(() => page.evaluate(async () => (await window.ftElectron.notificationHistory.list())
+    .filter(entry => entry.kind === 'app-update'))).toEqual([])
+
+  await openAdminPage(page)
+  await expect(page.locator('.updateBanner')).toContainText(newestUpdateVersion)
+})
+
+test('the admin update banner survives reloads without a dismissal', async ({ page, attachScreenshot }) => {
+  const banner = await showUpdateBanner(page, [
+    release(`OpenTubeX ${newestUpdateVersion}`, `v${newestUpdateVersion}-beta`, NEWEST_NOTES)
+  ])
+  await expect(banner).toContainText(newestUpdateVersion)
+  await expect(page.locator('.toast', { hasText: 'is now available' })).toHaveCount(0)
+  await attachScreenshot('admin update banner')
 
   await page.reload()
   await waitForAppReady(page)
-  await expect(page.locator('.toast', { hasText: 'is now available' })).toHaveCount(0)
+  await openAdminPage(page)
+  await expect(page.locator('.updateBanner')).toContainText(newestUpdateVersion)
 })
 
-test('closing the release notes restores the update notification', async ({ page }) => {
+test('closing the release notes keeps the admin update banner', async ({ page }) => {
   await showUpdatePrompt(page, [
     release(`OpenTubeX ${newestUpdateVersion}`, `v${newestUpdateVersion}-beta`, NEWEST_NOTES)
   ])
 
-  const notification = page.locator('.toast', { hasText: 'is now available' })
-  await expect(notification).toHaveCount(0)
-
   await page.getByRole('button', { name: 'Close', exact: true }).click()
   await expect(page.locator('.changeLogTitle')).toHaveCount(0)
-  await expect(notification).toBeVisible()
+  await expect(page.locator('.updateBanner')).toBeVisible()
 })
 
-test('periodic update checks keep one notification for the newest release', async ({ page }) => {
+test('periodic update checks move the admin banner to the newest release', async ({ page }) => {
   const releases = [
     release(`OpenTubeX ${olderUpdateVersion}`, `v${olderUpdateVersion}-beta`, '- Older change')
   ]
-  const notification = await showUpdateNotification(page, releases)
-  await expect(notification).toContainText(olderUpdateVersion)
+  const banner = await showUpdateBanner(page, releases)
+  await expect(banner).toContainText(olderUpdateVersion)
 
   let requests = 0
   await page.route(RELEASES_URL, (route) => {
@@ -187,50 +233,24 @@ test('periodic update checks keep one notification for the newest release', asyn
 
   await recheck()
   await expect.poll(() => requests).toBe(1)
-  await expect(page.locator('.toast', { hasText: 'is now available' })).toHaveCount(1)
+  await expect(page.locator('.updateBanner')).toHaveCount(1)
+  await expect(page.locator('.updateBanner')).toContainText(olderUpdateVersion)
 
   releases.unshift(release(`OpenTubeX ${newestUpdateVersion}`, `v${newestUpdateVersion}-beta`, NEWEST_NOTES))
   await recheck()
-  await expect(page.locator('.toast', { hasText: `Version ${newestUpdateVersion} is now available` })).toBeVisible()
-  // A duplicate from the first recheck or the older toast would remain here
-  await expect(page.locator('.toast', { hasText: 'is now available' })).toHaveCount(1)
+  await expect(page.locator('.updateBanner')).toContainText(newestUpdateVersion)
+  await expect(page.locator('.updateBanner')).toHaveCount(1)
 
-  // The newest release replaces the older one in the bell.
-  await expect.poll(() => page.evaluate(async () => (await window.ftElectron.notificationHistory.list())
-    .map(entry => [entry.query?.version, entry.read]))).toStrictEqual([
-    [`v${newestUpdateVersion}-beta`, false]
-  ])
-  const bell = page.locator('.notificationCenter')
-  await expect(bell).toHaveAttribute('data-unread-count', '1')
-  await bell.locator('.iconButton').click()
-  await page.locator('.notificationCenterDropdown .notificationEntry', { hasText: newestUpdateVersion }).click()
+  // The banner's button opens the newest release's notes.
+  await banner.getByRole('button', { name: 'See changes and update' }).click()
   await expect(page.locator('.changeLogTitle')).toContainText(newestUpdateVersion)
-
-  // Other windows can record entries after this one's checks. Checks remove
-  // installed and older ones, but never a newer release they did not see.
-  const recordUpdate = (version) => page.evaluate(version => window.ftElectron.notificationHistory.record({
-    kind: 'app-update', path: '/update', query: { version }, title: version, body: version
-  }), version)
-  const readStates = () => page.evaluate(async () => Object.fromEntries((await window.ftElectron.notificationHistory.list())
-    .map(entry => [entry.query?.version, entry.read])))
-  const installedTag = `v${installedVersion}-beta`
-  const futureTag = `v${majorVersion + 1}.0.0-beta`
-  await recordUpdate(installedTag)
-  await recheck()
-  await expect.poll(readStates).toStrictEqual({ [`v${newestUpdateVersion}-beta`]: true })
-
-  await recordUpdate(futureTag)
-  await recordUpdate('v0.0.1-beta')
-  releases.length = 0
-  await recheck()
-  await expect.poll(readStates).toStrictEqual({ [`v${newestUpdateVersion}-beta`]: true, [futureTag]: false })
 })
 
 test('a periodic check that finishes behind open release notes leaves them unchanged', async ({ page }) => {
   const releases = [
     release(`OpenTubeX ${olderUpdateVersion}`, `v${olderUpdateVersion}-beta`, '- Older change')
   ]
-  const notification = await showUpdateNotification(page, releases)
+  const banner = await showUpdateBanner(page, releases)
 
   let respond
   const responded = new Promise(resolve => { respond = resolve })
@@ -245,7 +265,7 @@ test('a periodic check that finishes behind open release notes leaves them uncha
   await runPeriodicUpdateCheck(page)
   await request
 
-  await notification.getByRole('button', { name: 'See changes and update' }).click()
+  await banner.getByRole('button', { name: 'See changes and update' }).click()
   await expect(page.locator('.changeLogTitle')).toHaveText(`Update to OpenTubeX ${olderUpdateVersion}`)
   const response = page.waitForResponse(RELEASES_URL)
   respond()
@@ -255,7 +275,8 @@ test('a periodic check that finishes behind open release notes leaves them uncha
 
   await expect(page.locator('.changeLogTitle')).toHaveText(`Update to OpenTubeX ${olderUpdateVersion}`)
   await expect(page.locator('.changeLogText')).toContainText('Older change')
-  await expect(page.locator('.toast', { hasText: 'is now available' })).toHaveCount(0)
+  await expect(page.locator('.updateBanner')).toContainText(olderUpdateVersion)
+  await expect(page.locator('.updateBanner')).not.toContainText(newestUpdateVersion)
 })
 
 test('a single update shows its version once and renders the release notes', { tag: '@scale' }, async ({ page, attachScreenshot }) => {
@@ -320,7 +341,7 @@ test('package manager installs show the update command instead of the download l
 })
 
 test.describe('with external links enabled', () => {
-  test.use({ seed: { settings: { externalLinkHandling: '' } } })
+  test.use({ seed: { settings: { currentLocale: 'en-US', externalLinkHandling: '' } } })
 
   test('release-note links open externally instead of replacing the app window', async ({ app, page }) => {
     await app.electronApp.evaluate(({ shell }) => {
@@ -346,7 +367,7 @@ test.describe('with external links enabled', () => {
 })
 
 test.describe('with external links behind a prompt', () => {
-  test.use({ seed: { settings: { externalLinkHandling: 'openLinkAfterPrompt' } } })
+  test.use({ seed: { settings: { currentLocale: 'en-US', externalLinkHandling: 'openLinkAfterPrompt' } } })
 
   test('the donate button asks before opening the donation page', async ({ app, page }) => {
     await app.electronApp.evaluate(({ shell }) => {
@@ -400,7 +421,7 @@ test.describe('with external links behind a prompt', () => {
 })
 
 test.describe('with external links disabled', () => {
-  test.use({ seed: { settings: { externalLinkHandling: 'doNothing' } } })
+  test.use({ seed: { settings: { currentLocale: 'en-US', externalLinkHandling: 'doNothing' } } })
 
   test('the download button keeps the release notes open without opening a link', async ({ app, page }) => {
     await app.electronApp.evaluate(({ shell }) => {

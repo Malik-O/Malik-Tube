@@ -750,6 +750,7 @@ import {
   shouldUseProgressToast,
 } from './helpers/progressPresentation'
 import { fetchReleasePages, findUpdateReleases, formatReleaseChangelog, isOlderRelease, scheduleUpdateChecks } from './helpers/releaseUpdates'
+import { availableAppUpdate, setAppUpdateReleaseNotesHandler } from './helpers/appUpdate'
 import { copyToClipboard, isUnloadedBackgroundTabClick, openExternalLink, openInExternalPlayer, openInternalPath, shareLink, showToast } from './helpers/utils'
 import { titleUnloadedTabsFromSavedData } from './helpers/unloadedTabTitles'
 import { channelUnsubscribeConfirmation, getChannelLinkDetails, getChannelLinkMenuItems } from './helpers/channel-context-menu'
@@ -2668,11 +2669,6 @@ const updateChangelog = ref('')
 /** @type {import('vue').Ref<{ packageManager: string, command: string } | null>} */
 const packageManagerUpdate = ref(null)
 useScrollClamp(useTemplateRef('changeLogScroller'), useTemplateRef('changeLogContent'))
-const DISMISSED_UPDATE_VERSION_STORAGE_KEY = 'opentubex-dismissed-update-version'
-/** @type {{ tagName: string, versionNumber: string } | null} */
-let availableUpdate = null
-/** @type {AbortController | null} */
-let availableUpdateToast = null
 const UPDATE_CHECK_INTERVAL = 6 * 60 * 60 * 1000
 /** @type {(() => void) | null} */
 let stopUpdateChecks = null
@@ -2686,49 +2682,6 @@ const releaseNotePlatform = process.env.IS_ELECTRON
 /** @type {import('vue').ComputedRef<boolean>} */
 const checkForUpdates = computed(() => store.getters.getCheckForUpdates)
 
-function dismissAvailableUpdate() {
-  if (availableUpdate !== null) {
-    sessionStorage.setItem(DISMISSED_UPDATE_VERSION_STORAGE_KEY, availableUpdate.tagName)
-  }
-}
-
-function showAvailableUpdateToast() {
-  const update = availableUpdate
-  if (
-    update === null ||
-    sessionStorage.getItem(DISMISSED_UPDATE_VERSION_STORAGE_KEY) === update.tagName
-  ) {
-    return
-  }
-
-  // A later check can find a newer release while the older one's toast is open
-  availableUpdateToast?.abort()
-  availableUpdateToast = new AbortController()
-  showToast({
-    abortSignal: availableUpdateToast.signal,
-    message: t('Version {versionNumber} is now available.', {
-      versionNumber: update.versionNumber
-    }),
-    time: Infinity,
-    dismissible: false,
-    icon: ['fas', 'arrows-rotate'],
-    verticalButtons: true,
-    buttons: [
-      {
-        label: t('Dismiss'),
-        icon: ['fas', 'xmark'],
-        action: dismissAvailableUpdate
-      },
-      {
-        label: t('See changes and update'),
-        icon: ['fas', 'file-lines'],
-        primary: true,
-        action: openAvailableUpdate
-      }
-    ]
-  })
-}
-
 function openAvailableUpdate() {
   updateChangelog.value = renderUpdateChangelog()
   showReleaseNotes.value = true
@@ -2741,7 +2694,7 @@ function openAvailableUpdate() {
  * @param {string | undefined} tagName
  */
 function openUpdateNotification(tagName) {
-  if (availableUpdate !== null && !isOlderRelease(availableUpdate.tagName, tagName ?? '')) {
+  if (availableAppUpdate.value !== null && !isOlderRelease(availableAppUpdate.value.tagName, tagName ?? '')) {
     store.dispatch('hideSettingsWindow')
     openAvailableUpdate()
   } else if (typeof tagName === 'string' && /^v[\w.-]+$/.test(tagName)) {
@@ -2749,13 +2702,12 @@ function openUpdateNotification(tagName) {
   }
 }
 setUpdateNotificationHandler(openUpdateNotification)
+setAppUpdateReleaseNotesHandler(openAvailableUpdate)
 
 async function checkForNewUpdates() {
-  // An announced update is over once it is installed, also with update checks off.
-  removeOverNotifications(entry => entry.kind === 'app-update' &&
-    !isOlderRelease(packageDetails.version, entry.query?.version ?? ''))
-  // Self-hosted servers are updated by their admin
-  if (!checkForUpdates.value || process.env.IS_SELF_HOSTED) {
+  // Update alerts live on the admin page only; drop entries recorded before.
+  removeOverNotifications(entry => entry.kind === 'app-update')
+  if (!checkForUpdates.value) {
     return
   }
 
@@ -2766,20 +2718,15 @@ async function checkForNewUpdates() {
     const availableReleases = await fetchReleasePages(releasesUrl, fetch, packageDetails.version)
     const releases = findUpdateReleases(availableReleases, packageDetails.version)
     if (releases.length === 0) {
+      availableAppUpdate.value = null
       return
     }
 
     const release = releases[0]
     const tagName = release.tag_name
     const versionNumber = tagName.replace('v', '').replace('-beta', '')
-    // A newer release replaces the one announced before, also when this
-    // window announced it already and an older entry arrived late.
-    removeOverNotifications(entry => entry.kind === 'app-update' && isOlderRelease(entry.query?.version ?? '', tagName))
-    // The toast for this release is open, was dismissed, or was answered already
-    if (
-      availableUpdate?.tagName === tagName ||
-      sessionStorage.getItem(DISMISSED_UPDATE_VERSION_STORAGE_KEY) === tagName
-    ) {
+    // An earlier check already found this release
+    if (availableAppUpdate.value?.tagName === tagName) {
       return
     }
 
@@ -2806,15 +2753,7 @@ async function checkForNewUpdates() {
       return resolvePictureColorScheme(changelogHtml, isDark ? 'dark' : 'light')
     }
     changeLogTitle.value = t('Update to {version}', { version: release.name ?? tagName })
-    availableUpdate = { tagName, versionNumber }
-    showAvailableUpdateToast()
-    recordNotification({
-      kind: 'app-update',
-      path: '/update',
-      query: { version: tagName },
-      title: changeLogTitle.value,
-      body: t('Version {versionNumber} is now available.', { versionNumber })
-    })
+    availableAppUpdate.value = { tagName, versionNumber }
   } catch (error) {
     console.error('errored while checking for updates', releasesUrl, error)
   }
@@ -2822,7 +2761,6 @@ async function checkForNewUpdates() {
 
 function closeReleaseNotes() {
   showReleaseNotes.value = false
-  showAvailableUpdateToast()
 }
 
 function copyPackageManagerUpdateCommand() {
@@ -2888,11 +2826,10 @@ function showArm64TranslationNotice() {
 
 function openDownloadsPage() {
   handleExternalLink(runningUnderArm64Translation
-    ? getArm64DownloadUrl(availableUpdate?.tagName ?? null)
+    ? getArm64DownloadUrl(availableAppUpdate.value?.tagName ?? null)
     : 'https://opentubex.org/downloads/')
   // Keep the update reachable unless the link opened right away
   if (resolveExternalLinkAction(externalLinkHandling.value) !== 'open') return
-  dismissAvailableUpdate()
   showReleaseNotes.value = false
 }
 

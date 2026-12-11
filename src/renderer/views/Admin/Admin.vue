@@ -93,6 +93,32 @@
         </div>
       </FtCard>
 
+      <FtCard
+        v-if="availableAppUpdate"
+        class="adminCard updateBanner"
+      >
+        <div class="updateBannerRow">
+          <FtIcon
+            :icon="['fas', 'triangle-exclamation']"
+            class="updateBannerIcon"
+            aria-hidden="true"
+          />
+          <div class="updateBannerBody">
+            <h3 class="updateBannerTitle">
+              {{ t('Version {versionNumber} is now available.', { versionNumber: availableAppUpdate.versionNumber }) }}
+            </h3>
+            <p class="updateBannerText">
+              {{ t('Update to {version}', { version: availableAppUpdate.tagName }) }}
+            </p>
+          </div>
+          <FtButton
+            :label="t('See changes and update')"
+            :icon="['fas', 'file-lines']"
+            @click="openAppUpdateReleaseNotes"
+          />
+        </div>
+      </FtCard>
+
       <FtCard class="adminCard">
         <h3 class="sectionTitle">
           {{ t('Admin.This device') }}
@@ -340,6 +366,7 @@ import {
   getCurrentSyncServerDeviceInfo,
   getSyncServerDeviceIcon,
 } from '../../helpers/sync-server-sessions'
+import { availableAppUpdate, openAppUpdateReleaseNotes } from '../../helpers/appUpdate'
 import packageDetails from '../../../../package.json'
 
 const { locale, t } = useI18n()
